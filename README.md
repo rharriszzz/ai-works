@@ -2,6 +2,8 @@
 
 **[What was the original question?](OBJECTIVES.md) · [What have we answered?](PROGRESS.md) · [Where should ChatGPT or Codex resume?](HANDOFF.md)**
 
+AI Works supports the creative arts category of Richard’s [four-part research digest](OBJECTIVES.md#where-this-fits). ChatGPT is the main place to discover and discuss works. Codex helps investigate questions that benefit from direct listening, viewing or local analysis. Start each new session with [HANDOFF.md](HANDOFF.md) so the project can continue without the original conversation.
+
 We seek songs, music videos, short films, drama, thoughtful satire and poetry that explore AI itself or relationships between humans and AI. We especially welcome works in which AI played a substantial creative role. Our starting points are *Working as Intended*, *Tell Me No* and *Hold Still*.
 
 Include **iambic and dactylic poetry** in print, recitation, spoken word and song when its ideas, emotional force, humour or craft also illuminate these themes. Listen for the pleasure of a pattern and the freedom a poet or performer finds within it. Other meters and free verse remain welcome.
@@ -36,7 +38,7 @@ Begin with [HANDOFF.md](HANDOFF.md) for the latest research priorities.
 
 1. Read the latest personal notes before choosing works. Preserve contradictions and distinguish song, argument, visuals and mood. Treat patterns across several notes as tentative. Try one close match and one contrasting work. Never treat an entry in the collection as an endorsement.
 2. Search the local data first. Check the YouTube ID, then compare the underlying song, recording and edit. Append new records using the fields in an existing lead. Keep unknowns explicit. Keep upload credits separate from interpretation.
-3. Run `python3 tools/catalog.py check` and `python3 tools/catalog.py render` with Python 3.10 or newer. Render rewrites only reports/catalog.md and reports/studies.md. Amend the dated essay manually or start a new one.
+3. After catalogue changes, run `python3 tools/catalog.py check` and `python3 tools/catalog.py render` with Python 3.10 or newer. Render rewrites only reports/catalog.md and reports/studies.md. Preserve earlier research reports. Put new findings or corrections in a dated follow-up and link it from [PROGRESS.md](PROGRESS.md).
 4. See [METHOD.md](METHOD.md) for optional metadata updates. Keep personal reactions, access files, media, comments and complete lyrics out of commits.
 
 The [GitHub repository](https://github.com/rharriszzz/ai-works) is private. Personal reactions and private interest notes stay on the local machine.
