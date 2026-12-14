@@ -1,12 +1,14 @@
 # Creative works about artificial intelligence
 
+**[What was the original question?](OBJECTIVES.md) · [What have we answered?](PROGRESS.md) · [Where should ChatGPT or Codex resume?](HANDOFF.md)**
+
 We seek songs, music videos, short films, drama, thoughtful satire and poetry that explore AI itself or relationships between humans and AI. We especially welcome works in which AI played a substantial creative role. Our starting points are *Working as Intended*, *Tell Me No* and *Hold Still*.
 
 Include **iambic and dactylic poetry** in print, recitation, spoken word and song when its ideas, emotional force, humour or craft also illuminate these themes. Listen for the pleasure of a pattern and the freedom a poet or performer finds within it. Other meters and free verse remain welcome.
 
 Start with the [18-work viewing guide](reports/viewing-2026-12-14.md). For the findings, read [Who gets the last beat?](reports/session-2-2026-12-14.md) and [the listening experiments](reports/listening-2026-12-14.md). Both sessions took place on 14 December 2026.
 
-- **Returning with ChatGPT?** Start with the [session 2 handoff](reports/handoff-session-2-2026-12-14.md). The [incoming ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) records the questions that started this pass.
+- For the history of session 2, read the [incoming ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) and [the closing note](reports/handoff-session-2-2026-12-14.md).
 - [Who gets to say no?](reports/research.md) is the opening investigation. Its short listening windows describe session 1.
 - [Poems](data/poems.json) and [theatre](data/drama.json) have their own reading records, dates and production evidence.
 
@@ -29,6 +31,8 @@ python3 tools/catalog.py notes
 Use the exact short title, full title or YouTube ID. Multiple reactions accumulate in **data/reactions.jsonl** with a UTC timestamp. You can edit or remove lines there. The file is local and ignored by Git, so keep a separate private backup if needed. No example was entered. There are no numerical ratings.
 
 ## Resume
+
+Begin with [HANDOFF.md](HANDOFF.md) for the latest research priorities.
 
 1. Read the latest personal notes before choosing works. Preserve contradictions and distinguish song, argument, visuals and mood. Treat patterns across several notes as tentative. Try one close match and one contrasting work. Never treat an entry in the collection as an endorsement.
 2. Search the local data first. Check the YouTube ID, then compare the underlying song, recording and edit. Append new records using the fields in an existing lead. Keep unknowns explicit. Keep upload credits separate from interpretation.
