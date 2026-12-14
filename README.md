@@ -1,5 +1,9 @@
 # Creative works about artificial intelligence
 
+We seek songs, music videos, short films, drama, thoughtful satire and poetry that explore AI itself or relationships between humans and AI. We especially welcome works in which AI played a substantial creative role. Our starting points are *Working as Intended*, *Tell Me No* and *Hold Still*.
+
+Include **iambic and dactylic poetry** in print, recitation, spoken word and song when its ideas, emotional force, humour or craft also illuminate these themes. Listen for the pleasure of a pattern and the freedom a poet or performer finds within it. Other meters and free verse remain welcome.
+
 Start with [Who gets to say no?](reports/research.md), the first investigation dated 14 December 2026. It includes a short viewing route, close readings of three references, sources, open questions and a monitoring list.
 
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.

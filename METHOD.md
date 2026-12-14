@@ -8,6 +8,16 @@ I started with each title and maker, verified the uploader, inspected the three 
 
 Inclusion required a credible AI connection in the subject or the dramatic device. Some comparison pieces have no demonstrated AI production. I retained them for the topic. View count played no role in selection. Studies were chosen for close connections, contrasts, distinct forms and enough evidence to do more than repeat a description. This is a predominantly English-language, late-2026, recommendation-influenced sample. No claim to map the whole field or establish the first use of a genre name.
 
+## Poetry and meter in future searches
+
+Seek poems about AI and human–AI relationships in literary journals, readings, spoken-word performances, verse drama and songs. Give iambic and dactylic verse particular attention. Record why the poem matters beyond its meter and distinguish the subject from any documented AI contribution to writing or performance.
+
+Scan several lines before describing a sustained meter. Track weak–strong pairs in English iambs and strong–weak–weak groups in English dactyls. For classical quantitative verse, track syllable length instead. Mark shifts, substitutions and pauses. Explain how the pattern sounds, what expectations it sets up and how a departure affects the thought or emotion. When audio is available, compare the delivery with the written line. Keep musical tempo separate from poetic meter.
+
+For example, revisit [Hold Still at 0:11](https://www.youtube.com/watch?v=LQlMVAPjGEU&t=11s). Two short clauses can each be read as three iambs. Why does the second speaker's answer sound so final when it fits the first speaker's rhythm so neatly? Treat this as a local reading until more lines have been checked.
+
+Catalogue video performances in works.json. Record text-only discoveries separately in data/poems.json when the first is found, using a stable source URL, poet, title, publication details, themes, AI credits, scansion evidence and a reason to read. Link any performances to the poem.
+
 ## What I could inspect
 
 | Evidence | What worked | Boundary |
