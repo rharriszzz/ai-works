@@ -6,6 +6,7 @@ Include **iambic and dactylic poetry** in print, recitation, spoken word and son
 
 Start with [Who gets to say no?](reports/research.md), the first investigation dated 14 December 2026. It includes a short viewing route, close readings of three references, sources, open questions and a monitoring list.
 
+- [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
 - [The catalogue](reports/catalog.md) links 55 uploads with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
@@ -30,4 +31,4 @@ Use the exact short title, full title or YouTube ID. Multiple reactions accumula
 3. Run `python3 tools/catalog.py check` and `python3 tools/catalog.py render` with Python 3.10 or newer. Render rewrites only reports/catalog.md and reports/studies.md. Amend the dated essay manually or start a new one.
 4. See [METHOD.md](METHOD.md) for optional metadata updates. Keep personal reactions, access files, media, comments and complete lyrics out of commits.
 
-This is a local Git project. Nothing has been published.
+The [GitHub repository](https://github.com/rharriszzz/ai-works) is private. Personal reactions and private interest notes stay on the local machine.

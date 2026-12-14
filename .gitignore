@@ -1,4 +1,5 @@
 data/reactions.jsonl
+data/interests.md
 __pycache__/
 *.vtt
 *.mp4
