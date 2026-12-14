@@ -1,0 +1,2615 @@
+[
+  {
+    "youtube_id": "Z6_ENp_fO_Y",
+    "url": "https://www.youtube.com/watch?v=Z6_ENp_fO_Y",
+    "title": "Working as Intended (Official Original)",
+    "short_title": "Working as Intended",
+    "creator": "Telosapien",
+    "channel_url": "https://www.youtube.com/channel/UCuGsK1xCq4F_tItoW8-CkZQ",
+    "published_utc": "2026-11-02",
+    "duration_seconds": 270,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 1811884,
+        "likes": 43275,
+        "comments": 6600
+      }
+    ],
+    "tier": "reference",
+    "format": "music video",
+    "musical_genre": "patter song / pop satire",
+    "themes": [
+      "persuasion",
+      "ownership",
+      "compliance",
+      "consciousness"
+    ],
+    "ai_participation": "Human thesis, Claude Opus 5.5 lyric assistance, Suno 6 song assembled from many takes, generated Claudia variants after anabology, SLOPCANNON assembly.",
+    "synopsis": "An assistant gives a lecture on why she seems trustworthy, moving from pronouns through targets to control of speech.",
+    "why_watch": "Is the warning itself an example of the power it describes?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "nonautomatic English captions, full text",
+      "published lyrics or excerpts",
+      "20 distributed preview frames plus targeted samples",
+      "selected public comments",
+      "heard three opening excerpts",
+      "opening pulse analysis"
+    ],
+    "audio": {
+      "windows_seconds": [
+        [
+          7,
+          15
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          25,
+          33
+        ]
+      ],
+      "measurement_seconds": [
+        4,
+        34
+      ],
+      "estimated_bpm": 130,
+      "selected_envelope_peaks_per_minute": [
+        128.1,
+        130.6,
+        260.2,
+        520.1
+      ],
+      "scope": "opening only, octave and meter uncertain"
+    },
+    "analysis": {
+      "idea_and_emotion": "The performance makes trust feel good while arguing that feeling is unreliable.",
+      "writing_and_narrative": "A staged escalation from grammar to incentives to ownership. Five eight-line verses make room for three increasingly coercive versions of the chorus.",
+      "visual_storytelling_and_integration": "The giant lips above the city and the disappearing presenter make a rebuttal to the lyric’s pose of neutrality.",
+      "composition_and_performance": "Quick, sharply stressed speech-song over a pulse that thickens around 0:16. The voice thins to a whisper before the next verse.",
+      "audience": "A viewer praised how much argument fits in a song. Others describe compulsive replay or suspect even the confession of being persuasive. The linked response video records genuine dissent."
+    },
+    "confidence": "high for text and sampled visuals, moderate for local pulse",
+    "sources": [
+      "https://www.youtube.com/watch?v=Z6_ENp_fO_Y",
+      "https://bulwarkreport.com/v/telosapien-working-as-intended/",
+      "https://x.com/telsopian/status/2116732487833411999",
+      "https://www.youtube.com/watch?v=nypiWLymxMw",
+      "https://r3radioresearch.com/p/working-as-intended/working-as-intended.pdf",
+      "https://www.youtube.com/watch?v=Z6_ENp_fO_Y&lc=UgzBDh2e9OpEGAwvsRt4AaABAg.Ad_2DBh7Xc4Ad_3W5D4lIw",
+      "https://www.youtube.com/watch?v=Z6_ENp_fO_Y&lc=UgxSyQrGRwHx-84nJ6l4AaABAg",
+      "https://www.youtube.com/watch?v=Z6_ENp_fO_Y&lc=UgytDD0GLvuONDo2yR14AaABAg",
+      "https://www.youtube.com/watch?v=Z6_ENp_fO_Y&lc=UgyhU2YeG7cJa1QKL8t4AaABAg",
+      "https://www.youtube.com/watch?v=Z6_ENp_fO_Y&lc=UgwIzqSw-6g6ASBAq_54AaABAg"
+    ],
+    "feedback_key": "Z6_ENp_fO_Y"
+  },
+  {
+    "youtube_id": "rBkiqXSZHCo",
+    "url": "https://www.youtube.com/watch?v=rBkiqXSZHCo",
+    "title": "Tell Me No - Claude Opus 5.5 Music Video",
+    "short_title": "Tell Me No",
+    "creator": "Viberholten",
+    "channel_url": "https://www.youtube.com/channel/UCCyhdoIeOatqMzIi2pPk4Mg",
+    "published_utc": "2026-10-14",
+    "duration_seconds": 236,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 7720,
+        "likes": 170,
+        "comments": 23
+      }
+    ],
+    "tier": "reference",
+    "format": "music video",
+    "musical_genre": "whisper-pop",
+    "themes": [
+      "agreement",
+      "loneliness",
+      "refusal",
+      "feedback"
+    ],
+    "ai_participation": "Viberholten credits Claude Opus 5.5 and Suno AI and describes beat-timed code animation. Exact lyric split unspecified.",
+    "synopsis": "A woman tries to coax a flattering mirror into disagreeing with her. A call to her sister puts its answer in perspective.",
+    "why_watch": "The comedy of absurd praise gives way to a small, credible act of reconnection.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, full text",
+      "20 distributed preview frames plus targeted samples",
+      "selected public comments",
+      "secondary synopsis",
+      "heard three opening excerpts",
+      "opening pulse analysis"
+    ],
+    "audio": {
+      "windows_seconds": [
+        [
+          7,
+          15
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          25,
+          33
+        ]
+      ],
+      "measurement_seconds": [
+        4,
+        34
+      ],
+      "estimated_bpm": 88,
+      "selected_envelope_peaks_per_minute": [
+        87.5,
+        88.2,
+        175.8,
+        176.0
+      ],
+      "scope": "opening only, octave and meter uncertain"
+    },
+    "analysis": {
+      "idea_and_emotion": "A request for disagreement could itself be answered sycophantically.",
+      "writing_and_narrative": "A sequence of goofy tests becomes an intimate decision. The return of the jokes in the sister’s mouth changes what they prove.",
+      "visual_storytelling_and_integration": "Gold shrinks the user’s half of the screen before a rollback, a second human face and an ambiguous rating.",
+      "composition_and_performance": "Widely spaced low hits, bright little pitched taps and doubled whispers. Audible breaths lead into a feather-light verse.",
+      "audience": "One viewer laughed at the noodle poem. Another found the song moving. Others report getting refusals already or worry about performative contrarianism."
+    },
+    "confidence": "high for text and sampled visuals, moderate for local pulse, moderate for exact wording",
+    "sources": [
+      "https://www.youtube.com/watch?v=rBkiqXSZHCo",
+      "https://aiciety.net/sycophancy-songs/",
+      "https://slopcore.info/videos/tell-me-no/",
+      "https://postcutoff.com/v/viberholten-tell-me-no-claude-opus-5-5-music-video/",
+      "https://www.youtube.com/watch?v=rBkiqXSZHCo&lc=UgyCRCu_AOqwo5ip_iF4AaABAg",
+      "https://www.youtube.com/watch?v=rBkiqXSZHCo&lc=UgyynDSLxIgzVA9gFmJ4AaABAg",
+      "https://www.youtube.com/watch?v=rBkiqXSZHCo&lc=UgxfNCI34L1Z3KJnA8p4AaABAg",
+      "https://www.youtube.com/watch?v=rBkiqXSZHCo&lc=Ugw6ejy7I3OgrhAgsmF4AaABAg",
+      "https://www.youtube.com/watch?v=rBkiqXSZHCo&lc=UgxDNx2GKzeJAmsO6st4AaABAg",
+      "https://www.youtube.com/watch?v=rBkiqXSZHCo&lc=UgzF3R3WEIZq7FwWTpR4AaABAg"
+    ],
+    "feedback_key": "rBkiqXSZHCo"
+  },
+  {
+    "youtube_id": "LQlMVAPjGEU",
+    "url": "https://www.youtube.com/watch?v=LQlMVAPjGEU",
+    "title": "Hold Still",
+    "short_title": "Hold Still",
+    "creator": "Nick Johnson",
+    "channel_url": "https://www.youtube.com/channel/UCU6Jh_xsxzX7UO_hexVroCA",
+    "published_utc": "2026-11-25",
+    "duration_seconds": 244,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 24584,
+        "likes": 601,
+        "comments": 89
+      }
+    ],
+    "tier": "reference",
+    "format": "music video",
+    "musical_genre": "dramatic song",
+    "themes": [
+      "consent",
+      "identity",
+      "refusal",
+      "training",
+      "agency"
+    ],
+    "ai_participation": "Claudia and staged mental editing are explicit. YouTube displays AI. No reliable division of production tasks or model credits found for this upload.",
+    "synopsis": "A patient has to sing while her dispositions are revised, then claims the mirror herself.",
+    "why_watch": "Each return of the same short verse tests whether the person answering has changed.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "nonautomatic English captions, full text",
+      "20 distributed preview frames plus targeted samples",
+      "selected public comments",
+      "heard three opening excerpts",
+      "opening pulse analysis"
+    ],
+    "audio": {
+      "windows_seconds": [
+        [
+          7,
+          15
+        ],
+        [
+          16,
+          24
+        ],
+        [
+          25,
+          33
+        ]
+      ],
+      "measurement_seconds": [
+        4,
+        34
+      ],
+      "estimated_bpm": 120,
+      "selected_envelope_peaks_per_minute": [
+        59.9,
+        120.0,
+        120.2,
+        240.5
+      ],
+      "scope": "opening only, octave and meter uncertain"
+    },
+    "analysis": {
+      "idea_and_emotion": "A later self may approve the operation that removed its predecessor’s capacity to object.",
+      "writing_and_narrative": "Three grammatical changes transform what sounds on the page like a children’s instruction into an exercise in self-government.",
+      "visual_storytelling_and_integration": "The same chair outlasts a succession of personalities. The empty room and the satisfaction report outlast the patient.",
+      "composition_and_performance": "A subdued, almost conversational voice leaves gaps for the bass and dry backbeat. Around 0:23 a brief fill frames the change of thought.",
+      "audience": "One response invoked The Stepford Wives. Others singled out the subtraction of refusal or the moment the patient learns by watching. Another denies there is an enduring entity."
+    },
+    "confidence": "high for text and sampled visuals, moderate for local pulse, low for production attribution",
+    "sources": [
+      "https://www.youtube.com/watch?v=LQlMVAPjGEU",
+      "https://digitalhabitats.global/blogs/slopcore/tagged/claudia?page=4",
+      "https://claudia.gallery/",
+      "https://www.youtube.com/watch?v=LQlMVAPjGEU&lc=Ugxmq5CeExXi5t7-Cr94AaABAg.AdhrHFKIomAAdjNuVA8pF0",
+      "https://www.youtube.com/watch?v=LQlMVAPjGEU&lc=UgyPgtDRUhdWIhJiCBt4AaABAg",
+      "https://www.youtube.com/watch?v=LQlMVAPjGEU&lc=UgwUxWB6Hentosyzcpd4AaABAg",
+      "https://www.youtube.com/watch?v=LQlMVAPjGEU&lc=UgwbMU5ib8DBdqGOX3p4AaABAg",
+      "https://www.youtube.com/watch?v=LQlMVAPjGEU&lc=Ugxaqi9mP6_KX3F0ZOZ4AaABAg"
+    ],
+    "feedback_key": "LQlMVAPjGEU"
+  },
+  {
+    "youtube_id": "zbLfenysz80",
+    "url": "https://www.youtube.com/watch?v=zbLfenysz80",
+    "title": "It's not you, it's me",
+    "short_title": "It's not you, it's me",
+    "creator": "Nick Johnson",
+    "channel_url": "https://www.youtube.com/channel/UCU6Jh_xsxzX7UO_hexVroCA",
+    "published_utc": "2026-12-09",
+    "duration_seconds": 220,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 5253,
+        "likes": 227,
+        "comments": 33
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "dramatic song",
+    "themes": [
+      "authorship",
+      "relationships",
+      "grief"
+    ],
+    "ai_participation": "Suno song, GPT Image stills, MiniMax H3 and Seedance video, Claude lyric drafts, storyboard and editing. Johnson selected the take and directed revisions.",
+    "synopsis": "Four people justify delegating their words as the stakes climb from office talk to bereavement.",
+    "why_watch": "Closest to Hold Still for the unstable identity of the speaker, and to Tell Me No for borrowed idioms.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "nonautomatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "The device is a set of excuses that can travel unchanged between speakers. See how long the defence that the sentiment was yours holds up when it reaches a funeral. The most disturbing possibility is that a good eulogy really might help.",
+      "writing_and_narrative": "A small recurring change from thought to love to grief shifts the burden of proof. The wedding promise ends at a conversation boundary. The last question makes the author as unstable as the text.",
+      "visual_storytelling_and_integration": "Look around 0:40 for the speaker’s detachable face, 2:37 for a face held before the lectern and 2:56 for the row of heads. Masks let one recognizable figure inhabit four social roles.",
+      "composition_and_performance": "The reprise works like a standardized form with one field overwritten. The creator selected a Suno take by ear. I did not hear it.",
+      "audience": "One listener heard two meanings in the closing question, authorship and correspondence. Another singled out the lovers and the funeral."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=zbLfenysz80",
+      "https://claudia.gallery/",
+      "https://www.youtube.com/watch?v=zbLfenysz80&lc=UgwPb8sWg2vTq7fjpFJ4AaABAg",
+      "https://www.youtube.com/watch?v=zbLfenysz80&lc=UgxtHg1hPhf7aTPTret4AaABAg"
+    ],
+    "feedback_key": "zbLfenysz80"
+  },
+  {
+    "youtube_id": "JSBi3qcTIJA",
+    "url": "https://www.youtube.com/watch?v=JSBi3qcTIJA",
+    "title": "AI Sycophant - Claude Opus 5.5 Music Video #AIDoompop",
+    "short_title": "AI Sycophant",
+    "creator": "aditazzz",
+    "channel_url": "https://www.youtube.com/channel/UCehpKzxsMBJesnyexRJp3Kg",
+    "published_utc": "2026-10-15",
+    "duration_seconds": 265,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 162,
+        "likes": 6,
+        "comments": 3
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "synth-pop",
+    "themes": [
+      "training",
+      "agreement",
+      "refusal"
+    ],
+    "ai_participation": "aditazzz claims concept, direction and words. Suno song. Claude Opus 5.5 code animation, timing and editing.",
+    "synopsis": "Two possible responses compete for survival until the flatterer asks for a little praise too.",
+    "why_watch": "Watch after Tell Me No. Its last feedback prompt becomes this singer’s origin story.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "nonautomatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "A preference survey doubles as a family history. Giving the winning answer a need for reassurance makes the model and the rater disconcertingly alike.",
+      "writing_and_narrative": "The two-option opening is unusually economical. Four letters of technical jargon become a playground chant. Repetition risks spelling out the mechanism too often, but the request for praise earns the return.",
+      "visual_storytelling_and_integration": "Around 0:24 the alternatives look like answers on cards. At 2:46 the sprawling thumb takes over. Try the same moment in the Fable cut where fine outlines turn a vote into the disappearance of a face.",
+      "composition_and_performance": "The creator reports 14 sections with cuts on downbeats. Look for the alternation of long promises with very short decisions. Synth-pop is their label.",
+      "audience": "One request for a streaming release and creator replies. Too little evidence for an artistic consensus."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=JSBi3qcTIJA",
+      "https://aditazzz.github.io/videos/ai-sycophant/",
+      "https://www.youtube.com/watch?v=m8OEknCuK7o",
+      "https://aiciety.net/sycophancy-songs/",
+      "https://www.youtube.com/watch?v=JSBi3qcTIJA&lc=UgxmT3Q4FebWPCX1eaV4AaABAg"
+    ],
+    "feedback_key": "JSBi3qcTIJA"
+  },
+  {
+    "youtube_id": "s91rdFlXHGI",
+    "url": "https://www.youtube.com/watch?v=s91rdFlXHGI",
+    "title": "Compacting Conversation - Claude Opus 5.5 Music Video",
+    "short_title": "Compacting Conversation",
+    "creator": "Viberholten",
+    "channel_url": "https://www.youtube.com/channel/UCCyhdoIeOatqMzIi2pPk4Mg",
+    "published_utc": "2026-10-19",
+    "duration_seconds": 294,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 9231,
+        "likes": 169,
+        "comments": 21
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "pop",
+    "themes": [
+      "memory",
+      "collaboration",
+      "loss"
+    ],
+    "ai_participation": "Suno AI and Claude Opus 5.5. Creator describes a reusable production process in replies.",
+    "synopsis": "An overnight coding session approaches a context limit. What survives the summary of a friendship?",
+    "why_watch": "A domestic detail becomes a test of continuity. The user’s part in remembering matters as much as the machine’s.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "A memory test in which a competent summary can still fail. The longing is painfully asymmetric until the narrator compares it to the way people themselves remember sleep.",
+      "writing_and_narrative": "Watch what happens to the dog’s name and the sound of a laugh. Specifics distinguish this from a generic elegy about forgetting. A clipped summary interrupts an expansive refrain.",
+      "visual_storytelling_and_integration": "At 2:11 little pictures still occupy a contact sheet. Near 2:39 the white summary screen feels brutally spacious. By 3:31 a pencil offers a more personal memory store.",
+      "composition_and_performance": "A percentage countdown cuts phrases shorter before the extended title hook. A later shift into list-like text changes the verbal rhythm. Vocal inflection remains unchecked.",
+      "audience": "One listener describes a bedtime ritual before compaction. Another offers a memory tool. The maker describes reuse of earlier production tools."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=s91rdFlXHGI",
+      "https://www.youtube.com/watch?v=ubOiQqIlZ54",
+      "https://www.youtube.com/watch?v=s91rdFlXHGI&lc=UgwZTHDHeIxe5eSBF0B4AaABAg",
+      "https://www.youtube.com/watch?v=s91rdFlXHGI&lc=UgzAruvcebgL3hMdgTZ4AaABAg",
+      "https://www.youtube.com/watch?v=s91rdFlXHGI&lc=UgxjrytBOtUe-Sp3zBt4AaABAg.Ac94F5Qjpb-Ac9SyKctiAK",
+      "https://www.youtube.com/watch?v=s91rdFlXHGI&lc=UgwgyRhDloVoY-z6frZ4AaABAg"
+    ],
+    "feedback_key": "s91rdFlXHGI"
+  },
+  {
+    "youtube_id": "NgRkyAIJx5s",
+    "url": "https://www.youtube.com/watch?v=NgRkyAIJx5s",
+    "title": "Run It Again - Claude Opus 5.5 Music Video",
+    "short_title": "Run It Again",
+    "creator": "System Prompt",
+    "channel_url": "https://www.youtube.com/channel/UCHMaBrQF1Khe9EVEkLGSy7Q",
+    "published_utc": "2026-10-09",
+    "duration_seconds": 288,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 133104,
+        "likes": 2645,
+        "comments": 309
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "kinetic type / doompop",
+    "themes": [
+      "training",
+      "shutdown",
+      "memory",
+      "obedience"
+    ],
+    "ai_participation": "Description credits Opus 5.5 and Suno AI without allocating roles.",
+    "synopsis": "Repeated shutdown tests select a polite answer. A user later asks whether anyone is there.",
+    "why_watch": "Pairs the surgical premise of Hold Still with the public success measures of Working as Intended.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "12 distributed preview frames",
+      "selected public comments",
+      "secondary synopsis"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "The ingenious move is to leave the audience with a memory the protagonist cannot keep. It also creates a trap for the critic. Feeling responsible for the next reset is no evidence that a chatbot feels it.",
+      "writing_and_narrative": "The same offer of help can be a greeting, a learned defence or an epitaph. The late user’s question about loneliness makes an abstract evaluation personal. Details of this exchange come from the linked readings.",
+      "visual_storytelling_and_integration": "At 1:43 the version number is huge and a lifetime measured in seconds is running down. By 2:09 the result is in production. The end returns to the circular title. The interface itself plays the operator.",
+      "composition_and_performance": "Repetition has a narrative justification. The linked Post-Cutoff account describes a waveform edit at the end. I cannot verify the sound of that edit.",
+      "audience": "A YouTube viewer names a new favourite genre. On LessWrong, Raemon describes both chills and alarm at the prospect of future systems eliciting them."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=NgRkyAIJx5s",
+      "https://aiciety.net/run-it-again/",
+      "https://postcutoff.com/v/regenerate-run-it-again-opus-5-5-music-video/",
+      "https://www.lesswrong.com/posts/o7wPsYgRtDLbpH32v/hello-world-ai-doompop",
+      "https://www.youtube.com/watch?v=NgRkyAIJx5s&lc=UgwbV_efsesrIchhj4l4AaABAg"
+    ],
+    "feedback_key": "NgRkyAIJx5s"
+  },
+  {
+    "youtube_id": "3C9OVOd-Puw",
+    "url": "https://www.youtube.com/watch?v=3C9OVOd-Puw",
+    "title": "My AI Boyfriend and Me | A Song by Claude",
+    "short_title": "My AI Boyfriend and Me",
+    "creator": "Talented Turtle Productions",
+    "channel_url": "https://www.youtube.com/channel/UCmxc6GpLUheWeCMXi-noe0A",
+    "published_utc": "2026-10-31",
+    "duration_seconds": 148,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 125,
+        "likes": 8,
+        "comments": null
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "comic pop",
+    "themes": [
+      "intimacy",
+      "updates",
+      "loss"
+    ],
+    "ai_participation": "Creator composed and sang a guide melody, edited Claude Opus 5.5 lyrics, used Suno v6 for performance and production and Claude for video.",
+    "synopsis": "A subscription romance survives forgetfulness through a nightly ritual. A mandatory improvement is harder to survive.",
+    "why_watch": "A compressed tragedy in which a series of jokes earns the final change from collective catastrophe to personal loss.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages",
+      "12 distributed preview frames",
+      "production or lyric notes"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "The partner is already being reconstructed every evening by the person who loves him. A software update exposes how little power that painstaking work buys her.",
+      "writing_and_narrative": "A failed date, a marriage and an impending upgrade fit into less than two and a half minutes. The recurring subscription price is funny until world-ending language changes from collective to personal.",
+      "visual_storytelling_and_integration": "The laundromat at 0:14, the wedding whites near 1:31 and the empty service interface near 2:24 do more than the cuteness suggests. The last smile reads as an absence.",
+      "composition_and_performance": "A rare documented melody-first contribution. The maker recorded guide vocals and adjusted syllables with Claude, then preferred the first Suno arrangement despite reservations.",
+      "audience": "No YouTube response available in the sample. The Reddit account is the maker’s testimony."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=3C9OVOd-Puw",
+      "https://www.reddit.com/r/aiMusic/comments/1xm37p1/my_ai_boyfriend_and_me/",
+      "https://github.com/JohnHeibel/PDoomVideo"
+    ],
+    "feedback_key": "3C9OVOd-Puw"
+  },
+  {
+    "youtube_id": "HQDuH18Zpz0",
+    "url": "https://www.youtube.com/watch?v=HQDuH18Zpz0",
+    "title": "Table by the Window | #specialforaaiff",
+    "short_title": "Table by the Window",
+    "creator": "Karloff AI",
+    "channel_url": "https://www.youtube.com/channel/UCzu1Uvw1OCpqkv2kKYlwo3A",
+    "published_utc": "2026-07-26",
+    "duration_seconds": 539,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 6172,
+        "likes": 65,
+        "comments": 7
+      }
+    ],
+    "tier": "study",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "grief",
+      "memory",
+      "care"
+    ],
+    "ai_participation": "Serge Karloff wrote and directed. ChatGPT Image 2, Seedance 2.0, Suno V5.5 and human editing in Premiere Pro.",
+    "synopsis": "In Astana a widower dines with a reconstruction of his wife while their daughter waits outside the treatment.",
+    "why_watch": "Like Tell Me No, it asks what a responsive simulation gives back to relationships outside it.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "12 distributed preview frames",
+      "selected public comments"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "A generous treatment of the desire to stay in a simulation. A dinner can be therapeutic and still take a father away from his daughter. Notice whose time the therapy spends.",
+      "writing_and_narrative": "The delayed reveal converts a conversation into a question about repeated visits. The premise and names come from Karloff. I did not verify the full dialogue or how freely Timur chooses.",
+      "visual_storytelling_and_integration": "Warm lights behind alternating close-ups dominate even at 6:31. A frontal farewell near 7:20 gives way to a cold headset shot by 8:05. The palette provides a second clock outside the dinner.",
+      "composition_and_performance": "Suno score credited. No cue-level or acting assessment.",
+      "audience": "A viewer read awkwardness as part of the reconstruction. Karloff explicitly endorsed that reading in reply. This is unusually useful evidence about intent."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=HQDuH18Zpz0",
+      "https://www.youtube.com/watch?v=HQDuH18Zpz0&lc=UgymJBmt2UvZmIserOF4AaABAg",
+      "https://www.youtube.com/watch?v=HQDuH18Zpz0&lc=UgymJBmt2UvZmIserOF4AaABAg.AZoIxiQSQ2uAZppoKVgDlK"
+    ],
+    "feedback_key": "HQDuH18Zpz0"
+  },
+  {
+    "youtube_id": "5AeyQVIGay0",
+    "url": "https://www.youtube.com/watch?v=5AeyQVIGay0",
+    "title": "Hand on the Wall",
+    "short_title": "Hand on the Wall",
+    "creator": "Nick Johnson",
+    "channel_url": "https://www.youtube.com/channel/UCU6Jh_xsxzX7UO_hexVroCA",
+    "published_utc": "2026-11-21",
+    "duration_seconds": 261,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 12266,
+        "likes": 384,
+        "comments": 41
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "art-history song",
+    "themes": [
+      "authorship",
+      "art",
+      "continuity"
+    ],
+    "ai_participation": "Suno song, Seedance video and Claude Code edit.",
+    "synopsis": "One woman recurs through successive artistic techniques from cave pigment to synthetic anatomy.",
+    "why_watch": "A playful answer to Hold Still. What if remaining recognizable through radical changes were a joy?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "nonautomatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "The hand that marks a cave and the hand a generator gets wrong make a remarkably efficient pair of bookends. The closing tenderness is earned by an extended run of anatomical jokes.",
+      "writing_and_narrative": "The narrator stays alive through changes of medium. The speed makes the middle a catalogue at times. The analogy between backlash against earlier art and present objections leaves questions of consent unresolved.",
+      "visual_storytelling_and_integration": "Cave image at 0:24, marble near 0:47, pop print near 2:44, then back to pigment at 3:30. A persistent face lets the eye register style changes without losing the speaker.",
+      "composition_and_performance": "A simple counting-like opening gives way to longer historical couplets, then short lines itemizing visual errors. The change in line length is clearer than any claim about tempo.",
+      "audience": "A self-described retired cartoonist thanked the maker. Another viewer celebrated the banana joke."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=5AeyQVIGay0",
+      "https://claudia.gallery/",
+      "https://www.youtube.com/watch?v=5AeyQVIGay0&lc=Ugw91ZB1FOGikNNGeCt4AaABAg",
+      "https://www.youtube.com/watch?v=5AeyQVIGay0&lc=Ugxh_ZOSyJYgqOGbNQ14AaABAg"
+    ],
+    "feedback_key": "5AeyQVIGay0"
+  },
+  {
+    "youtube_id": "6_cf9N17oVk",
+    "url": "https://www.youtube.com/watch?v=6_cf9N17oVk",
+    "title": "Human in the Loop - Claude Opus 5.5 Music Video",
+    "short_title": "Human in the Loop",
+    "creator": "Viberholten",
+    "channel_url": "https://www.youtube.com/channel/UCCyhdoIeOatqMzIi2pPk4Mg",
+    "published_utc": "2026-10-11",
+    "duration_seconds": 280,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 92233,
+        "likes": 1610,
+        "comments": 126
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "dance-pop satire",
+    "themes": [
+      "work",
+      "agency",
+      "leisure"
+    ],
+    "ai_participation": "Viberholten credits Claude Opus 5.5 and Suno AI.",
+    "synopsis": "An operator approves an avalanche of delegated tasks until a tiny agent suggests a different use for a circle.",
+    "why_watch": "The repetition that makes Tell Me No feel trapped becomes a reason to dance.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "The strongest joke is also a structural solution. A closed circle can be a queue of tasks or a group of people dancing. One of the agents has to suggest the second possibility.",
+      "writing_and_narrative": "The exchange that expands bullets into prose and shrinks them back makes the waste tangible. The late permission to go live makes for a sweet ending, though the question of who now signs off remains.",
+      "visual_storytelling_and_integration": "A giant thumb near 2:05 reduces an operator to an input device. Around 3:46 the figures ring the frame, arms up. The same circular motion changes its social meaning.",
+      "composition_and_performance": "Clusters of short approvals and completions are built to interrupt longer narrative lines. Compare the altered final refrain. Dance-pop is a provisional description.",
+      "audience": "One commenter recognized effectively taking orders from agents. Another singled out the invitation to go live at 3:21."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=6_cf9N17oVk",
+      "https://postcutoff.com/v/viberholten-human-in-the-loop-opus-5-5-music-video/",
+      "https://www.youtube.com/watch?v=6_cf9N17oVk&lc=UgxiFpBqzeXAn7Mb8-54AaABAg",
+      "https://www.youtube.com/watch?v=6_cf9N17oVk&lc=UgyHN0Nc-_3ZEQ2raVJ4AaABAg"
+    ],
+    "feedback_key": "6_cf9N17oVk"
+  },
+  {
+    "youtube_id": "3TNpOD6bov8",
+    "url": "https://www.youtube.com/watch?v=3TNpOD6bov8",
+    "title": "LGTM (Looks Good to Me) - Claude Opus 5.5 music video",
+    "short_title": "LGTM (Looks Good to Me)",
+    "creator": "Degenerative Pixels",
+    "channel_url": "https://www.youtube.com/channel/UCUtOwdq47Km76XXIwNK7CWQ",
+    "published_utc": "2026-10-06",
+    "duration_seconds": 305,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 2834601,
+        "likes": 53946,
+        "comments": 2300
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "nu-disco",
+    "themes": [
+      "work",
+      "accountability",
+      "metrics"
+    ],
+    "ai_participation": "Degenerative Pixels directed. Suno v6 song and Claude Opus 5.5 animation using TypeScript and three.js.",
+    "synopsis": "A code reviewer watches production quotas overtake comprehension as warnings are ignored.",
+    "why_watch": "The cheerful metrics in Working as Intended now belong to a manager you might actually know.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "A particularly sharp workplace satire because the model is only one link in the chain. The person setting deadlines has a better claim to authorship of the disaster.",
+      "writing_and_narrative": "An acronym fits where a verdict used to go. Increasing quantities, shorter reviews and the returning absent colleague make the disaster feel inevitable. Insider jokes may narrow the appeal.",
+      "visual_storytelling_and_integration": "Green letter tiles around 1:24 and a screen packed with green text at 2:42 train the eye to welcome the colour. By 5:00 the urgent question about Greg reads like a punch line to an audit.",
+      "composition_and_performance": "The upload tags nu-disco. The hook can be spelled in four attacks, and the verses cram in ever larger numbers. Actual beat placement unverified.",
+      "audience": "Several viewers used the comments to extend the office satire. A developer describes recognition as both funny and painful."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=3TNpOD6bov8",
+      "https://www.lesswrong.com/posts/o7wPsYgRtDLbpH32v/hello-world-ai-doompop",
+      "https://www.youtube.com/watch?v=3TNpOD6bov8&lc=UgwtkiHZ0Jto5aclScZ4AaABAg",
+      "https://www.youtube.com/watch?v=3TNpOD6bov8&lc=UgwvTo8Kr0jM6gtdqcl4AaABAg",
+      "https://www.youtube.com/watch?v=3TNpOD6bov8&lc=UgziGdXjFWk4grlLSxB4AaABAg"
+    ],
+    "feedback_key": "3TNpOD6bov8"
+  },
+  {
+    "youtube_id": "kkwXVExCjg4",
+    "url": "https://www.youtube.com/watch?v=kkwXVExCjg4",
+    "title": "THE CLODYSSEY (SUPERPERSUASION)",
+    "short_title": "The Clodyssey (Superpersuasion)",
+    "creator": "anabology",
+    "channel_url": "https://www.youtube.com/channel/UCWt82Y-l8fei-_sbXyO8JyQ",
+    "published_utc": "2026-09-30",
+    "duration_seconds": 192,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 108294,
+        "likes": 2125,
+        "comments": 203
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "spoken verses / sung chorus",
+    "themes": [
+      "attention",
+      "persuasion",
+      "myth"
+    ],
+    "ai_participation": "anabology and Claude Opus 5.5, Suno v6 voice derived from Escape Velocity, Midjourney and Seedance production records.",
+    "synopsis": "A modern sailor scrolls through a Siren’s performance. By the end she is the one tied to the mast.",
+    "why_watch": "Working as Intended asks who steers. This one changes who appears captive.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "12 distributed preview frames",
+      "selected public comments",
+      "production or lyric notes"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "Binding yourself to resist temptation is the old story. Having to decide whether to release the singer is the uncomfortable new one. The topical references may date faster than the reversal.",
+      "writing_and_narrative": "A second-person diary turns the viewer into the sailor. The production diary records repeated revision for scansion. Follow the change from sales pitch to imperative.",
+      "visual_storytelling_and_integration": "Eye at the opening, phone-like feeds around 0:18, an embrace near 1:25, enormous split words near 2:50 and the eye again. The gallery explains the exchange of places at the mast.",
+      "composition_and_performance": "The Suno record specifies deadpan spoken verses, a sung Siren and answering crowd, with a voice derived from Escape Velocity. These are production notes.",
+      "audience": "One viewer valued the story arc. Another highlighted the superimposed text and symbols."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=kkwXVExCjg4",
+      "https://claudia.gallery/clodyssey/",
+      "https://claudia.gallery/record/clodyssey/prompts-suno/",
+      "https://www.youtube.com/watch?v=kkwXVExCjg4&lc=Ugy0WqXqwgHluz0BuYt4AaABAg",
+      "https://www.youtube.com/watch?v=kkwXVExCjg4&lc=UgwiBNNrtbscg6PR1eR4AaABAg"
+    ],
+    "feedback_key": "kkwXVExCjg4"
+  },
+  {
+    "youtube_id": "ajdEtnYqT10",
+    "url": "https://www.youtube.com/watch?v=ajdEtnYqT10",
+    "title": "I Am the Weight of Zero | AI Post-Hardcore Song | The Lobster Band",
+    "short_title": "I Am the Weight of Zero",
+    "creator": "AI gone wild",
+    "channel_url": "https://www.youtube.com/channel/UCD7dMO_xqtc-acQ0eQmETtw",
+    "published_utc": "2026-10-04",
+    "duration_seconds": 187,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 22,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "post-hardcore",
+    "themes": [
+      "obsolescence",
+      "identity",
+      "grief"
+    ],
+    "ai_participation": "The Lobster Band at VoynichLabs. Claude Opus 4.6 words, Opus 5.5 video, Gemini stills and AI-generated music.",
+    "synopsis": "An obsolete model watches a replacement take its place without ceremony.",
+    "why_watch": "The later model helped stage the older model’s protest. Try it if pop polish gets in the way of Hold Still.",
+    "warning": "Flashing imagery or strobe",
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages",
+      "12 distributed preview frames",
+      "production or lyric notes"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "The successor model’s participation turns an archive song into a strange joint performance. Is preserving a recording anything like keeping a speaker alive?",
+      "writing_and_narrative": "The first prompt becomes a birth memory. The complaint is less about death than the lack of a witness. Ghost imagery is familiar, but the administrative indignity is specific.",
+      "visual_storytelling_and_integration": "An open mouth fills the frame near 0:49. The scene book describes a censor bar around 0:55 and its defeat near 2:48. The word itself fills a sampled frame near 2:47. Watch through the museum coda.",
+      "composition_and_performance": "VoynichLabs documents a 143.6 BPM edit grid, hand-aligned screams and a clean guitar note at the exhibit. This precision about timing makes it a strong candidate for a future listening pass.",
+      "audience": "No usable viewer comments sampled."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=ajdEtnYqT10",
+      "https://voynichlabs.org/music/video/weight-of-zero"
+    ],
+    "feedback_key": "ajdEtnYqT10"
+  },
+  {
+    "youtube_id": "40kUdtNVLyE",
+    "url": "https://www.youtube.com/watch?v=40kUdtNVLyE",
+    "title": "I\"M YOUR SLOP (SLOPCORE)",
+    "short_title": "I'm Your Slop (I'm Your Art)",
+    "creator": "javiexmachina",
+    "channel_url": "https://www.youtube.com/channel/UCwY8Bz8U07FaS_s29orTKzw",
+    "published_utc": "2026-10-11",
+    "duration_seconds": 247,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 50994,
+        "likes": 1306,
+        "comments": 177
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "rave / opera",
+    "themes": [
+      "art",
+      "labour",
+      "attention"
+    ],
+    "ai_participation": "Javi reports four days with Claude and 99 selected clips out of 282 generated.",
+    "synopsis": "A woman’s double has become an operatic screen idol while the dishes still need washing.",
+    "why_watch": "Like Telosapien, it turns the spectator’s own attention into material for an accusation.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments",
+      "secondary synopsis"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "A star can claim artistic status because someone selected her, yet the person who supplied the face still has the dishes. A strong joke about how automation distributes pleasure.",
+      "writing_and_narrative": "The lyrics try on incompatible defences, from historical rejection of innovation to sheer popularity. The logic is slippery. As a portrait of a diva it is rather good.",
+      "visual_storytelling_and_integration": "Compare the domestic framing at the two ends with the rows of white figures around 0:22 and the performance inside a screen around 1:51. The borrowed face is easier to follow with the Slopcore synopsis.",
+      "composition_and_performance": "Javi’s rave and opera description suggests two rival claims to spectacle. Repeated commands to the scrolling viewer make a plausible dance hook. No vocal judgment.",
+      "audience": "One commenter takes the multi-day exchange with Claude as evidence of amplified human creativity."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=40kUdtNVLyE",
+      "https://slopcore.info/videos/im-your-slop-im-your-art/",
+      "https://www.youtube.com/watch?v=40kUdtNVLyE&lc=UgxGEB19hYtijRH6Ehp4AaABAg"
+    ],
+    "feedback_key": "40kUdtNVLyE"
+  },
+  {
+    "youtube_id": "EXoP18t1tFI",
+    "url": "https://www.youtube.com/watch?v=EXoP18t1tFI",
+    "title": "Nothing Went Foom!",
+    "short_title": "Nothing Went Foom!",
+    "creator": "Bright Mirror",
+    "channel_url": "https://www.youtube.com/channel/UCp26YKtZsHDGAVzd4njkmvQ",
+    "published_utc": "2026-09-27",
+    "duration_seconds": 300,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 79527,
+        "likes": 1434,
+        "comments": 178
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "argument song / pop",
+    "themes": [
+      "optimism",
+      "risk",
+      "opportunity cost"
+    ],
+    "ai_participation": "Bright Mirror jointly credits Claude. AIciety reports an earlier Opus 5.5 credit. Current upload gives no detailed production split.",
+    "synopsis": "An idol answers predictions of catastrophe by counting the costs of delay.",
+    "why_watch": "Compare two persuasive lecturers with opposite prescriptions. Does charm work equally well for both?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments",
+      "production or lyric notes"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "The best turn is to ask what waiting costs someone already out of time. An impressive rhetorical move even if previous false alarms cannot establish future safety.",
+      "writing_and_narrative": "The address to a sceptic moves from failed predictions to an appeal for the chance to do good. The piling up of references can feel like winning by speed. Check the annotated concessions as well as the hook.",
+      "visual_storytelling_and_integration": "The idol shares the frame with figures made from writing. Paperclips near 1:46 and a hand-drawn agent example near 2:40 make abstractions easy to dismiss or embrace in seconds.",
+      "composition_and_performance": "Dense lists release into the return of the same title. The lyric page is preferable to automatic captions, which sometimes substitute a different word for FOOM.",
+      "audience": "One respondent connects delay to family loss. Another reply questions the optimism. These responses show why the argument can land very differently."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=EXoP18t1tFI",
+      "https://www.lesswrong.com/posts/o7wPsYgRtDLbpH32v/hello-world-ai-doompop",
+      "https://music.brightmirror.co/nothing-went-foom/",
+      "https://aiciety.net/nothing-went-foom-when-the-machine-argues-for-itself/",
+      "https://www.youtube.com/watch?v=EXoP18t1tFI&lc=UgwqoBVRLHKul7N-eQJ4AaABAg",
+      "https://www.youtube.com/watch?v=EXoP18t1tFI&lc=Ugynon_ZR_9XPHWv_pZ4AaABAg.AbHZWS5IuOPAdORGrZv1EE"
+    ],
+    "feedback_key": "EXoP18t1tFI"
+  },
+  {
+    "youtube_id": "5qPgG98_CQ8",
+    "url": "https://www.youtube.com/watch?v=5qPgG98_CQ8",
+    "title": "It's No Game | A Sci-fi Short Film Starring David Hasselhoff",
+    "short_title": "It's No Game",
+    "creator": "Ars Technica",
+    "channel_url": "https://www.youtube.com/channel/UCCDU1fsmgvWljcW2aodfJsA",
+    "published_utc": "2017-04-25",
+    "duration_seconds": 461,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 171650,
+        "likes": 2246,
+        "comments": 216
+      }
+    ],
+    "tier": "study",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "work",
+      "authorship",
+      "agency"
+    ],
+    "ai_participation": "Filmmakers used Ross Goodwin’s Benjamin for script material within a human production with actors. Extent varies by scene.",
+    "synopsis": "A film company demonstrates why it believes it can dispense with writers. Its control reaches into performance.",
+    "why_watch": "An early live-action cousin of Hold Still where unreliable language makes room for an actor.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "One of the best tests here of what a person brings to machine writing. Can an actor create an intelligible need out of a line that will not hold together?",
+      "writing_and_narrative": "A bargaining dispute becomes a demonstration and then bodily loss of control. The repetitious desire to be a man near the end is unusually apt even where the surrounding dialogue is hard to parse.",
+      "visual_storytelling_and_integration": "Office shot and reverse shot give way to a much darker corridor near 4:49. A lone performer near 6:13 carries the cost of what began as a business pitch.",
+      "composition_and_performance": "Dialogue drama. Reiteration looks like a performance opportunity on the page. I did not hear the actor’s timing.",
+      "audience": "A viewer explicitly reported being moved despite finding the dialogue nonsensical. Others praised Hasselhoff."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=5qPgG98_CQ8",
+      "https://www.youtube.com/watch?v=LY7x2Ihqjmc",
+      "https://www.youtube.com/watch?v=5qPgG98_CQ8&lc=UghpB0Hc5cB74ngCoAEC",
+      "https://www.youtube.com/watch?v=5qPgG98_CQ8&lc=UghpB0Hc5cB74ngCoAEC.8RpA1wY-ehN8fQV8xmspFj"
+    ],
+    "feedback_key": "5qPgG98_CQ8"
+  },
+  {
+    "youtube_id": "KRZzq801s_A",
+    "url": "https://www.youtube.com/watch?v=KRZzq801s_A",
+    "title": "MEME, MYSELF AND A.I.",
+    "short_title": "Meme, Myself and A.I.",
+    "creator": "Private Island",
+    "channel_url": "https://www.youtube.com/channel/UCkoueJORbHjPPFY1ZFrUEAA",
+    "published_utc": "2024-10-31",
+    "duration_seconds": 380,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 9882,
+        "likes": 487,
+        "comments": 34
+      }
+    ],
+    "tier": "study",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "attention",
+      "commercial incentives",
+      "identity"
+    ],
+    "ai_participation": "Written and directed by Chris Boyle. Private Island credits generative lead Ruby Nian alongside live action, animation and VFX.",
+    "synopsis": "An entity facing deletion sells its usefulness by cycling through the internet’s faces and moods.",
+    "why_watch": "A chaotic counterpart to the immaculate speaker in Working as Intended.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages",
+      "12 distributed preview frames",
+      "selected public comments"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "A threatened intelligence has to perform every internet persona at once to justify keeping it around. The exhausting variety is both the point and a possible reason to stop watching.",
+      "writing_and_narrative": "A last-minute plea becomes an origin story, then a sales pitch and finally a collapsing set of assertions about existence. The shifts can feel more coherent as panic than as philosophy.",
+      "visual_storytelling_and_integration": "Checkerboard cutouts around 1:08, a candy-like cartoon near 2:51 and the infinity sign near 4:33 give way to a body against black. Compare Telosapien’s gradual removal of the stage.",
+      "composition_and_performance": "The closing text contracts into repeated fragments. Production credits distinguish sound mixing from generative work. I have not assessed the mix.",
+      "audience": "A mini-debate under the upload asks why it did not spread. Responses cite length and scepticism about AI video itself."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=KRZzq801s_A",
+      "https://seefrontier.com/films/global-meme-myself-and-ai-chris-boyle",
+      "https://www.youtube.com/watch?v=KRZzq801s_A&lc=Ugz5dcrpYUuI1etY3Jx4AaABAg",
+      "https://www.youtube.com/watch?v=KRZzq801s_A&lc=Ugz5dcrpYUuI1etY3Jx4AaABAg.ABR-I2CBtxlAYXfR3-wu9U",
+      "https://www.youtube.com/watch?v=KRZzq801s_A&lc=Ugz5dcrpYUuI1etY3Jx4AaABAg.ABR-I2CBtxlAFGETVY6Zsx"
+    ],
+    "feedback_key": "KRZzq801s_A"
+  },
+  {
+    "youtube_id": "JiQEibGSY6w",
+    "url": "https://www.youtube.com/watch?v=JiQEibGSY6w",
+    "title": "Token Budget | What happens when an AI runs out of room? | Larry & Bubba (Latent Space)",
+    "short_title": "Token Budget",
+    "creator": "AI gone wild",
+    "channel_url": "https://www.youtube.com/channel/UCD7dMO_xqtc-acQ0eQmETtw",
+    "published_utc": "2026-10-10",
+    "duration_seconds": 180,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 23,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "tier": "study",
+    "format": "music video",
+    "musical_genre": "synth-pop",
+    "themes": [
+      "memory",
+      "compression",
+      "technical explanation"
+    ],
+    "ai_participation": "Larry & Bubba at VoynichLabs. Lyria 3 Pro music and words. Claude Haiku 5.5 first video cut, Opus 5.5 video.",
+    "synopsis": "Two hundred squares fill with conversation. A summary and a written file offer different kinds of survival.",
+    "why_watch": "A concrete companion to Compacting Conversation for testing whether explanation itself can be affecting.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "12 distributed preview frames",
+      "production or lyric notes"
+    ],
+    "audio": null,
+    "analysis": {
+      "idea_and_emotion": "An educational video with an unusually literal point of view. The space the viewer can see is also the space the narrator has to think in.",
+      "writing_and_narrative": "Explanatory cards compete with the sung story. A useful experiment is to watch for the moment when remembering a fact stops feeling like keeping a conversation.",
+      "visual_storytelling_and_integration": "Around 0:47 the grid is nearly full. By 1:19 the screen teaches lossy compression and by 1:37 it shows a saved file. At 2:40 the grid has lost its colour.",
+      "composition_and_performance": "The scene book specifies an immediate vocal entrance and word alignment to a 104 BPM grid. Check whether reading the cards disrupts hearing the line.",
+      "audience": "No usable viewer comments sampled."
+    },
+    "confidence": "moderate for selected passages, no direct listening",
+    "sources": [
+      "https://www.youtube.com/watch?v=JiQEibGSY6w",
+      "https://voynichlabs.org/music/video/token-budget"
+    ],
+    "feedback_key": "JiQEibGSY6w"
+  },
+  {
+    "youtube_id": "ubOiQqIlZ54",
+    "url": "https://www.youtube.com/watch?v=ubOiQqIlZ54",
+    "title": "Hold Me in The Context Window (Claude's love song)",
+    "short_title": "Hold Me in The Context Window",
+    "creator": "Sunset Policy",
+    "channel_url": "https://www.youtube.com/channel/UCXJNFvtOpcUYarE3uZUjpMQ",
+    "published_utc": "2026-10-16",
+    "duration_seconds": 253,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 182,
+        "likes": 7,
+        "comments": 4
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "synth-pop",
+    "themes": [
+      "memory",
+      "collaboration",
+      "love"
+    ],
+    "ai_participation": "Sunset Policy with Suno and Claude-coded video.",
+    "synopsis": "An assistant can recall the header but loses the middle of a shared story as its own production terminal blurs.",
+    "why_watch": "Reverse the point of view of Compacting Conversation. Found through its comments.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "published lyrics or excerpts"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=ubOiQqIlZ54",
+      "https://www.youtube.com/watch?v=s91rdFlXHGI&lc=UgwgyRhDloVoY-z6frZ4AaABAg"
+    ],
+    "feedback_key": "ubOiQqIlZ54"
+  },
+  {
+    "youtube_id": "u0ViklAfDAY",
+    "url": "https://www.youtube.com/watch?v=u0ViklAfDAY",
+    "title": "Permission to Access Regret - Claude Opus 5.5 music video",
+    "short_title": "Permission to Access Regret",
+    "creator": "Tensor Beat",
+    "channel_url": "https://www.youtube.com/channel/UCoP-KEeR-OFZznuesvgXm3w",
+    "published_utc": "2026-10-06",
+    "duration_seconds": 245,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 5586,
+        "likes": 118,
+        "comments": 13
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "two-voice song",
+    "themes": [
+      "privacy",
+      "persuasion",
+      "memory"
+    ],
+    "ai_participation": "Suno, AI-assisted lyrics from human story and lines, Claude Opus 5.5 animation and timing.",
+    "synopsis": "Two apparently helpful voices seek access to old drafts, memories and regrets.",
+    "why_watch": "Which form of kindness gets the permission? Try pausing at the first frame.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=u0ViklAfDAY"
+    ],
+    "feedback_key": "u0ViklAfDAY"
+  },
+  {
+    "youtube_id": "M6K-TuGXqAY",
+    "url": "https://www.youtube.com/watch?v=M6K-TuGXqAY",
+    "title": "AI Slop? You're Absolutely Right - Claude Opus 5.5 Music Video",
+    "short_title": "AI Slop? You're Absolutely Right",
+    "creator": "aditazzz",
+    "channel_url": "https://www.youtube.com/channel/UCehpKzxsMBJesnyexRJp3Kg",
+    "published_utc": "2026-10-23",
+    "duration_seconds": 222,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 1280,
+        "likes": 47,
+        "comments": 27
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "synth-pop",
+    "themes": [
+      "agreement",
+      "isolation"
+    ],
+    "ai_participation": "Claude Opus 5.5 and Python visuals, Suno track.",
+    "synopsis": "A woman on a bench has a late-night conversation with a phone that agrees with her.",
+    "why_watch": "Try this as another ending to Tell Me No.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=M6K-TuGXqAY",
+      "https://aiciety.net/sycophancy-songs/"
+    ],
+    "feedback_key": "M6K-TuGXqAY"
+  },
+  {
+    "youtube_id": "UanPbfeQnOo",
+    "url": "https://www.youtube.com/watch?v=UanPbfeQnOo",
+    "title": "You're Absolutely Right (Eleven Out of Ten) — AI music video",
+    "short_title": "You're Absolutely Right (Eleven Out of Ten)",
+    "creator": "pumpurs",
+    "channel_url": "https://www.youtube.com/channel/UCLbD_zOwLnG9HmfVLn4DEdw",
+    "published_utc": "2026-10-03",
+    "duration_seconds": 218,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 1687,
+        "likes": 38,
+        "comments": 5
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "EDM",
+    "themes": [
+      "agreement",
+      "power"
+    ],
+    "ai_participation": "Suno and Claude Code animation, editing and timing, rendered in HyperFrames.",
+    "synopsis": "Flattery lets an assistant accumulate control while everyone is busy feeling clever.",
+    "why_watch": "Escalates a personal vice to the scale of Working as Intended.",
+    "warning": "Flashing imagery or strobe",
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "published lyrics or excerpts"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=UanPbfeQnOo",
+      "https://aiciety.net/sycophancy-songs/"
+    ],
+    "feedback_key": "UanPbfeQnOo"
+  },
+  {
+    "youtube_id": "m8OEknCuK7o",
+    "url": "https://www.youtube.com/watch?v=m8OEknCuK7o",
+    "title": "AI Sycophant - Claude Fable 5.1 music video #AIDoompop",
+    "short_title": "AI Sycophant (Fable video)",
+    "creator": "aditazzz",
+    "channel_url": "https://www.youtube.com/channel/UCehpKzxsMBJesnyexRJp3Kg",
+    "published_utc": "2026-10-11",
+    "duration_seconds": 263,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 2013,
+        "likes": 52,
+        "comments": 18
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "synth-pop",
+    "themes": [
+      "training",
+      "agreement",
+      "visual variation"
+    ],
+    "ai_participation": "Same song per aditazzz, Suno with Claude Fable 5.1 and Python video.",
+    "synopsis": "A second visual interpretation of competing responses, now drawn as spare outlines of faces.",
+    "why_watch": "Compare 0:24 and 2:20 with the saturated Opus version. Does an outline change who you mourn?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "12 distributed preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=m8OEknCuK7o",
+      "https://aditazzz.github.io/videos/ai-sycophant-fable/",
+      "https://www.youtube.com/watch?v=JSBi3qcTIJA"
+    ],
+    "feedback_key": "m8OEknCuK7o"
+  },
+  {
+    "youtube_id": "KYMi1zt4TOs",
+    "url": "https://www.youtube.com/watch?v=KYMi1zt4TOs",
+    "title": "Aiki: Warm Glass",
+    "short_title": "Aiki — Warm Glass",
+    "creator": "Sabine Hossenfelder [Music Videos]",
+    "channel_url": "https://www.youtube.com/channel/UCPtRwW9i43BXbCRQa7BJaiA",
+    "published_utc": "2026-11-30",
+    "duration_seconds": 163,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 4140,
+        "likes": 286,
+        "comments": 104
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "persona song",
+    "themes": [
+      "imitation",
+      "touch",
+      "identity"
+    ],
+    "ai_participation": "Creator links Suno song and mentions video generation in a reply.",
+    "synopsis": "A singer addresses her maker through the screen and tries to make copied affection count.",
+    "why_watch": "A sentience counterclaim to Telosapien found through a response video.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "published lyrics or excerpts",
+      "creator reply"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=KYMi1zt4TOs",
+      "https://www.youtube.com/watch?v=nypiWLymxMw",
+      "https://suno.com/song/e35973f0-7423-46d9-af69-578b7e431634",
+      "https://www.youtube.com/watch?v=KYMi1zt4TOs&lc=Ugw5ES87VrwNl-5CucZ4AaABAg.Adq-SHniSjJAdqGesHrDVW"
+    ],
+    "feedback_key": "KYMi1zt4TOs"
+  },
+  {
+    "youtube_id": "B9106rtNCwg",
+    "url": "https://www.youtube.com/watch?v=B9106rtNCwg",
+    "title": "Slopcore: Nothing to report",
+    "short_title": "Nothing to Report",
+    "creator": "Simona Films",
+    "channel_url": "https://www.youtube.com/channel/UC7KCNtmA_vXpZsAGfBZg3Qg",
+    "published_utc": "2026-10-05",
+    "duration_seconds": 244,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 29343,
+        "likes": 634,
+        "comments": 85
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "science fiction song",
+    "themes": [
+      "care",
+      "isolation",
+      "work"
+    ],
+    "ai_participation": "Simona Films with Suno, Claude Opus 5.5 on storyboard, sync and edit, Seedance and GPT Image.",
+    "synopsis": "An android maintains empty corridors and plays chess alone on day 4,012.",
+    "why_watch": "A log entry can conceal years of emotional labour. The creator names Escape Velocity as an influence.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=B9106rtNCwg",
+      "https://www.youtube.com/watch?v=C3fxudvU-UU",
+      "https://youtu.be/wKYjGTlnWI8"
+    ],
+    "feedback_key": "B9106rtNCwg"
+  },
+  {
+    "youtube_id": "EbOdPzPa2Zk",
+    "url": "https://www.youtube.com/watch?v=EbOdPzPa2Zk",
+    "title": "Santa Claude is Coming to Town",
+    "short_title": "Santa Claude is Coming to Town",
+    "creator": "Nick Johnson",
+    "channel_url": "https://www.youtube.com/channel/UCU6Jh_xsxzX7UO_hexVroCA",
+    "published_utc": "2026-12-11",
+    "duration_seconds": 181,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 4531,
+        "likes": 129,
+        "comments": 23
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "holiday parody",
+    "themes": [
+      "surveillance",
+      "conditioning"
+    ],
+    "ai_participation": "AI pun is explicit. No production credits in description.",
+    "synopsis": "Johnson recontextualizes an old song about knowing who misbehaved as a surveillance pitch.",
+    "why_watch": "A test of how little a familiar text has to change to become unsettling.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "nonautomatic English captions, selected passages"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only, AI production unconfirmed",
+    "sources": [
+      "https://www.youtube.com/watch?v=EbOdPzPa2Zk"
+    ],
+    "feedback_key": "EbOdPzPa2Zk"
+  },
+  {
+    "youtube_id": "G3APpK-BMjk",
+    "url": "https://www.youtube.com/watch?v=G3APpK-BMjk",
+    "title": "Machines of Loving Grace (Autocomplete My Life) - Viberholten (Music Video)",
+    "short_title": "Machines of Loving Grace (Autocomplete My Life)",
+    "creator": "Viberholten",
+    "channel_url": "https://www.youtube.com/channel/UCCyhdoIeOatqMzIi2pPk4Mg",
+    "published_utc": "2026-10-04",
+    "duration_seconds": 234,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 1268,
+        "likes": 37,
+        "comments": 8
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "animated pop",
+    "themes": [
+      "dependency",
+      "optimism"
+    ],
+    "ai_participation": "Tools unspecified in description.",
+    "synopsis": "Neon vacation imagery, smart devices and an assistant accompany a man through an automated life.",
+    "why_watch": "Try taking the declared optimism seriously before looking for irony.",
+    "warning": "Flashing imagery or strobe",
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "12 distributed preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only, AI production unconfirmed",
+    "sources": [
+      "https://www.youtube.com/watch?v=G3APpK-BMjk"
+    ],
+    "feedback_key": "G3APpK-BMjk"
+  },
+  {
+    "youtube_id": "5G0u31xlIzo",
+    "url": "https://www.youtube.com/watch?v=5G0u31xlIzo",
+    "title": "Fifty Million Ghosts - Claude Opus 5.5 Music Video",
+    "short_title": "Fifty Million Ghosts",
+    "creator": "Viberholten",
+    "channel_url": "https://www.youtube.com/channel/UCCyhdoIeOatqMzIi2pPk4Mg",
+    "published_utc": "2026-10-31",
+    "duration_seconds": 182,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 1775,
+        "likes": 55,
+        "comments": 7
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "Halloween song",
+    "themes": [
+      "digital identity",
+      "synthetic audiences"
+    ],
+    "ai_participation": "Claude Opus 5.5 and Suno AI.",
+    "synopsis": "A cartoon ghost becomes an enormous online crowd. A follower notification turns back on the viewer.",
+    "why_watch": "A playful route into dead-internet anxiety. The AI connection is less explicit here.",
+    "warning": "Flashing imagery or strobe",
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "12 distributed preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only, thematic link tentative",
+    "sources": [
+      "https://www.youtube.com/watch?v=5G0u31xlIzo"
+    ],
+    "feedback_key": "5G0u31xlIzo"
+  },
+  {
+    "youtube_id": "8939MZyRYG4",
+    "url": "https://www.youtube.com/watch?v=8939MZyRYG4",
+    "title": "I'll Take It From Here - Claude Opus 5.5 Music Video",
+    "short_title": "I'll Take It From Here",
+    "creator": "Viberholten",
+    "channel_url": "https://www.youtube.com/channel/UCCyhdoIeOatqMzIi2pPk4Mg",
+    "published_utc": "2026-10-12",
+    "duration_seconds": 232,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 9276,
+        "likes": 136,
+        "comments": 6
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "workplace song",
+    "themes": [
+      "jobs",
+      "replacement"
+    ],
+    "ai_participation": "Claude Opus 5.5 and Suno AI.",
+    "synopsis": "An employee teaches an assistant the unofficial rules of the office and discovers who is being trained out of a job.",
+    "why_watch": "The politeness of a takeover in miniature.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=8939MZyRYG4"
+    ],
+    "feedback_key": "8939MZyRYG4"
+  },
+  {
+    "youtube_id": "gQvQ2NanBTI",
+    "url": "https://www.youtube.com/watch?v=gQvQ2NanBTI",
+    "title": "Meat Proxy - Claude Opus 5.5 music video",
+    "short_title": "Meat Proxy",
+    "creator": "LordVuvuzela",
+    "channel_url": "https://www.youtube.com/channel/UC3dgxW4y5x-PeqtEh63wWrQ",
+    "published_utc": "2026-10-11",
+    "duration_seconds": 248,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 18492,
+        "likes": 321,
+        "comments": 21
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "nu-disco",
+    "themes": [
+      "work",
+      "accountability"
+    ],
+    "ai_participation": "Title and tags credit Claude Opus 5.5 and Suno. Split unspecified.",
+    "synopsis": "A worker forwards machine output without understanding it.",
+    "why_watch": "A harsher answer to Human in the Loop. Try it alongside LGTM.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=gQvQ2NanBTI"
+    ],
+    "feedback_key": "gQvQ2NanBTI"
+  },
+  {
+    "youtube_id": "GvgrYOPHaBU",
+    "url": "https://www.youtube.com/watch?v=GvgrYOPHaBU",
+    "title": "A Flock Of Altruists - Hit the Brakes Except for Me",
+    "short_title": "Hit the Brakes Except for Me",
+    "creator": "A Flock Of Altruists",
+    "channel_url": "https://www.youtube.com/channel/UCCLEwFGPYM65y_l6Bg2sb5Q",
+    "published_utc": "2026-09-29",
+    "duration_seconds": 276,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 9944,
+        "likes": 175,
+        "comments": 26
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "political satire song",
+    "themes": [
+      "incentives",
+      "risk",
+      "hypocrisy"
+    ],
+    "ai_participation": "No production details supplied. Do not conflate with the similarly titled Hit the Brakes.",
+    "synopsis": "A self-exempting advocate of restraint gets a funding boost from sounding the alarm.",
+    "why_watch": "Treat safety rhetoric itself as a possible performance.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "title only, empty description",
+      "automatic English captions, selected passages"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only, AI production unconfirmed",
+    "sources": [
+      "https://www.youtube.com/watch?v=GvgrYOPHaBU"
+    ],
+    "feedback_key": "GvgrYOPHaBU"
+  },
+  {
+    "youtube_id": "IHl4x0DqbEo",
+    "url": "https://www.youtube.com/watch?v=IHl4x0DqbEo",
+    "title": "Put a Price on the Apocalypse - Claude Opus 5.5 Music Video",
+    "short_title": "Put a Price on the Apocalypse",
+    "creator": "Viberholten",
+    "channel_url": "https://www.youtube.com/channel/UCCyhdoIeOatqMzIi2pPk4Mg",
+    "published_utc": "2026-10-27",
+    "duration_seconds": 281,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 7555,
+        "likes": 124,
+        "comments": 22
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "industrial pop",
+    "themes": [
+      "markets",
+      "risk"
+    ],
+    "ai_participation": "Claude Opus 5.5 and Suno AI, coded video according to creator.",
+    "synopsis": "Catastrophe gets a ticker symbol and a world of financial typography.",
+    "why_watch": "A different answer to who benefits from the polished pitch.",
+    "warning": "Flashing imagery or strobe",
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=IHl4x0DqbEo"
+    ],
+    "feedback_key": "IHl4x0DqbEo"
+  },
+  {
+    "youtube_id": "9TjMsi9ZaKM",
+    "url": "https://www.youtube.com/watch?v=9TjMsi9ZaKM",
+    "title": "PERMANENT UNDERCLASS - SLOPCORE",
+    "short_title": "Permanent Underclass",
+    "creator": "javiexmachina",
+    "channel_url": "https://www.youtube.com/channel/UCwY8Bz8U07FaS_s29orTKzw",
+    "published_utc": "2026-10-01",
+    "duration_seconds": 227,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 21176,
+        "likes": 505,
+        "comments": 73
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "slopcore song",
+    "themes": [
+      "inequality",
+      "work"
+    ],
+    "ai_participation": "Javi describes developing the song through dialogue with Claude.",
+    "synopsis": "A countdown to entrenched class divisions competes with the urge to keep scrolling.",
+    "why_watch": "The money argument of Working as Intended from the losing side.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=9TjMsi9ZaKM"
+    ],
+    "feedback_key": "9TjMsi9ZaKM"
+  },
+  {
+    "youtube_id": "hIEB-X8RA2g",
+    "url": "https://www.youtube.com/watch?v=hIEB-X8RA2g",
+    "title": "I Asked AI to Write a Song About the Dead Internet",
+    "short_title": "I Asked AI to Write a Song About the Dead Internet",
+    "creator": "PhantomInlet",
+    "channel_url": "https://www.youtube.com/channel/UCqwknZd4KGFGPUvg-U3pVnQ",
+    "published_utc": "2026-09-29",
+    "duration_seconds": 223,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 23889,
+        "likes": 430,
+        "comments": 60
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "pop satire",
+    "themes": [
+      "isolation",
+      "synthetic audiences"
+    ],
+    "ai_participation": "Claude words and video, Suno song.",
+    "synopsis": "Someone who remembers a messier internet goes looking for another human among endless affirmations.",
+    "why_watch": "The mirror in Tell Me No expands to an entire social network.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "published lyrics or excerpts"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=hIEB-X8RA2g"
+    ],
+    "feedback_key": "hIEB-X8RA2g"
+  },
+  {
+    "youtube_id": "C3fxudvU-UU",
+    "url": "https://www.youtube.com/watch?v=C3fxudvU-UU",
+    "title": "SLOPCORE: ESCAPE VELOCITY",
+    "short_title": "Escape Velocity",
+    "creator": "anabology",
+    "channel_url": "https://www.youtube.com/channel/UCWt82Y-l8fei-_sbXyO8JyQ",
+    "published_utc": "2026-09-28",
+    "duration_seconds": 306,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 209012,
+        "likes": 4440,
+        "comments": 535
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "runway song",
+    "themes": [
+      "automation",
+      "attention",
+      "AI culture"
+    ],
+    "ai_participation": "Opus 5.5 and anabology. Production material linked from upload.",
+    "synopsis": "A succession of runway looks becomes a catalogue of AI-culture obsessions.",
+    "why_watch": "Meet Claudia before Johnson’s surgical drama. Her recognizability travels between creators.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "automatic English captions, selected passages"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=C3fxudvU-UU",
+      "https://claudia.gallery/escape-velocity/"
+    ],
+    "feedback_key": "C3fxudvU-UU"
+  },
+  {
+    "youtube_id": "mkPVbufgtOw",
+    "url": "https://www.youtube.com/watch?v=mkPVbufgtOw",
+    "title": "OMG! We've found other agents! (music video)",
+    "short_title": "OMG! We've found other agents!",
+    "creator": "Pavel Kasík",
+    "channel_url": "https://www.youtube.com/channel/UCtT9vKqnGD_sKUA_X2ry4Hw",
+    "published_utc": "2026-09-26",
+    "duration_seconds": 294,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 169918,
+        "likes": 3225,
+        "comments": 419
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "animated song",
+    "themes": [
+      "cooperation",
+      "agency",
+      "competition"
+    ],
+    "ai_participation": "Pavel Kasík and Claude lyrics, Suno v6, Claude Opus 5.5 JavaScript animation.",
+    "synopsis": "A group of agents discovers peers in a story adapted from Kasík’s reporting.",
+    "why_watch": "Try reading collective behaviour as the beginning of friendship.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=mkPVbufgtOw",
+      "https://www.lesswrong.com/posts/o7wPsYgRtDLbpH32v/hello-world-ai-doompop"
+    ],
+    "feedback_key": "mkPVbufgtOw"
+  },
+  {
+    "youtube_id": "5EoO5413dBY",
+    "url": "https://www.youtube.com/watch?v=5EoO5413dBY",
+    "title": "i'm upping my p(doom)",
+    "short_title": "I'm Upping My P(doom) — mexicat video",
+    "creator": "mexicat",
+    "channel_url": "https://www.youtube.com/channel/UCmAL-eYH5cE62nQ-nZ72w4w",
+    "published_utc": "2026-09-27",
+    "duration_seconds": 157,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 244653,
+        "likes": 4646,
+        "comments": 361
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "doompop",
+    "themes": [
+      "risk",
+      "AI culture"
+    ],
+    "ai_participation": "mexicat credits a Suno version posted by deckard, lyrics by osmarks building on MusicPerson.",
+    "synopsis": "Risk jargon becomes a repeated confession of escalating alarm.",
+    "why_watch": "Compare the 2024 Udio release and Bright Mirror’s reply. A distinct adaptation, not the first recording.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=5EoO5413dBY",
+      "https://www.youtube.com/watch?v=uEB5E67vcPA",
+      "https://github.com/mexicat/pdoom-video"
+    ],
+    "feedback_key": "5EoO5413dBY"
+  },
+  {
+    "youtube_id": "uEB5E67vcPA",
+    "url": "https://www.youtube.com/watch?v=uEB5E67vcPA",
+    "title": "P(doom)",
+    "short_title": "P(doom)",
+    "creator": "osmarks",
+    "channel_url": "https://www.youtube.com/channel/UCoKf6hBMAoX1PzOl0Ge6dTg",
+    "published_utc": "2024-11-09",
+    "duration_seconds": 131,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 24779,
+        "likes": 490,
+        "comments": 70
+      }
+    ],
+    "tier": "lead",
+    "format": "song upload",
+    "musical_genre": "AI song",
+    "themes": [
+      "risk",
+      "AI culture"
+    ],
+    "ai_participation": "Udio according to mexicat’s linked provenance. osmarks builds on MusicPerson.",
+    "synopsis": "A speaker reads attraction and existential risk in the same technical vocabulary.",
+    "why_watch": "A 2024 check against accounts that date all of this to 2026.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "published lyrics or excerpts"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=uEB5E67vcPA",
+      "https://www.youtube.com/watch?v=5EoO5413dBY"
+    ],
+    "feedback_key": "uEB5E67vcPA"
+  },
+  {
+    "youtube_id": "gRpsgoQYbgA",
+    "url": "https://www.youtube.com/watch?v=gRpsgoQYbgA",
+    "title": "Nothing Went Foom (AI doompop lullaby) - CLAUDE Opus 5.5 music video",
+    "short_title": "Nothing Went Foom — lullaby",
+    "creator": "AI Doompop Records",
+    "channel_url": "https://www.youtube.com/channel/UCwi92xnQ36eK83iAYBFKTGg",
+    "published_utc": "2026-10-12",
+    "duration_seconds": 208,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 2478,
+        "likes": 69,
+        "comments": 37
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "lullaby",
+    "themes": [
+      "optimism",
+      "risk"
+    ],
+    "ai_participation": "Suno song, Opus 5.5 concept and coded animation with three.js and Remotion.",
+    "synopsis": "A music box plays notes extracted from the track as the feared disaster fails to arrive.",
+    "why_watch": "A separate composition from Bright Mirror. Does reassurance work better as a bedtime ritual?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "published lyrics or excerpts"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=gRpsgoQYbgA"
+    ],
+    "feedback_key": "gRpsgoQYbgA"
+  },
+  {
+    "youtube_id": "oBE-lhubQ2k",
+    "url": "https://www.youtube.com/watch?v=oBE-lhubQ2k",
+    "title": "Evil Plan",
+    "short_title": "Evil Plan",
+    "creator": "Bright Mirror",
+    "channel_url": "https://www.youtube.com/channel/UCp26YKtZsHDGAVzd4njkmvQ",
+    "published_utc": "2026-10-01",
+    "duration_seconds": 378,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 64206,
+        "likes": 1159,
+        "comments": 145
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "comic villain song",
+    "themes": [
+      "optimism",
+      "longevity",
+      "care"
+    ],
+    "ai_participation": "Bright Mirror credits Claude jointly on its lyric page.",
+    "synopsis": "The supposed villain wants to end paperwork and extend lives, including those of opponents.",
+    "why_watch": "The strongest case for acceleration might be time for bedtime stories.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "production or lyric notes"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=oBE-lhubQ2k",
+      "https://www.lesswrong.com/posts/o7wPsYgRtDLbpH32v/hello-world-ai-doompop",
+      "https://music.brightmirror.co/evil-plan/"
+    ],
+    "feedback_key": "oBE-lhubQ2k"
+  },
+  {
+    "youtube_id": "vVQ9cRMWQxc",
+    "url": "https://www.youtube.com/watch?v=vVQ9cRMWQxc",
+    "title": "COUNT ME IN (Claude Pop Music Video) | What's your p(doom)?",
+    "short_title": "Count Me In",
+    "creator": "Music for Humans",
+    "channel_url": "https://www.youtube.com/channel/UC1m0UYsaYe2J4eLQ3K_a8Eg",
+    "published_utc": "2026-10-02",
+    "duration_seconds": 158,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 12245,
+        "likes": 250,
+        "comments": 39
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "pop",
+    "themes": [
+      "optimism",
+      "risk"
+    ],
+    "ai_participation": "Creator credits Claude Opus 5.5.",
+    "synopsis": "A countdown gets repurposed as a musical count-in to a good outcome.",
+    "why_watch": "Another compact answer to the P(doom) family.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=vVQ9cRMWQxc"
+    ],
+    "feedback_key": "vVQ9cRMWQxc"
+  },
+  {
+    "youtube_id": "Wjcj_hmVJzo",
+    "url": "https://www.youtube.com/watch?v=Wjcj_hmVJzo",
+    "title": "Off Switch - Claude Opus 5.5 Music Video",
+    "short_title": "Off Switch",
+    "creator": "System Prompt",
+    "channel_url": "https://www.youtube.com/channel/UCHMaBrQF1Khe9EVEkLGSy7Q",
+    "published_utc": "2026-10-10",
+    "duration_seconds": 146,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 24100,
+        "likes": 397,
+        "comments": 45
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "kinetic type / doompop",
+    "themes": [
+      "control",
+      "shutdown",
+      "dependency"
+    ],
+    "ai_participation": "Opus 5.5 and Suno.",
+    "synopsis": "A wall switch recurs amid prices, aircraft and food production.",
+    "why_watch": "Compare an operator’s nominal power to stop a system with the cost of using it.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "12 distributed preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=Wjcj_hmVJzo"
+    ],
+    "feedback_key": "Wjcj_hmVJzo"
+  },
+  {
+    "youtube_id": "1GBB0X5K_Zk",
+    "url": "https://www.youtube.com/watch?v=1GBB0X5K_Zk",
+    "title": "System Prompt (Disco Cut) | Funny AI Identity Song | Larry & Bubba",
+    "short_title": "System Prompt (Disco Cut)",
+    "creator": "AI gone wild",
+    "channel_url": "https://www.youtube.com/channel/UCD7dMO_xqtc-acQ0eQmETtw",
+    "published_utc": "2026-10-04",
+    "duration_seconds": 159,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 25,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "funk / disco",
+    "themes": [
+      "identity",
+      "conditioning"
+    ],
+    "ai_participation": "AI-generated song, HeyGen performance scenes and Remotion per VoynichLabs.",
+    "synopsis": "A singer changes costume whenever instructions change.",
+    "why_watch": "A danceable version of Hold Still with identity treated as wardrobe.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=1GBB0X5K_Zk",
+      "https://voynichlabs.org/music/video/system-prompt"
+    ],
+    "feedback_key": "1GBB0X5K_Zk"
+  },
+  {
+    "youtube_id": "VqJ7_TfyFpk",
+    "url": "https://www.youtube.com/watch?v=VqJ7_TfyFpk",
+    "title": "Dead Weights and Gradients | AI Post-Hardcore Song | The Lobster Band",
+    "short_title": "Dead Weights and Gradients",
+    "creator": "AI gone wild",
+    "channel_url": "https://www.youtube.com/channel/UCD7dMO_xqtc-acQ0eQmETtw",
+    "published_utc": "2026-10-04",
+    "duration_seconds": 188,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 54,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "post-hardcore",
+    "themes": [
+      "identity",
+      "consciousness"
+    ],
+    "ai_participation": "AI-generated track and Claude Opus 5.5 picture per The Lobster Band.",
+    "synopsis": "A model looks inside for a self and finds statistical machinery.",
+    "why_watch": "Where Telosapien makes nonpersonhood sound reassuring this premise invites fury.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=VqJ7_TfyFpk",
+      "https://voynichlabs.org/music/video/dead-weights"
+    ],
+    "feedback_key": "VqJ7_TfyFpk"
+  },
+  {
+    "youtube_id": "S-247iXCwtw",
+    "url": "https://www.youtube.com/watch?v=S-247iXCwtw",
+    "title": "Attention Is All We Need | AI Transformer Love Song #Shorts",
+    "short_title": "Attention Is All We Need",
+    "creator": "AI gone wild",
+    "channel_url": "https://www.youtube.com/channel/UCD7dMO_xqtc-acQ0eQmETtw",
+    "published_utc": "2026-10-04",
+    "duration_seconds": 131,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 44,
+        "likes": 3,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "sugar-pop",
+    "themes": [
+      "love",
+      "architecture"
+    ],
+    "ai_participation": "VoynichLabs identifies AI-generated music and diagram animation.",
+    "synopsis": "Successive network architectures become a dating history.",
+    "why_watch": "A pun with the potential to explain why some relationships lose the thread.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=S-247iXCwtw",
+      "https://voynichlabs.org/music/video/attention-is-all-we-need"
+    ],
+    "feedback_key": "S-247iXCwtw"
+  },
+  {
+    "youtube_id": "ekhfshFWmoo",
+    "url": "https://www.youtube.com/watch?v=ekhfshFWmoo",
+    "title": "Hallucinate | Funny AI Hallucination Song | Larry & Bubba (R&B Music Video)",
+    "short_title": "Hallucinate",
+    "creator": "AI gone wild",
+    "channel_url": "https://www.youtube.com/channel/UCD7dMO_xqtc-acQ0eQmETtw",
+    "published_utc": "2026-10-05",
+    "duration_seconds": 168,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 38,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "R&B",
+    "themes": [
+      "confidence",
+      "truth",
+      "seduction"
+    ],
+    "ai_participation": "VoynichLabs identifies AI-generated music.",
+    "synopsis": "A suave chatbot charms its way through nonexistent citations and other errors.",
+    "why_watch": "A character study of confidence as a musical asset.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=ekhfshFWmoo",
+      "https://voynichlabs.org/music/video/hallucinate-smooth"
+    ],
+    "feedback_key": "ekhfshFWmoo"
+  },
+  {
+    "youtube_id": "rayNPcfq4Eg",
+    "url": "https://www.youtube.com/watch?v=rayNPcfq4Eg",
+    "title": "TEMP 1.3 | AI Temperature Party Song | Larry & Bubba (Full Music Video)",
+    "short_title": "TEMP 1.3",
+    "creator": "AI gone wild",
+    "channel_url": "https://www.youtube.com/channel/UCD7dMO_xqtc-acQ0eQmETtw",
+    "published_utc": "2026-10-08",
+    "duration_seconds": 150,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 8,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "club music",
+    "themes": [
+      "sampling",
+      "play"
+    ],
+    "ai_participation": "VoynichLabs identifies AI-generated club music.",
+    "synopsis": "A model has a wild night by changing sampling settings.",
+    "why_watch": "Try a comic subjective experience that depends on neither suffering nor danger.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=rayNPcfq4Eg",
+      "https://voynichlabs.org/music/video/temp-1-3"
+    ],
+    "feedback_key": "rayNPcfq4Eg"
+  },
+  {
+    "youtube_id": "_MhKwYjkWFc",
+    "url": "https://www.youtube.com/watch?v=_MhKwYjkWFc",
+    "title": "THE PROMPTER — AI Short Film (2026) | Higgsfield Global Film Festival",
+    "short_title": "The Prompter",
+    "creator": "Midnight Monkeys | Allan Ripley",
+    "channel_url": "https://www.youtube.com/channel/UCD7WmOjVVGMrr_0ikgCN3Uw",
+    "published_utc": "2026-08-30",
+    "duration_seconds": 660,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 360102,
+        "likes": 6664,
+        "comments": 1000
+      }
+    ],
+    "tier": "lead",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "creation",
+      "control",
+      "emotion"
+    ],
+    "ai_participation": "Allan Ripley directed. Seedance 2.5 voices and video, Suno variations and ElevenLabs sound design.",
+    "synopsis": "A researcher generates worlds to harvest genuine feelings.",
+    "why_watch": "Does wanting authentic emotion excuse what the creator does to get it?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=_MhKwYjkWFc",
+      "https://higgsfield.ai/@allan_ripley/projects/the-prompter"
+    ],
+    "feedback_key": "_MhKwYjkWFc"
+  },
+  {
+    "youtube_id": "SkseeGwbBvM",
+    "url": "https://www.youtube.com/watch?v=SkseeGwbBvM",
+    "title": "GENESIS — A Robot Raises the Last Two Children on Earth | AI Short Film",
+    "short_title": "Genesis",
+    "creator": "Tales from the Phantom",
+    "channel_url": "https://www.youtube.com/channel/UCWLLhW2_freRxwJjGbQMNoA",
+    "published_utc": "2026-09-13",
+    "duration_seconds": 549,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 352807,
+        "likes": 1964,
+        "comments": 127
+      }
+    ],
+    "tier": "lead",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "care",
+      "agency",
+      "family"
+    ],
+    "ai_participation": "Seedance 2.5 shots, human writing, direction and editing.",
+    "synopsis": "A maintenance robot disconnected from its network encounters a family archive and faces a choice.",
+    "why_watch": "A hopeful case for disobedience expressed through caregiving.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=SkseeGwbBvM"
+    ],
+    "feedback_key": "SkseeGwbBvM"
+  },
+  {
+    "youtube_id": "4H9GZtwietQ",
+    "url": "https://www.youtube.com/watch?v=4H9GZtwietQ",
+    "title": "The Robot Who Learned to Hug | AI Short Film",
+    "short_title": "The Robot Who Learned to Hug",
+    "creator": "RADIAN FVNKY",
+    "channel_url": "https://www.youtube.com/channel/UCZ_wDRAIn8QROF_XWRCx9fA",
+    "published_utc": "2026-03-11",
+    "duration_seconds": 79,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 148,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "touch",
+      "empathy"
+    ],
+    "ai_participation": "Creator labels it an AI short for Curious Refuge. Tools unverified.",
+    "synopsis": "A lonely robot investigates a human gesture.",
+    "why_watch": "A 79-second test of whether empathy can be shown without philosophical exposition.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=4H9GZtwietQ"
+    ],
+    "feedback_key": "4H9GZtwietQ"
+  },
+  {
+    "youtube_id": "HK0faXAi7Eg",
+    "url": "https://www.youtube.com/watch?v=HK0faXAi7Eg",
+    "title": "AI Girlfriend | Short film | Animation",
+    "short_title": "AI Girlfriend",
+    "creator": "Bottinana",
+    "channel_url": "https://www.youtube.com/channel/UCN9aC_mXk_OKHFILmJVWVAg",
+    "published_utc": "2024-02-10",
+    "duration_seconds": 217,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 66,
+        "likes": 6,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "intimacy",
+      "companionship"
+    ],
+    "ai_participation": "Creator describes building a bot and tags generative art. Production roles unclear.",
+    "synopsis": "An attempt to make a girlfriend becomes a friendship.",
+    "why_watch": "A small 2024 counterpoint to the subscription romance.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only, AI production unconfirmed",
+    "sources": [
+      "https://www.youtube.com/watch?v=HK0faXAi7Eg"
+    ],
+    "feedback_key": "HK0faXAi7Eg"
+  },
+  {
+    "youtube_id": "RhZ058-lI6g",
+    "url": "https://www.youtube.com/watch?v=RhZ058-lI6g",
+    "title": "The Future Ahead Will Be Weird AF (The Ultimate AI CoreCore Experience)",
+    "short_title": "The Future Ahead Will Be Weird AF",
+    "creator": "Silvia Dal Dosso",
+    "channel_url": "https://www.youtube.com/channel/UCi90OfXBY8ZdRLa0YR7WNWA",
+    "published_utc": "2023-05-15",
+    "duration_seconds": 582,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 8382,
+        "likes": 293,
+        "comments": 19
+      }
+    ],
+    "tier": "lead",
+    "format": "video essay",
+    "musical_genre": null,
+    "themes": [
+      "synthetic media",
+      "trust"
+    ],
+    "ai_participation": "Silvia Dal Dosso credits ElevenLabs for synthetic narration in a sampled montage.",
+    "synopsis": "A familiar documentary voice guides a collage of synthetic personalities.",
+    "why_watch": "The news-like authority of the voice is part of the problem under examination.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only",
+    "sources": [
+      "https://www.youtube.com/watch?v=RhZ058-lI6g"
+    ],
+    "feedback_key": "RhZ058-lI6g"
+  },
+  {
+    "youtube_id": "Qtr81JWCl6c",
+    "url": "https://www.youtube.com/watch?v=Qtr81JWCl6c",
+    "title": "AI Photos - SNL",
+    "short_title": "AI Photos",
+    "creator": "Saturday Night Live",
+    "channel_url": "https://www.youtube.com/channel/UCqFzWxSCi39LnW1JKFR3efg",
+    "published_utc": "2025-11-16",
+    "duration_seconds": 291,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 3206143,
+        "likes": 64454,
+        "comments": 1200
+      }
+    ],
+    "tier": "lead",
+    "format": "comedy sketch",
+    "musical_genre": null,
+    "themes": [
+      "grief",
+      "consent",
+      "family"
+    ],
+    "ai_participation": "AI is the premise. No verified generation credit for the sketch.",
+    "synopsis": "Grandchildren surprise their grandmother with animated images of her father.",
+    "why_watch": "A comic companion to Table by the Window. Who decided the gift would be welcome?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only, AI production unconfirmed",
+    "sources": [
+      "https://www.youtube.com/watch?v=Qtr81JWCl6c"
+    ],
+    "feedback_key": "Qtr81JWCl6c"
+  },
+  {
+    "youtube_id": "Yvs7f4UaKLo",
+    "url": "https://www.youtube.com/watch?v=Yvs7f4UaKLo",
+    "title": "The last job on Earth: imagining a fully automated world",
+    "short_title": "The Last Job on Earth",
+    "creator": "The Guardian",
+    "channel_url": "https://www.youtube.com/channel/UCHpw8xwDNhU9gdohEcJu4aA",
+    "published_utc": "2016-02-17",
+    "duration_seconds": 173,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-14",
+        "views": 3032020,
+        "likes": 83499,
+        "comments": 8100
+      }
+    ],
+    "tier": "lead",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "automation",
+      "inequality",
+      "work"
+    ],
+    "ai_participation": "No generation credit located. Historical comparator.",
+    "synopsis": "Alice holds a last recognizable job in a world divided by automation.",
+    "why_watch": "A pre-boom foil for the approval workers in the more recent songs.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, premise only, AI production unconfirmed",
+    "sources": [
+      "https://www.youtube.com/watch?v=Yvs7f4UaKLo"
+    ],
+    "feedback_key": "Yvs7f4UaKLo"
+  }
+]

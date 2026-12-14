@@ -1,0 +1,49 @@
+# Evidence and research handoff
+
+## Scope of the first pass
+
+Collected on 2026-12-14 UTC. The unit is one creator or publisher upload keyed by YouTube ID. The 55 records include 3 references, 16 additional studies and 36 other leads. The alternate *AI Sycophant* and the two eras of *P(doom)* are intentional comparisons. The two *Nothing Went Foom* songs have different authors and compositions. Even treating each of the first two pairs as one leaves 50 additional candidates.
+
+I started with each title and maker, verified the uploader, inspected the three channel video tabs, and compared public watch-page suggestions. *Hold Still* was easier to find through Johnson’s uploads than a title search. I followed playlist and commenter links, creation credits and named influences. I then searched for work beyond song channels, including AI film festivals, independently made shorts and human-performed writing experiments. [Discovery trails](data/trails.json) record productive routes, aliases and leads for the next pass.
+
+Inclusion required a credible AI connection in the subject or the dramatic device. Some comparison pieces have no demonstrated AI production. I retained them for the topic. View count played no role in selection. Studies were chosen for close connections, contrasts, distinct forms and enough evidence to do more than repeat a description. This is a predominantly English-language, late-2026, recommendation-influenced sample. No claim to map the whole field or establish the first use of a genre name.
+
+## What I could inspect
+
+| Evidence | What worked | Boundary |
+|---|---|---|
+| Account access | Existing read-only setup and Google client environment identified. One refresh attempt returned invalid_grant. | No reauthorization, private playlists, account history or cookie imports. Public results were sufficient for discovery. |
+| Upload metadata | Existing yt-dlp 2026.12.06 in the adjacent sprites environment, public search, channel tabs, playlist inventory, descriptions, public watch pages, date, duration and visible counters. | Counts change and some public totals are abbreviated. Duration is whole seconds and may differ by a second from the player. Dates use UTC. |
+| Comments | A small top-ranked sample capped at 18 including up to three replies per upload where available. Selected comments have direct links. | Ranking, deleted replies, language and availability bias reception. No sentiment percentages. The extractor’s capped comment run overwrites the count with the sample size, so all published totals were collected separately without comments. |
+| Lyrics | Telosapien’s description contains a sectioned lyric. English nonautomatic captions were accessible for that video and Hold Still. Tell Me No used automatic English, checked against opening audio, text visible in frames and secondary descriptions. | Nonautomatic identifies the track type, not who typed it. ASR can mangle names, labels and jokes. A subtitle request returned HTTP 429. I left unverified captions out of the readings. |
+| Picture | Public player storyboard previews at 320×180 for references, 20 samples each plus closer passes over key changes. For the 16 studies and four other leads, 12 distributed frames at 160×90 each. | These are direct images from preview sequences. Times are approximate, usually on a two-second grid. Tiny print, motion, exact cuts, facial performance and lip sync can be missed. No complete moving-picture pass. |
+| Sound | Isolated, muted Windows Google Chrome playing public YouTube pages. The normal audio element fed Web Audio. I heard three short extracts per reference. I measured a separate opening envelope. | Longer sessions and seeking lost the analysis state. Only the uninterrupted openings were usable. No direct listening for the 52 additional entries. Sound claims there come from text, production notes or explicit formal inference. |
+| Model access | Local audio samples and contact sheets could be passed into the model. A synthetic video-tool test also passed audio. | The video-understanding connector expects a file or upload, not a YouTube URL. No source video was uploaded to it. A transport test alone would not establish analysis of a work. |
+
+The project stores paraphrases, selected statistical peaks and links. It contains no raw audio, video, frame sheets, transcript files, full lyrics, copied comment threads, credentials or public-player stream URLs. Linked production pages and leads sometimes point to further material not independently checked. The analyzed field identifies what was actually used. In particular, the gallery’s production breakdown is evidence for anabology’s own films, not for every later Claudia appearance.
+
+## How the timing estimates were made
+
+The browser ran from C:\Program Files\Google\Chrome\Application\chrome.exe with a temporary profile. On each public watch page I confirmed the title and player duration. Audio measurements were made at 48 kHz in blocks of 2,048 samples. From about 4 to 34 seconds I reduced each 256-sample sub-block to squared energy, squared first differences, and the absolute value of its sample sum. The last two roughly emphasize fast and slow changes. I compared autocorrelation and peaks of the mean-centred log envelopes, then checked audible accents, attacks in short-time spectra and phrase spacing. Estimates are simple counting hypotheses. They are not transcriptions, key identifications or certified time signatures.
+
+| Upload | Selected recurring rates per minute | Interpretation |
+|---|---|---|
+| Working as Intended | 128.1, 130.6, 260.2, 520.1 | Roughly 130. The spectrum is less clean here. Repeated attacks near 0.23 and 0.46 seconds and line lengths help. |
+| Tell Me No | 87.5, 88.2, 175.8, 176.0 | Roughly 88 with a clear twice-as-fast pattern. |
+| Hold Still | 59.9, 120.0, 120.2, 240.5 | The slower level is quite plausible. The captioned refrain’s first four starts are spaced 4.00, 3.95 and 4.00 seconds apart. |
+
+The listening windows were approximately 7–15, 16–24 and 25–33 seconds per song, mono at 12 kHz after averaging groups of four samples. This limits timbral detail and excludes stereo placement. The pulse analysis used the original-rate input. No full-track BPM, chord progression, vocal authenticity, model identity or creator intent can be deduced from these figures. A pause or a whispered attack is a more useful observation than the number alone.
+
+## Maintaining the data
+
+The title field preserves the displayed upload title. Short titles are editorial. Creator is the channel name. Direction and other authors are described separately. Each engagement entry has its own date. A null value means unavailable. The analysis field is null for leads. A study’s idea, writing, imagery, music and audience fields are independent qualitative judgments or explicitly attributed reports. Confidence describes the evidence for that reading, not its quality. A missing warning means unchecked. Feedback joins on youtube_id and stays private.
+
+Public metadata can be refreshed selectively from this folder using the existing tool when available and permitted. This takes no action for an already covered date.
+
+```bash
+python3 tools/refresh.py --yt-dlp ../sprites/.venv/bin/yt-dlp Z6_ENp_fO_Y rBkiqXSZHCo LQlMVAPjGEU
+python3 tools/catalog.py check
+python3 tools/catalog.py render
+```
+
+For new research, use public page metadata, inspect captions only when available, and compare lyric versions. When a service refuses a request, leave that evidence missing and consult creator sources. Avoid inferring reuse of an AI tool from the uploader’s other credits. Preserve negative findings. The one-off collection and Chrome inspection scripts were specific to this session. The reusable software handles offline validation, feedback, report generation and optional engagement refresh. The viewing and listening judgments require a fresh review.

@@ -1,0 +1,129 @@
+"""Offline index, study guide, and private listening notes. Python 3.10+."""
+import argparse
+import json
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data'
+NOTES = DATA / 'reactions.jsonl'
+
+
+def require(ok, message):
+    if not ok:
+        raise ValueError(message)
+
+
+def load():
+    rows = json.loads((DATA / 'works.json').read_text())
+    by_id = {}
+    for w in rows:
+        key = w['youtube_id']
+        require(re.fullmatch(r'[A-Za-z0-9_-]{11}', key) and key not in by_id, key)
+        require(w['url'] == 'https://www.youtube.com/watch?v=' + key, key)
+        require(w['feedback_key'] == key and w['url'] in w['sources'], key)
+        require(w['duration_seconds'] > 0 and w['themes'] and w['analyzed'], key)
+        require(w['tier'] in {'study','lead','reference'}, key)
+        datetime.fromisoformat(w['published_utc'])
+        require(w['engagement'], key)
+        dates = [m['as_of_utc'] for m in w['engagement']]
+        require(dates == sorted(dates), key)
+        for m in w['engagement']:
+            datetime.fromisoformat(m['as_of_utc'])
+            for k in ('likes', 'views', 'comments'):
+                require(m[k] is None or (type(m[k]) is int and m[k] >= 0), key)
+        require(all(urlsplit(s).scheme == 'https' and urlsplit(s).hostname for s in w['sources']), key)
+        if w['tier'] != 'lead':
+            require(w['analysis'] and w['analysis']['audience'], key)
+        by_id[key] = w
+    notes = []
+    if NOTES.exists():
+        for line in NOTES.read_text().splitlines():
+            if line.strip():
+                note = json.loads(line)
+                require(note['youtube_id'] in by_id and note['comment'].strip(), 'Invalid reaction')
+                datetime.fromisoformat(note['recorded_utc'])
+                notes.append(note)
+    return by_id, notes
+
+
+def label(w):
+    m, s = divmod(w['duration_seconds'], 60)
+    return f"[{w['short_title']}]({w['url']}) · [{w['creator']}]({w['channel_url']}) · {m}:{s:02d}"
+
+
+def generate(rows):
+    studies = ['# Sixteen closer looks', '[Start with the three references](research.md) · [Full catalogue](catalog.md)',
+               'These are selective readings with spoilers. I inspected 12 preview frames for each work. Sound observations here come from source notes and phrasing on the page. I heard excerpts only for the three references. Links marked “reply” include top-level comments.']
+    index = ['# Video catalogue', '[Research report](research.md) · [Closer looks](studies.md) · [Evidence and method](../METHOD.md)',
+             'Each title opens the upload. Dates are UTC. Views, likes and comments are snapshots and can be rounded. A dash means unavailable. The order groups viewing ideas and carries no rating.']
+    for tier, heading in [('reference','References'), ('study','Closer looks'), ('lead','Other leads')]:
+        index.extend(['## ' + heading, '| Video and channel | Date | Views | Likes | Comments | As of | Why try it |\n|---|---|---:|---:|---:|---|---|'])
+        for w in rows:
+            if w['tier'] != tier:
+                continue
+            ident = w['youtube_id']
+            m = w['engagement'][-1]
+            nums = [f'{m[k]:,}' if m[k] is not None else '—' for k in ('views','likes','comments')]
+            warning = '**Flashing imagery.** ' if w['warning'] else ''
+            cols = [label(w), w['published_utc'], *nums, m['as_of_utc'], warning+w['synopsis']+' '+w['why_watch']]
+            index[-1] += '\n| ' + ' | '.join(c.replace('|','&#124;') for c in cols) + ' |'
+            if tier != 'study':
+                continue
+            a = w['analysis']
+            links = []
+            for i, url in enumerate(w['sources'][1:], 1):
+                title = 'reply' if '&lc=' in url else urlsplit(url).hostname.removeprefix('www.')
+                links.append(f'[{title} {i}]({url})')
+            studies.extend([f'## {label(w)}', warning+w['synopsis'], '**Why watch**  '+w['why_watch'],
+                            '**Idea and emotional stakes**  '+a['idea_and_emotion'],
+                            '**Writing and structure**  '+a['writing_and_narrative'],
+                            '**Image and timing**  '+a['visual_storytelling_and_integration'],
+                            '**Music or performance**  '+a['composition_and_performance'],
+                            '**Production**  '+w['ai_participation'],
+                            '**Reception**  '+a['audience'],
+                            '*Evidence includes '+', '.join(w['analyzed'])+'.* '+' · '.join(links)])
+    for name, content in [('studies', studies), ('catalog', index)]:
+        (ROOT / 'reports' / (name+'.md')).write_text('\n\n'.join(content).rstrip()+'\n')
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    cli = parser.add_subparsers(dest='action', required=True)
+    for cmd in ['check', 'render', 'notes']:
+        cli.add_parser(cmd)
+    cli.add_parser('find').add_argument('term')
+    react = cli.add_parser('react')
+    react.add_argument('id_or_title')
+    react.add_argument('comment', nargs='+')
+    args = parser.parse_args()
+    records, notes = load()
+    if args.action == 'render':
+        generate(records.values())
+    elif args.action == 'find':
+        for key, w in records.items():
+            if args.term.casefold() in ' '.join([key,w['creator'],w['title'],w['short_title'],*w['themes']]).casefold():
+                print(key, w['short_title'], '—', w['creator'])
+    elif args.action == 'react':
+        q = args.id_or_title
+        hits = [key for key,w in records.items() if key == q or q.casefold() in (w['title'].casefold(),w['short_title'].casefold())]
+        if len(hits) != 1:
+            parser.error('Use find for the exact short title or video ID.')
+        comment = ' '.join(args.comment).strip()
+        if not comment:
+            parser.error('Please include a comment.')
+        entry = dict(youtube_id=hits[0],recorded_utc=datetime.now(timezone.utc).isoformat(),comment=comment)
+        with NOTES.open('a',encoding='utf-8') as f:
+            f.write(json.dumps(entry,ensure_ascii=False)+'\n')
+        print('Saved locally for', records[hits[0]]['short_title'])
+    elif args.action == 'notes':
+        for note in notes:
+            print(note['recorded_utc'][:10], records[note['youtube_id']]['short_title'], '—',note['comment'])
+    else:
+        print(len(records),'unique videos,',len(notes),'personal notes')
+
+
+if __name__ == '__main__':
+    main()
