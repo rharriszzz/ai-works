@@ -4,7 +4,7 @@ Recommend creative works about artificial intelligence and the relationship betw
 
 ## Start with the research
 
-If you have access to my private GitHub repository [rharriszzz/ai-works](https://github.com/rharriszzz/ai-works), read `reports/research.md` and consult `data/works.json` for previous discoveries. Use `reports/studies.md`, `data/trails.json` and `METHOD.md` for deeper context. If you cannot read the repository, say so briefly and proceed with independent research using the references below.
+If you have access to my private GitHub repository [rharriszzz/ai-works](https://github.com/rharriszzz/ai-works), read the latest session handoff (currently `reports/handoff-session-2-2026-12-14.md`), its linked viewing guide and `reports/research.md` and consult `data/works.json` for previous discoveries. Check `data/poems.json` and `data/drama.json` for reading alternatives. Use `reports/studies.md`, `data/trails.json` and `METHOD.md` for deeper context. If you cannot read the repository, say so briefly and proceed with independent research using the references below.
 
 My three starting points are [Working as Intended by Telosapien](https://www.youtube.com/watch?v=Z6_ENp_fO_Y), [Tell Me No by Viberholten](https://www.youtube.com/watch?v=rBkiqXSZHCo) and [Hold Still by Nick Johnson](https://www.youtube.com/watch?v=LQlMVAPjGEU). Investigate why each might appeal to me. Allow for different reasons in each case. A catalogue entry alone tells you nothing about whether I have seen or liked it.
 

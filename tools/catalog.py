@@ -38,6 +38,21 @@ def load():
         if w['tier'] != 'lead':
             require(w['analysis'] and w['analysis']['audience'], key)
         by_id[key] = w
+    for name, author in [('poems', 'poet'), ('drama', 'creator')]:
+        urls = set()
+        for item in json.loads((DATA / (name + '.json')).read_text()):
+            url = item['url']
+            require(url not in urls and urlsplit(url).scheme == 'https' and urlsplit(url).hostname, url)
+            urls.add(url)
+            datetime.fromisoformat(item['published'])
+            for field in ['title', author, 'publication', 'themes', 'ai_participation', 'evidence', 'why_read']:
+                require(item[field], f'{url} missing {field}')
+            if name == 'poems':
+                require(item['scansion'], url)
+    trails = json.loads((DATA / 'trails.json').read_text())['session_2']
+    added = trails['added_video_ids']
+    require(len(set(added)) == len(added) and set(added) <= by_id.keys(), 'Bad session 2 IDs')
+    require(set(trails['handoff_crosswalk'].values()) <= set(added), 'Unknown handoff addition')
     notes = []
     if NOTES.exists():
         for line in NOTES.read_text().splitlines():
@@ -56,8 +71,8 @@ def label(w):
 
 def generate(rows):
     studies = ['# Sixteen closer looks', '[Start with the three references](research.md) · [Full catalogue](catalog.md)',
-               'These are selective readings with spoilers. I inspected 12 preview frames for each work. Sound observations here come from source notes and phrasing on the page. I heard excerpts only for the three references. Links marked “reply” include top-level comments.']
-    index = ['# Video catalogue', '[Research report](research.md) · [Closer looks](studies.md) · [Evidence and method](../METHOD.md)',
+               'These are session 1 readings with spoilers. [Session 2](session-2-2026-12-14.md) adds listening and comparison evidence. I inspected 12 preview frames for each work. Sound observations here come from source notes and phrasing on the page. I heard excerpts only for the three references. Links marked “reply” include top-level comments.']
+    index = ['# Video catalogue', '[Viewing guide](viewing-2026-12-14.md) · [Session 2](session-2-2026-12-14.md) · [Session 1](research.md) · [Closer looks](studies.md) · [Evidence and method](../METHOD.md)',
              'Each title opens the upload. Dates are UTC. Views, likes and comments are snapshots and can be rounded. A dash means unavailable. The order groups viewing ideas and carries no rating.']
     for tier, heading in [('reference','References'), ('study','Closer looks'), ('lead','Other leads')]:
         index.extend(['## ' + heading, '| Video and channel | Date | Views | Likes | Comments | As of | Why try it |\n|---|---|---:|---:|---:|---|---|'])

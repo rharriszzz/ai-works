@@ -4,13 +4,17 @@ We seek songs, music videos, short films, drama, thoughtful satire and poetry th
 
 Include **iambic and dactylic poetry** in print, recitation, spoken word and song when its ideas, emotional force, humour or craft also illuminate these themes. Listen for the pleasure of a pattern and the freedom a poet or performer finds within it. Other meters and free verse remain welcome.
 
-Start with [Who gets to say no?](reports/research.md), the first investigation dated 14 December 2026. It includes a short viewing route, close readings of three references, sources, open questions and a monitoring list.
+Start with the [18-work viewing guide](reports/viewing-2026-12-14.md). For the findings, read [Who gets the last beat?](reports/session-2-2026-12-14.md) and [the listening experiments](reports/listening-2026-12-14.md). Both sessions took place on 14 December 2026.
+
+- **Returning with ChatGPT?** Start with the [session 2 handoff](reports/handoff-session-2-2026-12-14.md). The [incoming ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) records the questions that started this pass.
+- [Who gets to say no?](reports/research.md) is the opening investigation. Its short listening windows describe session 1.
+- [Poems](data/poems.json) and [theatre](data/drama.json) have their own reading records, dates and production evidence.
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 55 uploads with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 98 uploads with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
-- [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The two generated indexes live in reports. The research essay is hand-written.
+- [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 
 ## Record a reaction
 

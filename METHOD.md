@@ -1,5 +1,11 @@
 # Evidence and research handoff
 
+## Session 2 update · 14 December 2026
+
+See the [listening study](reports/listening-2026-12-14.md) for the overlapping Chrome playback, evidence boundaries, numerical experiments and optional offline WAV tool. The opening-only account below describes session 1. The linked [essay](reports/session-2-2026-12-14.md) adds the comparison readings. Earlier fields remain intact. A video’s optional session_2 object points to new evidence, independent of tier. The labelled first-session studies preserve their original scope.
+
+Keep the one-upload unit for video. The [poems](data/poems.json) and [drama](data/drama.json) use stable reading URLs, with publication fields explaining which edition or premiere is dated. Search them separately from the YouTube feedback log. The session_2 section of [trails](data/trails.json) records the additions and outstanding questions. Earlier open items are historical. Recheck the latest handoff before repeating searches.
+
 ## Scope of the first pass
 
 Collected on 2026-12-14 UTC. The unit is one creator or publisher upload keyed by YouTube ID. The 55 records include 3 references, 16 additional studies and 36 other leads. The alternate *AI Sycophant* and the two eras of *P(doom)* are intentional comparisons. The two *Nothing Went Foom* songs have different authors and compositions. Even treating each of the first two pairs as one leaves 50 additional candidates.

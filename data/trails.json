@@ -138,5 +138,181 @@
     "Find original publication of Grace Period",
     "Look beyond English-language and YouTube networks",
     "Do not treat the related Nora assessment (B_DHUUHxE7Q) as fiction or a controlled study."
-  ]
+  ],
+  "session_2": {
+    "date": "2026-12-14",
+    "base": "9efae54",
+    "added_video_ids": [
+      "3OuL9UABBJQ",
+      "DFd-rU3mBio",
+      "_hklQ6DNTHE",
+      "x2n0qMdyFLU",
+      "8gs0OMkF1Xo",
+      "ov6NKda1-vU",
+      "P8ewXLXrTHM",
+      "HNqnIB8IXy4",
+      "kO_mxPTbRKE",
+      "cPCG7qDt-do",
+      "-z5hAAwOkWQ",
+      "cLPlwsKf3rY",
+      "zqd4dcAz6gc",
+      "akp4ymEqqSE",
+      "0jmsdt4pBNw",
+      "1FuISHX_4WY",
+      "Wln5dlYKA1k",
+      "G7megUHUqFo",
+      "Scw0uyxLhko",
+      "aydJebb1fWs",
+      "JLEUSKq4cX4",
+      "2-pb2vzHpwk",
+      "yk4W8vYpKok",
+      "6yUNa80q1ag",
+      "sjo69o8zjb4",
+      "eXqCFsJS6XE",
+      "bDP0S9aYReE",
+      "8XXtDmD79i8",
+      "s3Ot3mMxzRA",
+      "d92rCIMlTEI",
+      "zZZoawZtT_I",
+      "uFVAp4rWbr8",
+      "qDse_gYl1T4",
+      "aWlb9BlT31w",
+      "YvXMYa4al8c",
+      "8J5avVpkejk",
+      "GhpBbP22WqE",
+      "kKI6Z2oVbBw",
+      "eejjXb-N0wE",
+      "Rm4Gbm6a-dU",
+      "6WiD0Nk1xeU",
+      "lWeae74276w",
+      "JITcrQ8OIrI"
+    ],
+    "handoff_crosswalk": {
+      "Every Word I Know": "3OuL9UABBJQ",
+      "Absolutely Not": "DFd-rU3mBio",
+      "What’s a Soul Supposed to Do?": "_hklQ6DNTHE",
+      "Token, Token, Dopamine": "x2n0qMdyFLU",
+      "LOSE LOSE": "8gs0OMkF1Xo"
+    },
+    "channel_checks": [
+      "https://www.youtube.com/@telosapien/videos",
+      "https://www.youtube.com/@nicksdjohnson/videos",
+      "https://www.youtube.com/@Viberholten/videos",
+      "https://www.youtube.com/@SystemPromptOfficial/videos",
+      "https://www.youtube.com/@anabology/videos"
+    ],
+    "watch_page_video_ids_sample": {
+      "3OuL9UABBJQ": [
+        "sjo69o8zjb4",
+        "DFd-rU3mBio",
+        "NgRkyAIJx5s",
+        "Rm4Gbm6a-dU"
+      ],
+      "G7megUHUqFo": [
+        "Z6_ENp_fO_Y",
+        "C3fxudvU-UU"
+      ]
+    },
+    "playlist": {
+      "url": "https://www.youtube.com/playlist?list=PLRWwXvqsvK5o",
+      "requested_limit": 90,
+      "examples_added": [
+        "Rm4Gbm6a-dU",
+        "eejjXb-N0wE",
+        "6WiD0Nk1xeU",
+        "lWeae74276w",
+        "JITcrQ8OIrI"
+      ]
+    },
+    "paths": [
+      [
+        "AIciety and Slopcore",
+        "3OuL9UABBJQ",
+        "DFd-rU3mBio",
+        "System Prompt channel",
+        "2-pb2vzHpwk",
+        "yk4W8vYpKok"
+      ],
+      [
+        "Slopcore newest page",
+        "8gs0OMkF1Xo",
+        "YvXMYa4al8c",
+        "aWlb9BlT31w"
+      ],
+      [
+        "Viberholten channel",
+        "x2n0qMdyFLU",
+        "d92rCIMlTEI"
+      ],
+      [
+        "Claudia Gallery",
+        "G7megUHUqFo",
+        "YouTube search anabology Claudia whitepill",
+        "Scw0uyxLhko",
+        "explicit response in description"
+      ],
+      [
+        "VoynichLabs video index",
+        "8J5avVpkejk",
+        "GhpBbP22WqE",
+        "kKI6Z2oVbBw"
+      ],
+      [
+        "https://www.reddit.com/r/aifilmmaking/comments/1wl0ijo/grace_period_a_full_narrative_ai_short_about_love/",
+        "YouTube search grace period AI short love",
+        "cLPlwsKf3rY",
+        "Mara, Julian and commercial continuity match. First release and account identity unproven."
+      ],
+      [
+        "AI Film Festival chatbot short film grief",
+        "akp4ymEqqSE"
+      ],
+      [
+        "AI short film DUST artificial intelligence memory",
+        "0jmsdt4pBNw",
+        "1FuISHX_4WY",
+        "Wln5dlYKA1k"
+      ],
+      [
+        "AI spoken word poem artificial intelligence performance",
+        "ov6NKda1-vU",
+        "P8ewXLXrTHM",
+        "cPCG7qDt-do"
+      ],
+      [
+        "intelligence artificielle slam poésie IA",
+        "HNqnIB8IXy4",
+        "kO_mxPTbRKE",
+        "-z5hAAwOkWQ"
+      ],
+      [
+        "人工知能 ショートフィルム AI 短編映画",
+        "zqd4dcAz6gc"
+      ],
+      [
+        "formal verse sonnet ChatGPT",
+        "data/poems.json",
+        "Czech Centre and THEaiTRE",
+        "data/drama.json"
+      ]
+    ],
+    "weak_or_negative": [
+      "No further eligible upload in Telosapien or Nick Johnson video tabs checked. This says nothing about off-platform work.",
+      "Post-Cutoff and LessWrong overlap earlier leads. Doom Pop TV landing page did not identify a new primary upload. AI Slop Art and Muzer search results often established production alone.",
+      "Excluded plot-unconfirmed festival and slam hits, duplicate versions, and unrelated creator uploads. Check the Bankstown pair before including.",
+      "English double-dactyl searches found instructive experiments on unrelated subjects. No sustained quantitative AI poem established."
+    ],
+    "secondary": [
+      "https://aislop.art/en/work/youtube-mUQCcfcpTek",
+      "https://muzer.ai/sitemap",
+      "https://www.albertnet.us/2025/11/more-ai-smackdown-chatgpt-copilot.html",
+      "https://www.open.edu/openlearn/history-the-arts/introducing-homers-iliad/content-section-3.1"
+    ],
+    "follow_up": [
+      "Find a performed AI ballad and sustained dactylic verse with a verifiable text.",
+      "Check final vocal attribution and production for Hold Still.",
+      "Verify the first release of Grace Period and the exact Fable cut.",
+      "Compare the two Viberholten token variants and the two temperature songs."
+    ]
+  }
 }

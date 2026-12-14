@@ -2,7 +2,7 @@
 
 [Start with the three references](research.md) · [Full catalogue](catalog.md)
 
-These are selective readings with spoilers. I inspected 12 preview frames for each work. Sound observations here come from source notes and phrasing on the page. I heard excerpts only for the three references. Links marked “reply” include top-level comments.
+These are session 1 readings with spoilers. [Session 2](session-2-2026-12-14.md) adds listening and comparison evidence. I inspected 12 preview frames for each work. Sound observations here come from source notes and phrasing on the page. I heard excerpts only for the three references. Links marked “reply” include top-level comments.
 
 ## [It's not you, it's me](https://www.youtube.com/watch?v=zbLfenysz80) · [Nick Johnson](https://www.youtube.com/channel/UCU6Jh_xsxzX7UO_hexVroCA) · 3:40
 

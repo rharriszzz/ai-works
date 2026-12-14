@@ -1,0 +1,14 @@
+[
+  {
+    "title": "AI: When a Robot Writes a Play",
+    "creator": "THEaiTRobot 1.0, David Košťák, Daniel Hrbek, Rudolf Rosa and Ondřej Dušek",
+    "published": "2021-02-26",
+    "publication": "Online premiere, Švanda Theatre. Date is the performance, not the PDF.",
+    "url": "https://ufal.mff.cuni.cz/techrep/tr67.pdf",
+    "sources": ["https://theaitre.com/", "https://london.czechcentres.gov.cz/en/program/ai-when-a-robot-writes-a-play"],
+    "themes": ["robot experience", "authorship", "translation"],
+    "ai_participation": "GPT-2-based dialogue with human starts, selection, translation and revision. See editorial apparatus on PDF page 3.",
+    "why_read": "The marked-up bilingual script makes deletions visible. Ask what makes a robot’s daily life playable.",
+    "evidence": "Production and event notes and editorial key. Performance unverified."
+  }
+]
