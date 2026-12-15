@@ -72,7 +72,7 @@ def label(w):
 def generate(rows):
     studies = ['# Sixteen closer looks', '[Start with the three references](research.md) · [Full catalogue](catalog.md)',
                'These are session 1 readings with spoilers. [Session 2](session-2-2026-12-14.md) adds listening and comparison evidence. I inspected 12 preview frames for each work. Sound observations here come from source notes and phrasing on the page. I heard excerpts only for the three references. Links marked “reply” include top-level comments.']
-    index = ['# Video catalogue', '[Viewing guide](viewing-2026-12-14.md) · [Session 2](session-2-2026-12-14.md) · [Session 1](research.md) · [Closer looks](studies.md) · [Evidence and method](../METHOD.md)',
+    index = ['# Video catalogue', '[Session 3](session-3-2026-12-14.md) · [Viewing guide](viewing-2026-12-14.md) · [Session 2](session-2-2026-12-14.md) · [Session 1](research.md) · [Closer looks](studies.md) · [Evidence and method](../METHOD.md)',
              'Each title opens the upload. Dates are UTC. Views, likes and comments are snapshots and can be rounded. A dash means unavailable. The order groups viewing ideas and carries no rating.']
     for tier, heading in [('reference','References'), ('study','Closer looks'), ('lead','Other leads')]:
         index.extend(['## ' + heading, '| Video and channel | Date | Views | Likes | Comments | As of | Why try it |\n|---|---|---:|---:|---:|---|---|'])

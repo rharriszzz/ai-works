@@ -314,5 +314,77 @@
       "Verify the first release of Grace Period and the exact Fable cut.",
       "Compare the two Viberholten token variants and the two temperature songs."
     ]
+  },
+  "session_3": {
+    "collected_utc": "2026-12-15",
+    "local_date": "2026-12-14",
+    "report": "reports/session-3-2026-12-14.md",
+    "added_youtube_ids": [
+      "Rknvw9Fqm1o",
+      "Tu2gQvpQbFE",
+      "HYJ7TGBjX1U",
+      "yiqEEL7ac6M",
+      "WOnHQhmupA8",
+      "Dz5z64dbqvU",
+      "NUxFNCv-SFg",
+      "OtFZI6as5L4",
+      "bzzf8rjqKW0",
+      "DjgDm31Nk-8"
+    ],
+    "added_poems": [
+      "https://karenmccaskey.com/2025/04/05/ha/"
+    ],
+    "revisited": [
+      "s91rdFlXHGI",
+      "ubOiQqIlZ54",
+      "JiQEibGSY6w"
+    ],
+    "routes": [
+      {
+        "search": "YouTube · AI music video context window song december 2026",
+        "found": [
+          "HYJ7TGBjX1U",
+          "Tu2gQvpQbFE"
+        ],
+        "note": "Search and different playbacks presented different headlines for The Prompter. Deduplicate by ID. Compare the question after the restart in DataCraft and Sunset Policy."
+      },
+      {
+        "search": "The Prompter description and Martin# & C video tab",
+        "url": "https://www.youtube.com/@marbuelz/videos",
+        "found": [
+          "Rknvw9Fqm1o",
+          "NUxFNCv-SFg",
+          "OtFZI6as5L4",
+          "bzzf8rjqKW0",
+          "DjgDm31Nk-8"
+        ],
+        "note": "The two Red Thread films share a sentence. First two films available on the tab at this check. Track the third. Check Tasty (2TJY2QKifAU) separately. Character provenance at https://claudia.gallery/claudia/"
+      },
+      {
+        "search": "YouTube · Anonymous M pinocchiop and Japanese lyric search",
+        "found": [
+          "yiqEEL7ac6M",
+          "WOnHQhmupA8"
+        ],
+        "note": "The cover credits the original. Compare the answers about age. Check the dance response YhNdiIbPpPg before adding it."
+      },
+      {
+        "search": "Short of the Week · AI grief and loneliness, then title plus Causse on YouTube",
+        "found": [
+          "Dz5z64dbqvU"
+        ],
+        "note": "The director links two editions. Kept the New Yorker upload, cross-linked the worldwide edition. Short of the Week upload imhW175_rss has a slightly different duration. Cuts not compared."
+      },
+      {
+        "search": "Higgledy-piggledy, artificial intelligence and double dactyl",
+        "url": "https://karenmccaskey.com/karen-mccaskey/",
+        "note": "The adjacent Double Dactyl concerns an actor. Ha is the AI poem. The Henry VIII piece at https://geometrian.com/projects/poem/dd.html answers an AI failure but mainly concerns the king."
+      }
+    ],
+    "deferred": [
+      "Viberholten channel checked. Cold Wallet, Cold Sweat (JpFdE2ZEaS8, Dec 13) credits Claude and Suno but the description alone establishes a crypto topic. Verify the AI theme before adding.",
+      "RESET (BMLTQ0ouz1U) credits extensive AI production. Its synopsis concerns dominion. Discarded Companion (YY-M5bxTY28) needs a plot check.",
+      "No claim of sustained dactylic or classical quantitative AI verse. No new personal reaction inferred."
+    ]
   }
 }

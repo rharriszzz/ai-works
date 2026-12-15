@@ -1,0 +1,13 @@
+# ChatGPT handoff · AI Works · Session 3
+
+14 December 2026, New York. For the arts section of Richard’s digest, start with [the spoiler-light route](session-3-2026-12-14.md#a-short-route-without-endings). Counts now stand at 108 uploads, four poems and one play. Ten uploads and one poem are new to the research. The October memory songs were revisited. Do not present the whole batch as new releases.
+
+**What to offer first.** Try Martin Křížek’s [Does AI Belong on Your Family Tree?](https://www.youtube.com/watch?v=Rknvw9Fqm1o) and [The Prompter](https://www.youtube.com/watch?v=Tu2gQvpQbFE), in that order. Together 7:21. A mother’s ordinary request becomes a chorus, then the setup for a joke. Richard explicitly values changes of meaning on repetition. Keep the punchline for the viewing. These are December uploads featuring anabology’s Claudia. The second upload has several headlines. Use its ID.
+
+**Other directions.** December’s [Context Window](https://www.youtube.com/watch?v=HYJ7TGBjX1U) finds generosity in forgetting. Older discoveries include [Rachels Don’t Run](https://www.youtube.com/watch?v=Dz5z64dbqvU&t=300s) for the doubled voice, [Anonymous M](https://www.youtube.com/watch?v=yiqEEL7ac6M) with its [NineZero cover](https://www.youtube.com/watch?v=WOnHQhmupA8) for a Japanese interview where an initial changes, and [Ha](https://karenmccaskey.com/2025/04/05/ha/) for the desire to believe a flattering bot.
+
+**Revision to session 2, with spoilers.** At [4:48 in Compacting Conversation](https://www.youtube.com/watch?v=s91rdFlXHGI&t=288s) a memory file is explicitly loaded. [Token Budget](https://www.youtube.com/watch?v=JiQEibGSY6w&t=172s) uses one too. The difference is what gets remembered, a dog’s name or a shared deadline. In [Sunset Policy’s credits](https://www.youtube.com/watch?v=ubOiQqIlZ54&t=237s) a refrain returns about 33.6 seconds later. The greeting alone misses the point.
+
+Codex heard both Křížek films across their duration in sections. Other listening was selective. All picture review was sampled. See [evidence](session-3-2026-12-14.md#evidence-and-timing) and `session_3` fields in [works](../data/works.json). Four November Claudia leads have descriptions only.
+
+**Next.** If the pair interests Richard, check [Martin# & C](https://www.youtube.com/@marbuelz/videos) for a third *Red Thread* film and listen for the family message. For a different question, compare *Think a Little Louder* with *Hold Still* when the speaker changes places. Sustained dactylic AI verse is still open. No new viewing or preference is inferred. Keep the [18 earlier recommendations](viewing-2026-12-14.md) available.

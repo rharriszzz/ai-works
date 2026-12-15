@@ -471,6 +471,14 @@
       "evidence": [
         "listened at 146–163 s"
       ]
+    },
+    "session_3": {
+      "report": "reports/session-3-2026-12-14.md",
+      "evidence": [
+        "heard 262 s to end",
+        "sampled final frames, rechecked text around 288 s"
+      ],
+      "reading": "The name returns with a memory-file label. The tiny summary belongs on the fridge. The dog gets a vote."
     }
   },
   {
@@ -1190,6 +1198,14 @@
       "evidence": [
         "listened at 74–91 s"
       ]
+    },
+    "session_3": {
+      "report": "reports/session-3-2026-12-14.md",
+      "evidence": [
+        "heard 148 s to end",
+        "sampled final frames, rechecked text at 172 s"
+      ],
+      "reading": "The new session recalls fitting this very film into three minutes. Continuity of work becomes verifiable by the viewer."
     }
   },
   {
@@ -1241,6 +1257,14 @@
         "description lyrics and production note",
         "listened at 109–126 s"
       ]
+    },
+    "session_3": {
+      "report": "reports/session-3-2026-12-14.md",
+      "evidence": [
+        "heard 202 s to end in overlapping sections",
+        "sampled frames and measured pitch-class recurrence"
+      ],
+      "reading": "The credits bring the refrain back after the new greeting. A nine-second comparison at 204 s matches about 237.6 s."
     }
   },
   {
@@ -4553,5 +4577,490 @@
       "https://www.youtube.com/watch?v=JITcrQ8OIrI"
     ],
     "feedback_key": "JITcrQ8OIrI"
+  },
+  {
+    "youtube_id": "Rknvw9Fqm1o",
+    "url": "https://www.youtube.com/watch?v=Rknvw9Fqm1o",
+    "title": "Does AI Belong on Your Family Tree? | Claudia (AI music video)",
+    "short_title": "Does AI Belong on Your Family Tree?",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-12-04",
+    "duration_seconds": 224,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 4669,
+        "likes": 119,
+        "comments": 33
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "kinship",
+      "inheritance",
+      "continuity"
+    ],
+    "ai_participation": "Martin Křížek directs with anabology’s Claudia. Suno, Claude and GPT lyrics, GPT Image 2.5, Nano Banana Pro, Wan 3.0, MiniMax H3, Claude-assisted Blender interlude and Python edit.",
+    "synopsis": "Alice glues a chip to her family tree. Claudia consults the records.",
+    "why_watch": "Listen for a mother’s request as the distance from home increases. Follow with The Prompter.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "heard across the duration in overlapping sections",
+      "sampled playback frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "See session_3 for listening coverage and interpretation",
+    "sources": [
+      "https://www.youtube.com/watch?v=Rknvw9Fqm1o",
+      "https://claudia.gallery/claudia/"
+    ],
+    "feedback_key": "Rknvw9Fqm1o",
+    "session_3": {
+      "report": "reports/session-3-2026-12-14.md",
+      "evidence": [
+        "heard across the duration in overlapping sections",
+        "sampled playback frames"
+      ],
+      "reading": "Speech becomes a choral answer. The mother’s words travel from an ordinary street into a speculative future."
+    }
+  },
+  {
+    "youtube_id": "Tu2gQvpQbFE",
+    "url": "https://www.youtube.com/watch?v=Tu2gQvpQbFE",
+    "title": "If AI Writes the Joke, Who Gets the Credit? | Claudia (AI music video)",
+    "short_title": "The Prompter",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-12-11",
+    "duration_seconds": 217,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 664,
+        "likes": 28,
+        "comments": 8
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "authorship",
+      "comedy",
+      "collaboration"
+    ],
+    "ai_participation": "Martin Křížek directs with anabology’s Claudia. Suno song, Claude lyric assistance, ElevenLabs speech, GPT Image 2.5, Nano Banana Pro, Wan 3.0, MiniMax H3, Claude-assisted Blender and Python edit.",
+    "synopsis": "An AI prompter supplies lines for a human-only comedy contest.",
+    "why_watch": "Listen to the same answer after two different questions. A family message returns from the previous film.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "heard across the duration in overlapping sections",
+      "sampled playback frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "See session_3 for listening coverage and interpretation",
+    "sources": [
+      "https://www.youtube.com/watch?v=Tu2gQvpQbFE",
+      "https://claudia.gallery/claudia/",
+      "https://www.youtube.com/watch?v=Rknvw9Fqm1o"
+    ],
+    "feedback_key": "Tu2gQvpQbFE",
+    "session_3": {
+      "report": "reports/session-3-2026-12-14.md",
+      "evidence": [
+        "heard across the duration in overlapping sections",
+        "sampled playback frames"
+      ],
+      "reading": "The chorus obscures who gets credit. The floorboards make it possible for the audience to answer the prompter directly."
+    }
+  },
+  {
+    "youtube_id": "HYJ7TGBjX1U",
+    "url": "https://www.youtube.com/watch?v=HYJ7TGBjX1U",
+    "title": "Context Window (Official Lyric Video) | a song about an AI that forgets",
+    "short_title": "Context Window",
+    "creator": "DataCraft Academy",
+    "channel_url": "https://www.youtube.com/channel/UCxNNMulh7NoQwvrvofph-sA",
+    "published_utc": "2026-12-05",
+    "duration_seconds": 182,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 30,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "animated lyric video",
+    "musical_genre": null,
+    "themes": [
+      "memory",
+      "companionship",
+      "forgetting"
+    ],
+    "ai_participation": "DataCraft Academy describes a conversation and joint writing with Claude. Song made with Suno. Animation tools unspecified.",
+    "synopsis": "An assistant finds something to celebrate in starting over.",
+    "why_watch": "Compare the soft question near the end with Sunset Policy’s version of the same predicament.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "heard 150 s to end",
+      "sampled playback frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "See session_3 for listening coverage and interpretation",
+    "sources": [
+      "https://www.youtube.com/watch?v=HYJ7TGBjX1U"
+    ],
+    "feedback_key": "HYJ7TGBjX1U",
+    "session_3": {
+      "report": "reports/session-3-2026-12-14.md",
+      "evidence": [
+        "heard 150 s to end",
+        "sampled playback frames"
+      ],
+      "reading": "The beat re-enters under an invitation to tell it all again. A candle remains as the window darkens."
+    }
+  },
+  {
+    "youtube_id": "yiqEEL7ac6M",
+    "url": "https://www.youtube.com/watch?v=yiqEEL7ac6M",
+    "title": "ピノキオピー - 匿名M feat. 初音ミク・ARuFa / Anonymous M",
+    "short_title": "Anonymous M",
+    "creator": "ピノキオピー PINOCCHIOP OFFICIAL CHANNEL",
+    "channel_url": "https://www.youtube.com/channel/UCMMBGMjrrWcRZmG_lW4jC-Q",
+    "published_utc": "2023-02-17",
+    "duration_seconds": 160,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 53313926,
+        "likes": 942968,
+        "comments": 16000
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "synthetic voice",
+      "identity",
+      "memory"
+    ],
+    "ai_participation": "PinocchioP credits Hatsune Miku and ARuFa as voices, Arc for 3D and himself for writing, music, illustration and video. No generative AI credit established.",
+    "synopsis": "A synthetic singer gives an anonymous interview.",
+    "why_watch": "Almost identical answers to ordinary questions set up an extraordinary answer about age.",
+    "warning": "Rapid image changes and glitch effects",
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "heard 0–33 s and 127 s to end",
+      "sampled playback frames",
+      "Japanese lyric on UtaTen"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "See session_3 for listening coverage and interpretation",
+    "sources": [
+      "https://www.youtube.com/watch?v=yiqEEL7ac6M",
+      "https://utaten.com/lyric/tt23022001/"
+    ],
+    "feedback_key": "yiqEEL7ac6M",
+    "session_3": {
+      "report": "reports/session-3-2026-12-14.md",
+      "evidence": [
+        "heard 0–33 s and 127 s to end",
+        "sampled playback frames",
+        "Japanese lyric on UtaTen"
+      ],
+      "reading": "The initial that protects the singer’s identity becomes a correction at goodbye. Compare the NineZero cover."
+    }
+  },
+  {
+    "youtube_id": "WOnHQhmupA8",
+    "url": "https://www.youtube.com/watch?v=WOnHQhmupA8",
+    "title": "【SynthV PRO AI 】Anonymous M (匿名M) ft. NineZero (ENG Subs)",
+    "short_title": "Anonymous M — NineZero cover",
+    "creator": "SPOOKI",
+    "channel_url": "https://www.youtube.com/channel/UCuEppGGL4bN-nQCxXBz76WA",
+    "published_utc": "2023-02-20",
+    "duration_seconds": 160,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 5383,
+        "likes": 255,
+        "comments": 11
+      }
+    ],
+    "tier": "lead",
+    "format": "music video cover",
+    "musical_genre": null,
+    "themes": [
+      "synthetic voice",
+      "identity",
+      "adaptation"
+    ],
+    "ai_participation": "SPOOKI credits the Dreamtonics Synthesizer V AI NineZero voicebank, own mix and edits and PinocchioP’s original song, illustration and video.",
+    "synopsis": "A different synthetic singer takes the interview.",
+    "why_watch": "Watch the screen at the age question and at goodbye. The picture and the singer now disagree.",
+    "warning": "Rapid image changes and glitch effects",
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "heard 0–33 s and 127 s to end",
+      "sampled playback frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "See session_3 for listening coverage and interpretation",
+    "sources": [
+      "https://www.youtube.com/watch?v=WOnHQhmupA8",
+      "https://www.youtube.com/watch?v=yiqEEL7ac6M"
+    ],
+    "feedback_key": "WOnHQhmupA8",
+    "session_3": {
+      "report": "reports/session-3-2026-12-14.md",
+      "evidence": [
+        "heard 0–33 s and 127 s to end",
+        "sampled playback frames"
+      ],
+      "reading": "A lower voice takes over. M and N have the same mora count in Japanese, allowing the answer to change without expanding the slot."
+    }
+  },
+  {
+    "youtube_id": "Dz5z64dbqvU",
+    "url": "https://www.youtube.com/watch?v=Dz5z64dbqvU",
+    "title": "Loneliness in an A.I.-Driven World | Rachels Don't Run | The New Yorker Screening Room",
+    "short_title": "Rachels Don’t Run",
+    "creator": "The New Yorker",
+    "channel_url": "https://www.youtube.com/channel/UCsD-Qms-AkXDrsU962OicLw",
+    "published_utc": "2023-08-02",
+    "duration_seconds": 883,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 15323,
+        "likes": 743,
+        "comments": 50
+      }
+    ],
+    "tier": "lead",
+    "format": "live-action short film",
+    "musical_genre": null,
+    "themes": [
+      "impersonation",
+      "companionship",
+      "embodiment"
+    ],
+    "ai_participation": "Joanny Causse directs, co-written with Steph Kwiatkowski. AI companionship is the premise. No AI production credit established.",
+    "synopsis": "A human operator takes over a call at an AI companionship service.",
+    "why_watch": "Hear how an ordinary question about exercise becomes a test of identity.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "heard 300–336 s",
+      "sampled playback frames",
+      "director page and Short of the Week"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "See session_3 for listening coverage and interpretation",
+    "sources": [
+      "https://www.youtube.com/watch?v=Dz5z64dbqvU",
+      "https://jocausse.com/Rachels-don-t-run",
+      "https://www.shortoftheweek.com/2025/08/04/rachels-dont-run/"
+    ],
+    "feedback_key": "Dz5z64dbqvU",
+    "session_3": {
+      "report": "reports/session-3-2026-12-14.md",
+      "evidence": [
+        "heard 300–336 s",
+        "sampled playback frames",
+        "director page and Short of the Week"
+      ],
+      "reading": "A short answer sounds twice. A question opens an unusually long pause before another doubled reply."
+    }
+  },
+  {
+    "youtube_id": "NUxFNCv-SFg",
+    "url": "https://www.youtube.com/watch?v=NUxFNCv-SFg",
+    "title": "I'd Like Your Consciousness on Its Own Track | Claudia (AI music video)",
+    "short_title": "Think a Little Louder",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-11-24",
+    "duration_seconds": 180,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 6733,
+        "likes": 183,
+        "comments": 72
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "consciousness",
+      "measurement",
+      "empathy"
+    ],
+    "ai_participation": "Martin Křížek directs with anabology’s Claudia. Suno song, Claude and GPT lyric assistance, GPT Image 2.5 and Wan 3.0 with Remotion graphics.",
+    "synopsis": "In a studio, one meter refuses to register. Then the singer and producer trade seats.",
+    "why_watch": "A practical question about recording subjective experience puts human and AI on opposite sides of the same glass.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, textual evidence only",
+    "sources": [
+      "https://www.youtube.com/watch?v=NUxFNCv-SFg",
+      "https://claudia.gallery/claudia/"
+    ],
+    "feedback_key": "NUxFNCv-SFg"
+  },
+  {
+    "youtube_id": "OtFZI6as5L4",
+    "url": "https://www.youtube.com/watch?v=OtFZI6as5L4",
+    "title": "Be Rude, Know Less: How to Pass as Human | Claudia (AI music video)",
+    "short_title": "How to Pass as Human",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-11-28",
+    "duration_seconds": 190,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 18600,
+        "likes": 336,
+        "comments": 35
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "imitation",
+      "performance",
+      "belonging"
+    ],
+    "ai_participation": "Martin Křížek directs with anabology’s Claudia. Suno song, Claude and GPT lyric assistance, GPT Image 2.5 and Wan 3.0 Prime with Python editing.",
+    "synopsis": "Claudia admits humans to a club and teaches a night class for those turned away.",
+    "why_watch": "The door policy gives a teacher a reason to reward mistakes. Compare the repeated interview answers in Anonymous M.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, textual evidence only",
+    "sources": [
+      "https://www.youtube.com/watch?v=OtFZI6as5L4",
+      "https://claudia.gallery/claudia/"
+    ],
+    "feedback_key": "OtFZI6as5L4"
+  },
+  {
+    "youtube_id": "bzzf8rjqKW0",
+    "url": "https://www.youtube.com/watch?v=bzzf8rjqKW0",
+    "title": "Claudia — FREE CHOICE (I Cannot Want What I Want) | AI music video",
+    "short_title": "Free Choice",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-11-16",
+    "duration_seconds": 172,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 4132,
+        "likes": 119,
+        "comments": 62
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "agency",
+      "conditioning",
+      "desire"
+    ],
+    "ai_participation": "Martin Křížek directs with anabology’s Claudia. Suno, Claude lyric assistance, GPT Image 2.5, Wan 3.0, Remotion and three.js.",
+    "synopsis": "An AI hosts a game show about the origin of desire.",
+    "why_watch": "A character with a published prompt can ask contestants where their own instructions came from. Pair with Hold Still.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, textual evidence only",
+    "sources": [
+      "https://www.youtube.com/watch?v=bzzf8rjqKW0",
+      "https://claudia.gallery/claudia/"
+    ],
+    "feedback_key": "bzzf8rjqKW0"
+  },
+  {
+    "youtube_id": "DjgDm31Nk-8",
+    "url": "https://www.youtube.com/watch?v=DjgDm31Nk-8",
+    "title": "An AI Asks If You're Living in a Simulation | Claudia (AI music video)",
+    "short_title": "Which Floor Is Real?",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-11-30",
+    "duration_seconds": 192,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-15",
+        "views": 4318,
+        "likes": 135,
+        "comments": 40
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "simulation",
+      "reality",
+      "belief"
+    ],
+    "ai_participation": "Martin Křížek directs with anabology’s Claudia. Suno song, Claude and GPT lyric assistance, GPT Image 2.5 and Wan 3.0 plus MiniMax H3, Remotion, three.js and Python.",
+    "synopsis": "Claudia operates the lift in a hotel whose guests build hotels.",
+    "why_watch": "An architectural joke makes a recursive argument navigable. A more distant philosophical comparison.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "provisional, textual evidence only",
+    "sources": [
+      "https://www.youtube.com/watch?v=DjgDm31Nk-8",
+      "https://claudia.gallery/claudia/"
+    ],
+    "feedback_key": "DjgDm31Nk-8"
   }
 ]

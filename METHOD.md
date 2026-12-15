@@ -1,5 +1,9 @@
 # Evidence and research handoff
 
+## Session 3 update · 14 December 2026, New York
+
+[Timing and evidence](reports/session-3-2026-12-14.md#evidence-and-timing) documents a check on two passage lengths using `tools/listen.py`. The optional `--match-length` sets the comparison length in seconds. Try a second length and listen to both locations before treating a match as a musical return. Inspect small on-screen labels at a larger size when a claim turns on what the character remembers. Record a revised reading in the dated report and the upload’s `session_3` field. This session dates collection snapshots by UTC, one day ahead of its local report date.
+
 ## Session 2 update · 14 December 2026
 
 See the [listening study](reports/listening-2026-12-14.md) for the overlapping Chrome playback, evidence boundaries, numerical experiments and optional offline WAV tool. The opening-only account below describes session 1. The linked [essay](reports/session-2-2026-12-14.md) adds the comparison readings. Earlier fields remain intact. A video’s optional session_2 object points to new evidence, independent of tier. The labelled first-session studies preserve their original scope.

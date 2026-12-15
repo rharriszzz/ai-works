@@ -8,7 +8,9 @@ We seek songs, music videos, short films, drama, thoughtful satire and poetry th
 
 Include **iambic and dactylic poetry** in print, recitation, spoken word and song when its ideas, emotional force, humour or craft also illuminate these themes. Listen for the pleasure of a pattern and the freedom a poet or performer finds within it. Other meters and free verse remain welcome.
 
-Start with the [18-work viewing guide](reports/viewing-2026-12-14.md). For the findings, read [Who gets the last beat?](reports/session-2-2026-12-14.md) and [the listening experiments](reports/listening-2026-12-14.md). Both sessions took place on 14 December 2026.
+**Latest · 14 December 2026** · [Session 3 viewing route and report](reports/session-3-2026-12-14.md) · [Short briefing for ChatGPT](reports/handoff-session-3-2026-12-14.md). Try the two *Red Thread* films in order. The report also revisits three memory songs and compares two Japanese performances.
+
+For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-14.md). For the findings, read [Who gets the last beat?](reports/session-2-2026-12-14.md) and [the listening experiments](reports/listening-2026-12-14.md).
 
 - For the history of session 2, read the [incoming ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) and [the closing note](reports/handoff-session-2-2026-12-14.md).
 - [Who gets to say no?](reports/research.md) is the opening investigation. Its short listening windows describe session 1.
@@ -16,7 +18,7 @@ Start with the [18-work viewing guide](reports/viewing-2026-12-14.md). For the f
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 98 uploads with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 108 uploads with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 

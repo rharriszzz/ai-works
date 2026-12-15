@@ -120,7 +120,9 @@ def main():
     p.add_argument('start', type=float)
     p.add_argument('end', type=float)
     p.add_argument('--step', type=float, default=2)
-    p.add_argument('--match', type=float, help='find returns of 12 seconds starting here (absolute time)')
+    p.add_argument('--match', type=float, help='find returns of a passage starting here (absolute time)')
+    p.add_argument('--match-length', type=float, default=12,
+                   help='passage length in seconds for --match (default 12, nearest 0.1 s)')
     p.add_argument('--grid', type=float, help='try a fixed BPM over the window')
     args = p.parse_args()
     x = read(args.wav)
@@ -136,7 +138,8 @@ def main():
     if args.grid is not None:
         print('First grid pulse', grid_phase(t, a, args.grid))
     if args.match is not None:
-        print('Similar passages (seconds from window start, cosine)', repeats(c, args.match-args.start))
+        print('Similar passages (seconds from window start, cosine)',
+              repeats(c, args.match-args.start, args.match_length))
     hits = signal.find_peaks(a, distance=12, prominence=np.std(a))[0]
     print('Onsets', np.round(t[hits], 2).tolist())
     print('Start | strongest pitch classes | periodicity (Hz, first 80 ms)')
