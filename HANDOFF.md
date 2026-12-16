@@ -1,5 +1,7 @@
 # Resume Richard’s four-part research digest
 
+[December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
+
 **15 December 2026 · [Full YouTube digest](reports/digest-2026-12-15.md) · [Copyable ChatGPT prompt](prompts/update-chatgpt.md)**
 
 Read [OBJECTIVES.md](OBJECTIVES.md) and [PROGRESS.md](PROGRESS.md), then the [15 recommendations and five-video route](reports/digest-2026-12-15.md). Richard expanded the charter on December 15. Use this repository for mathematics, science, AI research and releases, and creative works about AI. This replaces the earlier arts-only instructions in dated reports. The digest remains on demand.
