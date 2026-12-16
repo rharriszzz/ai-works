@@ -1,8 +1,14 @@
-# Creative works about artificial intelligence
+# Richard’s research digest
 
-**[What was the original question?](OBJECTIVES.md) · [What have we answered?](PROGRESS.md) · [Where should ChatGPT or Codex resume?](HANDOFF.md)**
+**[Latest YouTube roundup](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md) · [Resume here](HANDOFF.md) · [Charter](OBJECTIVES.md) · [Progress](PROGRESS.md)**
 
-AI Works supports the creative arts category of Richard’s [four-part research digest](OBJECTIVES.md#where-this-fits). ChatGPT is the main place to discover and discuss works. Codex helps investigate questions that benefit from direct listening, viewing or local analysis. Start each new session with [HANDOFF.md](HANDOFF.md) so the project can continue without the original conversation.
+AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, and creative works about AI. The repository keeps its original name and private GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
+
+## YouTube · 15 December 2026
+
+[All 15 suggestions and a 30:50 viewing route](reports/digest-2026-12-15.md) include mathematical proof verification, a pump without moving parts and two songs about making a home. Browse the [mathematics](reports/catalog.md#mathematics) and [science](reports/catalog.md#science) presentations. [AI research and verification](reports/digest-2026-12-15.md#ai-research-and-verification) overlaps with mathematics this time.
+
+## Creative works about AI
 
 We seek songs, music videos, short films, drama, thoughtful satire and poetry that explore AI itself or relationships between humans and AI. We especially welcome works in which AI played a substantial creative role. Our starting points are *Working as Intended*, *Tell Me No* and *Hold Still*.
 
@@ -20,16 +26,17 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 114 uploads with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 123 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 
-## Record a reaction
+## Shared catalogue and feedback
 
 Tell the assistant the title and your reaction in ordinary conversation and ask to log it here. Or, from this folder, run a command like this with your own words.
 
 ```bash
 python3 tools/catalog.py react "Tell Me No" "The moment with her sister stayed with me."
+python3 tools/catalog.py find ai-research
 python3 tools/catalog.py find memory
 python3 tools/catalog.py notes
 ```
@@ -40,7 +47,7 @@ Use the exact short title, full title or YouTube ID. Multiple reactions accumula
 
 Begin with [HANDOFF.md](HANDOFF.md) for the latest research priorities.
 
-1. Read the latest personal notes before choosing works. Preserve contradictions and distinguish song, argument, visuals and mood. Treat patterns across several notes as tentative. Try one close match and one contrasting work. Never treat an entry in the collection as an endorsement.
+1. Read the latest personal notes when available. Preserve mixed responses and distinguish subject, evidence, explanation and presentation. Treat patterns across several notes as tentative. Try one close match and one contrasting work. Never treat an entry in the collection as an endorsement.
 2. Search the local data first. Check the YouTube ID, then compare the underlying song, recording and edit. Append new records using the fields in an existing lead. Keep unknowns explicit. Keep upload credits separate from interpretation.
 3. After catalogue changes, run `python3 tools/catalog.py check` and `python3 tools/catalog.py render` with Python 3.10 or newer. Render rewrites only reports/catalog.md and reports/studies.md. Preserve earlier research reports. Put new findings or corrections in a dated follow-up and link it from [PROGRESS.md](PROGRESS.md).
 4. See [METHOD.md](METHOD.md) for optional metadata updates. Keep personal reactions, access files, media, comments and complete lyrics out of commits.

@@ -1,8 +1,27 @@
 # Video catalogue
 
-[Session 3](session-3-2026-12-14.md) · [Viewing guide](viewing-2026-12-14.md) · [Session 2](session-2-2026-12-14.md) · [Session 1](research.md) · [Closer looks](studies.md) · [Evidence and method](../METHOD.md)
+[Current research digest](../HANDOFF.md) · [Session 3](session-3-2026-12-14.md) · [Viewing guide](viewing-2026-12-14.md) · [Session 2](session-2-2026-12-14.md) · [Session 1](research.md) · [Closer looks](studies.md) · [Evidence and method](../METHOD.md)
 
 Each title opens the upload. Dates are UTC. Views, likes and comments are snapshots and can be rounded. A dash means unavailable. The order groups viewing ideas and carries no rating.
+
+## Mathematics
+
+| Video and channel | Date | Views | Likes | Comments | As of | Why try it |
+|---|---|---:|---:|---:|---|---|
+| [OpenAI’s Alien Maths](https://www.youtube.com/watch?v=twEZnlF8jdY) · [Proof & Parallax](https://www.youtube.com/channel/UCU78xl7ppseN9NbWIioXfhg) · 6:56 | 2026-12-14 | 37,446 | 533 | 46 | 2026-12-16 | A paper puzzle introduces the difference between checking a proof, checking its statement and learning a reusable idea. At 5:36, ask what an automated check certifies. Compare the scope of Sutherland’s run with Rubinstein’s reading of the statements. |
+| [Gaps Between Gaps](https://www.youtube.com/watch?v=Iv293b0fy_o) · [Numberphile](https://www.youtube.com/channel/UCoxcjq-8xIDTYp3uz647V5A) · 19:22 | 2026-12-05 | 492,895 | 8,749 | 788 | 2026-12-16 | Matt Parker repeatedly takes absolute differences between consecutive primes and asks why each new row starts with one. Compare the Rule 90 connection at 17:33 with the later preprint on a sieved random model. The model leaves the prime case open. |
+| [What Is Topology?](https://www.youtube.com/watch?v=xqiO2gSFtUw) · [Morphocular](https://www.youtube.com/channel/UCu7Zwf4X_OQ-TEnou0zdyRA) · 15:36 | 2026-12-10 | 59,583 | 2,029 | 288 | 2026-12-16 | Morphocular builds from a motivating physical problem to the definition of an open set. At 6:48, try intersecting successively smaller open intervals about zero. Which step needs finiteness? |
+| [Can a Thousand Arrows Miss a Direction?](https://www.youtube.com/watch?v=KgFjC6g00oo) · [Academic Comeback](https://www.youtube.com/channel/UCochODhn4wqxBCpVZHUYn9w) · 55:38 | 2026-12-16 | 1 | — | — | 2026-12-16 | Equal densities can hide very different concentrations along rows of a grid. Part four connects a directional estimate with prime counting. Try the opening grids before going to the primes at 49:03. |
+
+## Science
+
+| Video and channel | Date | Views | Likes | Comments | As of | Why try it |
+|---|---|---:|---:|---:|---|---|
+| [A Pump With No Moving Parts](https://www.youtube.com/watch?v=Qltb4iDnizw) · [Steve Mould](https://www.youtube.com/channel/UCEIwxahdLz7bap-VDs9h35A) · 12:17 | 2026-12-10 | 1,517,497 | 24,028 | 1,100 | 2026-12-16 | Steve Mould explores how a temperature difference can drive gas through microscopic channels. Follow the change from a working device to individual molecular collisions at 4:58. |
+| [The Secret Pipe Saving Europe’s Most Fairytale Lake](https://www.youtube.com/watch?v=WH4E2UaiTiQ) · [Practical Engineering](https://www.youtube.com/channel/UCMOqf8ab-42UUQIdVoKwjlQ) · 21:45 | 2026-12-15 | 593,085 | 11,074 | 559 | 2026-12-16 | Grady Hillhouse explains how a pipe removes water selectively from deep in Lake Bled. Use the lake cross section to predict what would change if the intake moved to the surface. |
+| [Why Physicists Think Time Has No Present](https://www.youtube.com/watch?v=E3iRi-n-20M) · [The Royal Institution](https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw) · 27:49 | 2026-12-14 | 28,171 | 381 | 95 | 2026-12-16 | Jo Marchant considers simultaneity in physics and our experience of a present moment. At 6:27 the question shifts to perception. At 18:05, consider its connection to the sense of self. |
+| [The Strange Mineral That Could Unlock Quantum Computing](https://www.youtube.com/watch?v=djTsxHHHJZs) · [The Royal Institution](https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw) · 56:42 | 2026-12-11 | 285,741 | 2,945 | 300 | 2026-12-16 | Felix Flicker discusses a mineral in which quantum spin liquid behaviour has been sought. Compare the explanation at 27:37 with laboratory tests at 38:36. A computing application remains speculative. |
+| [String Harmonics Are Weird](https://www.youtube.com/watch?v=UBs88us0kyY) · [minutephysics](https://www.youtube.com/channel/UCUHW94eEFW7hkUMVaZz4eDg) · 4:29 | 2026-12-01 | 391,061 | 7,809 | 276 | 2026-12-16 | How can a lightly touched string select a harmonic when its actual motion looks triangular? Relate the diagrams to the motion of the real string. A short bridge between physics and music. |
 
 ## References
 

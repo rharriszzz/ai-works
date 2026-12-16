@@ -1,5 +1,13 @@
 # Evidence and research handoff
 
+## Four-category digest · 15 December 2026
+
+Follow the [current charter](OBJECTIVES.md) across all four areas. Keep dated reports in reports/ with links to research papers, announcements, verification records, presentations and other evidence. Record the publication date separately from the date discovered. Label preprints, distinguish models from observations and attribute independent checks. State what Codex or ChatGPT actually verified. Link earlier reports when a result changes. Record the latest report in HANDOFF.md and PROGRESS.md.
+
+Use one record per upload in [works.json](data/works.json). The optional `categories` array uses `mathematics`, `science`, `ai-research` and `arts`. Older entries without the field default to arts. The first category determines the catalogue section. All categories are searchable with `python3 tools/catalog.py find ai-research` or the corresponding category. Keep presentations as leads with direct sources, evidence and limitations. The existing references and studies are artistic analyses. Preserve the difference between an AI research subject and AI production credits. Use dated reports for standalone non-video findings, with the existing poem and drama records for creative texts.
+
+The [December 15 digest](reports/digest-2026-12-15.md) records the original evidence. Engagement snapshots for the nine educational presentations were collected separately on December 16 UTC using public metadata. No new playback was used in the charter update.
+
 ## Session 3 update · 14 December 2026, New York
 
 [Timing and evidence](reports/session-3-2026-12-14.md#evidence-and-timing) documents a check on two passage lengths using `tools/listen.py`. The optional `--match-length` sets the comparison length in seconds. Try a second length and listen to both locations before treating a match as a musical return. Inspect small on-screen labels at a larger size when a claim turns on what the character remembers. Record a revised reading in the dated report and the upload’s `session_3` field. This session dates collection snapshots by UTC, one day ahead of its local report date.

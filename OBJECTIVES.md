@@ -1,12 +1,6 @@
-# What are we trying to discover?
+# Research charter
 
-**Which creative works about AI are worth Richard’s time, and what makes them artistically, intellectually or emotionally compelling?**
-
-Richard put the arts question this way in the *AI Works — Research session 2* brief on 14 December 2026.
-
-> We are investigating interesting creative works about artificial intelligence, especially works in which AI participated substantially in their creation.
->
-> We are trying to discover additional worthwhile works and understand what makes them artistically, intellectually or emotionally compelling.
+**Which discoveries, explanations and creative works deserve Richard’s attention, and why?** Keep a durable, searchable record of the results so a conversation can resume even when earlier chat history is unavailable.
 
 ## Where this fits
 
@@ -17,7 +11,14 @@ Richard clarified the scope of his on-demand research digest on 14 December 2026
 3. AI research, model releases and important announcements.
 4. Interesting creative works about AI, particularly those involving substantial AI creative participation.
 
-**AI Works supports category 4.** It should help Richard decide what to watch, hear or read next and give him a reason to return to a particular moment. The [earlier ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) preserves the background. Richard’s clarification establishes the scope even if the original conversation is unavailable.
+On 15 December 2026 Richard expanded this repository to cover **all four categories**. This supersedes the arts-only remit in the [earlier ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) and dated reports. Preserve those documents as research history.
+
+Save the results of future investigations across these subjects, including videos, papers, experiments, verification notes, announcements and corrections. Keep a dated report with direct sources, an explanation of what merits attention, what was checked and what remains open. Identify work spanning several areas once and cross-reference it. The digest is on demand, with no quota for any category.
+
+- **Mathematics.** Track the precise claim, assumptions and proof status. Distinguish a computation, a formal check, a review of the statement, a conceptual explanation and an application.
+- **Science.** Ask what was predicted, what was measured and what else might explain the data. Value demonstrations that help someone test an idea. Include science independent of AI.
+- **AI research.** Record dates and primary sources. Separate announcements, public availability, evaluations, independent replication and speculation.
+- **Creative works.** Keep the arts research below as a distinct strand with its own evidence and evaluation criteria.
 
 ## How ChatGPT and Codex work together
 
@@ -25,7 +26,13 @@ ChatGPT is Richard’s principal place to discuss discoveries and find new works
 
 The repository preserves continuity if conversation history disappears. Keep the purpose here, findings and unresolved questions in [PROGRESS.md](PROGRESS.md), and the immediate priority in [HANDOFF.md](HANDOFF.md). A future session should be able to resume from those documents and the evidence they link to.
 
-## Where to start
+## Creative works about AI
+
+Richard put the arts question this way in the *AI Works — Research session 2* brief on 14 December 2026.
+
+> We are investigating interesting creative works about artificial intelligence, especially works in which AI participated substantially in their creation.
+>
+> We are trying to discover additional worthwhile works and understand what makes them artistically, intellectually or emotionally compelling.
 
 | Richard’s reference | A question the research raises |
 |---|---|
@@ -35,7 +42,7 @@ The repository preserves continuity if conversation history disappears. Keep the
 
 These questions are interpretations. The three works may appeal for quite different reasons.
 
-## What Richard has asked us to pursue
+### Artistic interests and selection
 
 - **Discover broadly.** Include songs, films, drama, satire, poetry and spoken word across languages, moods and levels of polish. Look for something interesting to say about AI or our relationships with it. Substantial AI participation is especially welcome. Human-made works qualify too.
 - **Explain the experience.** Consider musical composition, poetic structure, performance, originality, philosophical depth and emotional impact separately. Find the line, pause, image, performance choice or argument that makes a work worth trying. Pay particular attention to the mathematics, sound and expressive freedom of iambic and dactylic verse, including Greek quantitative meter. Distinguish syllable quantity, poetic stress, musical pulse and delivery.

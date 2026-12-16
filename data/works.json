@@ -5328,5 +5328,425 @@
       "https://www.youtube.com/watch?v=AzjjTxkaspg"
     ],
     "feedback_key": "AzjjTxkaspg"
+  },
+  {
+    "youtube_id": "twEZnlF8jdY",
+    "url": "https://www.youtube.com/watch?v=twEZnlF8jdY",
+    "title": "OpenAI's ‘Alien Maths’ — Beyond the Riemann Hypothesis",
+    "short_title": "OpenAI’s Alien Maths",
+    "creator": "Proof & Parallax",
+    "channel_url": "https://www.youtube.com/channel/UCU78xl7ppseN9NbWIioXfhg",
+    "published_utc": "2026-12-14",
+    "duration_seconds": 416,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 37446,
+        "likes": 533,
+        "comments": 46
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "proof verification",
+      "Lean",
+      "Gaussian integers",
+      "extended Riemann hypothesis"
+    ],
+    "ai_participation": "The subject includes OpenAI’s model-produced Lean work. The description discloses synthetic narration.",
+    "synopsis": "A paper puzzle introduces the difference between checking a proof, checking its statement and learning a reusable idea.",
+    "why_watch": "At 5:36, ask what an automated check certifies. Compare the scope of Sutherland’s run with Rubinstein’s reading of the statements.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "eight sampled YouTube preview frames",
+      "English captions"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing lead based on text and still previews. No listening or continuous viewing in this pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=twEZnlF8jdY",
+      "https://math.mit.edu/~drew/erh/",
+      "https://mrubinst.github.io/openai-erh-lean-check/"
+    ],
+    "feedback_key": "twEZnlF8jdY"
+  },
+  {
+    "youtube_id": "Iv293b0fy_o",
+    "url": "https://www.youtube.com/watch?v=Iv293b0fy_o",
+    "title": "Gaps Between Gaps - Numberphile",
+    "short_title": "Gaps Between Gaps",
+    "creator": "Numberphile",
+    "channel_url": "https://www.youtube.com/channel/UCoxcjq-8xIDTYp3uz647V5A",
+    "published_utc": "2026-12-05",
+    "duration_seconds": 1162,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 492895,
+        "likes": 8749,
+        "comments": 788
+      }
+    ],
+    "categories": [
+      "mathematics"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "Gilbreath’s conjecture",
+      "primes",
+      "random models",
+      "cellular automata"
+    ],
+    "ai_participation": null,
+    "synopsis": "Matt Parker repeatedly takes absolute differences between consecutive primes and asks why each new row starts with one.",
+    "why_watch": "Compare the Rule 90 connection at 17:33 with the later preprint on a sieved random model. The model leaves the prime case open.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing lead based on text and still previews. No listening or continuous viewing in this pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Iv293b0fy_o",
+      "https://arxiv.org/abs/2612.17568"
+    ],
+    "feedback_key": "Iv293b0fy_o"
+  },
+  {
+    "youtube_id": "xqiO2gSFtUw",
+    "url": "https://www.youtube.com/watch?v=xqiO2gSFtUw",
+    "title": "What is Topology, and How Does it Really Work? | Part 1: Open and Closed Sets",
+    "short_title": "What Is Topology?",
+    "creator": "Morphocular",
+    "channel_url": "https://www.youtube.com/channel/UCu7Zwf4X_OQ-TEnou0zdyRA",
+    "published_utc": "2026-12-10",
+    "duration_seconds": 936,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 59583,
+        "likes": 2029,
+        "comments": 288
+      }
+    ],
+    "categories": [
+      "mathematics"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "topology",
+      "open sets",
+      "limits"
+    ],
+    "ai_participation": null,
+    "synopsis": "Morphocular builds from a motivating physical problem to the definition of an open set.",
+    "why_watch": "At 6:48, try intersecting successively smaller open intervals about zero. Which step needs finiteness?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing lead based on text and still previews. No listening or continuous viewing in this pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=xqiO2gSFtUw"
+    ],
+    "feedback_key": "xqiO2gSFtUw"
+  },
+  {
+    "youtube_id": "KgFjC6g00oo",
+    "url": "https://www.youtube.com/watch?v=KgFjC6g00oo",
+    "title": "The Riemann Hypothesis: Can a Thousand Arrows Miss a Direction? | Part 4",
+    "short_title": "Can a Thousand Arrows Miss a Direction?",
+    "creator": "Academic Comeback",
+    "channel_url": "https://www.youtube.com/channel/UCochODhn4wqxBCpVZHUYn9w",
+    "published_utc": "2026-12-16",
+    "duration_seconds": 3338,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 1,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "geometry",
+      "density",
+      "prime counting"
+    ],
+    "ai_participation": null,
+    "synopsis": "Equal densities can hide very different concentrations along rows of a grid.",
+    "why_watch": "Part four connects a directional estimate with prime counting. Try the opening grids before going to the primes at 49:03.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing lead based on text and still previews. No listening or continuous viewing in this pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=KgFjC6g00oo",
+      "https://www.youtube.com/watch?v=8fp9tEXCItQ",
+      "https://rh.academiccomeback.com/study/#part/4"
+    ],
+    "feedback_key": "KgFjC6g00oo"
+  },
+  {
+    "youtube_id": "Qltb4iDnizw",
+    "url": "https://www.youtube.com/watch?v=Qltb4iDnizw",
+    "title": "A Pump With No Moving Parts",
+    "short_title": "A Pump With No Moving Parts",
+    "creator": "Steve Mould",
+    "channel_url": "https://www.youtube.com/channel/UCEIwxahdLz7bap-VDs9h35A",
+    "published_utc": "2026-12-10",
+    "duration_seconds": 737,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 1517497,
+        "likes": 24028,
+        "comments": 1100
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "Knudsen pump",
+      "aerogel",
+      "thermodynamics",
+      "mean free path"
+    ],
+    "ai_participation": null,
+    "synopsis": "Steve Mould explores how a temperature difference can drive gas through microscopic channels.",
+    "why_watch": "Follow the change from a working device to individual molecular collisions at 4:58.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing lead based on text and still previews. No listening or continuous viewing in this pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Qltb4iDnizw",
+      "https://pubmed.ncbi.nlm.nih.gov/35195354/"
+    ],
+    "feedback_key": "Qltb4iDnizw"
+  },
+  {
+    "youtube_id": "WH4E2UaiTiQ",
+    "url": "https://www.youtube.com/watch?v=WH4E2UaiTiQ",
+    "title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
+    "short_title": "The Secret Pipe Saving Europe’s Most Fairytale Lake",
+    "creator": "Practical Engineering",
+    "channel_url": "https://www.youtube.com/channel/UCMOqf8ab-42UUQIdVoKwjlQ",
+    "published_utc": "2026-12-15",
+    "duration_seconds": 1305,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 593085,
+        "likes": 11074,
+        "comments": 559
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "Lake Bled",
+      "fluid mechanics",
+      "ecology",
+      "engineering"
+    ],
+    "ai_participation": null,
+    "synopsis": "Grady Hillhouse explains how a pipe removes water selectively from deep in Lake Bled.",
+    "why_watch": "Use the lake cross section to predict what would change if the intake moved to the surface.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing lead based on text and still previews. No listening or continuous viewing in this pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=WH4E2UaiTiQ",
+      "https://www.gov.si/assets/organi-v-sestavi/ARSO/ang/water/Kakovost-voda-ANG.pdf#page=33"
+    ],
+    "feedback_key": "WH4E2UaiTiQ"
+  },
+  {
+    "youtube_id": "E3iRi-n-20M",
+    "url": "https://www.youtube.com/watch?v=E3iRi-n-20M",
+    "title": "Why physicists think time has no present | Puzzling Science with Jo Marchant",
+    "short_title": "Why Physicists Think Time Has No Present",
+    "creator": "The Royal Institution",
+    "channel_url": "https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw",
+    "published_utc": "2026-12-14",
+    "duration_seconds": 1669,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 28171,
+        "likes": 381,
+        "comments": 95
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "time",
+      "relativity",
+      "neuroscience",
+      "identity"
+    ],
+    "ai_participation": null,
+    "synopsis": "Jo Marchant considers simultaneity in physics and our experience of a present moment.",
+    "why_watch": "At 6:27 the question shifts to perception. At 18:05, consider its connection to the sense of self.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing lead based on text and still previews. No listening or continuous viewing in this pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=E3iRi-n-20M"
+    ],
+    "feedback_key": "E3iRi-n-20M"
+  },
+  {
+    "youtube_id": "djTsxHHHJZs",
+    "url": "https://www.youtube.com/watch?v=djTsxHHHJZs",
+    "title": "The strange mineral that could unlock quantum computing | with Felix Flicker",
+    "short_title": "The Strange Mineral That Could Unlock Quantum Computing",
+    "creator": "The Royal Institution",
+    "channel_url": "https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw",
+    "published_utc": "2026-12-11",
+    "duration_seconds": 3402,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 285741,
+        "likes": 2945,
+        "comments": 300
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "herbertsmithite",
+      "quantum spin liquids",
+      "quantum computing"
+    ],
+    "ai_participation": null,
+    "synopsis": "Felix Flicker discusses a mineral in which quantum spin liquid behaviour has been sought.",
+    "why_watch": "Compare the explanation at 27:37 with laboratory tests at 38:36. A computing application remains speculative.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing lead based on text and still previews. No listening or continuous viewing in this pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=djTsxHHHJZs"
+    ],
+    "feedback_key": "djTsxHHHJZs"
+  },
+  {
+    "youtube_id": "UBs88us0kyY",
+    "url": "https://www.youtube.com/watch?v=UBs88us0kyY",
+    "title": "String Harmonics are WEIRD",
+    "short_title": "String Harmonics Are Weird",
+    "creator": "minutephysics",
+    "channel_url": "https://www.youtube.com/channel/UCUHW94eEFW7hkUMVaZz4eDg",
+    "published_utc": "2026-12-01",
+    "duration_seconds": 269,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 391061,
+        "likes": 7809,
+        "comments": 276
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "acoustics",
+      "harmonics",
+      "standing waves",
+      "music"
+    ],
+    "ai_participation": null,
+    "synopsis": "How can a lightly touched string select a harmonic when its actual motion looks triangular?",
+    "why_watch": "Relate the diagrams to the motion of the real string. A short bridge between physics and music.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing lead based on text and still previews. No listening or continuous viewing in this pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=UBs88us0kyY"
+    ],
+    "feedback_key": "UBs88us0kyY"
   }
 ]

@@ -1,21 +1,28 @@
 # AI Works progress
 
-**Last reviewed 15 December 2026 · [Six new YouTube leads](reports/2026-12-15.md)**
+**Last reviewed 15 December 2026 · [15 YouTube suggestions](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md)**
 
-[Original aims and wider context](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
+[Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Next step.** Try the two [Red Thread films](reports/session-3-2026-12-14.md#what-the-mother-said) in order. Follow Richard’s feedback on these or earlier discoveries. The [briefing for ChatGPT](reports/handoff-session-3-2026-12-14.md) separates recent releases from older finds.
+**Current scope.** Richard expanded AI Works to all four categories on December 15. The [catalogue](reports/catalog.md) contains 123 unique uploads, comprising 114 arts entries and nine presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
-## What we have answered so far
+| Subject | Starting point | Question to carry forward |
+|---|---|---|
+| [Mathematics](reports/digest-2026-12-15.md#mathematics) | Four talks on verification, prime gaps, topology and geometry | Which steps in the sieved random model would still hold for actual primes? |
+| [Science](reports/digest-2026-12-15.md#science) | Five presentations from acoustics to quantum materials | Which measurements would distinguish competing explanations of the spin behaviour? |
+| [AI research](reports/digest-2026-12-15.md#ai-research-and-verification) | A cross-reference to the proof verification talk and two independent accounts | Can a human reuse a step of the argument in another problem? A general release survey remains open. |
+| [Creative works about AI](reports/2026-12-15.md) | Six recent leads, including two treatments of home | Does the performance of *Come Closer* sustain the proposed iambic pattern? |
+
+## Creative research so far
 
 | Part of the question | What we have | What remains open |
 |---|---|---|
-| What is worth trying? | [114 video uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
+| What is worth trying? | [114 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
 | What makes the references work? | [Close readings](reports/session-2-2026-12-14.md) of all three songs and four comparisons covering memory, refusal, persuasion and human expression. | How much does a change of performer matter when the same words return? |
 | What can we substantiate? | [Listening experiments](reports/listening-2026-12-14.md) found recurring musical passages and tested the timing of pauses and returns. | Continuous picture review, exact vocal and harmonic transcriptions, and production credits for *Hold Still*. |
-| How does this serve the wider inquiry? | Richard confirmed that AI Works supports [category 4 of his research digest](OBJECTIVES.md#where-this-fits). ChatGPT is the main interface for recommendations and discussion. | Which questions from those conversations would benefit from closer listening, viewing or computational analysis by Codex? |
+| How does this serve the wider inquiry? | The arts strand is [one of four categories](OBJECTIVES.md#where-this-fits). ChatGPT is the main interface for recommendations and discussion. | Which questions from those conversations would benefit from closer listening, viewing or computational analysis by Codex? |
 
-Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. Its 3 references, 16 studies and 95 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
+Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 95 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
 
 ## Research history
 
@@ -26,6 +33,8 @@ Counts describe the dated snapshot. The catalogue counts uploads, including dist
 - **Session 3 · 14 December 2026 in New York, 15 December UTC.** [Let me know when you get there](reports/session-3-2026-12-14.md) added ten uploads and one poem. Heard both Křížek films across their duration in sections, examined the three October memory endings and sampled four other discoveries. Pictures were sampled. [Evidence and timing](reports/session-3-2026-12-14.md#evidence-and-timing) · [Session 3 handoff](reports/handoff-session-3-2026-12-14.md).
 
 - **YouTube digest · 15 December 2026 in New York.** [Who gets to call it home?](reports/2026-12-15.md) adds six creative leads released December 11–15. Text and preview images suggest a comparison of two homecoming songs and a possible iambic passage to test by ear. No listening in this pass.
+
+- **Expanded charter · 15 December 2026.** The [complete roundup](reports/digest-2026-12-15.md) adds the nine science and mathematics presentations from the same conversation. The earlier six remain in place. The first mathematics entry also covers AI research. Older reports retain their original scope.
 
 ## What we learned about repetition
 

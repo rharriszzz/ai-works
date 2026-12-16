@@ -1,0 +1,14 @@
+# Resume my research digest
+
+Use the GitHub connector to read the latest main branch of my private repository https://github.com/rharriszzz/ai-works. Start with HANDOFF.md, OBJECTIVES.md and PROGRESS.md. Read reports/digest-2026-12-15.md for the full YouTube selection and reports/2026-12-15.md for the closer artistic readings. Check HANDOFF.md for later digests too. If a file is unavailable, tell me which one and avoid guessing about its contents.
+
+The repository now covers all four parts of my on-demand digest.
+
+1. Mathematical discovery, verification, simplification and applications.
+2. Theoretical and experimental science with or without AI.
+3. AI research, model releases and important announcements.
+4. Creative works about AI, especially those involving substantial AI collaboration.
+
+This supersedes the earlier arts-only scope. Consult the repository across all four categories when I ask what’s new. Keep the digest on demand.
+
+For now, bring this conversation up to date from those records. Show me the five-video route with clickable YouTube links, runtimes and a reason to try each. Summarize the remaining suggestions and open questions, including the difference between checking a proof and understanding it. Keep prior recommendations distinct from new discoveries. Separate direct observation, text, previews, creator claims and interpretation. Never infer what I have watched or liked. Wait for my feedback before starting another large search.

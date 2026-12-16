@@ -9,6 +9,13 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
 NOTES = DATA / 'reactions.jsonl'
+CATEGORIES = {'mathematics': 'Mathematics', 'science': 'Science',
+              'ai-research': 'AI research and releases', 'arts': 'Creative works about AI'}
+
+
+def categories(w):
+    # The original arts records predate the four-category digest.
+    return w.get('categories', ['arts'])
 
 
 def require(ok, message):
@@ -26,6 +33,8 @@ def load():
         require(w['feedback_key'] == key and w['url'] in w['sources'], key)
         require(w['duration_seconds'] > 0 and w['themes'] and w['analyzed'], key)
         require(w['tier'] in {'study','lead','reference'}, key)
+        tags = categories(w)
+        require(isinstance(tags, list) and tags and set(tags) <= CATEGORIES.keys(), key)
         datetime.fromisoformat(w['published_utc'])
         require(w['engagement'], key)
         dates = [m['as_of_utc'] for m in w['engagement']]
@@ -72,20 +81,24 @@ def label(w):
 def generate(rows):
     studies = ['# Sixteen closer looks', '[Start with the three references](research.md) · [Full catalogue](catalog.md)',
                'These are session 1 readings with spoilers. [Session 2](session-2-2026-12-14.md) adds listening and comparison evidence. I inspected 12 preview frames for each work. Sound observations here come from source notes and phrasing on the page. I heard excerpts only for the three references. Links marked “reply” include top-level comments.']
-    index = ['# Video catalogue', '[Session 3](session-3-2026-12-14.md) · [Viewing guide](viewing-2026-12-14.md) · [Session 2](session-2-2026-12-14.md) · [Session 1](research.md) · [Closer looks](studies.md) · [Evidence and method](../METHOD.md)',
+    index = ['# Video catalogue', '[Current research digest](../HANDOFF.md) · [Session 3](session-3-2026-12-14.md) · [Viewing guide](viewing-2026-12-14.md) · [Session 2](session-2-2026-12-14.md) · [Session 1](research.md) · [Closer looks](studies.md) · [Evidence and method](../METHOD.md)',
              'Each title opens the upload. Dates are UTC. Views, likes and comments are snapshots and can be rounded. A dash means unavailable. The order groups viewing ideas and carries no rating.']
-    for tier, heading in [('reference','References'), ('study','Closer looks'), ('lead','Other leads')]:
+    sections = [(key, title) for key, title in CATEGORIES.items() if key != 'arts']
+    sections.extend([('reference','References'), ('study','Closer looks'), ('lead','Other leads')])
+    for group, heading in sections:
+        items = [w for w in rows if (w['tier'] if categories(w)[0] == 'arts'
+                                     else categories(w)[0]) == group]
+        if not items:
+            continue
         index.extend(['## ' + heading, '| Video and channel | Date | Views | Likes | Comments | As of | Why try it |\n|---|---|---:|---:|---:|---|---|'])
-        for w in rows:
-            if w['tier'] != tier:
-                continue
+        for w in items:
             ident = w['youtube_id']
             m = w['engagement'][-1]
             nums = [f'{m[k]:,}' if m[k] is not None else '—' for k in ('views','likes','comments')]
             warning = '**Flashing imagery.** ' if w['warning'] else ''
             cols = [label(w), w['published_utc'], *nums, m['as_of_utc'], warning+w['synopsis']+' '+w['why_watch']]
             index[-1] += '\n| ' + ' | '.join(c.replace('|','&#124;') for c in cols) + ' |'
-            if tier != 'study':
+            if group != 'study':
                 continue
             a = w['analysis']
             links = []
@@ -119,7 +132,7 @@ def main():
         generate(records.values())
     elif args.action == 'find':
         for key, w in records.items():
-            if args.term.casefold() in ' '.join([key,w['creator'],w['title'],w['short_title'],*w['themes']]).casefold():
+            if args.term.casefold() in ' '.join([key,w['creator'],w['title'],w['short_title'],*categories(w),*w['themes']]).casefold():
                 print(key, w['short_title'], '—', w['creator'])
     elif args.action == 'react':
         q = args.id_or_title
