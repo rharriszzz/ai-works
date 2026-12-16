@@ -1112,6 +1112,38 @@
         "alpoge": "December 16 · MIT reports that all checks finished on the edited readable edition. Earlier checker limits applied to the original source.",
         "steiner-xu": "A newly posted research account shows how a prepublication candidate and its checker both missed a harmonic charge. The final result was already covered on December 15."
       }
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Afternoon · The Red Thread trilogy and the 35-mark ruler",
+      "path": "reports/afternoon-2026-12-16.md",
+      "recommendations": [
+        "iiOfE_3e_HQ",
+        "ZppLEBcj64I",
+        "BpMuj0YXixA",
+        "7DHQmZpjV3I",
+        "YUfYwnxg8Ak",
+        "stw6rux24AA"
+      ],
+      "references": [
+        "Rknvw9Fqm1o",
+        "Tu2gQvpQbFE"
+      ],
+      "notes": {
+        "Rknvw9Fqm1o": "Revisit the request around 0:10. The creator credits the same recording in the new third film.",
+        "Tu2gQvpQbFE": "Revisit the message at 1:12 and the change of speaker."
+      },
+      "updates": [
+        "prime-gap-158",
+        "reduced-quantum-register",
+        "hybrid-double-diffraction",
+        "trusstutor-v2"
+      ],
+      "route": [
+        "Rknvw9Fqm1o",
+        "Tu2gQvpQbFE",
+        "iiOfE_3e_HQ"
+      ]
     }
   ],
   "items": {
@@ -4166,6 +4198,82 @@
       ],
       "published": "2026-12-16",
       "dateLabel": "Announcement"
+    },
+    "prime-gap-158": {
+      "title": "Bounded gaps between primes · 158",
+      "creator": "Zhao Song and Song Yue",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The authors claim infinitely many consecutive prime gaps of at most 158. A 35-mark ruler illustrates the last step. Human-directed work with Gemini and Grok assistance.",
+      "url": "https://hexagonmath.org/2612.02650v1",
+      "published": "2026-12-13",
+      "dateLabel": "Manuscript · listed December 16",
+      "evidence": [
+        "Checked Definition 5.88 for the 11 relevant primes and reproduced the final subtraction. No complete verification."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.02650v1",
+        "https://hexagonmath.org/2612.02215v1"
+      ]
+    },
+    "reduced-quantum-register": {
+      "title": "Classical simulation of quantum scrambling experiments",
+      "creator": "Mateo Cárdenes Wuttig and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A smaller quantum register in a classical simulation estimates specific measured correlations. Where do the few largest differences come from?",
+      "url": "https://arxiv.org/abs/2612.25068",
+      "published": "2026-12-15",
+      "dateLabel": "Submitted · listed December 16",
+      "evidence": [
+        "Abstract, Figure 2 caption and analysis of the 65-qubit experiment. No simulation rerun."
+      ],
+      "related": [
+        "https://arxiv.org/html/2612.25068v1"
+      ]
+    },
+    "hybrid-double-diffraction": {
+      "title": "Selecting paths in an atom interferometer",
+      "creator": "Simon Kanthak and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Experiment",
+      "summary": "Combining two types of diffraction helps distinguish unwanted paths. Pair with the Oddly Exact electron video.",
+      "url": "https://arxiv.org/abs/2612.24310",
+      "published": "2026-12-15",
+      "dateLabel": "Submitted · listed December 16",
+      "evidence": [
+        "Experimental claims from the preprint abstract. No independent replication checked."
+      ],
+      "related": [
+        "https://www.youtube.com/watch?v=YUfYwnxg8Ak"
+      ]
+    },
+    "trusstutor-v2": {
+      "title": "TrussTutor-Bench · Will a tutor defend a correct solution?",
+      "creator": "Evangelos Apostolakis and colleagues",
+      "categories": [
+        "ai-research",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Thirteen models solve 200 truss problems. A second test asks whether a student can talk them out of a correct solution. Compare Tell Me No.",
+      "url": "https://arxiv.org/abs/2610.38917v2",
+      "published": "2026-12-14",
+      "dateLabel": "Version 2 · listed December 16",
+      "evidence": [
+        "Figure 4C discussion and missing-force test checked in v2. The benchmark uses synthetic student work."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2610.38917v2",
+        "https://www.youtube.com/watch?v=rBkiqXSZHCo"
+      ]
     }
   },
   "undated": [

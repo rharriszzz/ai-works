@@ -1,6 +1,6 @@
 # Resume my research digest
 
-Check the newest dated research checkpoint linked from HANDOFF.md first, including [the December 16 report](../reports/digest-2026-12-16.md). Consult the [monthly history and gaps](../reports/history/README.md) and [data/digest.json](../data/digest.json) for previously covered items across all four subjects. Use New York report dates, keep source dates separate, and distinguish new results, corrections and older discoveries. The calendar starts August 1, 2026. Missing days are gaps in the record.
+Check the newest dated research checkpoint linked from HANDOFF.md first, including the December 16 [afternoon](../reports/afternoon-2026-12-16.md) and [midday](../reports/digest-2026-12-16.md) reports. Consult the [monthly history and gaps](../reports/history/README.md) and [data/digest.json](../data/digest.json) for previously covered items across all four subjects. Use New York report dates, keep source dates separate, and distinguish new results, corrections and older discoveries. The calendar starts August 1, 2026. Missing days are gaps in the record.
 
 Use the GitHub connector to read the latest main branch of my public repository https://github.com/rharriszzz/ai-works. Start with HANDOFF.md, OBJECTIVES.md and PROGRESS.md. Read reports/digest-2026-12-15.md for the full YouTube selection and reports/2026-12-15.md for the closer artistic readings. Check HANDOFF.md for later digests too. If a file is unavailable, tell me which one and avoid guessing about its contents.
 

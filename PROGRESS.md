@@ -1,12 +1,14 @@
 # AI Works progress
 
+**[December 16 afternoon · Who is waiting at the door?](reports/afternoon-2026-12-16.md)** · [The Red Thread III](https://rharriszzz.github.io/ai-works/#entry=iiOfE_3e_HQ) · Six videos, four research items and the complete trilogy in 10:38 under Reports.
+
 **[December 16 · Readable proofs, a glowing filament and Clean Cup](reports/digest-2026-12-16.md)** · [Public calendar](https://rharriszzz.github.io/ai-works/) · [Three songs in 9:57](reports/digest-2026-12-16.md#three-claudias-in-957)
 
 **[December 15 · Late digest](reports/late-2026-12-15.md)** · Two Steiner tree arguments, a local certificate check, a disputed AI flow comparison, a laboratory jet experiment and five videos. Try [Zoom Out](https://www.youtube.com/watch?v=63gTEguQCVY) or the 6:57 route under Reports in the calendar.
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 16, 2026 · The public calendar combines all four subjects. The [report index](data/digest.json) now has 300 entries from 43 recorded days, including 100 explicit selections, and 61 separately labeled retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 16, 2026 · The public calendar combines all four subjects. The [report index](data/digest.json) now has 310 entries from 43 recorded days, including 106 explicit selections, and 61 separately labeled retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -14,7 +16,7 @@ December 16, 2026 · The public calendar combines all four subjects. The [report
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** Richard expanded AI Works to all four categories on December 15. The [catalogue](reports/catalog.md) contains 132 unique uploads, comprising 122 arts entries and ten presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** Richard expanded AI Works to all four categories on December 15. The [catalogue](reports/catalog.md) contains 138 unique uploads, comprising 125 arts entries and thirteen presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
@@ -27,12 +29,12 @@ December 16, 2026 · The public calendar combines all four subjects. The [report
 
 | Part of the question | What we have | What remains open |
 |---|---|---|
-| What is worth trying? | [122 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
+| What is worth trying? | [125 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
 | What makes the references work? | [Close readings](reports/session-2-2026-12-14.md) of all three songs and four comparisons covering memory, refusal, persuasion and human expression. | How much does a change of performer matter when the same words return? |
 | What can we substantiate? | [Listening experiments](reports/listening-2026-12-14.md) found recurring musical passages and tested the timing of pauses and returns. | Continuous picture review, exact vocal and harmonic transcriptions, and production credits for *Hold Still*. |
 | How does this serve the wider inquiry? | The arts strand is [one of four categories](OBJECTIVES.md#where-this-fits). ChatGPT is the main interface for recommendations and discussion. | Which questions from those conversations would benefit from closer listening, viewing or computational analysis by Codex? |
 
-Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 99 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
+Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 106 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
 
 ## Research history
 
@@ -47,6 +49,10 @@ Counts describe the dated snapshot. The catalogue counts uploads, including dist
 - **Expanded charter · 15 December 2026.** The [complete roundup](reports/digest-2026-12-15.md) adds the nine science and mathematics presentations from the same conversation. The earlier six remain in place. The first mathematics entry also covers AI research. Older reports retain their original scope.
 
 - **Late December 15.** [Five more videos and four research entries](reports/late-2026-12-15.md) bring the calendar to 352 items. Next checks include an independent proof replay and a response from the HydroGym authors. The five viewing leads are based on text, with no playback.
+
+- **December 16, midday.** [The readable edition and Clean Cup](reports/digest-2026-12-16.md) record completed auxiliary proof checks, three science papers, AI announcements and the morning selection.
+
+- **December 16, afternoon.** [Who is waiting at the door?](reports/afternoon-2026-12-16.md) adds ten entries. The Red Thread trilogy is complete. At 2:18 in film III the original message returns at the front door. The creator reports reusing the voice recording. This pass used text and preview images only.
 
 ## What we learned about repetition
 

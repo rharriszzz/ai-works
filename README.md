@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 16 afternoon · Who is waiting at the door?](reports/afternoon-2026-12-16.md)** · [The Red Thread III](https://rharriszzz.github.io/ai-works/#entry=iiOfE_3e_HQ) · Six videos, four research items and the complete trilogy in 10:38 under Reports.
+
 **[December 16 · Readable proofs, a glowing filament and Clean Cup](reports/digest-2026-12-16.md)** · [Three songs in 9:57](reports/digest-2026-12-16.md#three-claudias-in-957)
 
 **[December 15 · Late digest](reports/late-2026-12-15.md)** · Two Steiner tree arguments, a local certificate check, a disputed AI flow comparison, a laboratory jet experiment and five videos. Try [Zoom Out](https://www.youtube.com/watch?v=63gTEguQCVY) or the 6:57 route under Reports in the calendar.
@@ -34,7 +36,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 132 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 138 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 
