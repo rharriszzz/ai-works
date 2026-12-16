@@ -1,4 +1,4 @@
-"""Offline checks of the private research calendar."""
+"""Offline checks of the research calendar."""
 import json
 import re
 import unittest

@@ -1083,6 +1083,35 @@
         "hydrogym-match",
         "jet-sound"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Readable proofs, a glowing filament and Clean Cup",
+      "path": "reports/digest-2026-12-16.md",
+      "recommendations": [
+        "XLPs89mkHuw",
+        "1RvDDqJUafA",
+        "vnzr37Ze31g",
+        "_W6Gp-iDblk"
+      ],
+      "route": [
+        "XLPs89mkHuw",
+        "1RvDDqJUafA",
+        "vnzr37Ze31g"
+      ],
+      "updates": [
+        "alpoge",
+        "steiner-xu",
+        "bell-copies",
+        "filament",
+        "pipe",
+        "mhs-arm",
+        "titanium"
+      ],
+      "notes": {
+        "alpoge": "December 16 · MIT reports that all checks finished on the edited readable edition. Earlier checker limits applied to the original source.",
+        "steiner-xu": "A newly posted research account shows how a prepublication candidate and its checker both missed a harmonic charge. The final result was already covered on December 15."
+      }
     }
   ],
   "items": {
@@ -1156,10 +1185,17 @@
         "ai-research"
       ],
       "format": "Verification",
-      "summary": "MIT later reported independent acceptance of all 41 published statements. Check the scope and auxiliary checker limits in the verification log. The December 15 update supersedes the earlier concern about missing proofs.",
+      "summary": "December 16 · The readable edition passes all 448 file checks and 50 closure replays reported by MIT. Twelve edits address checker limitations while preserving the statements. The earlier limits concern the original edition.",
       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
       "related": [
-        "https://alpo.ge/statements_only.tar.gz"
+        "https://alpo.ge/statements_only.tar.gz",
+        "https://math.mit.edu/~drew/alpoge-anon-claude/edits.html",
+        "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/statements/AbcInequalityRationals.lean",
+        "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/11-abc-roth-subspace-class-groups/src/Statements/AbcInequalityRationalsProved.lean",
+        "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean"
+      ],
+      "evidence": [
+        "Read the verification summary and edit record. Traced the rational abc target through its Lean wrapper into the proof module. No independent Lean build."
       ]
     },
     "eto": {
@@ -3985,7 +4021,8 @@
       "related": [
         "https://github.com/LamKappa/research-results/blob/1e82787350fd1ff7a3c5cba955ad442c979df36c/results/steiner-tree/approximation/verification.md",
         "https://github.com/LamKappa/research-results/blob/1e82787350fd1ff7a3c5cba955ad442c979df36c/results/steiner-tree/approximation/formal/ST/Addendum/Readback.lean#L48",
-        "https://github.com/LamKappa/research-results/blob/1e82787350fd1ff7a3c5cba955ad442c979df36c/results/steiner-tree/approximation/check_certificate.py"
+        "https://github.com/LamKappa/research-results/blob/1e82787350fd1ff7a3c5cba955ad442c979df36c/results/steiner-tree/approximation/check_certificate.py",
+        "https://github.com/LamKappa/research-results/blob/dd4a88a081edc876e56415346d689b4650221f88/results/steiner-tree/approximation/research/route.md"
       ]
     },
     "steiner-forest": {
@@ -4044,6 +4081,91 @@
       "related": [
         "https://arxiv.org/html/2612.19427v1"
       ]
+    },
+    "filament": {
+      "title": "Imaging a glowing filament with undetected photons",
+      "creator": "Yijia Asteria Chen et al.",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Turn up the voltage and the filament fades from the direct infrared image. A visible camera still recovers the outline from the contrast of interference fringes.",
+      "url": "https://arxiv.org/abs/2612.24931",
+      "evidence": [
+        "Read the experimental account and inspected Figure 3. The direct camera saturates under these settings. The authors discuss attenuation and exposure as alternatives."
+      ],
+      "published": "2026-12-15",
+      "dateLabel": "Submission",
+      "related": [
+        "https://arxiv.org/html/2612.24931v1"
+      ]
+    },
+    "pipe": {
+      "title": "Why a symmetric pipe can sustain a lopsided flow",
+      "creator": "Xuerao He, Kengo Deguchi and Hugh M. Blackburn",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "The same corrugated geometry supports ordinary turbulence and a persistent asymmetric state. In Figure 2, look for bands that stay at the same angle as time passes.",
+      "url": "https://arxiv.org/abs/2612.24371",
+      "evidence": [
+        "Read the simulation account and inspected Figure 2. A laboratory test and independent replication remain open."
+      ],
+      "published": "2026-12-15",
+      "dateLabel": "Submission",
+      "related": [
+        "https://arxiv.org/html/2612.24371v1"
+      ]
+    },
+    "bell-copies": {
+      "title": "Many copies can reveal Bell nonlocality",
+      "creator": "Victor Barizien, Nicolas Brunner, Eliot Donnadieu and Pavel Sekatski",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "The authors argue that every distillable entangled state violates a Bell inequality given enough copies and joint local measurements. The general bound-entangled case remains open.",
+      "url": "https://arxiv.org/abs/2612.24527",
+      "evidence": [
+        "Read the abstract, proof strategy and discussion. No independent check of the proof or experimental demonstration."
+      ],
+      "published": "2026-12-15",
+      "dateLabel": "Submission",
+      "related": [
+        "https://arxiv.org/html/2612.24527v1"
+      ]
+    },
+    "mhs-arm": {
+      "title": "Model Hardware Standard · Arm joins the project",
+      "creator": "Anthropic, Arm and HHMI Janelia",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "A research preview of a common interface for equipment. A temperature sensor is a useful test case. Can two implementations report the same physical measurement with the same units?",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "evidence": [
+        "Anthropic describes hardware partnerships at different stages. No local interoperability test."
+      ],
+      "published": "2026-12-16",
+      "dateLabel": "Announcement"
+    },
+    "titanium": {
+      "title": "Gemini Titanium · restricted partner access",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Google announced a specialized cybersecurity model for approved partners through Fairwind Beacon. The release makes access and evaluation two separate questions.",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "evidence": [
+        "Provider announcement only. No independent benchmark or general availability established."
+      ],
+      "published": "2026-12-16",
+      "dateLabel": "Announcement"
     }
   },
   "undated": [

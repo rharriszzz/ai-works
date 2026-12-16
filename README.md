@@ -1,14 +1,16 @@
 # Richard’s research digest
 
+**[December 16 · Readable proofs, a glowing filament and Clean Cup](reports/digest-2026-12-16.md)** · [Three songs in 9:57](reports/digest-2026-12-16.md#three-claudias-in-957)
+
 **[December 15 · Late digest](reports/late-2026-12-15.md)** · Two Steiner tree arguments, a local certificate check, a disputed AI flow comparison, a laboratory jet experiment and five videos. Try [Zoom Out](https://www.youtube.com/watch?v=63gTEguQCVY) or the 6:57 route under Reports in the calendar.
 
-**[Open the private research calendar](https://research-calendar-rh26.rharriszzz.chatgpt.site)** · [Coverage and maintenance](calendar/README.md) · [Dated index](data/digest.json)
+**[Open the research calendar](https://rharriszzz.github.io/ai-works/)** · [Coverage and maintenance](calendar/README.md) · [Dated index](data/digest.json)
 
-Browse all four subjects in one calendar starting [August 1, 2026](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
+Browse all four subjects in one calendar starting [August 1, 2026](https://rharriszzz.github.io/ai-works/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
 
 **[Earlier YouTube roundup](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md) · [Resume here](HANDOFF.md) · [Charter](OBJECTIVES.md) · [Progress](PROGRESS.md)**
 
-AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, and creative works about AI. The repository keeps its original name and private GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
+AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, and creative works about AI. The repository keeps its original name and GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
 
 ## YouTube · 15 December 2026
 
@@ -32,7 +34,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 128 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 132 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 
@@ -58,4 +60,4 @@ Begin with [HANDOFF.md](HANDOFF.md) for the latest research priorities.
 3. After catalogue changes, run `python3 tools/catalog.py check` and `python3 tools/catalog.py render` with Python 3.10 or newer. Render rewrites only reports/catalog.md and reports/studies.md. Preserve earlier research reports. Put new findings or corrections in a dated follow-up and link it from [PROGRESS.md](PROGRESS.md).
 4. See [METHOD.md](METHOD.md) for optional metadata updates. Keep personal reactions, access files, media, comments and complete lyrics out of commits.
 
-The [GitHub repository](https://github.com/rharriszzz/ai-works) is private. Personal reactions and private interest notes stay on the local machine.
+The [GitHub repository](https://github.com/rharriszzz/ai-works) is public. Personal reactions and private interest notes stay on the local machine.

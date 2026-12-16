@@ -1,0 +1,44 @@
+name: Research calendar
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Validate sources and build the standalone page
+        run: |
+          python3 tools/catalog.py check
+          python3 -m unittest discover -s tools -p test_calendar.py
+          node --check calendar/app.js
+          python3 tools/build_calendar.py --output "${RUNNER_TEMP}/site/index.html"
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: ${{ runner.temp }}/site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      actions: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/configure-pages@v6
+      - name: Publish calendar
+        id: deployment
+        uses: actions/deploy-pages@v5

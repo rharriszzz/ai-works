@@ -1,4 +1,4 @@
-"""Build the private, standalone digest from explicitly listed research files."""
+"""Build the standalone digest from explicitly listed research files."""
 import argparse
 from datetime import date
 import json

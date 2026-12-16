@@ -97,7 +97,7 @@ function matching(){
     const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
-  const priority=['beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
+  const priority=['alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
     const route=state.report!=null && reports[state.report].route;
     if(state.route&&route)return route.indexOf(item.id);
@@ -139,6 +139,11 @@ function routeLabel(report){
   const seconds=report.route.reduce((s,id)=>s+(byId.get(id).duration||0),0);
   return report.route.length+' picks · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
 }
+const newest=reports.findLastIndex(r=>r.date===latest);
+const featured=reports[newest];
+$('latest').innerHTML=link(featured.url,'Read '+fmt(latest,{month:'short',day:'numeric'})+' digest ↗')+
+  (featured.route?'<button data-report="'+newest+'" data-route="1">'+routeLabel(featured)+'</button>':'');
+
 function render(){
   const {days,matches,counts}=matching();
   renderDates(days);
@@ -206,7 +211,7 @@ async function copyText(value,b){
 }
 function resume(){
   const prompt='Continue my on-demand four-part digest from the latest main branch of https://github.com/rharriszzz/ai-works. Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the most recent dated checkpoint, including corrections. Use reports/history/README.md and data/digest.json for what was already covered and check the linked reports. Include mathematics, science, AI research and releases, and creative works about AI. Tell me the strongest changes since the last report, using New York dates and original sources. Distinguish earlier finds, announcements, new checks and corrections. Never infer that I watched or liked a recommendation.';
-  pop('<h2 id="dialog-title">Resume in ChatGPT</h2><p>Paste this into a new conversation with access to the private GitHub repository. The repository holds the latest research.</p><textarea id="prompt" aria-label="Continuity prompt" readonly>'+escapeHTML(prompt)+'</textarea><div class="actions"><button class="primary" id="copyPrompt">Copy prompt</button>'+link('https://chatgpt.com/','Open ChatGPT')+'</div>'+link(repo+'HANDOFF.md','Read the current handoff'));
+  pop('<h2 id="dialog-title">Resume in ChatGPT</h2><p>Paste this into a new conversation with access to GitHub. The repository holds the latest research.</p><textarea id="prompt" aria-label="Continuity prompt" readonly>'+escapeHTML(prompt)+'</textarea><div class="actions"><button class="primary" id="copyPrompt">Copy prompt</button>'+link('https://chatgpt.com/','Open ChatGPT')+'</div>'+link(repo+'HANDOFF.md','Read the current handoff'));
   $('copyPrompt').onclick=()=>copyText(prompt,$('copyPrompt'));
 }
 function reportList(){

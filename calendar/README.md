@@ -1,18 +1,20 @@
 # Research calendar
 
-[Open the private site](https://research-calendar-rh26.rharriszzz.chatgpt.site) · [Combined goals](../OBJECTIVES.md) · [Resume a conversation](../HANDOFF.md) · [Dated index](../data/digest.json)
+[Open GitHub Pages](https://rharriszzz.github.io/ai-works/) · [Combined goals](../OBJECTIVES.md) · [Resume a conversation](../HANDOFF.md) · [Dated index](../data/digest.json)
 
 Browse all four subjects together from August 1, 2026. Choose a day, select a month or set both date fields. On a phone, tap the date range to expand it. **All dates** shows the full interval. **Reset** also clears the filters.
 
-Search titles, topics, creators, credits, notes and source URLs. A slash focuses search. Choose **Recommendations** to see explicit selections. **Reports** opens the original notes, collections and the December 15 five-video route. Click an entry for its evidence, dates, sources and a link to that entry. A saved bookmark belongs to this browser. It conveys no reaction and never enters the Git repository. **Resume in ChatGPT** provides text to paste in a new chat with access to the private repository.
+Search titles, topics, creators, credits, notes and source URLs. A slash focuses search. Choose **Recommendations** to see explicit selections. **Reports** opens the original notes, collections and the December 15 five-video route. Click an entry for its evidence, dates, sources and a link to that entry. A saved bookmark belongs to this browser. It conveys no reaction and never enters the Git repository. **Resume in ChatGPT** provides text to paste in a new chat with access to GitHub.
 
-## Coverage through December 15, 2026
+## Coverage through December 16, 2026
 
-[Late digest](../reports/late-2026-12-15.md) · Under Reports, choose the three picks in 6:57 or browse all nine entries in this update.
+[December 16 digest](../reports/digest-2026-12-16.md) · Three songs in 9:57 and seven research updates.
 
-[Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-08)
+[Late December 15 digest](../reports/late-2026-12-15.md) · Under Reports, choose the three picks in 6:57 or browse all nine entries in this update.
 
-The 352 entries include 291 from the documented history, of which 96 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+[Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
+
+The 361 entries include 300 from the documented history, of which 100 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 
@@ -38,4 +40,6 @@ git diff --check
 
 Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files and the three calendar templates. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
 
-The hosted site is a private snapshot. Committing to GitHub alone does not update it. For a refresh, use the Sites skill to open the existing project `appgprj_6b21f187f23c8191b53498bb35efa1f7`. Preserve its owner-only access. Build to the Site checkout’s `dist/index.html` with `python3 tools/build_calendar.py --output /absolute/path/to/site/dist/index.html`. Check searches, cross-category results, mobile dates, sources, bookmarks and the prompt in Chrome. Publish the static output and verify deployment. Record the coverage date. No delivery schedule is configured by this project.
+The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes only the generated index.html. Check the deployment and compare the live file with the local build. The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
+
+The [owner-only Sites mirror](https://research-calendar-rh26.rharriszzz.chatgpt.site) is a separate snapshot. Use the Sites skill to refresh the same project while preserving its audience. Bookmarks belong to the browser and site origin. They do not transfer between the mirror and GitHub Pages. Research remains on demand.

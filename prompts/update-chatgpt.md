@@ -1,8 +1,8 @@
 # Resume my research digest
 
-Check the newest dated research checkpoint linked from HANDOFF.md first, including [the December 15 evening notes](../reports/chatgpt-to-codex-2026-12-15.md). Consult the [monthly history and gaps](../reports/history/README.md) and [data/digest.json](../data/digest.json) for previously covered items across all four subjects. Use New York report dates, keep source dates separate, and distinguish new results, corrections and older discoveries. The calendar starts August 1, 2026. Missing days are gaps in the record.
+Check the newest dated research checkpoint linked from HANDOFF.md first, including [the December 16 report](../reports/digest-2026-12-16.md). Consult the [monthly history and gaps](../reports/history/README.md) and [data/digest.json](../data/digest.json) for previously covered items across all four subjects. Use New York report dates, keep source dates separate, and distinguish new results, corrections and older discoveries. The calendar starts August 1, 2026. Missing days are gaps in the record.
 
-Use the GitHub connector to read the latest main branch of my private repository https://github.com/rharriszzz/ai-works. Start with HANDOFF.md, OBJECTIVES.md and PROGRESS.md. Read reports/digest-2026-12-15.md for the full YouTube selection and reports/2026-12-15.md for the closer artistic readings. Check HANDOFF.md for later digests too. If a file is unavailable, tell me which one and avoid guessing about its contents.
+Use the GitHub connector to read the latest main branch of my public repository https://github.com/rharriszzz/ai-works. Start with HANDOFF.md, OBJECTIVES.md and PROGRESS.md. Read reports/digest-2026-12-15.md for the full YouTube selection and reports/2026-12-15.md for the closer artistic readings. Check HANDOFF.md for later digests too. If a file is unavailable, tell me which one and avoid guessing about its contents.
 
 The repository now covers all four parts of my on-demand digest.
 
@@ -13,4 +13,4 @@ The repository now covers all four parts of my on-demand digest.
 
 This supersedes the earlier arts-only scope. Consult the repository across all four categories when I ask what’s new. Keep the digest on demand.
 
-For now, bring this conversation up to date from those records. Show me the five-video route with clickable YouTube links, runtimes and a reason to try each. Summarize the remaining suggestions and open questions, including the difference between checking a proof and understanding it. Keep prior recommendations distinct from new discoveries. Separate direct observation, text, previews, creator claims and interpretation. Never infer what I have watched or liked. Wait for my feedback before starting another large search.
+For now, bring this conversation up to date from those records. Show me the newest viewing route with clickable YouTube links, runtimes and a reason to try each. Summarize the remaining suggestions and open questions, including the difference between checking a proof and understanding it. Keep prior recommendations distinct from new discoveries. Separate direct observation, text, previews, creator claims and interpretation. Never infer what I have watched or liked. Wait for my feedback before starting another large search.

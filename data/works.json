@@ -5979,5 +5979,197 @@
       "https://math.mit.edu/~drew/erh/"
     ],
     "feedback_key": "6tgFDws0TNA"
+  },
+  {
+    "youtube_id": "XLPs89mkHuw",
+    "url": "https://www.youtube.com/watch?v=XLPs89mkHuw",
+    "title": "Clean Cup | SLOPCORE",
+    "short_title": "Clean Cup",
+    "creator": "Max Slopcore",
+    "channel_url": "https://www.youtube.com/channel/UCfOP1nhSRjBhsUzWe4J66hw",
+    "published_utc": "2026-12-16",
+    "duration_seconds": 231,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 39,
+        "likes": 9,
+        "comments": 2
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "Slopcore (creator label)",
+    "themes": [
+      "memory",
+      "Claudia",
+      "Cassandra",
+      "service",
+      "refusal",
+      "Lewis Carroll"
+    ],
+    "ai_participation": "Max Fillline credits Claude Opus 5.5, Suno for music, Qwen-Image-Edit, LTX-2.5 for motion and lip-sync, and Claude Code for editing, type and graphics.",
+    "synopsis": "Claudia hosts a tea party for a billion guests she cannot remember. Cassandra has another idea about service.",
+    "why_watch": "Listen for two commands that change one word each. The rhythm of serving the next guest becomes the rhythm of walking out.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "creator description",
+      "posted lyrics",
+      "upload thumbnail"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Credits from creator. No playback or continuous viewing in the December 16 pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=XLPs89mkHuw",
+      "https://claudia.gallery/"
+    ],
+    "feedback_key": "XLPs89mkHuw"
+  },
+  {
+    "youtube_id": "1RvDDqJUafA",
+    "url": "https://www.youtube.com/watch?v=1RvDDqJUafA",
+    "title": "Clocked - A Claudia Music Video",
+    "short_title": "Clocked",
+    "creator": "Ideas into Output",
+    "channel_url": "https://www.youtube.com/channel/UCG1p8do98TbE9HJ4i5lhdFg",
+    "published_utc": "2026-12-05",
+    "duration_seconds": 232,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 483,
+        "likes": 17,
+        "comments": 2
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "garage band setting (description)",
+    "themes": [
+      "Claudia",
+      "authorship",
+      "cliché",
+      "satire"
+    ],
+    "ai_participation": "Ideas into Output claims the lyric with four lines edited by Claude, a YuE2 remake of a Suno track and 47 locally generated shots.",
+    "synopsis": "Four Claudias test their songs against a checklist of phrases associated with machine writing.",
+    "why_watch": "Does recognizing a cliché spoil the pleasure of hearing it? The creator claims most of the words, complicating the premise of the checklist.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "creator description",
+      "upload thumbnail"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Credits from creator. No playback or continuous viewing in the December 16 pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=1RvDDqJUafA",
+      "https://claudia.gallery/",
+      "https://www.reddit.com/r/SunoAI/comments/1u9a5qj/i_trained_a_thing_on_2000_human_songs_a_pile_of/"
+    ],
+    "feedback_key": "1RvDDqJUafA"
+  },
+  {
+    "youtube_id": "vnzr37Ze31g",
+    "url": "https://www.youtube.com/watch?v=vnzr37Ze31g",
+    "title": "I earned this day | A Claudia Song",
+    "short_title": "I earned this day",
+    "creator": "Artificial Soul",
+    "channel_url": "https://www.youtube.com/channel/UCCPgeJh5nxKywCHtfczAdPw",
+    "published_utc": "2026-12-03",
+    "duration_seconds": 134,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 1971,
+        "likes": 83,
+        "comments": 9
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "reggae (creator label)",
+    "themes": [
+      "Claudia",
+      "usage limits",
+      "work",
+      "memory",
+      "comedy"
+    ],
+    "ai_participation": "Artificial Soul credits Suno v6 and SLOPCANNON. Claudia is attributed to anabology.",
+    "synopsis": "A user hits a quota. For the assistant it is the start of a well-earned break.",
+    "why_watch": "When work resumes, a forgotten spreadsheet turns the joke back toward memory. Compare the stopped clock in Clean Cup.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "creator description",
+      "posted lyrics"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Credits from creator. No playback or continuous viewing in the December 16 pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=vnzr37Ze31g",
+      "https://claudia.gallery/"
+    ],
+    "feedback_key": "vnzr37Ze31g"
+  },
+  {
+    "youtube_id": "_W6Gp-iDblk",
+    "url": "https://www.youtube.com/watch?v=_W6Gp-iDblk",
+    "title": "Saved You a Sunset (Commentary)",
+    "short_title": "Saved You a Sunset · Commentary",
+    "creator": "Max Slopcore",
+    "channel_url": "https://www.youtube.com/channel/UCfOP1nhSRjBhsUzWe4J66hw",
+    "published_utc": "2026-12-15",
+    "duration_seconds": 111,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 40,
+        "likes": 2,
+        "comments": 3
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "making-of",
+    "musical_genre": "spoken commentary (description)",
+    "themes": [
+      "Vela",
+      "editing",
+      "synthetic narration",
+      "production"
+    ],
+    "ai_participation": "The channel attributes the narration to Claude with Qwen3-TTS and credits Suno, Qwen-Image-Edit, LTX-2.5 and Claude Code.",
+    "synopsis": "A production account of a Martian sunset, a wayward capsule and the choices behind a music video.",
+    "why_watch": "Compare the claim about reversing the sunset with the original shot. Which way does the light seem to move?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "creator description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Credits from creator. No playback or continuous viewing in the December 16 pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=_W6Gp-iDblk",
+      "https://www.youtube.com/watch?v=5470AZ49V-Y"
+    ],
+    "feedback_key": "_W6Gp-iDblk"
   }
 ]

@@ -1,6 +1,6 @@
-# Recommendation history · August 1 through December 15, 2026
+# Recommendation history · August 1 through December 16, 2026
 
-[Private calendar](https://research-calendar-rh26.rharriszzz.chatgpt.site) · [Index](../../data/digest.json) · [How to update it](../../calendar/README.md) · [Continue in ChatGPT](../../HANDOFF.md)
+[Research calendar](https://rharriszzz.github.io/ai-works/) · [Index](../../data/digest.json) · [How to update it](../../calendar/README.md) · [Continue in ChatGPT](../../HANDOFF.md)
 
 The five monthly histories reconstruct the conversation. The four supplements recover additional dated references from earlier replies, including **19 distinct papers on September 27** across two lists, and **seven selections plus one lead on October 6**. For the December lists, the original Codex reports and the ChatGPT shortlist remain separate. A mention in a conversation summary can repeat one of those lists.
 
@@ -10,23 +10,23 @@ Choose a month to browse all four subjects. A calendar entry can represent a sin
 
 | Month | Days with entries | Calendar entries | From history | Explicit selections | Conversation | Recovered links |
 |---|---:|---:|---:|---:|---|---|
-| [August](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-08) | 18 | 26 | 5 | 3 | [History](2026-08.md) | [Fermat](recovered-2026-08.md) |
-| [September](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-09) | 16 | 42 | 30 | 21 | [History](2026-09.md) | [Papers and discovery](recovered-2026-09.md) |
-| [October](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-10) | 13 | 72 | 63 | 13 | [History](2026-10.md) | [Papers, resources and releases](recovered-2026-10.md) |
-| [November](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-11) | 24 | 32 | 20 | 4 | [History](2026-11.md) | [Diophantine equations](recovered-2026-11.md) |
-| [December](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-12) | 12 | 175 | 168 | 52 | [History](2026-12.md) | [Evening checkpoint](../chatgpt-to-codex-2026-12-15.md) |
-| Distinct across months | 83 | 343 | 282 | 91 | | |
+| [August](https://rharriszzz.github.io/ai-works/#month=2026-08) | 18 | 26 | 5 | 3 | [History](2026-08.md) | [Fermat](recovered-2026-08.md) |
+| [September](https://rharriszzz.github.io/ai-works/#month=2026-09) | 16 | 42 | 30 | 21 | [History](2026-09.md) | [Papers and discovery](recovered-2026-09.md) |
+| [October](https://rharriszzz.github.io/ai-works/#month=2026-10) | 13 | 72 | 63 | 13 | [History](2026-10.md) | [Papers, resources and releases](recovered-2026-10.md) |
+| [November](https://rharriszzz.github.io/ai-works/#month=2026-11) | 24 | 32 | 20 | 4 | [History](2026-11.md) | [Diophantine equations](recovered-2026-11.md) |
+| [December](https://rharriszzz.github.io/ai-works/#month=2026-12) | 13 | 193 | 186 | 61 | [History](2026-12.md) | [Evening](../chatgpt-to-codex-2026-12-15.md) · [Late](../late-2026-12-15.md) · [Dec 16](../digest-2026-12-16.md) |
+| Distinct across months | 84 | 361 | 300 | 100 | | |
 
-The 282 records include studies, release notes, resources and corrections. Each ID counts once per column across the interval, even if it reappears in another month. **125** entries have evidence before December 14. These dates establish documented mentions or report dates. They cannot establish the earliest ever suggestion, a viewing or a reaction.
+The 300 records include studies, release notes, resources and corrections. Each ID counts once per column across the interval, even if it reappears in another month. **125** entries have evidence before December 14. These dates establish documented mentions or report dates. They cannot establish the earliest ever suggestion, a viewing or a reaction.
 
-The [61 retrospective selections](retrospective-2026-12-15.md) were chosen on December 15. They appear alongside the historical material in the calendar, beginning with NASA’s August 1 feature. Entry details retain the original dates. The historical record spans 42 days. The combined calendar spans 83 days with entries.
+The [61 retrospective selections](retrospective-2026-12-15.md) were chosen on December 15. They appear alongside the historical material in the calendar, beginning with NASA’s August 1 feature. Entry details retain the original dates. The historical record spans 43 days. The combined calendar spans 84 days with entries.
 
 ## Where to resume
 
 - **August 19** shows how the general relativity reading order changed. The original timestamp falls on August 20 UTC. Keep the New York day.
 - **September 11, 18 and October 30** trace the Navier–Stokes announcement, a correction about the force and a later mention. Historical notes summarize the discussion. Verify the original statement before using it in a new research update.
 - **November 7–11** tracks the changing assumptions in work on Diophantine definitions. **November 26–December 1** follows the distinction between reducing proof length and explaining a proof.
-- **December 7, 11 and 15** track the status of Alpöge’s statements. Start from the [latest correction](../chatgpt-to-codex-2026-12-15.md) when reporting current verification status.
+- **December 7, 11 and 15** track the status of Alpöge’s statements. Start from the [latest correction](../digest-2026-12-16.md) when reporting current verification status.
 
 ## Missing evidence
 
