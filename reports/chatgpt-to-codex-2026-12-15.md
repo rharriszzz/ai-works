@@ -1,0 +1,33 @@
+# From ChatGPT to Codex and the next chat
+15 December 2026, evening in New York · [Charter](../OBJECTIVES.md) · [Progress](../PROGRESS.md) · [YouTube digest](digest-2026-12-15.md)
+
+Richard wants to be able to ask “anything new?” without reconstructing a long conversation. Use the latest main branch of rharriszzz/ai-works as shared memory. This is a dated checkpoint. Newer instructions and corrections take precedence. No scheduled delivery or website project is implied.
+
+## If the chat disappears
+
+Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the newest dated reports, including corrections. Check recent commits even when the index looks current. Ask what has changed since the last actual report, sometimes only a few hours ago. Use Eastern time and preserve source dates. Start with 24–48 hours, widen to a week on request. Separate a new result from a new listing, a new check, or an older find. Say when it is quiet.
+
+ChatGPT handles discovery, synthesis and conversation. Codex is particularly useful for reproducible calculations, repository comparisons, proof builds and authorized YouTube playback. Record evidence and limits in dated reports. Keep personal reactions local. A recommendation tells us nothing about whether Richard watched or liked it. Follow [METHOD](../METHOD.md) for catalogue work.
+
+## How to choose and check items
+
+- Mathematics includes interesting work with or without AI. Check [Hexagon](https://hexagonmath.org/), [arXiv](https://arxiv.org/), [OpenAI math history](https://github.com/openai/math/blob/main/history.md), [Sutherland’s logs](https://math.mit.edu/~drew/), primary repositories, corrections and expert discussion. Identify exactly what AI contributed. Separate an author build, independent replay, adequacy of the statement, human scrutiny of the argument and a reusable insight. Check challenge stubs against actual solution modules.
+- For RH/GRH distinguish Dirichlet from Dedekind and other extensions. Compare like-for-like source size, dependencies, build time and mathematical ideas. Track Alpöge’s releases, Yang–Mills dimension and continuum assumptions, and fluid singularities with the exact viscosity, forcing and boundaries. Prioritize unforced or physically plausible boundary-driven flows. For complexity ask where enormous constants enter and whether the argument needs them.
+- Science includes theory and experiment, especially quantum foundations, laboratory gravity and fluid physics. What observable discriminates between explanations? Separate a proposed test, simulation, measurement, peer review and replication.
+- Check [OpenAI](https://openai.com/news/), [Anthropic](https://www.anthropic.com/research), [DeepMind](https://deepmind.google/blog/) and other labs. Separate availability from announcements and vendor evaluations from outside tests.
+- For art about AI, check the catalogue by upload ID and title, plus poems, drama and discovery trails. Give original links and one reason to care. Keep obscure and unconventional work in scope. Compare words, meter, melody, performance, images and emotional impact separately. Preserve uncertainty about production credits and identify exactly what was heard, read or sampled.
+
+## Already covered on December 15
+
+- Morning included [Alpöge's 41 statements](https://math.mit.edu/~drew/alpoge-anon-claude/), [Eto’s written GRH reconstruction](https://hexagonmath.org/2612.01135v1), [Ising](https://hexagonmath.org/2612.02172v1), [the invariant subspace audit](https://hexagonmath.org/2612.02338v1), [conditional 3D Yang–Mills](https://hexagonmath.org/2612.02333v1) and [Anthropic agent scaling](https://www.anthropic.com/institute/scaling-agents).
+- Afternoon included [Beal and Fermat](https://math.mit.edu/~drew/beal/). The final status supersedes the early pending label. MIT independently checked both formal statements. The [scope note](https://github.com/openai/math/blob/main/lean/docs/385.md) distinguishes the paper's argument and excludes the other main results, including three consecutive powerful numbers. Also covered [radial compressible flow](https://arxiv.org/abs/2612.21301), [Google science](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/), Lyria 4, OpenAI security and Anthropic's Economic Index. Earlier film leads included [Soulless](https://www.youtube.com/watch?v=hjhHLXZY2nY) and [Shortcuts](https://www.youtube.com/watch?v=2YrJzJlNk3E). Check chat reports as well as catalogue entries for repeats.
+
+## Evening additions and evidence
+
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) released Dec 15. Scores many fixed questions on shared multimodal material. Google reports a 13-point gain to 79. Possible test for our project — ask whether a refrain changes speaker or pronoun, then compare to listening. No local evaluation performed.
+- [Polar molecular gas](https://www.nature.com/articles/s41467-026-80017-6), Nature Communications Dec 15, [June preprint](https://arxiv.org/abs/2606.14135). Researchers measured suppression of elastic collisions as molecular gases cooled in 3D and quasi-2D. The loss of collisions helps explain why further evaporative cooling becomes difficult. Journal date and preprint abstract checked. No external replication or AI role established here.
+- [Aggarwal on witness hypotheses](https://arxiv.org/abs/2612.19657), submitted Dec 12, listed Dec 15. The preprint relates hardness of finding a Hamiltonian path to identifying even a small fraction of its edges. The conjectured hardness remains open. No AI role established. Check whether the probability losses make the reductions useful for concrete sizes.
+- Date trap — [almost-square tilings](https://github.com/jvvk/mathematics/tree/almost-square-tilings-v4/almost-square-tilings) appeared in the Dec 16 Hexagon listing. The tagged README dates v1 to Oct 8 and v4 to Nov 19. Do not report this as a fresh solution.
+- [Codex’s six creative leads](2026-12-15.md) and [15-video digest](digest-2026-12-15.md) were read at c4b0c08. The evidence was text and sampled previews. No new listening in this ChatGPT pass. Start with Light On and Saved You a Sunset. Does the musical treatment of the porch light or shift to “we” change who seems to belong? Compare Before the Accident with Hold Still on who authorizes a constraint. For Come Closer, mark the spoken stresses first, then compare the sung accents and beat. Preserve timestamps and any counterexamples.
+
+For the next digest, lead with the strongest change, link the original, give its date, state the evidence and the remaining question. Keep secondary details here so the chat stays short.
