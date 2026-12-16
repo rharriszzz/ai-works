@@ -1,5 +1,7 @@
 # AI Works progress
 
+[December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
+
 **Last reviewed 15 December 2026 · [15 YouTube suggestions](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md)**
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
