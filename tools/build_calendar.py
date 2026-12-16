@@ -96,7 +96,12 @@ def assemble(ledger):
             for key in entry.get(role, []):
                 check(key in records and key not in seen, f'{path}: duplicate or missing {key}')
                 seen.add(key)
-                event = dict(report=n, role=role)
+                # Place retrospective discoveries in their original month when possible.
+                source_day = records[key].get('published')
+                use_source_day = (role == 'retrospective' and source_day
+                                  and ledger['start'] <= source_day <= date_str)
+                event = dict(report=n, role=role,
+                             calendarDate=source_day if use_source_day else date_str)
                 if key in notes:
                     check(isinstance(notes[key], str) and notes[key].strip(), key)
                     event['note'] = notes[key]

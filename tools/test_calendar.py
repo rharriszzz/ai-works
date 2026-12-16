@@ -27,7 +27,8 @@ class CalendarTest(unittest.TestCase):
         idx, report = next((n, r) for n, r in enumerate(self.data['reports'])
                            if r['url'].endswith('/digest-2026-12-15.md'))
         selected = [w for w in self.items.values()
-                    if {'report': idx, 'role': 'recommendations'} in w['events']]
+                    if any(e['report'] == idx and e['role'] == 'recommendations'
+                           for e in w['events'])]
         self.assertEqual(len(selected), 15)
         self.assertEqual(report['date'], '2026-12-15')
         self.assertEqual(self.items['KgFjC6g00oo']['published'], '2026-12-16')
@@ -60,6 +61,20 @@ class CalendarTest(unittest.TestCase):
         self.assertEqual(moon['published'], '2026-08-01')
         self.assertEqual(moon['events'][0]['role'], 'retrospective')
         self.assertEqual(reports[moon['events'][0]['report']]['date'], '2026-12-15')
+
+    def test_single_timeline(self):
+        for item in self.items.values():
+            for event in item['events']:
+                report_date = self.data['reports'][event['report']]['date']
+                self.assertTrue(self.data['start'] <= event['calendarDate'] <= report_date)
+                if event['role'] != 'retrospective':
+                    self.assertEqual(event['calendarDate'], report_date)
+        self.assertEqual(self.items['archive-moon']['events'][0]['calendarDate'], '2026-08-01')
+        for source in (None, '2026-07-31', '2026-12-16'):
+            self.ledger['items']['archive-moon']['published'] = source
+            archive = calendar.assemble(self.ledger)
+            moon = next(i for i in archive['items'] if i['id'] == 'archive-moon')
+            self.assertEqual(moon['events'][0]['calendarDate'], '2026-12-15')
 
     def test_orphan_notes_and_paths(self):
         self.ledger['reports'][0]['notes'] = {'missing': 'test'}

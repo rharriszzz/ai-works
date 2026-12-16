@@ -6,20 +6,20 @@ The five monthly histories reconstruct the conversation. The four supplements re
 
 ## What survived
 
-Choose a month in the first column to browse the recorded entries. The source-date column opens the same month by publication. A calendar entry can represent a single item, a reading sequence or a group of leads that the surviving text cannot separate reliably.
+Choose a month to browse all four subjects. A calendar entry can represent a single item, a reading sequence or a group of leads that the surviving text cannot separate reliably.
 
-| Recorded month | Days with entries | Entries | Explicit selections | By source date | Conversation | Recovered links |
+| Month | Days with entries | Calendar entries | From history | Explicit selections | Conversation | Recovered links |
 |---|---:|---:|---:|---:|---|---|
-| [August](https://research-calendar-rh26.rharriszzz.chatgpt.site/#recorded=2026-08) | 3 | 5 | 3 | [25](https://research-calendar-rh26.rharriszzz.chatgpt.site/#published=2026-08) | [History](2026-08.md) | [Fermat](recovered-2026-08.md) |
-| [September](https://research-calendar-rh26.rharriszzz.chatgpt.site/#recorded=2026-09) | 6 | 30 | 21 | [39](https://research-calendar-rh26.rharriszzz.chatgpt.site/#published=2026-09) | [History](2026-09.md) | [Papers and discovery](recovered-2026-09.md) |
-| [October](https://research-calendar-rh26.rharriszzz.chatgpt.site/#recorded=2026-10) | 6 | 63 | 13 | [73](https://research-calendar-rh26.rharriszzz.chatgpt.site/#published=2026-10) | [History](2026-10.md) | [Papers, resources and releases](recovered-2026-10.md) |
-| [November](https://research-calendar-rh26.rharriszzz.chatgpt.site/#recorded=2026-11) | 17 | 20 | 4 | [33](https://research-calendar-rh26.rharriszzz.chatgpt.site/#published=2026-11) | [History](2026-11.md) | [Diophantine equations](recovered-2026-11.md) |
-| [December](https://research-calendar-rh26.rharriszzz.chatgpt.site/#recorded=2026-12) | 10 | 168 | 52 | [41](https://research-calendar-rh26.rharriszzz.chatgpt.site/#published=2026-12) | [History](2026-12.md) | [Evening checkpoint](../chatgpt-to-codex-2026-12-15.md) |
-| Distinct across months | 42 | 282 | 91 | 211 | | |
+| [August](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-08) | 18 | 26 | 5 | 3 | [History](2026-08.md) | [Fermat](recovered-2026-08.md) |
+| [September](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-09) | 16 | 42 | 30 | 21 | [History](2026-09.md) | [Papers and discovery](recovered-2026-09.md) |
+| [October](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-10) | 13 | 72 | 63 | 13 | [History](2026-10.md) | [Papers, resources and releases](recovered-2026-10.md) |
+| [November](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-11) | 24 | 32 | 20 | 4 | [History](2026-11.md) | [Diophantine equations](recovered-2026-11.md) |
+| [December](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-12) | 12 | 175 | 168 | 52 | [History](2026-12.md) | [Evening checkpoint](../chatgpt-to-codex-2026-12-15.md) |
+| Distinct across months | 83 | 343 | 282 | 91 | | |
 
 The 282 records include studies, release notes, resources and corrections. Each ID counts once per column across the interval, even if it reappears in another month. **125** entries have evidence before December 14. These dates establish documented mentions or report dates. They cannot establish the earliest ever suggestion, a viewing or a reaction.
 
-The [61 retrospective selections](retrospective-2026-12-15.md) were chosen on December 15. They bring the total to 343 entries. Their source dates start with NASA’s August 1 feature. The publication view includes those selections and other dated items. It spans 102 distinct source days from August 1 through December 16 UTC, including a late December 15 New York upload. Another 35 entries have earlier dates and 97 lack an exact source date.
+The [61 retrospective selections](retrospective-2026-12-15.md) were chosen on December 15. They appear alongside the historical material in the calendar, beginning with NASA’s August 1 feature. Entry details retain the original dates. The historical record spans 42 days. The combined calendar spans 83 days with entries.
 
 ## Where to resume
 

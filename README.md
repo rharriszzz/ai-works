@@ -2,7 +2,7 @@
 
 **[Open the private research calendar](https://research-calendar-rh26.rharriszzz.chatgpt.site)** · [Coverage and maintenance](calendar/README.md) · [Dated index](data/digest.json)
 
-Browse the four subjects from August 1, 2026. Switch between report dates and publication dates, or use **Resume in ChatGPT** to start another conversation. The [monthly histories and gaps](reports/history/README.md) cover all five months. Try [August’s recorded suggestions](https://research-calendar-rh26.rharriszzz.chatgpt.site/#recorded=2026-08) or [August by publication](https://research-calendar-rh26.rharriszzz.chatgpt.site/#published=2026-08).
+Browse all four subjects in one calendar starting [August 1, 2026](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
 
 **[Latest YouTube roundup](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md) · [Resume here](HANDOFF.md) · [Charter](OBJECTIVES.md) · [Progress](PROGRESS.md)**
 

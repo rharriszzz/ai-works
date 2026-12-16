@@ -22,19 +22,15 @@ const lastOf = m=>iso(new Date(Date.UTC(+m.slice(0,4),+m.slice(5),0)));
 const plusMonth = (m,n)=>iso(new Date(Date.UTC(+m.slice(0,4),+m.slice(5)-1+n,1))).slice(0,7);
 const maxDate = a => a.slice().sort().at(-1);
 const latest = maxDate(reports.map(r=>r.date));
-const pubDates = items.map(i=>i.published).filter(Boolean).sort();
-const bounds = () => recorded() ? [archive.start,latest] : [[archive.start,pubDates[0]].sort()[0], maxDate([latest,pubDates.at(-1)])];
 const savedKey = 'research-calendar.saved.v1';
 let bookmarks;
 try{bookmarks=new Set(JSON.parse(localStorage.getItem(savedKey)||'[]'))}catch{bookmarks=new Set()}
 let persistent=true;
-const state={mode:'recorded',month:latest.slice(0,7),subject:'',saved:false,day:'',report:null,route:false};
-const recorded = () => state.mode==='recorded';
+const state={month:latest.slice(0,7),subject:'',saved:false,day:'',report:null,route:false};
 const names = k=>subjects[k][0];
 const countText = n=>n+' '+(n===1?'entry':'entries');
 const byId = new Map(items.map(item=>[item.id,item]));
-const recordedCount=items.filter(i=>i.events.some(e=>e.role!=='retrospective')).length;
-const recordsOn = [...new Set(reports.map(r=>r.date))].sort();
+const calendarMonths = [...new Set(items.flatMap(i=>i.events.map(e=>e.calendarDate.slice(0,7))))].sort();
 const symbols = (n,fn)=>Array.from({length:n},(_,k)=>fn(k)).join('');
 const ellipse=(x,y,a,b,r,color='',o=1)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+a+'" ry="'+b+'" transform="rotate('+r+' '+x+' '+y+')" opacity="'+o+'" '+(color?'stroke="'+color+'"':'')+'/>';
 const circle=(x,y,r,fill)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" stroke="none" fill="'+fill+'"/>';
@@ -58,7 +54,7 @@ for(const i of items){
 $('sub').textContent='Four subjects  ·  '+countText(items.length)+'  ·  Since '+fmt(archive.start);
 for(const f of [...new Set(items.map(i=>i.format))].sort())$('format').add(new Option(f,f));
 function resetDates(){
-  const [min,max]=bounds();
+  const [min,max]=[archive.start,latest];
   for(const field of [$('start'),$('end')]){
     field.min=min; field.max=max;
   }
@@ -69,8 +65,8 @@ function resetDates(){
   state.day='';state.month=max.slice(0,7);
 }
 function reset(clearHash=true){
-  if(clearHash&&/^#(published|recorded)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
-  Object.assign(state,{mode:'recorded',saved:false,subject:'',report:null,route:false});
+  if(clearHash&&/^#(month|published|recorded)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
+  Object.assign(state,{saved:false,subject:'',report:null,route:false});
   $('kind').value=$('format').value=$('query').value='';
   resetDates();render();
 }
@@ -80,19 +76,13 @@ function matching(){
   const from=$('start').value, to=$('end').value;
   const kind=$('kind').value, format=$('format').value;
   const days=new Map(),matches=[],counts={'':0};
-  let unknown=0, extra=0;
   for(const item of items){
     if((state.saved&&!bookmarks.has(item.id))||(format&&item.format!==format)||!terms.every(t=>item.search.includes(t)))continue;
-    if(recorded()&&!state.saved&&state.report==null&&!kind&&item.events.every(e=>e.role==='retrospective')){
-      if(!state.subject||item.categories.includes(state.subject))extra++;
-      continue;
-    }
     const valid=item.events.filter(e=>(!kind||kind===e.role)&&(state.report==null||state.report===e.report)&&
       (!state.route||reports[e.report].route?.includes(item.id)));
     if(!valid.length)continue;
     const subjectMatch=!state.subject||item.categories.includes(state.subject);
-    if(!recorded()&&!item.published){if(subjectMatch)unknown++;continue}
-    const dates=new Set(recorded()?valid.map(dateOf):[item.published]);
+    const dates=new Set(valid.map(e=>e.calendarDate));
     if(subjectMatch)for(const d of dates){
       if(!days.has(d))days.set(d,[]);
       days.get(d).push(item);
@@ -102,9 +92,9 @@ function matching(){
     counts['']++;
     for(const k of item.categories)counts[k]=(counts[k]||0)+1;
     if(!subjectMatch)continue;
-    const events=valid.filter(e=>!recorded()||dateOf(e)===date);
+    const events=valid.filter(e=>e.calendarDate===date);
     const role=Object.keys(roles).find(r=>events.some(e=>e.role===r));
-    const note=recorded()&&events.find(e=>e.note)?.note;
+    const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
   const priority=['beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
@@ -115,14 +105,13 @@ function matching(){
     return position<0?100+Object.keys(roles).indexOf(role):position;
   }
   matches.sort((a,b)=>b.date.localeCompare(a.date)||order(a)-order(b)||a.item.title.localeCompare(b.item.title));
-  return {days,matches,counts,unknown,extra};
+  return {days,matches,counts};
 }
-function renderDates(days,unknown){
-  const m=state.month,[min,max]=bounds();
+function renderDates(days){
+  const m=state.month,[min,max]=[archive.start,latest];
   $('month').value=m;
   $('prev').disabled=m<=min.slice(0,7);
   $('next').disabled=m>=max.slice(0,7);
-  $('mode').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===state.mode));
   const offset=asDate(m+'-01').getUTCDay();
   let html='';
   for(let i=1;i<=+lastOf(m).slice(-2);i++){
@@ -135,7 +124,6 @@ function renderDates(days,unknown){
   }
   $('days').innerHTML=html;
   $('thismonth').textContent=monthLabel(m).split(' ')[0]+' only';
-  $('coverage').textContent=recorded()?'New York dates · '+recordsOn.length+' days recovered. Gaps remain. Published includes '+(items.length-recordedCount)+' retrospective selections.':'Source dates, including UTC uploads and retrospective selections. '+unknown+' matching entries lack a source date.';
 }
 function meta(i,role){
   const tags=i.categories.map(k=>'<strong style="--color:'+subjects[k][1]+'">'+names(k)+'</strong>').join(' ');
@@ -152,21 +140,20 @@ function routeLabel(report){
   return report.route.length+' picks · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
 }
 function render(){
-  const {days,matches,counts,unknown,extra}=matching();
-  renderDates(days,unknown);
+  const {days,matches,counts}=matching();
+  renderDates(days);
   $('subjects').innerHTML=['',...Object.keys(subjects)].map(k=>'<button class="subject" data-subject="'+k+'" aria-pressed="'+(state.subject===k)+'"><i class="dot" style="--color:'+(k?subjects[k][1]:'#678582')+'"></i>'+(k?names(k):'All subjects')+'<span>'+(counts[k]||0)+'</span></button>').join('');
   $('count').textContent=bookmarks.size||'';
   $('saved').setAttribute('aria-pressed',state.saved);
   const current=state.report==null?'':reports[state.report].title+(state.route?' · '+routeLabel(reports[state.report]):'');
   const limits=state.day?fmt(state.day):fmt($('start').value)+' – '+fmt($('end').value);
-  $('dateText').textContent=(recorded()?'Recorded':'Published')+' · '+limits;
+  $('dateText').textContent=limits;
   $('summary').textContent=countText(matches.length)+' · '+limits+(current?' · '+current:'')+(persistent?'':' · Bookmarks are temporary in this browser.');
   const query=norm($('query').value);
   const unplaced=query&&!state.saved&&state.report===null&&(!state.subject||state.subject==='arts')&&
     !$('format').value&&['','leads'].includes($('kind').value) ?
       archive.undated.filter(u=>query.split(/\s+/).every(t=>norm(u.title+' '+u.summary).includes(t))):[];
-  $('unplaced').innerHTML=unplaced.map(u=>'<p>'+link(u.url,u.title)+' · '+escapeHTML(u.summary)+'</p>').join('')+
-    (extra&&query?'<button class="more" data-mode="published">Search by publication date · '+extra+' retrospective '+(extra===1?'match':'matches')+'</button>':'');
+  $('unplaced').innerHTML=unplaced.map(u=>'<p>'+link(u.url,u.title)+' · '+escapeHTML(u.summary)+'</p>').join('');
   let html='';
   for(const date of new Set(matches.map(m=>m.date))){
     const group=matches.filter(m=>m.date===date);
@@ -226,7 +213,7 @@ function reportList(){
   let html='<h2 id="dialog-title">Research reports</h2><p>Choose a collection or read its full notes on GitHub.</p>'+
     link(repo+'OBJECTIVES.md','Combined goals')+' · '+link(repo+'PROGRESS.md','Progress')+' · '+link(repo+'HANDOFF.md','Handoff');
   html+=' · '+link(repo+'reports/history/README.md','History and gaps')+'<div class="actions">'+
-    [...new Set(recordsOn.map(d=>d.slice(0,7)))].map(m=>'<button data-month="'+m+'">'+monthLabel(m)+'</button>').join('')+'</div>';
+    calendarMonths.map(m=>'<button data-month="'+m+'">'+monthLabel(m)+'</button>').join('')+'</div>';
   for(const u of archive.undated)html+='<p>'+link(u.url,u.title)+' · '+escapeHTML(u.summary)+'</p>';
   reports.map((r,i)=>({...r,i})).reverse().sort((a,b)=>b.date.localeCompare(a.date)||Number(!!b.route)-Number(!!a.route)).forEach(r=>{
     html+='<h3>'+escapeHTML(r.title)+'</h3>'+fmt(r.date)+' · '+link(r.url,'Read report')+'<div class="actions"><button class="primary" data-report="'+r.i+'">Browse entries</button>'+
@@ -237,12 +224,11 @@ function reportList(){
 function hash(){
   const params=new URLSearchParams(location.hash.slice(1));
   const id=params.get('entry');
-  for(const mode of ['recorded','published']){
-    const month=params.get(mode);
-    if(month&&/^\d{4}-(0[1-9]|1[0-2])$/.test(month)&&month>=archive.start.slice(0,7)&&month<=latest.slice(0,7)){
-      if(dialog.open)dialog.close();
-      reset(false);state.mode=mode;resetDates();setMonth(month);return;
-    }
+  // Keep links shared before the two calendars were combined.
+  const month=params.get('month')||params.get('recorded')||params.get('published');
+  if(month&&/^\d{4}-(0[1-9]|1[0-2])$/.test(month)&&month>=archive.start.slice(0,7)&&month<=latest.slice(0,7)){
+    if(dialog.open)dialog.close();
+    reset(false);setMonth(month);return;
   }
   if(byId.has(id))details(byId.get(id));
   else if(dialog.open)dialog.close();
@@ -266,16 +252,16 @@ function setMonth(month){
 $('month').onchange=e=>setMonth(e.target.value);
 $('prev').onclick=()=>setMonth(plusMonth(state.month,-1));
 $('next').onclick=()=>setMonth(plusMonth(state.month,1));
-$('entire').onclick=()=>{state.day='';$('start').value=bounds()[0];$('end').value=bounds()[1];render()};
+$('entire').onclick=()=>{state.day='';$('start').value=archive.start;$('end').value=latest;render()};
 $('thismonth').onclick=()=>{
   state.day='';
-  const [min,max]=bounds();
+  const [min,max]=[archive.start,latest];
   $('start').value=[min,state.month+'-01'].sort()[1];
   $('end').value=[max,lastOf(state.month)].sort()[0];
   render();
 };
 for(const f of ['start','end'])$(f).onchange=()=>{
-  const [min,max]=bounds();
+  const [min,max]=[archive.start,latest];
   const d=$(f).value;
   if(!d||d<min||d>max)$(f).value=f==='start'?min:max;
   if($('start').value>$('end').value)$(f==='start'?'end':'start').value=$(f).value;
@@ -284,10 +270,7 @@ for(const f of ['start','end'])$(f).onchange=()=>{
 $('reset').onclick=reset;
 $('query').oninput=render;
 $('format').onchange=render;
-$('kind').onchange=()=>{
-  if($('kind').value==='retrospective'&&recorded()){state.mode='published';resetDates()}
-  render();
-};
+$('kind').onchange=render;
 $('saved').onclick=()=>{state.saved=!state.saved;render()};
 document.addEventListener('keydown',e=>{
   if(e.key==='/'&&!dialog.open&&!['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName)){
@@ -298,21 +281,14 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button');
   if(!b)return;
   const d=b.dataset;
-  if(d.mode&&d.mode!==state.mode){
-    const month=state.month;
-    const wholeMonth=!state.day&&$('start').value===month+'-01'&&
-      $('end').value===[bounds()[1],lastOf(month)].sort()[0];
-    state.mode=d.mode;resetDates();
-    if(wholeMonth&&month>=bounds()[0].slice(0,7)&&month<=bounds()[1].slice(0,7))setMonth(month);
-    else render();
-  }else if(d.month){
+  if(d.month){
     dialog.close();reset();setMonth(d.month);
   }else if(d.day){
     if(state.day===d.day){state.day='';}
     else{
       state.day=d.day;
       if(d.day<$('start').value||d.day>$('end').value){
-        $('start').value=bounds()[0];$('end').value=bounds()[1];
+        $('start').value=archive.start;$('end').value=latest;
       }
     }
     render();
@@ -322,9 +298,6 @@ document.addEventListener('click',e=>{
     $('subjects').querySelector('[data-subject="'+d.subject+'"]').focus({preventScroll:true});
   }else if('report' in d){
     dialog.close();reset();state.report=Number(d.report);state.route=!!d.route;
-    if(items.some(i=>i.events.some(e=>e.report===state.report&&e.role==='retrospective'))){
-      state.mode='published';resetDates();
-    }
     state.month=reports[state.report].date.slice(0,7);render();
     $('results').scrollIntoView({block:'start'});
   }else if(d.id){
@@ -338,4 +311,4 @@ document.addEventListener('click',e=>{
     [...scope.querySelectorAll('[data-save]')].find(s=>s.dataset.save===d.save)?.focus({preventScroll:true});
   }else if(b.id==='emptyReset')reset();
 });
-reset();hash();
+reset(false);hash();
