@@ -8,7 +8,7 @@ const subjects = {
   'ai-research': ['AI research','#7244a6','#f1eafb'],
   arts: ['Creative works','#ad482c','#fcebe3']
 };
-const roles = {recommendations:'Recommendation', updates:'Research update', readings:'Reading', references:'Reference', studies:'Study', leads:'Lead'};
+const roles = {recommendations:'Recommendation', updates:'Research update', readings:'Reading', references:'Reference', studies:'Study', leads:'Lead', resources:'Resource', corrections:'Correction', retrospective:'Retrospective'};
 const repo = 'https://github.com/rharriszzz/ai-works/blob/main/';
 const escapeHTML = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const icon = name => '<svg class="ico" aria-hidden="true"><use href="#'+name+'"/></svg>';
@@ -33,6 +33,7 @@ const recorded = () => state.mode==='recorded';
 const names = k=>subjects[k][0];
 const countText = n=>n+' '+(n===1?'entry':'entries');
 const byId = new Map(items.map(item=>[item.id,item]));
+const recordedCount=items.filter(i=>i.events.some(e=>e.role!=='retrospective')).length;
 const recordsOn = [...new Set(reports.map(r=>r.date))].sort();
 const symbols = (n,fn)=>Array.from({length:n},(_,k)=>fn(k)).join('');
 const ellipse=(x,y,a,b,r,color='',o=1)=>'<ellipse cx="'+x+'" cy="'+y+'" rx="'+a+'" ry="'+b+'" transform="rotate('+r+' '+x+' '+y+')" opacity="'+o+'" '+(color?'stroke="'+color+'"':'')+'/>';
@@ -52,7 +53,7 @@ function tile(k){
 }
 const tiles = Object.fromEntries(Object.keys(subjects).map(k=>[k,tile(k)]));
 for(const i of items){
-  i.search=norm([i.id,i.original,i.title,i.creator,i.format,i.medium,i.summary,i.ai,...i.categories.map(names),...(i.tags||[]),...(i.notes||[]),...(i.evidence||[]),i.url,...(i.related||[]),...i.events.map(e=>reports[e.report].title)].join(' '));
+  i.search=norm([i.id,i.original,i.title,i.creator,i.format,i.medium,i.summary,i.ai,...i.categories.map(names),...(i.tags||[]),...(i.notes||[]),...(i.evidence||[]),i.url,...(i.related||[]),...i.events.flatMap(e=>[reports[e.report].title,e.note])].join(' '));
 }
 $('sub').textContent='Four subjects  ·  '+countText(items.length)+'  ·  Since '+fmt(archive.start);
 for(const f of [...new Set(items.map(i=>i.format))].sort())$('format').add(new Option(f,f));
@@ -67,7 +68,8 @@ function resetDates(){
   $('end').value=max;
   state.day='';state.month=max.slice(0,7);
 }
-function reset(){
+function reset(clearHash=true){
+  if(clearHash&&/^#(published|recorded)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
   Object.assign(state,{mode:'recorded',saved:false,subject:'',report:null,route:false});
   $('kind').value=$('format').value=$('query').value='';
   resetDates();render();
@@ -78,9 +80,13 @@ function matching(){
   const from=$('start').value, to=$('end').value;
   const kind=$('kind').value, format=$('format').value;
   const days=new Map(),matches=[],counts={'':0};
-  let unknown=0;
+  let unknown=0, extra=0;
   for(const item of items){
     if((state.saved&&!bookmarks.has(item.id))||(format&&item.format!==format)||!terms.every(t=>item.search.includes(t)))continue;
+    if(recorded()&&!state.saved&&state.report==null&&!kind&&item.events.every(e=>e.role==='retrospective')){
+      if(!state.subject||item.categories.includes(state.subject))extra++;
+      continue;
+    }
     const valid=item.events.filter(e=>(!kind||kind===e.role)&&(state.report==null||state.report===e.report)&&
       (!state.route||reports[e.report].route?.includes(item.id)));
     if(!valid.length)continue;
@@ -98,7 +104,8 @@ function matching(){
     if(!subjectMatch)continue;
     const events=valid.filter(e=>!recorded()||dateOf(e)===date);
     const role=Object.keys(roles).find(r=>events.some(e=>e.role===r));
-    matches.push({item,date,role});
+    const note=recorded()&&events.find(e=>e.note)?.note;
+    matches.push({item,date,role,note});
   }
   const priority=['beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
@@ -108,7 +115,7 @@ function matching(){
     return position<0?100+Object.keys(roles).indexOf(role):position;
   }
   matches.sort((a,b)=>b.date.localeCompare(a.date)||order(a)-order(b)||a.item.title.localeCompare(b.item.title));
-  return {days,matches,counts,unknown};
+  return {days,matches,counts,unknown,extra};
 }
 function renderDates(days,unknown){
   const m=state.month,[min,max]=bounds();
@@ -128,7 +135,7 @@ function renderDates(days,unknown){
   }
   $('days').innerHTML=html;
   $('thismonth').textContent=monthLabel(m).split(' ')[0]+' only';
-  $('coverage').textContent=recorded()?'Report dates in New York. '+recordsOn.length+' documented days since '+fmt(archive.start)+'. Blank days have no matching records.':'Source dates, including UTC uploads. '+unknown+' matching entries lack a publication date. Change From to include earlier works.';
+  $('coverage').textContent=recorded()?'New York dates · '+recordsOn.length+' days recovered. Gaps remain. Published includes '+(items.length-recordedCount)+' retrospective selections.':'Source dates, including UTC uploads and retrospective selections. '+unknown+' matching entries lack a source date.';
 }
 function meta(i,role){
   const tags=i.categories.map(k=>'<strong style="--color:'+subjects[k][1]+'">'+names(k)+'</strong>').join(' ');
@@ -145,7 +152,7 @@ function routeLabel(report){
   return report.route.length+' picks · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
 }
 function render(){
-  const {days,matches,counts,unknown}=matching();
+  const {days,matches,counts,unknown,extra}=matching();
   renderDates(days,unknown);
   $('subjects').innerHTML=['',...Object.keys(subjects)].map(k=>'<button class="subject" data-subject="'+k+'" aria-pressed="'+(state.subject===k)+'"><i class="dot" style="--color:'+(k?subjects[k][1]:'#678582')+'"></i>'+(k?names(k):'All subjects')+'<span>'+(counts[k]||0)+'</span></button>').join('');
   $('count').textContent=bookmarks.size||'';
@@ -154,17 +161,24 @@ function render(){
   const limits=state.day?fmt(state.day):fmt($('start').value)+' – '+fmt($('end').value);
   $('dateText').textContent=(recorded()?'Recorded':'Published')+' · '+limits;
   $('summary').textContent=countText(matches.length)+' · '+limits+(current?' · '+current:'')+(persistent?'':' · Bookmarks are temporary in this browser.');
+  const query=norm($('query').value);
+  const unplaced=query&&!state.saved&&state.report===null&&(!state.subject||state.subject==='arts')&&
+    !$('format').value&&['','leads'].includes($('kind').value) ?
+      archive.undated.filter(u=>query.split(/\s+/).every(t=>norm(u.title+' '+u.summary).includes(t))):[];
+  $('unplaced').innerHTML=unplaced.map(u=>'<p>'+link(u.url,u.title)+' · '+escapeHTML(u.summary)+'</p>').join('')+
+    (extra&&query?'<button class="more" data-mode="published">Search by publication date · '+extra+' retrospective '+(extra===1?'match':'matches')+'</button>':'');
   let html='';
   for(const date of new Set(matches.map(m=>m.date))){
     const group=matches.filter(m=>m.date===date);
     html+='<div class="heading"><h2>'+fmt(date,{weekday:'long',day:'numeric',month:'long',year:'numeric'})+'</h2><span>'+countText(group.length)+'</span></div>';
-    for(const {item:i,role} of group){
+    for(const {item:i,role,note} of group){
+      const preview=note&&i.events.some(e=>dateOf(e)!==date)&&role!=='recommendations'?note:i.summary;
       html+='<article class="card">'+tiles[i.categories[0]]+'<div>'+meta(i,role)+
       '<h3><button data-id="'+escapeHTML(i.id)+'">'+escapeHTML(i.title)+'</button></h3>'+
-      '<p>'+escapeHTML(i.summary)+'</p><div class="by">'+escapeHTML(i.creator)+(i.warning?' · Flashing imagery':'')+'</div></div>'+saveControl(i)+'</article>';
+      '<p>'+escapeHTML(preview)+'</p><div class="by">'+escapeHTML(i.creator)+(i.warning?' · Flashing imagery':'')+'</div></div>'+saveControl(i)+'</article>';
     }
   }
-  $('stream').innerHTML=html||'<div class="empty panel"><h3>'+(state.saved&&!bookmarks.size?'No bookmarks yet':'No entries match this view')+'</h3><p>'+(state.saved&&!bookmarks.size?'Use the bookmark beside a title to save it on this device.':'Try a broader date range or clear the filters.')+'</p><button id="emptyReset">Show all entries</button></div>';
+  $('stream').innerHTML=html||(unplaced.length?'':'<div class="empty panel"><h3>'+(state.saved&&!bookmarks.size?'No bookmarks yet':'No entries match this view')+'</h3><p>'+(state.saved&&!bookmarks.size?'Use the bookmark beside a title to save it on this device.':'Try a broader date range or clear the filters.')+'</p><button id="emptyReset">Show all entries</button></div>');
 }
 
 const dialog=document.querySelector('dialog');
@@ -180,7 +194,7 @@ function details(i){
   const events=i.events.slice().sort((a,b)=>dateOf(b).localeCompare(dateOf(a)));
   const list=events.map(e=>{
     const r=reports[e.report];
-    return '<li>'+fmt(r.date)+' · '+roles[e.role]+' · '+link(r.url,r.title)+'</li>';
+    return '<li>'+fmt(r.date)+' · '+roles[e.role]+' · '+link(r.url,r.title)+(e.note?lines([e.note]):'')+'</li>';
   }).join('');
   const label=i.url?.includes('youtube.com/watch')?'Watch on YouTube':'Open source';
   pop(meta(i)+'<h2 id="dialog-title">'+escapeHTML(i.title)+'</h2>'+
@@ -204,21 +218,32 @@ async function copyText(value,b){
   }
 }
 function resume(){
-  const prompt='Continue my on-demand four-part digest from the latest main branch of https://github.com/rharriszzz/ai-works. Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the most recent dated checkpoint, including corrections. Use data/digest.json for what was already covered and check the linked reports. Include mathematics, science, AI research and releases, and creative works about AI. Tell me the strongest changes since the last report, using New York dates and original sources. Distinguish earlier finds, announcements, new checks and corrections. Never infer that I watched or liked a recommendation.';
+  const prompt='Continue my on-demand four-part digest from the latest main branch of https://github.com/rharriszzz/ai-works. Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the most recent dated checkpoint, including corrections. Use reports/history/README.md and data/digest.json for what was already covered and check the linked reports. Include mathematics, science, AI research and releases, and creative works about AI. Tell me the strongest changes since the last report, using New York dates and original sources. Distinguish earlier finds, announcements, new checks and corrections. Never infer that I watched or liked a recommendation.';
   pop('<h2 id="dialog-title">Resume in ChatGPT</h2><p>Paste this into a new conversation with access to the private GitHub repository. The repository holds the latest research.</p><textarea id="prompt" aria-label="Continuity prompt" readonly>'+escapeHTML(prompt)+'</textarea><div class="actions"><button class="primary" id="copyPrompt">Copy prompt</button>'+link('https://chatgpt.com/','Open ChatGPT')+'</div>'+link(repo+'HANDOFF.md','Read the current handoff'));
   $('copyPrompt').onclick=()=>copyText(prompt,$('copyPrompt'));
 }
 function reportList(){
   let html='<h2 id="dialog-title">Research reports</h2><p>Choose a collection or read its full notes on GitHub.</p>'+
     link(repo+'OBJECTIVES.md','Combined goals')+' · '+link(repo+'PROGRESS.md','Progress')+' · '+link(repo+'HANDOFF.md','Handoff');
-  reports.map((r,i)=>({...r,i})).reverse().forEach(r=>{
+  html+=' · '+link(repo+'reports/history/README.md','History and gaps')+'<div class="actions">'+
+    [...new Set(recordsOn.map(d=>d.slice(0,7)))].map(m=>'<button data-month="'+m+'">'+monthLabel(m)+'</button>').join('')+'</div>';
+  for(const u of archive.undated)html+='<p>'+link(u.url,u.title)+' · '+escapeHTML(u.summary)+'</p>';
+  reports.map((r,i)=>({...r,i})).reverse().sort((a,b)=>b.date.localeCompare(a.date)||Number(!!b.route)-Number(!!a.route)).forEach(r=>{
     html+='<h3>'+escapeHTML(r.title)+'</h3>'+fmt(r.date)+' · '+link(r.url,'Read report')+'<div class="actions"><button class="primary" data-report="'+r.i+'">Browse entries</button>'+
       (r.route?'<button data-report="'+r.i+'" data-route="1">'+routeLabel(r)+'</button>':'')+'</div>';
   });
   pop(html);
 }
 function hash(){
-  const id=new URLSearchParams(location.hash.slice(1)).get('entry');
+  const params=new URLSearchParams(location.hash.slice(1));
+  const id=params.get('entry');
+  for(const mode of ['recorded','published']){
+    const month=params.get(mode);
+    if(month&&/^\d{4}-(0[1-9]|1[0-2])$/.test(month)&&month>=archive.start.slice(0,7)&&month<=latest.slice(0,7)){
+      if(dialog.open)dialog.close();
+      reset(false);state.mode=mode;resetDates();setMonth(month);return;
+    }
+  }
   if(byId.has(id))details(byId.get(id));
   else if(dialog.open)dialog.close();
 }
@@ -236,8 +261,7 @@ $('toggleDates').onclick=()=>{
 };
 function setMonth(month){
   state.month=month;
-  const {days,unknown}=matching();
-  renderDates(days,unknown);
+  $('thismonth').click();
 }
 $('month').onchange=e=>setMonth(e.target.value);
 $('prev').onclick=()=>setMonth(plusMonth(state.month,-1));
@@ -259,7 +283,11 @@ for(const f of ['start','end'])$(f).onchange=()=>{
 };
 $('reset').onclick=reset;
 $('query').oninput=render;
-$('format').onchange=$('kind').onchange=render;
+$('format').onchange=render;
+$('kind').onchange=()=>{
+  if($('kind').value==='retrospective'&&recorded()){state.mode='published';resetDates()}
+  render();
+};
 $('saved').onclick=()=>{state.saved=!state.saved;render()};
 document.addEventListener('keydown',e=>{
   if(e.key==='/'&&!dialog.open&&!['INPUT','SELECT','TEXTAREA'].includes(document.activeElement.tagName)){
@@ -271,7 +299,14 @@ document.addEventListener('click',e=>{
   if(!b)return;
   const d=b.dataset;
   if(d.mode&&d.mode!==state.mode){
-    state.mode=d.mode;resetDates();render();
+    const month=state.month;
+    const wholeMonth=!state.day&&$('start').value===month+'-01'&&
+      $('end').value===[bounds()[1],lastOf(month)].sort()[0];
+    state.mode=d.mode;resetDates();
+    if(wholeMonth&&month>=bounds()[0].slice(0,7)&&month<=bounds()[1].slice(0,7))setMonth(month);
+    else render();
+  }else if(d.month){
+    dialog.close();reset();setMonth(d.month);
   }else if(d.day){
     if(state.day===d.day){state.day='';}
     else{
@@ -287,6 +322,9 @@ document.addEventListener('click',e=>{
     $('subjects').querySelector('[data-subject="'+d.subject+'"]').focus({preventScroll:true});
   }else if('report' in d){
     dialog.close();reset();state.report=Number(d.report);state.route=!!d.route;
+    if(items.some(i=>i.events.some(e=>e.report===state.report&&e.role==='retrospective'))){
+      state.mode='published';resetDates();
+    }
     state.month=reports[state.report].date.slice(0,7);render();
     $('results').scrollIntoView({block:'start'});
   }else if(d.id){

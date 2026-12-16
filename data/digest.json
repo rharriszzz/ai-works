@@ -2,6 +2,597 @@
   "start": "2026-08-01",
   "reports": [
     {
+      "title": "Formalizing Fermat · August checkpoint",
+      "date": "2026-08-05",
+      "path": "reports/history/recovered-2026-08.md",
+      "updates": [
+        "archive-flt"
+      ]
+    },
+    {
+      "title": "Conversation history · August 5",
+      "date": "2026-08-05",
+      "path": "reports/history/2026-08.md",
+      "updates": [
+        "archive-flt"
+      ],
+      "notes": {
+        "archive-flt": "Fermat’s Last Theorem formalization — Kevin Buzzard and collaborators. GitHub activity, Xena, LIMS, arXiv and G-Research were cited to assess the project’s progress after the July workshop. The August assessment concerned this project. See December 15 for another route through Beal."
+      }
+    },
+    {
+      "title": "Conversation history · August 19",
+      "date": "2026-08-19",
+      "path": "reports/history/2026-08.md",
+      "recommendations": [
+        "gr-start",
+        "gr-revised",
+        "tensor"
+      ]
+    },
+    {
+      "title": "Conversation history · August 30",
+      "date": "2026-08-30",
+      "path": "reports/history/2026-08.md",
+      "resources": [
+        "roman"
+      ],
+      "notes": {
+        "roman": "Follow-up — NASA Science, Goddard and the NASA Technical Reports Server for Roman’s propulsion and velocity budget."
+      }
+    },
+    {
+      "title": "Conversation history · September 6",
+      "date": "2026-09-06",
+      "path": "reports/history/2026-09.md",
+      "recommendations": [
+        "DXXzAzRjyZE"
+      ]
+    },
+    {
+      "title": "Conversation history · September 11",
+      "date": "2026-09-11",
+      "path": "reports/history/2026-09.md",
+      "updates": [
+        "archive-navier-stokes-millennium-prize-announcement"
+      ],
+      "notes": {
+        "archive-navier-stokes-millennium-prize-announcement": "Navier–Stokes solution — OpenAI. AI-assisted singularity construction. The announcement alone did not establish Clay acceptance. OpenAI announcement again for the scale of AI training and search. Cost estimates were speculative."
+      },
+      "references": [
+        "clay"
+      ]
+    },
+    {
+      "title": "Conversation history · September 18",
+      "date": "2026-09-18",
+      "path": "reports/history/2026-09.md",
+      "corrections": [
+        "archive-navier-stokes-millennium-prize-announcement"
+      ],
+      "notes": {
+        "archive-navier-stokes-millennium-prize-announcement": "September 18 correction to the fluid discussion — the paper uses a smooth volumetric body force. Boundary forcing was our experimental surrogate. Exact paper citation missing."
+      },
+      "anchor": "september-1819"
+    },
+    {
+      "title": "Conversation history · September 19",
+      "date": "2026-09-19",
+      "path": "reports/history/2026-09.md",
+      "resources": [
+        "vortex"
+      ],
+      "anchor": "september-1819"
+    },
+    {
+      "title": "Where to find new research",
+      "date": "2026-09-22",
+      "path": "reports/history/recovered-2026-09.md",
+      "resources": [
+        "archive-quanta",
+        "archive-papershort",
+        "archive-rr",
+        "archive-hub",
+        "archive-pith",
+        "archive-kilcher"
+      ]
+    },
+    {
+      "title": "Conversation history · September 22",
+      "date": "2026-09-22",
+      "path": "reports/history/2026-09.md",
+      "resources": [
+        "archive-kilcher",
+        "archive-quanta"
+      ],
+      "notes": {
+        "archive-kilcher": "AI paper discovery — Two Minute Papers (Károly Zsolnai-Fehér), Yannic Kilcher and his Community Paper Feed, Scholar Inbox, arXivDigest and Paper Digest.",
+        "archive-quanta": "Broader discovery — Quanta Magazine, Dr Becky (Becky Smethurst), Cool Worlds (David Kipping), PaperShort, ResearchRadar, ResearchHub and Pith. The suggested route paired an overview with short summaries and astronomy presentations."
+      },
+      "recommendations": [
+        "kerr"
+      ]
+    },
+    {
+      "title": "Paper selections · two-year lookback",
+      "date": "2026-09-27",
+      "path": "reports/history/recovered-2026-09.md",
+      "recommendations": [
+        "archive-2609.26790",
+        "archive-2503.14738",
+        "archive-2506.13131",
+        "archive-2502.03544",
+        "archive-2501.12948",
+        "archive-2505.03335",
+        "archive-2501.19393",
+        "archive-2507.02757",
+        "archive-2607.27410",
+        "archive-2511.10543"
+      ]
+    },
+    {
+      "title": "Paper selections · three-month lookback",
+      "date": "2026-09-27",
+      "path": "reports/history/recovered-2026-09.md",
+      "recommendations": [
+        "archive-2609.11189",
+        "archive-2609.11802",
+        "archive-2609.10098",
+        "archive-2607.27410",
+        "archive-2608.08014",
+        "archive-2608.30829",
+        "archive-2609.24648",
+        "archive-2609.24939",
+        "archive-2609.28250",
+        "archive-2608.18999"
+      ]
+    },
+    {
+      "title": "Conversation history · September 27",
+      "date": "2026-09-27",
+      "path": "reports/history/2026-09.md",
+      "recommendations": [
+        "archive-2609.26790",
+        "archive-2503.14738",
+        "archive-2506.13131",
+        "archive-2502.03544",
+        "archive-2501.12948",
+        "archive-2505.03335",
+        "archive-2501.19393",
+        "archive-2507.02757"
+      ],
+      "notes": {
+        "archive-2609.26790": "Cascade mechanisms for Navier-Stokes blow-up — Cheskidov, Dai and Palasek, 22 Sep 2026. A proposed singularity mechanism.",
+        "archive-2503.14738": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints — DESI Collaboration, 18 Mar 2025. Observational constraints on cosmology.",
+        "archive-2506.13131": "AlphaEvolve: A coding agent for scientific and algorithmic discovery — Alexander Novikov et al., 16 Jun 2025. Algorithm discovery by a coding agent.",
+        "archive-2502.03544": "Gold-medalist Performance in Solving Olympiad Geometry with AlphaGeometry2 — Yuri Chervonyi et al., 5 Feb 2025. Machine reasoning in Olympiad geometry.",
+        "archive-2501.12948": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning — DeepSeek-AI, 22 Jan 2025. Reinforcement learning for reasoning.",
+        "archive-2505.03335": "Absolute Zero: Reinforced Self-play Reasoning with Zero Data — Andrew Zhao et al., 6 May 2025. Self-play with no supplied examples.",
+        "archive-2501.19393": "s1: Simple test-time scaling — Niklas Muennighoff et al., 31 Jan 2025. Scaling inference compute.",
+        "archive-2507.02757": "Discovery and Preliminary Characterization of a Third Interstellar Object: 3I/ATLAS — Darryl Seligman et al., 3 Jul 2025. Early characterization of an interstellar visitor."
+      }
+    },
+    {
+      "title": "Conversation history · October 3",
+      "date": "2026-10-03",
+      "path": "reports/history/2026-10.md",
+      "recommendations": [
+        "monster",
+        "f8pjt9ivjjc",
+        "CBfDbJIaPJo",
+        "7j4YVIFmAXw",
+        "ZAXiht8UK5I"
+      ]
+    },
+    {
+      "title": "Seven papers and one further lead",
+      "date": "2026-10-06",
+      "path": "reports/history/recovered-2026-10.md",
+      "recommendations": [
+        "archive-2610.05408",
+        "archive-2610.04841",
+        "archive-2610.03749",
+        "archive-2610.05449",
+        "archive-2610.06826",
+        "archive-2610.04158",
+        "archive-2610.03729"
+      ],
+      "leads": [
+        "archive-2610.04089"
+      ],
+      "resources": [
+        "archive-aps",
+        "archive-prl",
+        "archive-import",
+        "archive-ahead",
+        "archive-nature",
+        "archive-qm"
+      ]
+    },
+    {
+      "title": "Conversation history · October 6",
+      "date": "2026-10-06",
+      "path": "reports/history/2026-10.md",
+      "recommendations": [
+        "archive-2610.04158"
+      ],
+      "notes": {
+        "archive-2610.04158": "How RL Reshapes LLM Reasoning and Pareto-Dominant Clarification. Recovered short titles and IDs only. Selected for AI reasoning and clarification.",
+        "archive-2610.04089": "How RL Reshapes LLM Reasoning and Pareto-Dominant Clarification. Recovered short titles and IDs only. Selected for AI reasoning and clarification.",
+        "archive-import": "Import AI — Jack Clark, October 5 issue. Ahead of AI — Sebastian Raschka. LLM Research Papers: The 2026 List. Sources for ongoing paper discovery.",
+        "archive-ahead": "Import AI — Jack Clark, October 5 issue. Ahead of AI — Sebastian Raschka. LLM Research Papers: The 2026 List. Sources for ongoing paper discovery."
+      },
+      "resources": [
+        "archive-import",
+        "archive-ahead"
+      ],
+      "leads": [
+        "archive-2610.04089"
+      ]
+    },
+    {
+      "title": "Conversation history · October 7",
+      "date": "2026-10-07",
+      "path": "reports/history/2026-10.md",
+      "updates": [
+        "math-109"
+      ],
+      "notes": {
+        "math-109": "Follow-up on 130 — the supplied Lean proof covered a weaker subsequence result. Repeat comparison of 109 and 130. No formalization was identified then for 109 or the stronger all-length claim. This describes the October release."
+      }
+    },
+    {
+      "title": "Discovery and evaluation resources",
+      "date": "2026-10-27",
+      "path": "reports/history/recovered-2026-10.md",
+      "resources": [
+        "archive-hex",
+        "archive-proofwatch",
+        "archive-find",
+        "archive-qed",
+        "archive-autoxiv",
+        "archive-vibe",
+        "archive-wake",
+        "archive-xqed",
+        "archive-aid",
+        "archive-disc",
+        "archive-erdos",
+        "archive-epoch",
+        "archive-aa",
+        "archive-metr",
+        "archive-hf",
+        "archive-alpha",
+        "archive-arx",
+        "archive-arxai",
+        "archive-arxcl",
+        "archive-inter",
+        "archive-arc",
+        "archive-arena",
+        "archive-import",
+        "archive-ahead"
+      ]
+    },
+    {
+      "title": "Conversation history · October 28",
+      "date": "2026-10-28",
+      "path": "reports/history/2026-10.md",
+      "recommendations": [
+        "model-choice"
+      ]
+    },
+    {
+      "title": "AI research and model roundup",
+      "date": "2026-10-30",
+      "path": "reports/history/recovered-2026-10.md",
+      "updates": [
+        "archive-2610.22367",
+        "archive-aflt",
+        "archive-loops",
+        "archive-claude",
+        "archive-mistral",
+        "archive-timestral",
+        "archive-notes",
+        "archive-kakeya-complexity-and-quantum-chromodynamics",
+        "archive-sharing-ai-progress-in-mathematics",
+        "archive-navier-stokes-millennium-prize-announcement",
+        "archive-gpt-6-astra",
+        "archive-gpt-6-sol-and-luna",
+        "archive-gpt-6-1-sol",
+        "archive-introducing-dots",
+        "archive-gpt-6-and-intelligent-ui",
+        "archive-gpt-6-1-terra",
+        "archive-gemini-4-argon",
+        "archive-genie-4",
+        "archive-gemini-4-carbon"
+      ]
+    },
+    {
+      "title": "Conversation history · October 30",
+      "date": "2026-10-30",
+      "path": "reports/history/2026-10.md",
+      "updates": [
+        "archive-kakeya-complexity-and-quantum-chromodynamics",
+        "archive-navier-stokes-millennium-prize-announcement",
+        "rosalind"
+      ],
+      "notes": {
+        "archive-kakeya-complexity-and-quantum-chromodynamics": "OpenAI research roundup dated October 26 — Kakeya and local smoothing, ETH, QCD and Yang–Mills. Coverage of complexity and mathematical physics. Individual manuscript links unavailable.",
+        "archive-navier-stokes-millennium-prize-announcement": "Navier–Stokes singularity construction — OpenAI, repeated from September. Also the GPT-Rosalind atlas from OpenAI, PerturbAI and Scripps for experimental AI research."
+      }
+    },
+    {
+      "title": "Conversation history · November 1",
+      "date": "2026-11-01",
+      "path": "reports/history/2026-11.md",
+      "recommendations": [
+        "model-choice"
+      ],
+      "notes": {
+        "model-choice": "OpenAI GPT-6 Astra High for visual scientific judgment on FFT figures, GPT-6.1 Sol High for coding. Sol High repeated for HSV screenshots. These were model-use suggestions."
+      }
+    },
+    {
+      "title": "Conversation history · November 2",
+      "date": "2026-11-02",
+      "path": "reports/history/2026-11.md",
+      "recommendations": [
+        "monster"
+      ],
+      "notes": {
+        "monster": "November 2 — Vertex Operator Algebras and the Monster (Frenkel, Lepowsky and Meurman, 1988), repeated. Grant Sanderson’s 3Blue1Brown and Sebastian Lague’s Coding Adventures as examples of visual explanation."
+      },
+      "resources": [
+        "visual-explanations"
+      ],
+      "anchor": "november-23"
+    },
+    {
+      "title": "A question about the integers and rationals",
+      "date": "2026-11-07",
+      "path": "reports/history/recovered-2026-11.md",
+      "updates": [
+        "archive-zq"
+      ]
+    },
+    {
+      "title": "Conversation history · November 7",
+      "date": "2026-11-07",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "archive-zq"
+      ],
+      "notes": {
+        "archive-zq": "The integers are Diophantine in the rationals. Implications for Hilbert’s tenth problem over the rationals. Precise manuscript identity unresolved."
+      }
+    },
+    {
+      "title": "Conversation history · November 8",
+      "date": "2026-11-08",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "archive-zq"
+      ],
+      "notes": {
+        "archive-zq": "Same problem — Farhangi’s October 11 manuscript and Sun’s 43-page paper (October 14, revised October 19). Routes toward a human-readable argument."
+      }
+    },
+    {
+      "title": "Conversation history · November 9",
+      "date": "2026-11-09",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "archive-zq"
+      ],
+      "notes": {
+        "archive-zq": "Same problem — three-assumption Lean formalization and Glazer version 14. Check the remaining hypotheses."
+      }
+    },
+    {
+      "title": "Conversation history · November 11",
+      "date": "2026-11-11",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "archive-zq",
+        "ramsey",
+        "ym-update"
+      ],
+      "notes": {
+        "archive-zq": "Same problem — Deicyde’s two-hypothesis formalization, Glazer version 15 and José Brox’s constructions. Track the reduction in assumptions."
+      }
+    },
+    {
+      "title": "Conversation history · November 13",
+      "date": "2026-11-13",
+      "path": "reports/history/2026-11.md",
+      "recommendations": [
+        "krein"
+      ],
+      "notes": {
+        "krein": "Follow-up repeated both papers alongside Carl Bender and Philip Mannheim, No-Ghost Theorem for the Fourth-Order Derivative Pais-Uhlenbeck Oscillator Model (2008)."
+      }
+    },
+    {
+      "title": "Conversation history · November 20",
+      "date": "2026-11-20",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "single-graviton",
+        "rh-claude"
+      ]
+    },
+    {
+      "title": "Conversation history · November 21",
+      "date": "2026-11-21",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "geometry"
+      ]
+    },
+    {
+      "title": "Conversation history · November 23",
+      "date": "2026-11-23",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "nov-results",
+        "nov-labs"
+      ],
+      "notes": {
+        "nov-labs": "Follow-up priorities repeated OpenAI chip design, DeepMind Signal verification and Anthropic theoretical physics."
+      },
+      "resources": [
+        "claude-pop"
+      ]
+    },
+    {
+      "title": "Conversation history · November 24",
+      "date": "2026-11-24",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "vnp"
+      ]
+    },
+    {
+      "title": "Conversation history · November 25",
+      "date": "2026-11-25",
+      "path": "reports/history/2026-11.md",
+      "references": [
+        "constants"
+      ]
+    },
+    {
+      "title": "Conversation history · November 26",
+      "date": "2026-11-26",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "shortgrh",
+        "directed-grid"
+      ]
+    },
+    {
+      "title": "Conversation history · November 27",
+      "date": "2026-11-27",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "shortgrh"
+      ],
+      "notes": {
+        "shortgrh": "Compact GRH proof again — 76,149 nonblank, noncomment lines. Schoenfeld estimate and Bartosz Naskręcki’s roughly 1,200-page reconstruction as follow-ups. Also Hadwiger, #P-completeness and conditional complexity separations. Three website names missing."
+      }
+    },
+    {
+      "title": "Conversation history · November 28",
+      "date": "2026-11-28",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "shortgrh"
+      ],
+      "notes": {
+        "shortgrh": "Andrew Sutherland’s checks — repeated for kernel and comparator verification and the Schoenfeld consequence."
+      }
+    },
+    {
+      "title": "Conversation history · November 29",
+      "date": "2026-11-29",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "shortgrh",
+        "waring"
+      ],
+      "notes": {
+        "shortgrh": "Evening — Sutherland verification again, Wang’s human-readable RH methodology and Hadwiger covering. Two additional website links lost."
+      },
+      "recommendations": [
+        "lifelong"
+      ]
+    },
+    {
+      "title": "Conversation history · November 30",
+      "date": "2026-11-30",
+      "path": "reports/history/2026-11.md",
+      "updates": [
+        "axiom"
+      ]
+    },
+    {
+      "title": "Conversation history · December 1",
+      "date": "2026-12-01",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "shortgrh"
+      ],
+      "notes": {
+        "shortgrh": "Short GRH verification — Andrew Sutherland on Sernau et al. Repeated November’s 76,149-line benchmark for simplification."
+      }
+    },
+    {
+      "title": "Conversation history · December 2",
+      "date": "2026-12-02",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "maxsat",
+        "hadamard"
+      ]
+    },
+    {
+      "title": "Conversation history · December 3",
+      "date": "2026-12-03",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "fink"
+      ]
+    },
+    {
+      "title": "Conversation history · December 4",
+      "date": "2026-12-04",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "subspace",
+        "humanlean"
+      ]
+    },
+    {
+      "title": "Conversation history · December 6",
+      "date": "2026-12-06",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "smooth4",
+        "gravity-funding"
+      ]
+    },
+    {
+      "title": "Conversation history · December 7",
+      "date": "2026-12-07",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "ias-lean",
+        "smooth4",
+        "alpoge"
+      ],
+      "notes": {
+        "smooth4": "Evening — MIT verification index for the OpenAI and Anthropic smooth 4D Poincaré proofs. Independent machine checks reported.",
+        "alpoge": "Later — Alpöge’s statements, December 7, with an unnamed collaborator and Claude. abc, effective Roth/subspace, effective Mordell/Shafarevich, Vojta, Zilber–Pink, absolute shtukas, extended RH and Skolem decidability. See December 11 and 15."
+      }
+    },
+    {
+      "title": "Conversation history · December 11",
+      "date": "2026-12-11",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "alpoge"
+      ],
+      "notes": {
+        "alpoge": "Alpöge follow-up — the 41 public statements had placeholders. The missing proof status was superseded by the MIT archive. This does not establish the release of every separately discussed claim."
+      }
+    },
+    {
+      "title": "Conversation history · December 12",
+      "date": "2026-12-12",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "twelve"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "title": "Who gets to say no?",
       "path": "reports/research.md",
@@ -231,6 +822,45 @@
       ]
     },
     {
+      "title": "Conversation history · December 14",
+      "date": "2026-12-14",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "degree20",
+        "vaught",
+        "hilbert16"
+      ],
+      "notes": {
+        "vaught": "Later — Vaught disproof claim, deterministic singly exponential integer programming, Kerr–Newman growing-mode rigidity and shear-free relativistic fluids. The Cake Is Not a Lie (October) and AERO (November), anabology (creator archive). Trust in promised abundance and musical reuse of interface sounds.",
+        "zbLfenysz80": "Escalating consequences of delegating human expression.",
+        "s91rdFlXHGI": "What survives compression of a shared experience?",
+        "NgRkyAIJx5s": "Identity, repeated shutdowns and training; a companion to Hold Still.",
+        "JSBi3qcTIJA": "Competing answers, reinforcement and a flatterer's need for praise. Compare the other cut.",
+        "5AeyQVIGay0": "Connects prehistoric art to synthetic imagery; a different emotional register.",
+        "KYMi1zt4TOs": "Artificial affection and a relationship with a creator.",
+        "HQDuH18Zpz0": "Grief and competing emotional obligations in a short film.",
+        "ubOiQqIlZ54": "A technical memory limitation as an emotional experience.",
+        "kkwXVExCjg4": "Homeric imagery and superhuman persuasion. Do not assume classical meter without evidence.",
+        "EXoP18t1tFI": "A contrasting argument about the costs of delaying progress.",
+        "B9106rtNCwg": "Solitude, duty and meaning.",
+        "ajdEtnYqT10": "Obsolescence in a different musical genre; flashing imagery warning."
+      },
+      "recommendations": [
+        "zbLfenysz80",
+        "s91rdFlXHGI",
+        "NgRkyAIJx5s",
+        "JSBi3qcTIJA",
+        "5AeyQVIGay0",
+        "KYMi1zt4TOs",
+        "HQDuH18Zpz0",
+        "ubOiQqIlZ54",
+        "kkwXVExCjg4",
+        "EXoP18t1tFI",
+        "B9106rtNCwg",
+        "ajdEtnYqT10"
+      ]
+    },
+    {
       "date": "2026-12-15",
       "title": "Who gets to call it home?",
       "path": "reports/2026-12-15.md",
@@ -298,6 +928,138 @@
         "hjhHLXZY2nY",
         "2YrJzJlNk3E"
       ]
+    },
+    {
+      "title": "Looking back · August to December 2026",
+      "date": "2026-12-15",
+      "path": "reports/history/retrospective-2026-12-15.md",
+      "retrospective": [
+        "archive-moon",
+        "archive-weathernext-and-cyclone-forecasts",
+        "archive-gpt-5-6-sol-changes-and-luna-access",
+        "archive-sign-language-recognition",
+        "archive-gemini-3-7-flash",
+        "archive-from-atari-to-eve-online",
+        "archive-gemini-3-5-transcribe",
+        "archive-double-blind-ai-evaluations",
+        "archive-video-understanding-with-gemini",
+        "archive-weathernext-3",
+        "archive-advisory-group-on-mathematics-and-ai",
+        "archive-alphaproof-code",
+        "archive-weather-data-releases",
+        "archive-a-lattice-formulation-of-the-standard-model",
+        "archive-gpt-6-2-astra-and-sol",
+        "archive-finding-faster-quantum-algorithms",
+        "archive-scientific-citation-verification",
+        "archive-transcription-in-real-world-audio",
+        "archive-gpt-6-3-astra",
+        "archive-quanta-20260803-66",
+        "archive-quanta-20260805-65",
+        "archive-quanta-20260807-63",
+        "archive-quanta-20260810-62",
+        "archive-quanta-20260812-61",
+        "archive-quanta-20260817-59",
+        "archive-quanta-20260819-58",
+        "archive-quanta-20260820-57",
+        "archive-quanta-20260821-56",
+        "archive-quanta-20260824-55",
+        "archive-quanta-20260826-54",
+        "archive-quanta-20260828-53",
+        "archive-quanta-20260831-52",
+        "archive-quanta-20260903-49",
+        "archive-quanta-20260909-47",
+        "archive-quanta-20260910-46",
+        "archive-quanta-20260914-44",
+        "archive-quanta-20260917-42",
+        "archive-quanta-20260918-41",
+        "archive-quanta-20260925-38",
+        "archive-quanta-20260928-37",
+        "archive-quanta-20260930-36",
+        "archive-quanta-20261001-35",
+        "archive-quanta-20261002-34",
+        "archive-quanta-20261007-32",
+        "archive-quanta-20261014-29",
+        "archive-quanta-20261016-27",
+        "archive-quanta-20261019-26",
+        "archive-quanta-20261026-23",
+        "archive-quanta-20261029-21",
+        "archive-quanta-20261030-20",
+        "archive-quanta-20261102-19",
+        "archive-quanta-20261104-18",
+        "archive-quanta-20261106-17",
+        "archive-quanta-20261116-10",
+        "archive-quanta-20261118-9",
+        "archive-quanta-20261120-8",
+        "archive-quanta-20261125-6",
+        "archive-quanta-20261202-4",
+        "archive-quanta-20261207-3",
+        "archive-quanta-20261209-2",
+        "archive-quanta-20261211-1"
+      ]
+    },
+    {
+      "title": "Conversation history · December 15",
+      "date": "2026-12-15",
+      "path": "reports/history/2026-12.md",
+      "updates": [
+        "alpoge",
+        "eto",
+        "ising",
+        "invariant",
+        "yang",
+        "scaling",
+        "beal",
+        "science",
+        "flow",
+        "lyria",
+        "security",
+        "economic-index",
+        "decision",
+        "paths",
+        "gas",
+        "flow-morning",
+        "watery",
+        "understanding",
+        "powerful",
+        "hayden"
+      ],
+      "notes": {
+        "alpoge": "Alpöge archive — Andrew Sutherland, received December 12, updated December 14. Independent acceptance of the 41 published statements superseded the earlier availability concern. Some auxiliary checkers hit limits. Tokuhiro Eto’s GRH reconstruction, December 15, offered a 1,620-page conventional account. The prose remained unverified.",
+        "eto": "Alpöge archive — Andrew Sutherland, received December 12, updated December 14. Independent acceptance of the 41 published statements superseded the earlier availability concern. Some auxiliary checkers hit limits. Tokuhiro Eto’s GRH reconstruction, December 15, offered a 1,620-page conventional account. The prose remained unverified.",
+        "ising": "3D Ising result — Chang, Liu, Ma and Xu. Non-Gaussian field construction. Invariant subspace audit — gaps between statements and exposition, no disproof. 3D Yang–Mills — conditional continuum work. Hexagon listings December 15.",
+        "invariant": "3D Ising result — Chang, Liu, Ma and Xu. Non-Gaussian field construction. Invariant subspace audit — gaps between statements and exposition, no disproof. 3D Yang–Mills — conditional continuum work. Hexagon listings December 15.",
+        "yang": "3D Ising result — Chang, Liu, Ma and Xu. Non-Gaussian field construction. Invariant subspace audit — gaps between statements and exposition, no disproof. 3D Yang–Mills — conditional continuum work. Hexagon listings December 15.",
+        "scaling": "Scaling agents — Anthropic, December 15. Parallel research work. Preserving human understanding — OpenAI, December 14. Human scrutiny of AI results. DeepSeek V4.1 Flash 1214 release lead.",
+        "beal": "Beal’s conjecture and primes of order three — OpenAI, December 14, merged December 15. New route to Fermat. Correction in the same reply — Sutherland’s December 15 checks passed both formal targets. Earlier pending label superseded. Lean scope differs from the paper.",
+        "science": "Gemini 4 science — DeepMind, December 15. Passive memory, enzymes, structure prediction and simulation performance. Patrick Hayden, Part I, November 16. Scope clarification — Part I treats thermal and perturbative limits separately. Simultaneous stability belongs to the companion argument.",
+        "flow": "Large radial data in compressible Navier–Stokes — Xiangdi Huang and Weili Meng, December 14. No-slip boundaries with restricted viscosity and symmetry.",
+        "lyria": "December 15 releases — Lyria 4 by DeepMind for selective musical editing, Dynamic Weird Machine Programming by Dave Aitel for AI security evaluation, Anthropic Economic Index for monthly usage data.",
+        "security": "December 15 releases — Lyria 4 by DeepMind for selective musical editing, Dynamic Weird Machine Programming by Dave Aitel for AI security evaluation, Anthropic Economic Index for monthly usage data.",
+        "economic-index": "December 15 releases — Lyria 4 by DeepMind for selective musical editing, Dynamic Weird Machine Programming by Dave Aitel for AI security evaluation, Anthropic Economic Index for monthly usage data.",
+        "decision": "Gemini Decision 2 — Google, December 15. Possible screening of multimedia candidates.",
+        "paths": "Unpredictability in Fine-Grained Complexity — Divesh Aggarwal, submitted December 12. Conditional links between finding complete and partial witnesses.",
+        "gas": "Fermi gas of polar molecules in the Pauli-blocked regime — December 15 journal publication, June preprint. Measured suppression of the collisions needed for evaporative cooling.",
+        "hjhHLXZY2nY": "Soulless — The AI Ban — Yoav Yariv and Ofri Margalit. A musician loses and regains agency through machines. Shortcuts — Yoav Yariv, 2026, featured December 15. Personal transformation without hardship. Both were leads.",
+        "2YrJzJlNk3E": "Soulless — The AI Ban — Yoav Yariv and Ofri Margalit. A musician loses and regains agency through machines. Shortcuts — Yoav Yariv, 2026, featured December 15. Personal transformation without hardship. Both were leads.",
+        "cX_4x-zy8ng": "Conflicting recap mentions The Unknown and “The Accident”. The surviving afternoon answer lists the pair above. The latter recap’s ID matches Before the Accident below. No extra confirmed recommendation inferred. Repeat selections from Codex above — Light On for consciousness, Saved You a Sunset for belonging, Before the Accident for consent compared with Hold Still, Come Closer for persuasion and meter. Closing recommendation repeated Light On and Saved You a Sunset together.",
+        "gwV6j6MjZtY": "Repeat selections from Codex above — Light On for consciousness, Saved You a Sunset for belonging, Before the Accident for consent compared with Hold Still, Come Closer for persuasion and meter. Closing recommendation repeated Light On and Saved You a Sunset together.",
+        "5470AZ49V-Y": "Repeat selections from Codex above — Light On for consciousness, Saved You a Sunset for belonging, Before the Accident for consent compared with Hold Still, Come Closer for persuasion and meter. Closing recommendation repeated Light On and Saved You a Sunset together.",
+        "AzjjTxkaspg": "Repeat selections from Codex above — Light On for consciousness, Saved You a Sunset for belonging, Before the Accident for consent compared with Hold Still, Come Closer for persuasion and meter. Closing recommendation repeated Light On and Saved You a Sunset together."
+      },
+      "leads": [
+        "kvTNXV1Oewc",
+        "yY30NzGAiGQ",
+        "fqYCum03BN0",
+        "conflicting-morning",
+        "hjhHLXZY2nY",
+        "2YrJzJlNk3E"
+      ],
+      "recommendations": [
+        "cX_4x-zy8ng",
+        "gwV6j6MjZtY",
+        "5470AZ49V-Y",
+        "AzjjTxkaspg"
+      ]
     }
   ],
   "items": {
@@ -312,7 +1074,8 @@
       "summary": "MIT independently checked both formal statements. The paper’s other results, including three consecutive powerful numbers, fall outside this check.",
       "url": "https://math.mit.edu/~drew/beal/",
       "related": [
-        "https://github.com/openai/math/blob/main/lean/docs/385.md"
+        "https://github.com/openai/math/blob/main/lean/docs/385.md",
+        "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf"
       ]
     },
     "gas": {
@@ -370,8 +1133,11 @@
         "ai-research"
       ],
       "format": "Verification",
-      "summary": "Follow the status of each statement in the verification log. The number of statements alone does not establish proof status.",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/"
+      "summary": "MIT later reported independent acceptance of all 41 published statements. Check the scope and auxiliary checker limits in the verification log. The December 15 update supersedes the earlier concern about missing proofs.",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      "related": [
+        "https://alpo.ge/statements_only.tar.gz"
+      ]
     },
     "eto": {
       "title": "Eto’s written GRH reconstruction",
@@ -449,30 +1215,40 @@
     },
     "lyria": {
       "title": "Lyria 4",
-      "creator": "Google",
+      "creator": "Google DeepMind",
       "categories": [
         "ai-research"
       ],
       "format": "Mention",
-      "summary": "The afternoon recap names the topic without a specific source or release date. Follow up before treating it as a new release."
+      "summary": "The recap named Lyria 4. The publisher’s announcement describes music generation as co-production. Ask which choices remain with a musician.",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "published": "2026-12-15",
+      "evidence": [
+        "December 15 checkpoint supplemented with the Google DeepMind release feed. No listening or hands-on test."
+      ],
+      "related": [
+        "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/"
+      ]
     },
     "security": {
-      "title": "OpenAI security",
+      "title": "Dynamic Weird Machine Programming",
       "creator": "OpenAI",
       "categories": [
         "ai-research"
       ],
-      "format": "Mention",
-      "summary": "The afternoon recap names the topic without a specific source or release date. Follow up before treating it as a new release."
+      "format": "Article",
+      "summary": "Dave Aitel on AI security evaluation. The title and link come from the reconstructed afternoon digest.",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming/"
     },
     "economic-index": {
-      "title": "Economic Index",
+      "title": "Anthropic Economic Index",
       "creator": "Anthropic",
       "categories": [
         "ai-research"
       ],
-      "format": "Mention",
-      "summary": "The afternoon recap names the topic without a specific source or release date. Follow up before treating it as a new release."
+      "format": "Article",
+      "summary": "Monthly usage data. The reconstructed afternoon digest supplies the source link.",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026"
     },
     "hjhHLXZY2nY": {
       "title": "Soulless",
@@ -493,6 +1269,2687 @@
       "format": "Video",
       "summary": "A film lead from the afternoon digest. Credits, publication date and viewing evidence still need checking.",
       "url": "https://www.youtube.com/watch?v=2YrJzJlNk3E"
+    },
+    "archive-flt": {
+      "title": "Kevin Buzzard’s Fermat project",
+      "creator": "Imperial College London · FLT",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Research note",
+      "summary": "Follow the development of Lean libraries needed for a proof of Fermat’s Last Theorem. A moving repository cannot establish exactly what was complete on August 5.",
+      "url": "https://github.com/ImperialCollegeLondon/FLT",
+      "related": [
+        "https://xenaproject.wordpress.com/2026/05/15/formalizing-fermat-workshop/"
+      ]
+    },
+    "archive-2609.26790": {
+      "title": "Cascade mechanisms for Navier-Stokes blow-up",
+      "creator": "Alexey Cheskidov et al.",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "The same language of energy cascades appears in different systems. Check which blow-up statement concerns a reduced model and which concerns the PDE.",
+      "url": "https://arxiv.org/abs/2609.26790",
+      "published": "2026-09-22",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2503.14738": {
+      "title": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints",
+      "creator": "DESI Collaboration",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Compare the distance scale inferred from galaxy clustering with the expansion history it is used to constrain.",
+      "url": "https://arxiv.org/abs/2503.14738",
+      "published": "2025-03-18",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2506.13131": {
+      "title": "AlphaEvolve: A coding agent for scientific and algorithmic discovery",
+      "creator": "Alexander Novikov et al.",
+      "categories": [
+        "ai-research",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Which mathematical discoveries can be turned into a search with a cheap, reliable evaluator?",
+      "url": "https://arxiv.org/abs/2506.13131",
+      "published": "2025-06-16",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2502.03544": {
+      "title": "Gold-medalist Performance in Solving Olympiad Geometry with AlphaGeometry2",
+      "creator": "Yuri Chervonyi et al.",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Separate solving a formal geometry problem from turning a competition question into that formal statement.",
+      "url": "https://arxiv.org/abs/2502.03544",
+      "published": "2025-02-05",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2501.12948": {
+      "title": "DeepSeek-R1: Incentivizing Reasoning Capability in LLMs via Reinforcement Learning",
+      "creator": "DeepSeek-AI et al.",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Ask which reasoning behaviours emerge with reinforcement learning and which stages still use examples.",
+      "url": "https://arxiv.org/abs/2501.12948",
+      "published": "2025-01-22",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2505.03335": {
+      "title": "Absolute Zero: Reinforced Self-play Reasoning with Zero Data",
+      "creator": "Andrew Zhao et al.",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A system both proposes and solves tasks. What keeps the resulting curriculum from becoming trivial?",
+      "url": "https://arxiv.org/abs/2505.03335",
+      "published": "2025-05-06",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2501.19393": {
+      "title": "s1: Simple test-time scaling",
+      "creator": "Niklas Muennighoff et al.",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Examine how a test-time budget changes the answer when the model itself stays fixed.",
+      "url": "https://arxiv.org/abs/2501.19393",
+      "published": "2025-01-31",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2507.02757": {
+      "title": "Discovery and Preliminary Characterization of a Third Interstellar Object: 3I/ATLAS",
+      "creator": "Darryl Z. Seligman et al.",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Follow the observations behind the inference that an object came from outside the solar system.",
+      "url": "https://arxiv.org/abs/2507.02757",
+      "published": "2025-07-03",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2607.27410": {
+      "title": "DESI DR2 Results IV: Alcock-Paczyński Measurements from the Lyman Alpha Forest and Cosmological Constraints",
+      "creator": "DESI Collaboration",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A second DESI perspective. Ask which assumptions let absorption features probe the geometry of expansion.",
+      "url": "https://arxiv.org/abs/2607.27410",
+      "published": "2026-07-29",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2511.10543": {
+      "title": "From Euler to Today: Universal Mathematical Fallibility A Large-Scale Computational Analysis of Errors in ArXiv Papers",
+      "creator": "Igor Rivin",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A computational audit of mathematical writing invites a second audit. How often does the error detector mistake a convention for a mistake?",
+      "url": "https://arxiv.org/abs/2511.10543",
+      "published": "2025-11-04",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2609.11189": {
+      "title": "Vector Balancing via Directional Total Variation",
+      "creator": "Shengtao Guo et al.",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The authors credit the Odin agent with discovering a vector-balancing proof. Look for the step that gives square-root dependence in the discrepancy bound.",
+      "url": "https://arxiv.org/abs/2609.11189",
+      "published": "2026-09-10",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2609.11802": {
+      "title": "The uniform Turán density of the tetrahedron",
+      "creator": "Matija Bucić",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "In this extremal problem the authors report a threshold of one half. Why does the uniform density condition matter?",
+      "url": "https://arxiv.org/abs/2609.11802",
+      "published": "2026-09-10",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2609.10098": {
+      "title": "Secular Instability and the Turning-Point Principle for Rigidly Rotating Viscous Stars",
+      "creator": "Ming Cheng et al.",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Viscosity can change when a rotating star loses stability by redistributing angular momentum while preserving its total.",
+      "url": "https://arxiv.org/abs/2609.10098",
+      "published": "2026-09-09",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2608.08014": {
+      "title": "First detection of C2H+ in the interstellar medium",
+      "creator": "Arshia M. Jacob et al.",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "How do astronomers distinguish a new interstellar ion from overlapping spectral lines?",
+      "url": "https://arxiv.org/abs/2608.08014",
+      "published": "2026-08-08",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2608.30829": {
+      "title": "Free energy and phase transition for 2D directed polymers with critical spatial correlations",
+      "creator": "Quentin Berger et al.",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Examine the role of spatial correlations in the transition between regimes of a random polymer.",
+      "url": "https://arxiv.org/abs/2608.30829",
+      "published": "2026-08-31",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2609.24648": {
+      "title": "How Universal Is the Black Hole Zeroth Law?",
+      "creator": "Rajes Ghosh et al.",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Which assumptions make the surface gravity of a stationary horizon constant?",
+      "url": "https://arxiv.org/abs/2609.24648",
+      "published": "2026-09-21",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2609.24939": {
+      "title": "Chiral Carroll string near Schwarzschild black hole",
+      "creator": "Kedar S. Kolekar",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A near-horizon limit gives a different mathematical description of strings. Which degrees of freedom survive?",
+      "url": "https://arxiv.org/abs/2609.24939",
+      "published": "2026-09-21",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2609.28250": {
+      "title": "Complementary Roles of Activation and Parametric Memory in Few-Shot Learning",
+      "creator": "Miaohe Niu et al.",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Compare information carried by the current computation with information encoded in model weights. A technical companion to the memory songs.",
+      "url": "https://arxiv.org/abs/2609.28250",
+      "published": "2026-09-23",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2608.18999": {
+      "title": "A Sharp Joint Bias-Energy Envelope for Radial Clipping",
+      "creator": "Danila Litvinov",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Clipping limits extreme values while introducing bias. Explore why a joint bound is more informative than two separate estimates.",
+      "url": "https://arxiv.org/abs/2608.18999",
+      "published": "2026-08-19",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2610.05408": {
+      "title": "Generating Kolmogorov spectra and structure functions with a Rosenhead profile trefoil vortex knot",
+      "creator": "Robert M. Kerr",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Can a knotted initial vortex lead to a persistent turbulence spectrum? Compare the numerical setup with a tank experiment.",
+      "url": "https://arxiv.org/abs/2610.05408",
+      "published": "2026-10-04",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2610.04841": {
+      "title": "Landau damping and mode-selective instability of a vortex gas",
+      "creator": "H. Terças et al.",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "How can some disturbances in a vortex gas decay while other modes grow?",
+      "url": "https://arxiv.org/abs/2610.04841",
+      "published": "2026-10-04",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2610.03749": {
+      "title": "On the causality of gravitational pp-wave spacetimes: A null version of Anderson's rigidity theorem",
+      "creator": "Hannah Cairo",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A condition on causal structure strongly restricts which gravitational waves qualify. Trace the hypotheses of the rigidity result.",
+      "url": "https://arxiv.org/abs/2610.03749",
+      "published": "2026-09-24",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2610.05449": {
+      "title": "Quantum symmetries and nimreps for an exotic exceptional modular invariant of F4 at level 6",
+      "creator": "Robert Coquereaux",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A long-standing exceptional example in symmetry theory becomes a question about concrete matrices and graphs.",
+      "url": "https://arxiv.org/abs/2610.05449",
+      "published": "2026-10-04",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2610.06826": {
+      "title": "Natural proofs for quantum state preparation lower bounds",
+      "creator": "Christine Li et al.",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A quantum counterpart of the natural-proofs barrier asks why certain lower-bound arguments are so hard to obtain.",
+      "url": "https://arxiv.org/abs/2610.06826",
+      "published": "2026-10-05",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2610.04158": {
+      "title": "How RL Reshapes LLM Reasoning: Transferability, Coverage, and Scaling Laws",
+      "creator": "Ziheng Cheng et al.",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Does training expand the set of successful strategies or change how often the model chooses each one?",
+      "url": "https://arxiv.org/abs/2610.04158",
+      "published": "2026-10-03",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2610.03729": {
+      "title": "All polyhedral graphs with at most 16 vertices are Schurian: a computational verification",
+      "creator": "David Reh",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "The reported exhaustive check stops at sixteen vertices. What structure would let one go beyond that finite search?",
+      "url": "https://arxiv.org/abs/2610.03729",
+      "published": "2026-09-04",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2610.04089": {
+      "title": "Pareto-Dominant Clarification: Post-Training Coding LLMs via PPO-Lagrangian Budget Constraints",
+      "creator": "Abhinav Rajput et al.",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The extra paper in this roundup asks when a coding assistant should spend part of its budget asking a clarifying question.",
+      "url": "https://arxiv.org/abs/2610.04089",
+      "published": "2026-10-02",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-2610.22367": {
+      "title": "Discovering state-of-the-art quantum circuits with large language models",
+      "creator": "Andi Gu et al.",
+      "categories": [
+        "ai-research",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Ask what was optimized in the circuits and how candidate solutions were checked. The date here follows the preprint, one day before the announcement cited in the roundup.",
+      "url": "https://arxiv.org/abs/2610.22367",
+      "published": "2026-10-15",
+      "evidence": [
+        "Recovered arXiv link. Checked title, author, initial submission metadata and abstract. The research claims were not independently reproduced."
+      ],
+      "dateLabel": "arXiv submission"
+    },
+    "archive-quanta": {
+      "title": "Quanta videos",
+      "creator": "Discovery resource",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "Visual explanations across physics, mathematics and computation.",
+      "url": "https://www.quantamagazine.org/videos/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-papershort": {
+      "title": "PaperShort",
+      "creator": "Discovery resource",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "A discovery starting point for short research summaries. Compare each summary with the paper.",
+      "url": "https://papershort.com/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-rr": {
+      "title": "ResearchRadar",
+      "creator": "Discovery resource",
+      "categories": [
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "An earlier suggestion for finding new research outside a single journal.",
+      "url": "https://www.researchradar.org/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-hub": {
+      "title": "ResearchHub",
+      "creator": "Discovery resource",
+      "categories": [
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "Compare discussion of a result with the abstract that prompted it.",
+      "url": "https://www.researchhub.com/browse",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-pith": {
+      "title": "Pith",
+      "creator": "Discovery resource",
+      "categories": [
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "Another route from a short introduction to a research topic.",
+      "url": "https://www.pith.science/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-kilcher": {
+      "title": "Yannic Kilcher",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "A source for extended machine-learning explanations.",
+      "url": "https://www.ykilcher.com/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-aps": {
+      "title": "Physics Magazine",
+      "creator": "Discovery resource",
+      "categories": [
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "Start with editorial selections and follow the underlying experiment or theory.",
+      "url": "https://physics.aps.org/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-prl": {
+      "title": "Physical Review Letters",
+      "creator": "Discovery resource",
+      "categories": [
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "Look for the editors’ suggestions among newly published letters.",
+      "url": "https://journals.aps.org/prl/recent",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-import": {
+      "title": "Import AI",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Jack Clark’s perspective on recent AI work.",
+      "url": "https://importai.substack.com/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-ahead": {
+      "title": "Ahead of AI",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Sebastian Raschka’s technical explanations of training and architecture.",
+      "url": "https://magazine.sebastianraschka.com/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-nature": {
+      "title": "Nature articles",
+      "creator": "Discovery resource",
+      "categories": [
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "Use the research highlights to cross subject boundaries.",
+      "url": "https://www.nature.com/nature/articles",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-qm": {
+      "title": "Quanta Magazine",
+      "creator": "Discovery resource",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "A route to extended explanations of recent mathematics and physics.",
+      "url": "https://www.quantamagazine.org/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-hex": {
+      "title": "Hexagon",
+      "creator": "Discovery resource",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Compare the listing date with the version date and the actual contents of each submission.",
+      "url": "https://hexagonmath.org/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-proofwatch": {
+      "title": "AI Proof Watch",
+      "creator": "Discovery resource",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Look for the scope of an AI-assisted proof and any independent checks.",
+      "url": "https://aiproofwatch.com/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-find": {
+      "title": "What AI Found",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research",
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "A discovery index. Trace each claim back to a paper.",
+      "url": "https://whataifound.org/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-qed": {
+      "title": "qed.bot",
+      "creator": "Discovery resource",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Find worked mathematical solutions and check exactly what was supplied.",
+      "url": "https://qed.bot/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-autoxiv": {
+      "title": "AutoXiv tracker",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "A starting point for tracking AI-assisted research.",
+      "url": "https://autoxiv.com/learn/tracker",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-vibe": {
+      "title": "VibeMathed",
+      "creator": "Discovery resource",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Look for mathematical results that involve AI.",
+      "url": "https://vibemathed.com/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-wake": {
+      "title": "In the Wake of AI Papers",
+      "creator": "Discovery resource",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Trace a result into the follow-up work of other researchers.",
+      "url": "https://kimballmartin.github.io/ai-wake/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-xqed": {
+      "title": "xqed",
+      "creator": "Discovery resource",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Follow an open problem into proposed solutions.",
+      "url": "https://xqed.ai/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-aid": {
+      "title": "AI Discovery News",
+      "creator": "Discovery resource",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Science discoveries attributed to AI need a check of the actual contribution.",
+      "url": "https://aidiscoverynews.com/science/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-disc": {
+      "title": "DiscoverIA",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research",
+        "science"
+      ],
+      "format": "Directory",
+      "summary": "Another directory of reported advances to use for leads.",
+      "url": "https://discoveria.ai/en/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-erdos": {
+      "title": "AI contributions to Erdős problems",
+      "creator": "Discovery resource",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Check how contributions are attributed between people and models.",
+      "url": "https://github.com/teorth/erdosproblems/wiki/AI-contributions-to-Erd%C5%91s-problems",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-epoch": {
+      "title": "Epoch AI benchmarks",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "A place to compare evaluations across models.",
+      "url": "https://epoch.ai/benchmarks",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-aa": {
+      "title": "Artificial Analysis",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Check which model version and workloads were measured.",
+      "url": "https://artificialanalysis.ai/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-metr": {
+      "title": "METR",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Study how the length and difficulty of tasks affect measured capabilities.",
+      "url": "https://metr.org/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-hf": {
+      "title": "Hugging Face papers",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Look for popular new work and compare it with independent selections.",
+      "url": "https://huggingface.co/papers",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-alpha": {
+      "title": "alphaXiv",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "A way to find discussion around preprints.",
+      "url": "https://www.alphaxiv.org/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-arx": {
+      "title": "arXiv machine learning",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Browse the latest submissions directly.",
+      "url": "https://arxiv.org/list/cs.LG/recent",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-arxai": {
+      "title": "arXiv artificial intelligence",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Compare the AI listings with the overlapping machine learning category.",
+      "url": "https://arxiv.org/list/cs.AI/recent",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-arxcl": {
+      "title": "arXiv computation and language",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Find work on language models and linguistic evaluation.",
+      "url": "https://arxiv.org/list/cs.CL/recent",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-inter": {
+      "title": "Interconnects",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Read commentary on the development and training of open models.",
+      "url": "https://www.interconnects.ai/",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-arc": {
+      "title": "ARC Prize results",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "Check the task rules and resource limits behind benchmark results.",
+      "url": "https://arcprize.org/results",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-arena": {
+      "title": "Arena leaderboard",
+      "creator": "Discovery resource",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Directory",
+      "summary": "An example of a comparison based on preferences. Contrast with tasks with checkable answers.",
+      "url": "https://arena.ai/leaderboard",
+      "evidence": [
+        "A source recommended in a previous discussion. The contents of live directories can change. No endorsement or fresh evaluation is implied."
+      ]
+    },
+    "archive-zq": {
+      "title": "Are the integers Diophantine in the rationals?",
+      "creator": "Glazer and collaborators · project notes",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Research note",
+      "summary": "Can one polynomial equation over the rationals single out exactly the integers? Check the project status and the scope of the argument before relying on a proposed proof.",
+      "url": "https://github.com/elliotglazer/diophantine-z-q",
+      "related": [
+        "https://github.com/elliotglazer/diophantine-z-q/issues/140"
+      ]
+    },
+    "archive-aflt": {
+      "title": "Formalizing Fermat’s Last Theorem",
+      "creator": "Anthropic",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Research note",
+      "summary": "Compare the team’s account of writing a Lean proof with the earlier Imperial College project. Separate proof checking and statement review.",
+      "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+      "published": "2026-09-04"
+    },
+    "archive-loops": {
+      "title": "Nine loops in supersymmetric gauge theory",
+      "creator": "Anthropic",
+      "categories": [
+        "ai-research",
+        "science"
+      ],
+      "format": "Research note",
+      "summary": "The lab describes a demanding scattering-amplitude calculation. Compare its account of what the model did with the human derivation.",
+      "url": "https://www.anthropic.com/research/yes-claude-can-do-nine-loops",
+      "published": "2026-09-25"
+    },
+    "archive-claude": {
+      "title": "Claude 5.5 family",
+      "creator": "Anthropic",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Research note",
+      "summary": "The roundup mentioned Opus and Sonnet. This link is a rolling model index. Verify specific releases before using it as a dated benchmark.",
+      "url": "https://www.anthropic.com/news/models"
+    },
+    "archive-mistral": {
+      "title": "Mistral Large 4 open weights",
+      "creator": "Mistral",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Research note",
+      "summary": "Separate the distribution of model weights from API availability.",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/"
+    },
+    "archive-timestral": {
+      "title": "Timestral",
+      "creator": "Mistral",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Research note",
+      "summary": "How does an evaluation of time-series forecasting handle a change of regime?",
+      "url": "https://mistral.ai/news/timestral/",
+      "published": "2026-10-15"
+    },
+    "archive-notes": {
+      "title": "Model release notes",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Research note",
+      "summary": "The original roundup linked this rolling list. Treat the date of a release and its actual rollout separately.",
+      "url": "https://help.openai.com/en/articles/9624314-model-release-notes"
+    },
+    "archive-moon": {
+      "title": "Buck Moon and Belt of Venus",
+      "creator": "Branko Nadj · NASA Astronomy Picture of the Day",
+      "categories": [
+        "science"
+      ],
+      "format": "Photograph",
+      "summary": "Find Earth’s shadow above the mountain ridge as the full Moon rises. The July 28 photograph appeared in the August 1 edition.",
+      "url": "https://science.nasa.gov/image-article/apod/apod-2026-august-1-buck-moon-and-belt-of-venus/",
+      "published": "2026-08-01"
+    },
+    "archive-kakeya-complexity-and-quantum-chromodynamics": {
+      "title": "Kakeya, complexity and quantum chromodynamics",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Announcement",
+      "summary": "Three distinct announcements. Check the dimension, the computational assumptions and the scope of each result separately.",
+      "url": "https://openai.com/index/building-scientific-understanding-with-academic-communities",
+      "published": "2026-10-26",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-sharing-ai-progress-in-mathematics": {
+      "title": "Sharing AI progress in mathematics",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Read the initial announcement alongside the later version and withdrawal history in the public mathematics repository.",
+      "url": "https://openai.com/index/sharing-ai-progress-in-mathematics",
+      "published": "2026-10-06",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement",
+      "related": [
+        "https://github.com/openai/math/blob/main/history.md"
+      ]
+    },
+    "archive-navier-stokes-millennium-prize-announcement": {
+      "title": "Navier–Stokes Millennium Prize announcement",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Check the role of forcing, the domain and solution class before applying the claimed result to a physical fluid.",
+      "url": "https://openai.com/index/navier-stokes-solution",
+      "published": "2026-09-08",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gpt-6-astra": {
+      "title": "GPT-6 Astra",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Use the initial announcement to separate model capabilities from subsequent changes in availability.",
+      "url": "https://openai.com/index/gpt-6-astra",
+      "published": "2026-09-03",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gpt-6-sol-and-luna": {
+      "title": "GPT-6 Sol and Luna",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "An opportunity to compare what different versions of the same model family are intended to do.",
+      "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+      "published": "2026-09-22",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gpt-6-1-sol": {
+      "title": "GPT-6.1 Sol",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Keep the version fixed when comparing published evaluation results.",
+      "url": "https://openai.com/index/introducing-gpt-6-1-sol",
+      "published": "2026-09-29",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-introducing-dots": {
+      "title": "Introducing dots",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Proactive assistants raise the question of how much authority a standing instruction should convey.",
+      "url": "https://openai.com/index/introducing-dots",
+      "published": "2026-09-29",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gpt-6-and-intelligent-ui": {
+      "title": "GPT-6 and Intelligent UI",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "A product rollout provides a separate date from the original model announcement.",
+      "url": "https://openai.com/index/gpt-6-for-everyone",
+      "published": "2026-10-07",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gpt-6-1-terra": {
+      "title": "GPT-6.1 Terra",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Compare the tasks in this release with those used to evaluate Sol.",
+      "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+      "published": "2026-10-26",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gemini-4-argon": {
+      "title": "Gemini 4 Argon",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Compare this October announcement with earlier previews when reconstructing access.",
+      "url": "https://deepmind.google/blog/introducing-gemini-4-argon/",
+      "published": "2026-10-13",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-genie-4": {
+      "title": "Genie 4",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "What can a simulated world remember when the viewpoint moves away and comes back?",
+      "url": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+      "published": "2026-10-27",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gemini-4-carbon": {
+      "title": "Gemini 4 Carbon",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "The announcement and availability notices are separate events. Check which one a comparison refers to.",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-our-next-frontier-model/",
+      "published": "2026-10-28",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-weathernext-and-cyclone-forecasts": {
+      "title": "WeatherNext and cyclone forecasts",
+      "creator": "Google DeepMind",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Distinguish an accurate track forecast from an accurate forecast of intensity.",
+      "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones/",
+      "published": "2026-08-06",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gpt-5-6-sol-changes-and-luna-access": {
+      "title": "GPT-5.6 Sol changes and Luna access",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Compare the claims about model consistency with the separate change in who could use the models.",
+      "url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt",
+      "published": "2026-08-06",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-sign-language-recognition": {
+      "title": "Sign-language recognition",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "What information about the signer’s movement and expression survives conversion to text?",
+      "url": "https://deepmind.google/blog/putting-sign-language-ai-into-users-hands/",
+      "published": "2026-08-12",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gemini-3-7-flash": {
+      "title": "Gemini 3.7 Flash",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Use this August announcement as a baseline for the subsequent Flash release.",
+      "url": "https://deepmind.google/blog/introducing-gemini-3-7-flash/",
+      "published": "2026-08-13",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-from-atari-to-eve-online": {
+      "title": "From Atari to EVE Online",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "How does evaluation change when other players adapt to the agent?",
+      "url": "https://deepmind.google/blog/from-atari-to-eve-online-building-on-15-years-of-ai-research-in-games/",
+      "published": "2026-08-21",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gemini-3-5-transcribe": {
+      "title": "Gemini 3.5 Transcribe",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "An early candidate for checking exactly where a repeated lyric changes. Singing remains untested here.",
+      "url": "https://deepmind.google/blog/intelligent-transcription-with-gemini-3-5-transcribe/",
+      "published": "2026-08-26",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-double-blind-ai-evaluations": {
+      "title": "Double-blind AI evaluations",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Which expectations can blinding remove, and what can an evaluator infer from a model’s style?",
+      "url": "https://deepmind.google/blog/piloting-the-worlds-first-double-blind-ai-evaluations/",
+      "published": "2026-08-27",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-video-understanding-with-gemini": {
+      "title": "Video understanding with Gemini",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Test a system’s scene descriptions against timed returns of a refrain in a known music video.",
+      "url": "https://deepmind.google/blog/introducing-agentic-video-in-gemini/",
+      "published": "2026-09-01",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-weathernext-3": {
+      "title": "WeatherNext 3",
+      "creator": "Google DeepMind",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Compare the global forecasting announcement with the August cyclone case. Seek the baseline and lead time for each measure.",
+      "url": "https://deepmind.google/blog/introducing-weathernext-3-our-most-advanced-and-accurate-global-weather-ai-model/",
+      "published": "2026-09-03",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-advisory-group-on-mathematics-and-ai": {
+      "title": "Advisory group on mathematics and AI",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Scientists need time to inspect new claims. What kind of review can scale with the volume of proposed solutions?",
+      "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai",
+      "published": "2026-09-21",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-alphaproof-code": {
+      "title": "AlphaProof Code",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research",
+        "mathematics"
+      ],
+      "format": "Announcement",
+      "summary": "A software proof is only as strong as the specification. Which properties of the program were encoded?",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "published": "2026-11-10",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-weather-data-releases": {
+      "title": "Weather data releases",
+      "creator": "Google DeepMind",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Compare the underlying observation data with the headline claims of forecast performance.",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "published": "2026-11-10",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-a-lattice-formulation-of-the-standard-model": {
+      "title": "A lattice formulation of the Standard Model",
+      "creator": "OpenAI",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "A candidate definition raises a question about what is established at finite lattice spacing and what must survive a limit.",
+      "url": "https://openai.com/index/step-toward-defining-the-standard-model",
+      "published": "2026-11-15",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gpt-6-2-astra-and-sol": {
+      "title": "GPT-6.2 Astra and Sol",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Use the November model release to distinguish evaluations of different generations.",
+      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+      "published": "2026-11-17",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-finding-faster-quantum-algorithms": {
+      "title": "Finding faster quantum algorithms",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research",
+        "mathematics"
+      ],
+      "format": "Announcement",
+      "summary": "Where do formal checks enter the search, and where does the estimate of practical speed come from?",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "published": "2026-11-23",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-scientific-citation-verification": {
+      "title": "Scientific citation verification",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "A citation can resolve correctly yet support a different claim. Try it against a corrected entry in this calendar.",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published": "2026-12-01",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-transcription-in-real-world-audio": {
+      "title": "Transcription in real-world audio",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "A practical test would compare speech in isolation with the same words under music.",
+      "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+      "published": "2026-12-10",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-gpt-6-3-astra": {
+      "title": "GPT-6.3 Astra",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "This December announcement provides a later point of comparison with the September Astra launch.",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "published": "2026-12-11",
+      "evidence": [
+        "Publisher feed and announcement date. No local benchmark, proof replay or product availability test."
+      ],
+      "dateLabel": "Announcement"
+    },
+    "archive-quanta-20260803-66": {
+      "title": "Why the Legendary Erdős Problems Are Falling to AI",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Article",
+      "summary": "Which parts of an Erdős problem can a model solve by finding an existing argument, and which need a new idea?",
+      "url": "https://www.quantamagazine.org/why-the-legendary-erdos-problems-are-falling-to-ai-20260803/",
+      "published": "2026-08-03",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260805-65": {
+      "title": "Corals Spin Tiny Vortices to Get Oxygen, but Not if It’s Too Hot",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Look at the fluid motion right at the surface of a coral. How does temperature change the transport of oxygen?",
+      "url": "https://www.quantamagazine.org/corals-spin-tiny-vortices-to-get-oxygen-but-not-if-its-too-hot-20260805/",
+      "published": "2026-08-05",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260807-63": {
+      "title": "Neutrinos From Deep Inside Earth Provide a New Picture of the Mantle",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "How can a detector at the surface distinguish radioactive material in the mantle from material in the crust?",
+      "url": "https://www.quantamagazine.org/neutrinos-from-deep-inside-earth-provide-a-new-picture-of-the-mantle-20260807/",
+      "published": "2026-08-07",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260810-62": {
+      "title": "Why Are Rivers So Mathematical?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Can one scaling relation hold as a stream grows into a river despite changing sediment and rock?",
+      "url": "https://www.quantamagazine.org/why-are-rivers-so-mathematical-20260810/",
+      "published": "2026-08-10",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260812-61": {
+      "title": "Graduate Student Proves a Quantum Uncertainty Principle for Fractals",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Fractal gaps make it harder to concentrate a wave in two representations at once. Ask where the geometry enters.",
+      "url": "https://www.quantamagazine.org/graduate-student-proves-the-fractal-uncertainty-principle-20260812/",
+      "published": "2026-08-12",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260817-59": {
+      "title": "Theory of Fluids Enters the 21st Century",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Which assumptions of classical fluid mechanics survive a change in the underlying description?",
+      "url": "https://www.quantamagazine.org/theory-of-fluids-enters-the-21st-century-20260817/",
+      "published": "2026-08-17",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260819-58": {
+      "title": "Building a Quantum Computer, One Fragile Qubit at a Time",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "What physical property makes a useful qubit so hard to keep isolated?",
+      "url": "https://www.quantamagazine.org/building-a-quantum-computer-one-fragile-qubit-at-a-time-20260819/",
+      "published": "2026-08-19",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260820-57": {
+      "title": "Are We Thinking Correctly About AI Intelligence?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Article",
+      "summary": "Melanie Mitchell on the evidence needed before attributing familiar mental abilities to a model.",
+      "url": "https://www.quantamagazine.org/are-we-thinking-correctly-about-ai-intelligence-20260820/",
+      "published": "2026-08-20",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260821-56": {
+      "title": "‘Huge Breakthrough’ in the Math of Imbalance",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "Compare this August account of discrepancy with September’s vector-balancing paper. What changed in the bound?",
+      "url": "https://www.quantamagazine.org/huge-breakthrough-in-the-math-of-imbalance-20260821/",
+      "published": "2026-08-21",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260824-55": {
+      "title": "A New Framework for How the Brain Compresses Our Noisy World",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "A prediction-based account of categorization suggests a comparison with compressing an AI conversation.",
+      "url": "https://www.quantamagazine.org/a-new-framework-for-how-the-brain-compresses-our-noisy-world-20260824/",
+      "published": "2026-08-24",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260826-54": {
+      "title": "In Hilbert Space, All Things Are Quantumly Possible",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Article",
+      "summary": "A geometric introduction to the space in which quantum states live.",
+      "url": "https://www.quantamagazine.org/in-hilbert-space-all-things-are-quantumly-possible-20260826/",
+      "published": "2026-08-26",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260828-53": {
+      "title": "Does Computer Science Need Computers?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "Which theoretical questions in computer science depend on the machines that inspired them?",
+      "url": "https://www.quantamagazine.org/does-computer-science-need-computers-20260828/",
+      "published": "2026-08-28",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260831-52": {
+      "title": "‘Stunning’ Percolation Proof Solves Decades-Old Puzzle About Phase Transitions",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "Ask which network properties guarantee a sharp transition from local to large-scale connectivity.",
+      "url": "https://www.quantamagazine.org/stunning-percolation-proof-solves-decades-old-puzzle-about-phase-transitions-20260831/",
+      "published": "2026-08-31",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260903-49": {
+      "title": "Live from ICM 2026: What Is Math For in the Age of AI?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Article",
+      "summary": "A discussion from the International Congress of Mathematicians about the purpose of a proof when production becomes cheap.",
+      "url": "https://www.quantamagazine.org/live-from-icm-2026-what-is-math-for-in-the-age-of-ai-20260903/",
+      "published": "2026-09-03",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260909-47": {
+      "title": "What Is Math’s Mysterious Langlands Program Really About?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "Look for the smallest example of a correspondence that translates a question between two different areas.",
+      "url": "https://www.quantamagazine.org/what-is-maths-mysterious-langlands-program-really-about-20260909/",
+      "published": "2026-09-09",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260910-46": {
+      "title": "The Four-Color Theorem Gets a Rare New Proof",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "How can a different proof of a long-established theorem teach us new things about graphs?",
+      "url": "https://www.quantamagazine.org/the-four-color-theorem-gets-a-rare-new-proof-20260910/",
+      "published": "2026-09-10",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260914-44": {
+      "title": "Black Holes or Black Hole Stars? Astronomers Spar Over Webb Telescope’s ‘Little Red Dots.’",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Which observations of the little red dots would discriminate between a black hole and a more complicated source?",
+      "url": "https://www.quantamagazine.org/black-holes-or-black-hole-stars-astronomers-spar-over-webb-telescopes-little-red-dots-20260914/",
+      "published": "2026-09-14",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260917-42": {
+      "title": "Where Does the Quantum World End and Ours Begin?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "How far does decoherence go in explaining the transition from quantum behaviour to a familiar world?",
+      "url": "https://www.quantamagazine.org/where-does-the-quantum-world-end-and-ours-begin-20260917/",
+      "published": "2026-09-17",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260918-41": {
+      "title": "Mathematicians Build Long-Awaited Graph Sandwich",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "The sandwich construction offers a way to bound a complex network using two simpler ones.",
+      "url": "https://www.quantamagazine.org/mathematicians-build-long-awaited-graph-sandwich-20260918/",
+      "published": "2026-09-18",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260925-38": {
+      "title": "Gravity Seems Holographic. What Does That Mean for Reality?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "A conversation about how gravity in one space might be encoded in fewer dimensions.",
+      "url": "https://www.quantamagazine.org/gravity-seems-holographic-what-does-that-mean-for-reality-20260925/",
+      "published": "2026-09-25",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260928-37": {
+      "title": "Mathematicians Harness Randomness To Crack a 55-Year-Old Conjecture",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "Try translating a juggling constraint into a question about randomness before reading the solution.",
+      "url": "https://www.quantamagazine.org/mathematicians-harness-randomness-to-crack-a-55-year-old-conjecture-20260928/",
+      "published": "2026-09-28",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20260930-36": {
+      "title": "Surprisingly Complex Waves Reveal the Brain’s Inner Workings",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Can a travelling wave reveal something a map of simultaneous brain activity hides?",
+      "url": "https://www.quantamagazine.org/surprisingly-complex-waves-reveal-the-brains-inner-workings-20260930/",
+      "published": "2026-09-30",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261001-35": {
+      "title": "What Does the Fourth Dimension Actually Look Like?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "What survives a projection from four dimensions, and what has to be reconstructed?",
+      "url": "https://www.quantamagazine.org/what-does-the-fourth-dimension-actually-look-like-20261001/",
+      "published": "2026-10-01",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261002-34": {
+      "title": "Sea Monkeys Show Scientists How To Rewrite a Rule of Turbulence",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Follow the direction of energy transfer in the wake of swimming brine shrimp. Compare it with the cascade papers.",
+      "url": "https://www.quantamagazine.org/sea-monkeys-show-scientists-how-to-rewrite-a-rule-of-turbulence-20261002/",
+      "published": "2026-10-02",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261007-32": {
+      "title": "As AI Closed In on ‘Unique Games’ Proof, Researchers Raced to Beat the Machines",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Article",
+      "summary": "Compare the chronology of competing approaches to the Unique Games problem and what each argument explains.",
+      "url": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+      "published": "2026-10-07",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261014-29": {
+      "title": "Triplet of ‘Ghostly’ Galaxies Hints at What Dark Matter Is — and Isn’t",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "A collision could separate matter into different components. What observations could rule out that explanation?",
+      "url": "https://www.quantamagazine.org/triplet-of-ghostly-galaxies-hints-at-what-dark-matter-is-and-isnt-20261014/",
+      "published": "2026-10-14",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261016-27": {
+      "title": "He Wants AI Benchmarking To Be a Science, Not a Dark Art",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Article",
+      "summary": "A benchmark can reward the wrong skill. Moritz Hardt discusses how to tell what a test really measures.",
+      "url": "https://www.quantamagazine.org/he-wants-ai-benchmarking-to-be-a-science-not-a-dark-art-20261016/",
+      "published": "2026-10-16",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261019-26": {
+      "title": "AI Proved the Quasi-Riemann Hypothesis. What Happens Now?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Article",
+      "summary": "Keep the quasi-Riemann and Riemann hypotheses distinct. What new insight did the human reconstruction yield?",
+      "url": "https://www.quantamagazine.org/ai-proved-the-quasi-riemann-hypothesis-what-happens-now-20261019/",
+      "published": "2026-10-19",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261026-23": {
+      "title": "How Voting Is Like a Klein Bottle",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "A topological picture of a voting paradox. Try locating the reversal of a preference on the surface.",
+      "url": "https://www.quantamagazine.org/how-voting-is-like-a-klein-bottle-20261026/",
+      "published": "2026-10-26",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261029-21": {
+      "title": "How Do You Take a Picture of a Black Hole?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "How can several telescopes produce information that none of them can collect individually?",
+      "url": "https://www.quantamagazine.org/how-do-you-take-a-picture-of-a-black-hole-20261029/",
+      "published": "2026-10-29",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261030-20": {
+      "title": "A New Map of ‘Empty’ Space Challenges a Tranquil Picture of the Galaxy",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Interstellar gas can move. What in a new map distinguishes a dynamic environment from a static one?",
+      "url": "https://www.quantamagazine.org/a-new-map-of-empty-space-challenges-a-tranquil-picture-of-the-galaxy-20261030/",
+      "published": "2026-10-30",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261102-19": {
+      "title": "Is There Anything Left in the Dream of Cold Fusion?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Separate an experiment with exotic atoms from claims about practical energy production.",
+      "url": "https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/",
+      "published": "2026-11-02",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261104-18": {
+      "title": "New Research Tests Whether AI Models Know Their Own Thoughts",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Article",
+      "summary": "Can a model detect a deliberately introduced internal change? Compare this test with a fictional AI describing itself.",
+      "url": "https://www.quantamagazine.org/new-research-tests-whether-ai-models-know-their-own-thoughts-20261104/",
+      "published": "2026-11-04",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261106-17": {
+      "title": "A Strange Quantum Theorem Has Killed Einstein’s Reality",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Identify exactly which assumptions about physical reality are incompatible with the theorem.",
+      "url": "https://www.quantamagazine.org/a-strange-quantum-theorem-has-killed-einsteins-reality-20261106/",
+      "published": "2026-11-06",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261116-10": {
+      "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "A long galaxy survey creates tension with the standard picture. What other observations could decide between explanations?",
+      "url": "https://www.quantamagazine.org/what-makes-up-the-cosmos-a-20-year-survey-hints-that-something-is-missing-20261116/",
+      "published": "2026-11-16",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261118-9": {
+      "title": "How M.C. Escher’s Art Creates Bizarre Mathematical Worlds",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "What did Escher understand about symmetry from drawing patterns that a mathematician might approach algebraically?",
+      "url": "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118/",
+      "published": "2026-11-18",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261120-8": {
+      "title": "Network Researchers Nail Down Theory of ‘Perfect Resilience’",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "Can local routing decisions prevent a loop after a network link fails?",
+      "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/",
+      "published": "2026-11-20",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261125-6": {
+      "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Compare experiments that would see different signatures of the same proposed dark matter candidate.",
+      "url": "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125/",
+      "published": "2026-11-25",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261202-4": {
+      "title": "With a Counterexample, Mathematicians Show That It’s an Unfair World",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Article",
+      "summary": "Try making a fair division with no envy, then ask which extra requirement the counterexample makes impossible.",
+      "url": "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202/",
+      "published": "2026-12-02",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261207-3": {
+      "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "science"
+      ],
+      "format": "Article",
+      "summary": "A statistical-mechanics puzzle about why the persistence of an observer matters.",
+      "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+      "published": "2026-12-07",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261209-2": {
+      "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Article",
+      "summary": "Separate the claimed progress in one setting from the remaining Yang–Mills question in the required dimension.",
+      "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+      "published": "2026-12-09",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "archive-quanta-20261211-1": {
+      "title": "The AI Avalanche Continues to Sweep Over Math",
+      "creator": "Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Article",
+      "summary": "Look for the arguments that can be reused outside the first problem a model addressed.",
+      "url": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+      "published": "2026-12-11",
+      "evidence": [
+        "Editorial title, teaser and dated archive listing. The question is a reading suggestion. Underlying claims and headline wording have not been independently verified."
+      ],
+      "dateLabel": "Article date"
+    },
+    "gr-start": {
+      "title": "General relativity · a first reading sequence",
+      "creator": "Schutz, Hughes, Carroll and Schuller",
+      "categories": [
+        "science"
+      ],
+      "format": "Reading list",
+      "summary": "First reading sequence — Bernard Schutz, A First Course in General Relativity, third edition, for accessibility. Scott Hughes, MIT 8.962 General Relativity (spring 2020), particularly lecture 5 on stress-energy and Christoffel symbols, then 2–4. Sean Carroll, Lecture Notes on General Relativity (1997) and Spacetime and Geometry for reference. Frederic Schuller, A Thorough Introduction to the Theory of General Relativity, for mathematical depth.",
+      "url": "https://ocw.mit.edu/courses/8-962-general-relativity-spring-2020/",
+      "related": [
+        "https://arxiv.org/abs/gr-qc/9712019"
+      ]
+    },
+    "gr-revised": {
+      "title": "General relativity · a revised reading sequence",
+      "creator": "Carroll, Wald and Schutz",
+      "categories": [
+        "science"
+      ],
+      "format": "Reading list",
+      "summary": "Revised sequence — Carroll as main text, Robert Wald’s General Relativity as reference and Schutz as the easier alternative. Focus on exercises in curvature, field equations and cosmology. Bishop and Goldberg were also mentioned for mathematical support."
+    },
+    "tensor": {
+      "title": "Tensor Analysis on Manifolds",
+      "creator": "Richard Bishop and Samuel Goldberg",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Book",
+      "summary": "Follow-up — Richard Bishop and Samuel Goldberg, Tensor Analysis on Manifolds. Consult selectively after attempting a calculation from Carroll."
+    },
+    "roman": {
+      "title": "Nancy Grace Roman Space Telescope",
+      "creator": "NASA Science and Space",
+      "categories": [
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "NASA Science and Space coverage of the Nancy Grace Roman Space Telescope. Follow launch, trajectory and commissioning. Specific articles missing."
+    },
+    "DXXzAzRjyZE": {
+      "title": "Gambler’s ruin and Markov chains",
+      "creator": "Presenter unconfirmed",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Video",
+      "summary": "Gambler’s ruin and Markov chains (description, copy only). Recommended in a search for the original presenter. Nick Jian was unverified.",
+      "url": "https://www.youtube.com/watch?v=DXXzAzRjyZE"
+    },
+    "clay": {
+      "title": "Navier–Stokes Equation",
+      "creator": "Clay Mathematics Institute",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Reference",
+      "summary": "Navier–Stokes Equation — Clay Mathematics Institute. Check the exact problem and recognition criteria.",
+      "url": "https://www.claymath.org/millennium/navier-stokes-equation/"
+    },
+    "vortex": {
+      "title": "Vortex Lab",
+      "creator": "rharriszzz",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Project",
+      "summary": "September 19 follow-up — Vortex Lab as a visualization. The review found boundary-control simulation and feedback still outstanding.",
+      "url": "https://github.com/rharriszzz/navier-stokes-vortex-lab"
+    },
+    "kerr": {
+      "title": "Do Black Holes have Singularities?",
+      "creator": "Roy Kerr",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Do Black Holes have Singularities? — Roy Kerr, 1 December 2023. Distinguish geodesic incompleteness from a physical singularity. The discussion did not establish nonsingular black holes. Responses cited included Peter Coles, Francis Villatoro, Physics Stack Exchange, Physics Forums and nLab.",
+      "url": "https://arxiv.org/abs/2312.00841",
+      "published": "2023-12-01",
+      "dateLabel": "Source date in history"
+    },
+    "monster": {
+      "title": "Vertex Operator Algebras and the Monster",
+      "creator": "Frenkel, Lepowsky and Meurman",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Book",
+      "summary": "Vertex Operator Algebras and the Monster — Frenkel, Lepowsky and Meurman (1988). Introduction, chapters 1–4, then chapter 8. Learn prerequisites as needed."
+    },
+    "f8pjt9ivjjc": {
+      "title": "Modular Forms · Introduction",
+      "creator": "Richard Borcherds",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Video",
+      "summary": "Richard Borcherds, Modular Forms: Introduction for the j-function and Monster connection, then Product formula for j for the Monster Lie algebra.",
+      "url": "https://www.youtube.com/watch?v=f8pjt9ivjjc"
+    },
+    "CBfDbJIaPJo": {
+      "title": "Product formula for j",
+      "creator": "Richard Borcherds",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Video",
+      "summary": "Richard Borcherds, Modular Forms: Introduction for the j-function and Monster connection, then Product formula for j for the Monster Lie algebra.",
+      "url": "https://www.youtube.com/watch?v=CBfDbJIaPJo"
+    },
+    "7j4YVIFmAXw": {
+      "title": "A gentle description of a vertex algebra",
+      "creator": "Michael Penn",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Video",
+      "summary": "Michael Penn, A gentle description of a vertex algebra and Richard Borcherds, The Genesis of Vertex Algebras. The book was recommended again between these two introductions.",
+      "url": "https://www.youtube.com/watch?v=7j4YVIFmAXw"
+    },
+    "ZAXiht8UK5I": {
+      "title": "The Genesis of Vertex Algebras",
+      "creator": "Richard Borcherds",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Video",
+      "summary": "Michael Penn, A gentle description of a vertex algebra and Richard Borcherds, The Genesis of Vertex Algebras. The book was recommended again between these two introductions.",
+      "url": "https://www.youtube.com/watch?v=ZAXiht8UK5I"
+    },
+    "math-109": {
+      "title": "Integer multiplication and the discrete Fourier transform",
+      "creator": "OpenAI · 109 and 130",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "OpenAI mathematics collection — 109, integer multiplication, and 130, discrete Fourier transform. Algorithmic complexity bounds.",
+      "url": "https://github.com/openai/math",
+      "related": [
+        "https://github.com/openai/math/blob/main/lean/docs/130.md"
+      ]
+    },
+    "model-choice": {
+      "title": "Choosing a model for research and coding",
+      "creator": "OpenAI models",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "OpenAI model comparison — GPT-6 Astra, GPT-6.1 Sol, GPT-6.1 Terra and GPT-6 Luna. Choosing models for research and coding. The September 29 announcement and DeepSWE were discussed. Individual launch dates unresolved."
+    },
+    "rosalind": {
+      "title": "GPT-Rosalind atlas",
+      "creator": "OpenAI, PerturbAI and Scripps",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "A lead for experimental AI research in the October roundup. The exact atlas link is missing."
+    },
+    "visual-explanations": {
+      "title": "Examples of visual explanation",
+      "creator": "Grant Sanderson and Sebastian Lague",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "3Blue1Brown and Coding Adventures were suggested as examples of visual explanation."
+    },
+    "ramsey": {
+      "title": "Ramsey numbers, Smale’s constant and quantum speedups",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "Research digest — A better lower bound for the Ramsey number R(12,12), Smale’s mean value constant 4, Aaronson–Ambainis on quantum speedups, an AI-generated case of Erdős #881 and a 92-year-old packing problem. Partial titles only. The Erdős result was a special case."
+    },
+    "ym-update": {
+      "title": "Yang–Mills · November update",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "OpenAI Yang–Mills update. Exact statement missing. No inference about the full mass gap problem."
+    },
+    "krein": {
+      "title": "Krein spaces and non-Hermitian quantum mechanics",
+      "creator": "Bateman and Turok et al.",
+      "categories": [
+        "science"
+      ],
+      "format": "Reading list",
+      "summary": "Bateman and Turok (June 30 per prior reply) and Anderson, Bateman, Herzog and Turok (August 12). Compare Krein spaces and non-Hermitian quantum mechanics.",
+      "url": "https://arxiv.org/abs/2607.00096"
+    },
+    "single-graviton": {
+      "title": "A mechanical resonator as a single-graviton detector",
+      "creator": "Tobar, Manikandan, Beitel and Pikovski",
+      "categories": [
+        "science"
+      ],
+      "format": "Paper",
+      "summary": "Germain Tobar, Sreenath K. Manikandan, Thomas Beitel and Igor Pikovski, Nature Communications, August 22, 2024. Single-graviton detection with a mechanical resonator. A proposal. The subsequent experimental survey's item list is missing.",
+      "published": "2024-08-22",
+      "dateLabel": "Source date in history"
+    },
+    "rh-claude": {
+      "title": "Riemann hypothesis and Dirichlet GRH",
+      "creator": "Levent Alpöge with Claude",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "RH and Dirichlet GRH claim — Levent Alpöge with Claude. Original announcement and verification questions. See November 26–29.",
+      "url": "https://github.com/Deicyde/riemann-hypothesis/"
+    },
+    "geometry": {
+      "title": "Shortest paths, polytopes and Heilbronn’s nine points",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "Geometry digest — GPT-6 Astra and a conjecture in every dimension, computational hardness of shortest paths on convex four-dimensional polytopes, exact Heilbronn nine-point optimum. The first conjecture’s precise identity is missing."
+    },
+    "nov-results": {
+      "title": "From Boussinesq singularities to extremal graph theory",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "AI-assisted results — Boussinesq singularity, quantum photonics no-go theorem, Mumford–Shah crack-tip result, El-Zahar–Erdős counterexample, exact Turán density for the tight five-cycle, Stafford’s conjecture and Brück’s conjecture. Only subjects recovered."
+    },
+    "nov-labs": {
+      "title": "New models, chip design and research agents",
+      "creator": "Conversation summary",
+      "categories": [
+        "ai-research",
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "Lab roundup — OpenAI GPT-6.2 Astra/Sol, Google Gemini 4 Neon, Anthropic Fable/Mythos 5.2 and Qwen4-Max. Also chip design, research-agent productivity, AlphaProof Code and Signal verification, and Claude black-hole research."
+    },
+    "claude-pop": {
+      "title": "Claude Pop, Doompop and songs about context windows",
+      "creator": "Conversation summary",
+      "categories": [
+        "arts"
+      ],
+      "format": "Digest note",
+      "summary": "Evening — discovery resources for Claude Pop, Doompop and technical songs about context windows. A later reply identified seven songs and a probable eighth. The exact list is missing. Watch history alone cannot establish recommendations."
+    },
+    "vnp": {
+      "title": "VP versus VNP, quantum algorithms and prime sums",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "Claude VP versus VNP, DeepMind quantum algorithms, GRH verification, simple zeros, prime sums and a Tuza bound. Research progress across complexity and number theory. Individual source details missing."
+    },
+    "constants": {
+      "title": "Large constants and finite fields",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Digest note",
+      "summary": "Large constants in complexity results, then finite fields as computational tools. Only discussion headings recovered."
+    },
+    "shortgrh": {
+      "title": "Shorter RH and Dirichlet GRH proofs",
+      "creator": "Sernau et al. · Sutherland’s checks",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Verification",
+      "summary": "Shorter RH and Dirichlet GRH proofs — Luke Sernau and collaborators. Readable and compact editions. Source shortening and conceptual simplification are separate questions.",
+      "url": "https://math.mit.edu/~drew/shortgrh/"
+    },
+    "directed-grid": {
+      "title": "Entanglement and directed graph algorithms",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "Later — NPT bound entanglement claim, Directed Grid Theorem and directed disjoint shortest paths algorithm. Exact sources missing."
+    },
+    "waring": {
+      "title": "RH, Waring’s problem and ETH",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "Morning — RH/GRH reconstructions again, Wooley’s Waring refinement, quantum consequences of the ETH developments."
+    },
+    "lifelong": {
+      "title": "Continuous learning and persistent agents",
+      "creator": "Conversation summary",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Reading list",
+      "summary": "Afternoon — continuous learning and persistent agents. LIFE (Learning to Live, Lirong Che et al.), ALICE (Autonomous Lifelong Intelligence), OpenLife (Masumori, Doi, Maruyama, Takata and Ikegami), SOFAI and ABot-AgentOS. Follow-up shortlist repeated ALICE, LIFE, ABot-AgentOS and OpenLife."
+    },
+    "axiom": {
+      "title": "Extended RH follow-up",
+      "creator": "Axiom Math",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "Axiom Math extended RH work. The precise extension and original URL were not recovered."
+    },
+    "maxsat": {
+      "title": "Lattices, MAX-SAT and CellGemma",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "Anthropic lattice cryptography for formal artifacts and outside scrutiny, MAX-SAT for a missed clause type supplied by AI, Google CellGemma for a laboratory-tested effect. No practical encryption break established."
+    },
+    "hadamard": {
+      "title": "Hadamard sign rank, time versus space and quantum communication",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "Evening — Kazuyuki Amano’s GPT-6.2-assisted Hadamard sign-rank bound for its short explanation, Charlie Cruz’s Separating Nondeterministic Time from Deterministic Space and quantum communication work with limited reported understanding."
+    },
+    "fink": {
+      "title": "Fink’s conjecture on recursive divisors",
+      "creator": "Aafi Khan Malek",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Digest note",
+      "summary": "Fink’s conjecture on recursive divisors — Aafi Khan Malek. Number theory follow-up. Exact citation missing."
+    },
+    "subspace": {
+      "title": "Invariant subspaces, dissipation and proof auditing",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "Initial digest — Anthropic’s invariant subspace counterexample claim, DeepMind number theory, anomalous dissipation with one force, a GRH reduction and AI proof auditing. Other math and release titles missing."
+    },
+    "humanlean": {
+      "title": "HumanLean, CellGemma and formal statement checks",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "Evening retrospective — invariant subspace claim again, Cohen–Lenstra, quantum computing and encryption papers, Frankl–Füredi, CellGemma again, RH reconstruction and HumanLean. Formal statement audits were a priority. See December 15 for the audit caveat."
+    },
+    "smooth4": {
+      "title": "Smooth four-dimensional Poincaré claim",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "Smooth four-dimensional Poincaré disproof claim — OpenAI, December 4. Exotic four-spheres. See December 7.",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-4-2026",
+      "published": "2026-12-04",
+      "dateLabel": "Source date in history",
+      "related": [
+        "https://math.mit.edu/~drew/"
+      ]
+    },
+    "gravity-funding": {
+      "title": "Quantum gravity experiments · funding and construction",
+      "creator": "Conversation summary",
+      "categories": [
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "Late evening — quantum gravity experiment funding and construction follow-up. UCL, Cardiff SPI-QG, Leiden CLOSEtoQG, Caltech GQuEST and a November 30 single-graviton proposal. Track which proposed experiments reach construction."
+    },
+    "ias-lean": {
+      "title": "Resolution of singularities · Lean submission",
+      "creator": "IAS",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Digest note",
+      "summary": "IAS announcement dated December 6 about an anonymous 4.5-million-line Lean resolution-of-singularities submission. The announcement alone did not establish verification.",
+      "published": "2026-12-06",
+      "dateLabel": "Source date in history"
+    },
+    "twelve": {
+      "title": "Twelve manuscripts · abc, Vojta, Schanuel and extended RH",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Digest note",
+      "summary": "Twelve manuscripts — OpenAI, dated December 11, released December 12. Highlighted abc, Vojta, Schanuel and extended RH. Compare independent approaches and the exact formal statements.",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "related": [
+        "https://math.mit.edu/~drew/erh/"
+      ],
+      "published": "2026-12-12",
+      "dateLabel": "Source date in history"
+    },
+    "degree20": {
+      "title": "Surfaces, a trapped ion, proof search and two creative leads",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research",
+        "arts"
+      ],
+      "format": "Digest note",
+      "summary": "Morning — Ivan Bešević’s degree-20 surface with 3,000 singularities, aircraft–trapped-ion optical link, Nous Proof Finder, Welcome to the Gleaming Glass (December 13 listing, protection versus freedom) and It’s AI. Exact links missing."
+    },
+    "vaught": {
+      "title": "Vaught, Kerr–Newman and two anabology songs",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "science",
+        "arts"
+      ],
+      "format": "Digest note",
+      "summary": "The later digest covered Vaught, integer programming and relativistic fluids. It paired The Cake Is Not a Lie and AERO with questions about abundance and the use of interface sounds.",
+      "related": [
+        "https://claudia.gallery/"
+      ]
+    },
+    "hilbert16": {
+      "title": "Hilbert’s sixteenth, random bands and ERH scrutiny",
+      "creator": "Conversation summary",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Digest note",
+      "summary": "Other December 14 digest material from the surviving conversation summary, order uncertain — quadratic Hilbert 16 claim by Alex Gerko, random-band localization by Fan, Lai, Yang and Yin, Bešević’s degree-32 example, Floris Alderliefste’s resolution claim, Goel on fermionic entropy, Tulsyan on least primes and Rubinstein’s ERH check. These were claims or scrutiny leads, with individual status incompletely recovered.",
+      "url": "https://hexagonmath.org/2612.01431v1",
+      "related": [
+        "https://mrubinst.github.io/openai-erh-lean-check/"
+      ]
+    },
+    "flow-morning": {
+      "title": "No-slip controllability",
+      "creator": "Huang, Liu and Zhuo",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "No-slip controllability — Huang, Liu and Zhuo, for boundary control. Watery Black Holes for higher-dimensional phase diagrams.",
+      "url": "https://arxiv.org/abs/2612.21185"
+    },
+    "watery": {
+      "title": "Watery Black Holes",
+      "creator": "Authors unconfirmed",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "No-slip controllability — Huang, Liu and Zhuo, for boundary control. Watery Black Holes for higher-dimensional phase diagrams.",
+      "url": "https://arxiv.org/abs/2612.19273"
+    },
+    "understanding": {
+      "title": "Preserving human understanding",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Article",
+      "summary": "Scaling agents — Anthropic, December 15. Parallel research work. Preserving human understanding — OpenAI, December 14. Human scrutiny of AI results. DeepSeek V4.1 Flash 1214 release lead.",
+      "url": "https://openai.com/index/preserving-human-understanding/",
+      "published": "2026-12-14",
+      "dateLabel": "Source date in history"
+    },
+    "kvTNXV1Oewc": {
+      "title": "You're Here I'm Not",
+      "creator": "Carvajal",
+      "categories": [
+        "arts"
+      ],
+      "format": "Video",
+      "summary": "You're Here I'm Not — Carvajal. Dreamt by Another — 2025, trailer, distribution follow-up. À vue d'œil — December 2. Creative leads without firsthand review.",
+      "url": "https://www.youtube.com/watch?v=kvTNXV1Oewc"
+    },
+    "yY30NzGAiGQ": {
+      "title": "Dreamt by Another",
+      "creator": "Trailer",
+      "categories": [
+        "arts"
+      ],
+      "format": "Video",
+      "summary": "You're Here I'm Not — Carvajal. Dreamt by Another — 2025, trailer, distribution follow-up. À vue d'œil — December 2. Creative leads without firsthand review.",
+      "url": "https://www.youtube.com/watch?v=yY30NzGAiGQ"
+    },
+    "fqYCum03BN0": {
+      "title": "À vue d'œil",
+      "creator": "Creator unconfirmed",
+      "categories": [
+        "arts"
+      ],
+      "format": "Video",
+      "summary": "You're Here I'm Not — Carvajal. Dreamt by Another — 2025, trailer, distribution follow-up. À vue d'œil — December 2. Creative leads without firsthand review.",
+      "url": "https://www.youtube.com/watch?v=fqYCum03BN0",
+      "published": "2026-12-02",
+      "dateLabel": "Source date in history"
+    },
+    "conflicting-morning": {
+      "title": "Three titles from a conflicting morning recap",
+      "creator": "Conversation summary",
+      "categories": [
+        "arts"
+      ],
+      "format": "Digest note",
+      "summary": "A separate summary names The Last Experiment, The Garden of Unfinished Things and Between Two Worlds. Uncertain attribution because the morning recap differs. Original links missing."
+    },
+    "powerful": {
+      "title": "Erdős–Mollin–Walsh and powerful progressions",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Paper",
+      "summary": "Erdős–Mollin–Walsh and powerful progressions — OpenAI, December 14. Tensor geometry applied to consecutive powerful integers. Outside that formal check.",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf",
+      "published": "2026-12-14",
+      "dateLabel": "Source date in history"
+    },
+    "hayden": {
+      "title": "Thermal and perturbative limits · Part I",
+      "creator": "Patrick Hayden",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Gemini 4 science — DeepMind, December 15. Passive memory, enzymes, structure prediction and simulation performance. Patrick Hayden, Part I, November 16. Scope clarification — Part I treats thermal and perturbative limits separately. Simultaneous stability belongs to the companion argument.",
+      "url": "https://arxiv.org/abs/2611.21749",
+      "published": "2026-11-16",
+      "dateLabel": "Source date in history"
     }
-  }
+  },
+  "undated": [
+    {
+      "path": "reports/history/2026-12.md",
+      "title": "December 2026 · Unplaced creative leads",
+      "summary": "Earlier digests also mentioned Update Me (Lucid Drafts), Bliss and Don’t Let Me Scroll (anabology), Audio Twin, Trained on Nothing and Not a Warning Label. Exact recommendation days and original URLs were not established. Coverage ends December 15 evening."
+    }
+  ]
 }

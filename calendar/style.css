@@ -127,3 +127,5 @@ aside,#results{width:100%}aside{display:flex;flex-direction:column}nav{height:58
 @media(max-width:365px){
  .links .ico{display:none}.brand{font-size:1rem}.wrap{padding-inline:12px}
 }
+#unplaced p,#unplaced button{margin-top:12px;padding:12px 16px;background:#e5f1ed;border-radius:9px;color:var(--teal)}
+#unplaced a{color:inherit;font-weight:650}

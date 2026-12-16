@@ -6,24 +6,18 @@ Use **Recorded** to find what was in a digest. Use **Published** to find works b
 
 Search titles, topics, creators, credits, notes and source URLs. A slash focuses search. Choose **Recommendations** to see explicit selections. **Reports** opens the original notes, collections and the December 15 five-video route. Click an entry for its evidence, dates, sources and a link to that entry. A saved bookmark belongs to this browser. It conveys no reaction and never enters the Git repository. **Resume in ChatGPT** provides text to paste in a new chat with access to the private repository.
 
-## Coverage at first publication
+## Coverage through December 15, 2026
 
-The December 15, 2026 build indexes nine report collections. The [December 14 ChatGPT recommendations](../reports/chatgpt-handoff-2026-12-14.md), [18-work guide](../reports/viewing-2026-12-14.md), [session 3 route](../reports/session-3-2026-12-14.md), [December 15 roundup](../reports/digest-2026-12-15.md) and [evening checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) overlap earlier studies.
+[Monthly counts, links and gaps](../reports/history/README.md) · [August recorded](https://research-calendar-rh26.rharriszzz.chatgpt.site/#recorded=2026-08) · [August published](https://research-calendar-rh26.rharriszzz.chatgpt.site/#published=2026-08)
 
-| New York report day | Distinct entries | Basis |
-|---|---:|---|
-| August 1 – December 13 | Unknown | No dated recommendations for this period were available in AI Works. |
-| December 14 | 113 | 108 uploads, four poems and one play |
-| December 15 | 33 | 15 videos and 18 additional checkpoint items, including two film leads |
+The 343 entries include 282 from the documented history, of which 91 are explicit recommendations. The remaining 61 are [retrospective selections](../reports/history/retrospective-2026-12-15.md). These appear under **Published** and in the **Retrospective** filter. The **Recorded** view starts with the historical material. A month change filters results to the whole selected month. Use **All dates** to expand the interval. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
-The 146 entries include 52 distinct items explicitly recommended in the guides or opening selections. Other entries preserve context, evidence and possible leads. A day is the date of the documented report. An item may have been suggested earlier elsewhere. We have no basis for filling empty days from release dates or view-count snapshots. Earlier ChatGPT digests can be added when reliable dated records become available.
-
-In publication mode 108 entries have known source dates on or after August 1. Another 24 have earlier dates and 14 lack precise dates. Videos use the upload date in UTC, plays use the documented premiere, and poems use the linked edition. Research items retain the date identified in the report, including submission or version dates where stated. The December 15 evening summaries carry forward ChatGPT’s evidence, including the corrected Beal status. This indexing pass performed no independent research verification.
+The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 
 ## Add or recover a report
 
 1. Save the source and the New York report date in a dated Markdown file under `reports/`. Keep distinct morning, afternoon and evening rounds if needed. Preserve earlier reports and link later corrections.
-2. Add an object to `reports` in [digest.json](../data/digest.json) with `date`, `title`, `path` and lists of item IDs by role. The roles are `recommendations`, `updates`, `readings`, `references`, `studies` and `leads`. The optional `route` lists selected video IDs in order. Each ID can occur in multiple reports and once per report apart from the route. A multi-day search displays an item under its latest matching date. Its detail view preserves the other reports.
+2. Add an object to `reports` in [digest.json](../data/digest.json) with `date`, `title`, `path` and lists of item IDs by role. The roles are `recommendations`, `updates`, `readings`, `references`, `studies` `leads`, `resources`, `corrections` and `retrospective`. A report can include `notes` keyed by its item IDs to record changes in context and corrections. For a monthly history in `reports/history/YYYY-MM.md`, index one report per documented New York date. Use `anchor` for an exceptional section heading. Store leads without a defensible date under `undated` with a title, summary and source path. The optional `route` lists selected video IDs in order. Each ID can occur in multiple reports and once per report apart from the route. A multi-day search displays an item under its latest matching date. Its detail view preserves the other reports.
 3. Reuse the upload ID from [works.json](../data/works.json) or the URL from [poems.json](../data/poems.json) or [drama.json](../data/drama.json). For other material use a stable ID in `items` in the index. Include the subject tags, creator, format, short explanation, original URL and exact source date when known. Keep uncertainty explicit. For a film lead promoted to the full catalogue, use the same ID and remove the temporary item. Multi-subject records use one ID. When recovering an old recommendation, use the dated original report as evidence.
 4. Update [HANDOFF.md](../HANDOFF.md) and [PROGRESS.md](../PROGRESS.md). Run the checks below. Keep private reactions, browsing history, credentials and media out of these inputs.
 

@@ -7,7 +7,8 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 GROUPS = {'arts', 'ai-research', 'science', 'mathematics'}
-ROLES = ('recommendations', 'updates', 'readings', 'references', 'studies', 'leads')
+ROLES = ('recommendations', 'updates', 'readings', 'references', 'studies', 'leads',
+         'resources', 'corrections', 'retrospective')
 REPO = 'https://github.com/rharriszzz/ai-works/blob/main/'
 
 
@@ -23,6 +24,13 @@ def day(value):
 
 def load(stem):
     return json.loads((ROOT / 'data' / (stem + '.json')).read_text(encoding='utf-8'))
+
+
+def report_url(name):
+    path = Path(name)
+    check(path.parent in (Path('reports'), Path('reports/history'))
+          and path.suffix == '.md' and (ROOT / path).is_file(), f'Unknown report {path}')
+    return REPO + str(path)
 
 
 def assemble(ledger):
@@ -72,16 +80,28 @@ def assemble(ledger):
     reports = []
     for n, entry in enumerate(ledger['reports']):
         path = Path(entry['path'])
-        check(path.parent == Path('reports') and path.suffix == '.md'
-              and (ROOT / path).is_file(), f'Unknown report {path}')
-        check(set(entry) <= {'title', 'path', 'date', 'route', *ROLES}, str(path))
-        reports.append(dict(title=entry['title'], url=REPO + str(path), date=day(entry['date'])))
+        check(set(entry) <= {'title', 'path', 'date', 'route', 'notes', 'anchor', *ROLES}, str(path))
+        url = report_url(entry['path'])
+        date_str = day(entry['date'])
+        check(date_str >= ledger['start'], f'Before start: {date_str}')
+        if 'anchor' in entry:
+            url += '#' + entry['anchor']
+        elif path.stem == date_str[:7]:
+            d = date.fromisoformat(date_str)
+            url += f'#{d:%B}-{d.day}'.lower()
+        reports.append(dict(title=entry['title'], url=url, date=date_str))
+        notes = entry.get('notes', {})
         seen = set()
         for role in ROLES:
             for key in entry.get(role, []):
                 check(key in records and key not in seen, f'{path}: duplicate or missing {key}')
                 seen.add(key)
-                records[key]['events'].append(dict(report=n, role=role))
+                event = dict(report=n, role=role)
+                if key in notes:
+                    check(isinstance(notes[key], str) and notes[key].strip(), key)
+                    event['note'] = notes[key]
+                records[key]['events'].append(event)
+        check(set(notes) <= seen, f'Orphan note in {path}')
         route = entry.get('route', [])
         check(len(set(route)) == len(route) and set(route) <= seen, f'Bad route in {path}')
         if route:
@@ -91,7 +111,10 @@ def assemble(ledger):
 
     for key, item in records.items():
         check(item['events'], f'Assign a dated report to {key} in data/digest.json')
-    return dict(start=day(ledger['start']), reports=reports, items=list(records.values()))
+    undated = [dict(title=u['title'], summary=u['summary'], url=report_url(u['path']))
+               for u in ledger.get('undated', [])]
+    return dict(start=day(ledger['start']), reports=reports,
+                items=list(records.values()), undated=undated)
 
 
 def build():

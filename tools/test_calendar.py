@@ -37,15 +37,42 @@ class CalendarTest(unittest.TestCase):
     def test_dates_and_missing_sources(self):
         self.assertEqual(self.items['paths']['published'], '2026-12-12')
         self.assertNotIn('published', self.items['security'])
-        self.assertNotIn('url', self.items['security'])
+        self.assertIn('dynamic-weird-machine', self.items['security']['url'])
         self.assertEqual(self.items['tilings']['published'], '2026-11-19')
         with self.assertRaises(ValueError):
             calendar.day('2026-02-29')
 
+    def test_recovered_history(self):
+        reports = self.data['reports']
+        self.assertEqual(self.data['start'], '2026-08-01')
+        self.assertTrue({f'2026-{m:02}' for m in range(8, 13)}
+                        <= {r['date'][:7] for r in reports})
+        self.assertEqual(reports[self.items['gr-revised']['events'][0]['report']]['date'],
+                         '2026-08-19')
+        fluid = self.items['archive-navier-stokes-millennium-prize-announcement']
+        events = {reports[e['report']]['date']: e for e in fluid['events']}
+        self.assertTrue({'2026-09-11', '2026-09-18', '2026-10-30'} <= events.keys())
+        self.assertEqual(events['2026-09-18']['role'], 'corrections')
+        self.assertIn('volumetric', events['2026-09-18']['note'])
+        self.assertIn('Audio Twin', self.data['undated'][0]['summary'])
+        self.assertNotIn('date', self.data['undated'][0])
+        moon = self.items['archive-moon']
+        self.assertEqual(moon['published'], '2026-08-01')
+        self.assertEqual(moon['events'][0]['role'], 'retrospective')
+        self.assertEqual(reports[moon['events'][0]['report']]['date'], '2026-12-15')
+
+    def test_orphan_notes_and_paths(self):
+        self.ledger['reports'][0]['notes'] = {'missing': 'test'}
+        with self.assertRaisesRegex(ValueError, 'Orphan note'):
+            calendar.assemble(self.ledger)
+        for name in ('README.md', 'reports/history/../../README.md', 'local/reaction.md'):
+            with self.assertRaises(ValueError):
+                calendar.report_url(name)
+
     def test_invalid_ledger(self):
         for key in ('bogus', 'beal'):
             ledger = calendar.load('digest')
-            ledger['reports'][-1]['updates'].append(key)
+            next(r for r in ledger['reports'] if 'beal' in r.get('updates', []))['updates'].append(key)
             with self.assertRaises(ValueError):
                 calendar.assemble(ledger)
         self.ledger['items']['beal']['url'] = 'javascript:alert(1)'
