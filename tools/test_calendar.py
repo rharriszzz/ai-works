@@ -1,0 +1,77 @@
+"""Offline checks of the private research calendar."""
+import json
+import re
+import unittest
+from unittest.mock import patch
+
+import build_calendar as calendar
+
+
+class CalendarTest(unittest.TestCase):
+    def setUp(self):
+        self.ledger = calendar.load('digest')
+        self.data = calendar.assemble(self.ledger)
+        self.items = {w['id']: w for w in self.data['items']}
+
+    def test_sources_and_overlap(self):
+        expected = {w['youtube_id'] for w in calendar.load('works')}
+        for stem in ('poems', 'drama'):
+            expected.update(w['url'] for w in calendar.load(stem))
+        expected.update(self.ledger['items'])
+        self.assertEqual(set(self.items), expected)
+        self.assertEqual(len(self.items), len(self.data['items']))
+        self.assertEqual(set(self.items['twEZnlF8jdY']['categories']), {'mathematics', 'ai-research'})
+        self.assertGreaterEqual(len(self.items['s91rdFlXHGI']['events']), 2)
+
+    def test_december_15_report(self):
+        idx, report = next((n, r) for n, r in enumerate(self.data['reports'])
+                           if r['url'].endswith('/digest-2026-12-15.md'))
+        selected = [w for w in self.items.values()
+                    if {'report': idx, 'role': 'recommendations'} in w['events']]
+        self.assertEqual(len(selected), 15)
+        self.assertEqual(report['date'], '2026-12-15')
+        self.assertEqual(self.items['KgFjC6g00oo']['published'], '2026-12-16')
+        self.assertEqual(sum(self.items[k]['duration'] for k in report['route']), 1850)
+        self.assertEqual(len(report['route']), 5)
+
+    def test_dates_and_missing_sources(self):
+        self.assertEqual(self.items['paths']['published'], '2026-12-12')
+        self.assertNotIn('published', self.items['security'])
+        self.assertNotIn('url', self.items['security'])
+        self.assertEqual(self.items['tilings']['published'], '2026-11-19')
+        with self.assertRaises(ValueError):
+            calendar.day('2026-02-29')
+
+    def test_invalid_ledger(self):
+        for key in ('bogus', 'beal'):
+            ledger = calendar.load('digest')
+            ledger['reports'][-1]['updates'].append(key)
+            with self.assertRaises(ValueError):
+                calendar.assemble(ledger)
+        self.ledger['items']['beal']['url'] = 'javascript:alert(1)'
+        with self.assertRaises(ValueError):
+            calendar.assemble(self.ledger)
+
+    def test_only_explicit_inputs_and_safe_embedding(self):
+        allowed = {calendar.ROOT / 'data' / (name + '.json')
+                   for name in ('works', 'drama', 'poems', 'digest')}
+        allowed.update(calendar.ROOT / 'calendar' / name
+                       for name in ('index.html', 'style.css', 'app.js'))
+        original = calendar.Path.read_text
+
+        def read(path, *args, **kwargs):
+            self.assertIn(path, allowed)
+            if path.name == 'digest.json':
+                self.ledger['items']['beal']['title'] = 'Test </script> & <text>'
+                return json.dumps(self.ledger)
+            return original(path, *args, **kwargs)
+
+        with patch.object(calendar.Path, 'read_text', read):
+            html = calendar.build()
+        payload = re.search(r'<script id="data" type="application/json">(.*?)</script>', html)[1]
+        self.assertNotIn('<', payload)
+        self.assertIn('Test </script> & <text>', [w['title'] for w in json.loads(payload)['items']])
+
+
+if __name__ == '__main__':
+    unittest.main()

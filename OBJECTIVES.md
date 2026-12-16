@@ -20,6 +20,10 @@ Save the results of future investigations across these subjects, including video
 - **AI research.** Record dates and primary sources. Separate announcements, public availability, evaluations, independent replication and speculation.
 - **Creative works.** Keep the arts research below as a distinct strand with its own evidence and evaluation criteria.
 
+## A searchable history across all four subjects
+
+On December 15 Richard asked for a combined [research calendar](calendar/README.md), initially starting August 1, 2026. Preserve the dates when items were recorded, source publication dates, original links, verification limits and later corrections. Use the same record across related subjects. A recommendation, catalogue entry or bookmark gives no evidence of viewing or enjoyment.
+
 ## How ChatGPT and Codex work together
 
 ChatGPT is Richard’s principal place to discuss discoveries and find new works. Codex complements those conversations with deeper research, especially when YouTube access, direct listening, frame inspection or local computation can settle a question.

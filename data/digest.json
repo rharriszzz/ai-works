@@ -1,0 +1,498 @@
+{
+  "start": "2026-08-01",
+  "reports": [
+    {
+      "date": "2026-12-14",
+      "title": "Who gets to say no?",
+      "path": "reports/research.md",
+      "recommendations": [
+        "zbLfenysz80",
+        "s91rdFlXHGI",
+        "HQDuH18Zpz0",
+        "JSBi3qcTIJA",
+        "m8OEknCuK7o",
+        "NgRkyAIJx5s",
+        "3C9OVOd-Puw",
+        "kkwXVExCjg4",
+        "EXoP18t1tFI",
+        "6_cf9N17oVk",
+        "5AeyQVIGay0",
+        "ajdEtnYqT10",
+        "5qPgG98_CQ8"
+      ],
+      "references": [
+        "Z6_ENp_fO_Y",
+        "rBkiqXSZHCo",
+        "LQlMVAPjGEU"
+      ],
+      "leads": [
+        "3TNpOD6bov8",
+        "40kUdtNVLyE",
+        "KRZzq801s_A",
+        "JiQEibGSY6w",
+        "ubOiQqIlZ54",
+        "u0ViklAfDAY",
+        "M6K-TuGXqAY",
+        "UanPbfeQnOo",
+        "KYMi1zt4TOs",
+        "B9106rtNCwg",
+        "EbOdPzPa2Zk",
+        "G3APpK-BMjk",
+        "5G0u31xlIzo",
+        "8939MZyRYG4",
+        "gQvQ2NanBTI",
+        "GvgrYOPHaBU",
+        "IHl4x0DqbEo",
+        "9TjMsi9ZaKM",
+        "hIEB-X8RA2g",
+        "C3fxudvU-UU",
+        "mkPVbufgtOw",
+        "5EoO5413dBY",
+        "uEB5E67vcPA",
+        "gRpsgoQYbgA",
+        "oBE-lhubQ2k",
+        "vVQ9cRMWQxc",
+        "Wjcj_hmVJzo",
+        "1GBB0X5K_Zk",
+        "VqJ7_TfyFpk",
+        "S-247iXCwtw",
+        "ekhfshFWmoo",
+        "rayNPcfq4Eg",
+        "_MhKwYjkWFc",
+        "SkseeGwbBvM",
+        "4H9GZtwietQ",
+        "HK0faXAi7Eg",
+        "RhZ058-lI6g",
+        "Qtr81JWCl6c",
+        "Yvs7f4UaKLo"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Sixteen closer readings",
+      "path": "reports/studies.md",
+      "studies": [
+        "zbLfenysz80",
+        "JSBi3qcTIJA",
+        "s91rdFlXHGI",
+        "NgRkyAIJx5s",
+        "3C9OVOd-Puw",
+        "HQDuH18Zpz0",
+        "5AeyQVIGay0",
+        "6_cf9N17oVk",
+        "3TNpOD6bov8",
+        "kkwXVExCjg4",
+        "ajdEtnYqT10",
+        "40kUdtNVLyE",
+        "EXoP18t1tFI",
+        "5qPgG98_CQ8",
+        "KRZzq801s_A",
+        "JiQEibGSY6w"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "ChatGPT’s twelve suggestions",
+      "path": "reports/chatgpt-handoff-2026-12-14.md",
+      "recommendations": [
+        "zbLfenysz80",
+        "s91rdFlXHGI",
+        "NgRkyAIJx5s",
+        "JSBi3qcTIJA",
+        "5AeyQVIGay0",
+        "KYMi1zt4TOs",
+        "HQDuH18Zpz0",
+        "ubOiQqIlZ54",
+        "kkwXVExCjg4",
+        "EXoP18t1tFI",
+        "B9106rtNCwg",
+        "ajdEtnYqT10"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Who gets the last beat?",
+      "path": "reports/session-2-2026-12-14.md",
+      "leads": [
+        "3OuL9UABBJQ",
+        "DFd-rU3mBio",
+        "_hklQ6DNTHE",
+        "x2n0qMdyFLU",
+        "8gs0OMkF1Xo",
+        "ov6NKda1-vU",
+        "P8ewXLXrTHM",
+        "HNqnIB8IXy4",
+        "kO_mxPTbRKE",
+        "cPCG7qDt-do",
+        "-z5hAAwOkWQ",
+        "cLPlwsKf3rY",
+        "zqd4dcAz6gc",
+        "akp4ymEqqSE",
+        "0jmsdt4pBNw",
+        "1FuISHX_4WY",
+        "Wln5dlYKA1k",
+        "G7megUHUqFo",
+        "Scw0uyxLhko",
+        "aydJebb1fWs",
+        "JLEUSKq4cX4",
+        "2-pb2vzHpwk",
+        "yk4W8vYpKok",
+        "6yUNa80q1ag",
+        "sjo69o8zjb4",
+        "eXqCFsJS6XE",
+        "bDP0S9aYReE",
+        "8XXtDmD79i8",
+        "s3Ot3mMxzRA",
+        "d92rCIMlTEI",
+        "zZZoawZtT_I",
+        "uFVAp4rWbr8",
+        "qDse_gYl1T4",
+        "aWlb9BlT31w",
+        "YvXMYa4al8c",
+        "8J5avVpkejk",
+        "GhpBbP22WqE",
+        "kKI6Z2oVbBw",
+        "eejjXb-N0wE",
+        "Rm4Gbm6a-dU",
+        "6WiD0Nk1xeU",
+        "lWeae74276w",
+        "JITcrQ8OIrI"
+      ],
+      "studies": [
+        "Z6_ENp_fO_Y",
+        "rBkiqXSZHCo",
+        "LQlMVAPjGEU",
+        "zbLfenysz80",
+        "JSBi3qcTIJA",
+        "s91rdFlXHGI",
+        "NgRkyAIJx5s",
+        "HQDuH18Zpz0",
+        "5AeyQVIGay0",
+        "kkwXVExCjg4",
+        "JiQEibGSY6w",
+        "ubOiQqIlZ54",
+        "m8OEknCuK7o"
+      ],
+      "readings": [
+        "https://formalverse.com/2025/09/20/using-form-ballad-julia-griffin-the-new-selkie/",
+        "https://formalverse.com/2023/04/01/odd-poem-chatgpt-3-thoughts-of-a-robot/",
+        "https://poets.org/poem/alexa-seniors-easy-steps/print",
+        "https://ufal.mff.cuni.cz/techrep/tr67.pdf"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "18 works to watch",
+      "path": "reports/viewing-2026-12-14.md",
+      "recommendations": [
+        "3OuL9UABBJQ",
+        "DFd-rU3mBio",
+        "zbLfenysz80",
+        "s91rdFlXHGI",
+        "ubOiQqIlZ54",
+        "_hklQ6DNTHE",
+        "ov6NKda1-vU",
+        "P8ewXLXrTHM",
+        "HNqnIB8IXy4",
+        "cLPlwsKf3rY",
+        "HQDuH18Zpz0",
+        "G7megUHUqFo",
+        "Scw0uyxLhko",
+        "8gs0OMkF1Xo",
+        "aydJebb1fWs",
+        "2-pb2vzHpwk",
+        "0jmsdt4pBNw",
+        "zqd4dcAz6gc"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Let me know when you get there",
+      "path": "reports/session-3-2026-12-14.md",
+      "recommendations": [
+        "Rknvw9Fqm1o",
+        "Tu2gQvpQbFE",
+        "HYJ7TGBjX1U",
+        "yiqEEL7ac6M",
+        "WOnHQhmupA8",
+        "Dz5z64dbqvU",
+        "https://karenmccaskey.com/2025/04/05/ha/"
+      ],
+      "leads": [
+        "NUxFNCv-SFg",
+        "OtFZI6as5L4",
+        "bzzf8rjqKW0",
+        "DjgDm31Nk-8"
+      ],
+      "studies": [
+        "s91rdFlXHGI",
+        "ubOiQqIlZ54",
+        "JiQEibGSY6w"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Who gets to call it home?",
+      "path": "reports/2026-12-15.md",
+      "recommendations": [
+        "gwV6j6MjZtY",
+        "5470AZ49V-Y",
+        "cX_4x-zy8ng",
+        "of8wEO3V3XE",
+        "MVAB9WbD-Ag",
+        "AzjjTxkaspg"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "The four-part YouTube digest",
+      "path": "reports/digest-2026-12-15.md",
+      "recommendations": [
+        "twEZnlF8jdY",
+        "Iv293b0fy_o",
+        "xqiO2gSFtUw",
+        "KgFjC6g00oo",
+        "Qltb4iDnizw",
+        "WH4E2UaiTiQ",
+        "E3iRi-n-20M",
+        "djTsxHHHJZs",
+        "UBs88us0kyY",
+        "gwV6j6MjZtY",
+        "5470AZ49V-Y",
+        "cX_4x-zy8ng",
+        "of8wEO3V3XE",
+        "MVAB9WbD-Ag",
+        "AzjjTxkaspg"
+      ],
+      "route": [
+        "gwV6j6MjZtY",
+        "5470AZ49V-Y",
+        "twEZnlF8jdY",
+        "Qltb4iDnizw",
+        "AzjjTxkaspg"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "ChatGPT evening checkpoint",
+      "path": "reports/chatgpt-to-codex-2026-12-15.md",
+      "updates": [
+        "beal",
+        "gas",
+        "decision",
+        "paths",
+        "tilings",
+        "alpoge",
+        "eto",
+        "ising",
+        "invariant",
+        "yang",
+        "scaling",
+        "flow",
+        "science",
+        "lyria",
+        "security",
+        "economic-index"
+      ],
+      "leads": [
+        "hjhHLXZY2nY",
+        "2YrJzJlNk3E"
+      ]
+    }
+  ],
+  "items": {
+    "beal": {
+      "title": "Beal and Fermat",
+      "creator": "MIT verification log",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Verification",
+      "summary": "MIT independently checked both formal statements. The paper’s other results, including three consecutive powerful numbers, fall outside this check.",
+      "url": "https://math.mit.edu/~drew/beal/",
+      "related": [
+        "https://github.com/openai/math/blob/main/lean/docs/385.md"
+      ]
+    },
+    "gas": {
+      "title": "Cooling a polar molecular gas",
+      "creator": "Nature Communications",
+      "categories": [
+        "science"
+      ],
+      "format": "Paper",
+      "summary": "Researchers observed fewer elastic collisions as the gases cooled. That helps explain the difficulty of cooling them further. The checkpoint cites a June preprint and the December journal article.",
+      "url": "https://www.nature.com/articles/s41467-026-80017-6",
+      "published": "2026-12-15",
+      "related": [
+        "https://arxiv.org/abs/2606.14135"
+      ]
+    },
+    "decision": {
+      "title": "Gemini Decision 2",
+      "creator": "Google",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Release",
+      "summary": "A model for scoring many questions against shared multimodal material. Could it tell when a refrain changes speaker? The reported evaluation is Google’s. No local test was recorded.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "published": "2026-12-15"
+    },
+    "paths": {
+      "title": "How much of a Hamiltonian path can you find?",
+      "creator": "Aggarwal · arXiv",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Witness hypotheses link finding a path to identifying a small fraction of its edges. The hardness assumption remains open. Submitted December 12 and listed December 15.",
+      "url": "https://arxiv.org/abs/2612.19657",
+      "published": "2026-12-12"
+    },
+    "tilings": {
+      "title": "Almost-square tilings",
+      "creator": "Version history · GitHub",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Correction",
+      "summary": "The listing is later than the solution. The checkpoint dates version 1 to October 8 and version 4 to November 19. The calendar uses version 4.",
+      "url": "https://github.com/jvvk/mathematics/tree/almost-square-tilings-v4/almost-square-tilings",
+      "published": "2026-11-19"
+    },
+    "alpoge": {
+      "title": "Alpöge’s 41 statements",
+      "creator": "Andrew Sutherland · MIT",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Verification",
+      "summary": "Follow the status of each statement in the verification log. The number of statements alone does not establish proof status.",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/"
+    },
+    "eto": {
+      "title": "Eto’s written GRH reconstruction",
+      "creator": "Hexagon",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Research note",
+      "summary": "Check which extension of the Riemann hypothesis the reconstruction treats.",
+      "url": "https://hexagonmath.org/2612.01135v1"
+    },
+    "ising": {
+      "title": "Ising model",
+      "creator": "Hexagon",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Research note",
+      "summary": "A cross-reference between statistical physics and the morning mathematics roundup. The checkpoint records no independent replay.",
+      "url": "https://hexagonmath.org/2612.02172v1"
+    },
+    "invariant": {
+      "title": "Invariant subspace audit",
+      "creator": "Hexagon",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Research note",
+      "summary": "Check what the audit examines and which claims remain unresolved.",
+      "url": "https://hexagonmath.org/2612.02338v1"
+    },
+    "yang": {
+      "title": "Conditional 3D Yang–Mills",
+      "creator": "Hexagon",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Research note",
+      "summary": "Keep the dimension, assumptions and continuum limit explicit when comparing results.",
+      "url": "https://hexagonmath.org/2612.02333v1"
+    },
+    "scaling": {
+      "title": "Scaling agents",
+      "creator": "Anthropic",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Research note",
+      "summary": "A lead from the morning roundup. Separate the lab’s evaluation from independent tests.",
+      "url": "https://www.anthropic.com/institute/scaling-agents"
+    },
+    "flow": {
+      "title": "Radial compressible flow",
+      "creator": "arXiv",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Before comparing singularity claims, check viscosity, forcing and boundary conditions.",
+      "url": "https://arxiv.org/abs/2612.21301"
+    },
+    "science": {
+      "title": "Gemini 4 and scientific research",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research",
+        "science"
+      ],
+      "format": "Research note",
+      "summary": "The afternoon digest linked Google’s account of scientific applications. Check the underlying experiments before drawing conclusions.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/"
+    },
+    "lyria": {
+      "title": "Lyria 4",
+      "creator": "Google",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Mention",
+      "summary": "The afternoon recap names the topic without a specific source or release date. Follow up before treating it as a new release."
+    },
+    "security": {
+      "title": "OpenAI security",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Mention",
+      "summary": "The afternoon recap names the topic without a specific source or release date. Follow up before treating it as a new release."
+    },
+    "economic-index": {
+      "title": "Economic Index",
+      "creator": "Anthropic",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Mention",
+      "summary": "The afternoon recap names the topic without a specific source or release date. Follow up before treating it as a new release."
+    },
+    "hjhHLXZY2nY": {
+      "title": "Soulless",
+      "creator": "YouTube · creator unconfirmed",
+      "categories": [
+        "arts"
+      ],
+      "format": "Video",
+      "summary": "A film lead from the afternoon digest. Credits, publication date and viewing evidence still need checking.",
+      "url": "https://www.youtube.com/watch?v=hjhHLXZY2nY"
+    },
+    "2YrJzJlNk3E": {
+      "title": "Shortcuts",
+      "creator": "YouTube · creator unconfirmed",
+      "categories": [
+        "arts"
+      ],
+      "format": "Video",
+      "summary": "A film lead from the afternoon digest. Credits, publication date and viewing evidence still need checking.",
+      "url": "https://www.youtube.com/watch?v=2YrJzJlNk3E"
+    }
+  }
+}

@@ -1,0 +1,113 @@
+"""Build the private, standalone digest from explicitly listed research files."""
+import argparse
+from datetime import date
+import json
+from pathlib import Path
+from urllib.parse import urlsplit
+
+ROOT = Path(__file__).resolve().parents[1]
+GROUPS = {'arts', 'ai-research', 'science', 'mathematics'}
+ROLES = ('recommendations', 'updates', 'readings', 'references', 'studies', 'leads')
+REPO = 'https://github.com/rharriszzz/ai-works/blob/main/'
+
+
+def check(value, message):
+    if not value:
+        raise ValueError(message)
+
+
+def day(value):
+    check(date.fromisoformat(value).isoformat() == value, f'Invalid date {value}')
+    return value
+
+
+def load(stem):
+    return json.loads((ROOT / 'data' / (stem + '.json')).read_text(encoding='utf-8'))
+
+
+def assemble(ledger):
+    records = {}
+
+    def add(key, item):
+        check(key and key not in records, f'Duplicate item {key}')
+        check(item['title'] and item['summary'] and item['creator'] and item['format'], key)
+        check(item['categories'] and set(item['categories']) <= GROUPS, key)
+        if item.get('published'):
+            day(item['published'])
+        for url in [item.get('url'), *item.get('related', [])]:
+            if url is not None:
+                parsed = urlsplit(url)
+                check(parsed.scheme == 'https' and parsed.hostname and not parsed.username, key)
+        if item.get('url'):
+            check(all(i.get('url') != item['url'] for i in records.values()), key)
+        records[key] = dict(item, id=key, events=[])
+
+    for w in load('works'):
+        evidence = [' · '.join(w['analyzed'])]
+        notes = [w['why_watch']]
+        for session in ('session_2', 'session_3'):
+            if session in w:
+                e = w[session]
+                evidence.append('Session ' + session[-1] + ' — ' + ' · '.join(e['evidence']))
+                if e.get('reading'):
+                    notes.append(e['reading'])
+        add(w['youtube_id'], dict(
+            title=w['short_title'], original=w['title'], creator=w['creator'],
+            published=w['published_utc'], dateLabel='Uploaded (UTC)', url=w['url'],
+            duration=w['duration_seconds'], format='Video', medium=w['format'],
+            categories=w.get('categories', ['arts']), tags=w['themes'], summary=w['synopsis'],
+            notes=notes, ai=w['ai_participation'], evidence=evidence, warning=w['warning'],
+            related=[u for u in w['sources'][1:] if '&lc=' not in u]))
+    for stem, fmt in [('poems', 'Poem'), ('drama', 'Play')]:
+        for w in load(stem):
+            add(w['url'], dict(
+                title=w['title'], creator=w.get('poet') or w['creator'], format=fmt,
+                published=w['published'], dateLabel='Edition or premiere', url=w['url'],
+                categories=['arts'], tags=w['themes'], summary=w['why_read'],
+                notes=[w['publication']] + ([w['scansion']] if 'scansion' in w else []),
+                ai=w['ai_participation'], evidence=[w['evidence']], related=w.get('sources', [])))
+    for key, row in ledger['items'].items():
+        add(key, row)
+
+    reports = []
+    for n, entry in enumerate(ledger['reports']):
+        path = Path(entry['path'])
+        check(path.parent == Path('reports') and path.suffix == '.md'
+              and (ROOT / path).is_file(), f'Unknown report {path}')
+        check(set(entry) <= {'title', 'path', 'date', 'route', *ROLES}, str(path))
+        reports.append(dict(title=entry['title'], url=REPO + str(path), date=day(entry['date'])))
+        seen = set()
+        for role in ROLES:
+            for key in entry.get(role, []):
+                check(key in records and key not in seen, f'{path}: duplicate or missing {key}')
+                seen.add(key)
+                records[key]['events'].append(dict(report=n, role=role))
+        route = entry.get('route', [])
+        check(len(set(route)) == len(route) and set(route) <= seen, f'Bad route in {path}')
+        if route:
+            check(all(records[key].get('duration') for key in route), f'Missing runtime in {path}')
+            reports[n]['route'] = route
+        check(seen, f'Empty report {path}')
+
+    for key, item in records.items():
+        check(item['events'], f'Assign a dated report to {key} in data/digest.json')
+    return dict(start=day(ledger['start']), reports=reports, items=list(records.values()))
+
+
+def build():
+    archive = assemble(load('digest'))
+    payload = json.dumps(archive, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
+    template = (ROOT / 'calendar' / 'index.html').read_text(encoding='utf-8')
+    return (template.replace('/*STYLE*/', (ROOT / 'calendar/style.css').read_text())
+            .replace('/*SCRIPT*/', (ROOT / 'calendar/app.js').read_text())
+            .replace('/*ARCHIVE*/', payload))
+
+
+if __name__ == '__main__':
+    args = argparse.ArgumentParser(description=__doc__)
+    args.add_argument('--output', type=Path, default=ROOT / 'calendar/dist/index.html')
+    dest = args.parse_args().output
+    html = build()
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(html, encoding='utf-8')
+    print(f'Wrote {dest} ({dest.stat().st_size:,} bytes)')

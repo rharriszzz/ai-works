@@ -1,5 +1,11 @@
 # Resume Richard’s four-part research digest
 
+**[Research calendar](https://research-calendar-rh26.rharriszzz.chatgpt.site) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
+
+Richard asked for a calendar covering the combined goals from August 1, 2026. The first version indexes documented reports on December 14 and 15. Earlier report history remains open. Preserve report dates in New York separately from publication dates. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+
+For “anything new?” begin with the latest actual research checkpoint below. The website update is a continuity change. Check the last 24–48 hours unless Richard gives another interval. For each new digest or recovered historical report, update the index and rebuild the calendar. Keep delivery on demand.
+
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
 **15 December 2026 · [Full YouTube digest](reports/digest-2026-12-15.md) · [Copyable ChatGPT prompt](prompts/update-chatgpt.md)**

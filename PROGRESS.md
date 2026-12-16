@@ -1,5 +1,9 @@
 # AI Works progress
 
+**[Search the calendar](https://research-calendar-rh26.rharriszzz.chatgpt.site) · [Coverage](calendar/README.md)**
+
+December 15, 2026 · The first private calendar combines all four subjects. The [report index](data/digest.json) contains 146 distinct entries, including 52 explicitly recommended selections. Its August 1 starting date precedes the available December 14–15 report history. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
 **Last reviewed 15 December 2026 · [15 YouTube suggestions](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md)**

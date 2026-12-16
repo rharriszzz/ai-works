@@ -1,5 +1,9 @@
 # Richard’s research digest
 
+**[Open the private research calendar](https://research-calendar-rh26.rharriszzz.chatgpt.site)** · [Coverage and maintenance](calendar/README.md) · [Dated index](data/digest.json)
+
+Browse the four subjects from August 1, 2026. Switch between report dates and publication dates, or use **Resume in ChatGPT** to start another conversation. Recorded recommendations currently begin December 14.
+
 **[Latest YouTube roundup](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md) · [Resume here](HANDOFF.md) · [Charter](OBJECTIVES.md) · [Progress](PROGRESS.md)**
 
 AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, and creative works about AI. The repository keeps its original name and private GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.

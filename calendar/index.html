@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Research calendar · AI Works</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<svg width="0" height="0" aria-hidden="true" style="position:absolute"><defs>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="mark" viewBox="0 0 24 24"><path d="M6 4q0-1 1-1h10q1 0 1 1v17l-6-4-6 4Z"/></symbol>
+<symbol id="searchIcon" viewBox="0 0 24 24"><circle cx="10.4" cy="10.4" r="7.1"/><path d="m16 16 5 5"/></symbol>
+<symbol id="closeIcon" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+<symbol id="chev" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="calendarIcon" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M7 14h1m3 0h1m3 0h1m-9 3h1m3 0h1"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M6 18H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2h-8l-5 3ZM8 9h8M8 13h5"/></symbol>
+</defs></svg>
+<header><div class="wrap">
+<nav><div class="brand"><svg class="ico"><use href="#book"/></svg>AI Works</div>
+<div class="links"><button id="sources"><svg class="ico"><use href="#calendarIcon"/></svg>Reports</button>
+<button id="resume"><svg class="ico"><use href="#chat"/></svg><span>Resume<span class="wide"> in ChatGPT</span></span></button></div></nav>
+<div class="mast"><svg id="orbit" aria-hidden="true" viewBox="0 0 500 180"></svg>
+<h1>Research calendar</h1><div class="subtitle" id="sub"></div></div>
+</div></header>
+<main class="wrap">
+<aside>
+<button id="toggleDates" aria-expanded="false" aria-controls="dates"><svg class="ico"><use href="#calendarIcon"/></svg><span id="dateText">Choose dates</span><svg class="ico"><use href="#chev"/></svg></button>
+<div class="panel dates" id="dates">
+<div class="seg" id="mode"><button data-mode="recorded" aria-pressed="true">Recorded</button><button data-mode="published" aria-pressed="false">Published</button></div>
+<div class="month"><button id="prev" aria-label="Previous month"><svg class="ico reverse"><use href="#chev"/></svg></button>
+<select id="month" aria-label="Calendar month"></select>
+<button id="next" aria-label="Next month"><svg class="ico"><use href="#chev"/></svg></button></div>
+<div class="week" aria-hidden="true"><span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span></div>
+<div id="days" aria-label="Select a day"></div>
+<div id="daycontrols"><button id="entire">All dates</button><button id="thismonth">This month</button></div>
+<div class="range"><label>From<input id="start" type="date"></label><label>Through<input id="end" type="date"></label></div>
+<p class="hint" id="coverage"></p>
+</div>
+<div class="panel subjects"><h2>Subjects</h2><div id="subjects"></div></div>
+</aside>
+<section aria-label="Digest archive" id="results">
+<div class="controls">
+<label class="search"><svg class="ico"><use href="#searchIcon"/></svg><input id="query" type="search" aria-label="Search the archive" placeholder="Search titles, creators or topics…" autocomplete="off"><kbd>/</kbd></label>
+<div class="filters">
+<select id="kind" aria-label="Entry type"><option value="">All entries</option><option value="recommendations">Recommendations</option><option value="updates">Research updates</option><option value="readings">Readings</option><option value="leads">Leads</option><option value="references">References</option><option value="studies">Studies</option></select>
+<select id="format" aria-label="Format"><option value="">All formats</option></select>
+<button id="saved" aria-pressed="false" title="Bookmarks on this device"><svg class="ico"><use href="#mark"/></svg>Saved <span id="count"></span></button>
+<button id="reset">Reset</button></div>
+</div>
+<div id="summary" role="status"></div>
+<div id="stream"></div>
+</section>
+</main>
+<footer class="wrap">AI Works <span>·</span> Bookmarks stay in this browser. <a href="https://github.com/rharriszzz/ai-works/blob/main/HANDOFF.md" target="_blank" rel="noopener">Project handoff</a></footer>
+<dialog aria-labelledby="dialog-title"><div class="top"><button id="close" aria-label="Close"><svg class="ico"><use href="#closeIcon"/></svg></button></div><div id="content"></div></dialog>
+<noscript>Enable JavaScript to search the digest.</noscript>
+<script id="data" type="application/json">/*ARCHIVE*/</script>
+<script>/*SCRIPT*/</script>
+</body></html>
