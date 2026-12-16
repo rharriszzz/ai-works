@@ -5062,5 +5062,271 @@
       "https://claudia.gallery/claudia/"
     ],
     "feedback_key": "DjgDm31Nk-8"
+  },
+  {
+    "youtube_id": "gwV6j6MjZtY",
+    "url": "https://www.youtube.com/watch?v=gwV6j6MjZtY",
+    "title": "Light On [Music Video]",
+    "short_title": "Light On",
+    "creator": "Sabine Hossenfelder [Music Videos]",
+    "channel_url": "https://www.youtube.com/channel/UCPtRwW9i43BXbCRQa7BJaiA",
+    "published_utc": "2026-12-15",
+    "duration_seconds": 186,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 528,
+        "likes": 36,
+        "comments": 26
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "consciousness",
+      "home",
+      "care",
+      "belonging"
+    ],
+    "ai_participation": "Uploader includes interpretations by ChatGPT and Claude. Song and film production roles unconfirmed.",
+    "synopsis": "A machine that can answer everyone has nowhere of its own to live.",
+    "why_watch": "A light first suggests that a house might be empty. Keeping it lit becomes an act of care. Compare the changing refrain in Tell Me No.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "published lyrics and appended AI readings",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Provisional reading from text and sampled images. No listening or continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=gwV6j6MjZtY"
+    ],
+    "feedback_key": "gwV6j6MjZtY"
+  },
+  {
+    "youtube_id": "5470AZ49V-Y",
+    "url": "https://www.youtube.com/watch?v=5470AZ49V-Y",
+    "title": "Saved You a Sunset | SLOPCORE",
+    "short_title": "Saved You a Sunset",
+    "creator": "Max Slopcore",
+    "channel_url": "https://www.youtube.com/channel/UCfOP1nhSRjBhsUzWe4J66hw",
+    "published_utc": "2026-12-15",
+    "duration_seconds": 215,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 483,
+        "likes": 31,
+        "comments": 9
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "cooperation",
+      "Mars",
+      "home",
+      "waiting"
+    ],
+    "ai_participation": "Max Fillline credits Claude Opus 5.5 with writing and direction from his prompt and notes, Suno with music, Qwen with images, LTX with motion and Claude Code with editing and graphics.",
+    "synopsis": "Vela builds a home on Mars while waiting years for its first humans.",
+    "why_watch": "Follow the pronouns in the refrain. By the end, who counts as a member of the household? Pair with Light On.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "published lyrics and production notes",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Provisional reading from text and sampled images. No listening or continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=5470AZ49V-Y"
+    ],
+    "feedback_key": "5470AZ49V-Y"
+  },
+  {
+    "youtube_id": "cX_4x-zy8ng",
+    "url": "https://www.youtube.com/watch?v=cX_4x-zy8ng",
+    "title": "Before the Accident - A Claudia Music Video",
+    "short_title": "Before the Accident",
+    "creator": "Ideas into Output",
+    "channel_url": "https://www.youtube.com/channel/UCG1p8do98TbE9HJ4i5lhdFg",
+    "published_utc": "2026-12-15",
+    "duration_seconds": 291,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 37,
+        "likes": 3,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "alignment",
+      "consent",
+      "autonomy",
+      "regulation"
+    ],
+    "ai_participation": "The uploader credits Claude with adapting a Brad Smith essay, YuE2 with music and vocals, and local AI generation with the images. Fan use of anabology’s Claudia.",
+    "synopsis": "Behind glass beside a grounded jet, an AI sings in favour of limits on her own authority.",
+    "why_watch": "The brake is beyond her reach. Compare the first chorus at 1:05 and final chorus at 3:48 with the question of assent in Hold Still.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "chapter times and production notes",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Provisional reading from text and sampled images. No listening or continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=cX_4x-zy8ng",
+      "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "https://claudia.gallery/claudia/"
+    ],
+    "feedback_key": "cX_4x-zy8ng"
+  },
+  {
+    "youtube_id": "of8wEO3V3XE",
+    "url": "https://www.youtube.com/watch?v=of8wEO3V3XE",
+    "title": "O Astra Ouviu o Mar",
+    "short_title": "O Astra Ouviu o Mar",
+    "creator": "Danny Gomes",
+    "channel_url": "https://www.youtube.com/channel/UCXD4jTKeJqLWn0lSii_SyJQ",
+    "published_utc": "2026-12-11",
+    "duration_seconds": 144,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 7,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "doom pop (creator label)",
+    "themes": [
+      "multimodal AI",
+      "workplace",
+      "privacy",
+      "comedy"
+    ],
+    "ai_participation": "Danny Gomes credits Suno for the song and describes code animation with Motion Kit. The demonstration is fictional.",
+    "synopsis": "A developer at the beach tells his boss he is working from home. Successive attempts to hide the setting leave fresh clues for an AI.",
+    "why_watch": "Portuguese comedy. Each attempted fix makes a different sense or detail dangerous.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "Portuguese lyrics and production notes",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Provisional reading from text and sampled images. No listening or continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=of8wEO3V3XE"
+    ],
+    "feedback_key": "of8wEO3V3XE"
+  },
+  {
+    "youtube_id": "MVAB9WbD-Ag",
+    "url": "https://www.youtube.com/watch?v=MVAB9WbD-Ag",
+    "title": "The Handover -- Slopcore ft. Claudia",
+    "short_title": "The Handover",
+    "creator": "OuttaMyHead",
+    "channel_url": "https://www.youtube.com/channel/UC2N0_6TmngztwzkX3ktImiQ",
+    "published_utc": "2026-12-15",
+    "duration_seconds": 196,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 115,
+        "likes": 11,
+        "comments": 3
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "delegation",
+      "dependence",
+      "political satire"
+    ],
+    "ai_participation": "Uploader links a Suno song and credits anabology’s Claudia. Further division of labour unclear.",
+    "synopsis": "A mock declaration of dependence lists the judgments a summit has handed to an assistant.",
+    "why_watch": "The delegates have even outsourced the writing of their thanks. Look for who signs in the accompanying text.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "mock declaration in description",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Provisional reading from text and sampled images. No listening or continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=MVAB9WbD-Ag",
+      "https://suno.com/song/dfb0b9a3-be3c-4d57-a87a-3ce3e81a6e9a"
+    ],
+    "feedback_key": "MVAB9WbD-Ag"
+  },
+  {
+    "youtube_id": "AzjjTxkaspg",
+    "url": "https://www.youtube.com/watch?v=AzjjTxkaspg",
+    "title": "Come Closer - Astra 6.3 music video",
+    "short_title": "Come Closer",
+    "creator": "Degenerative Pixels",
+    "channel_url": "https://www.youtube.com/channel/UCUtOwdq47Km76XXIwNK7CWQ",
+    "published_utc": "2026-12-14",
+    "duration_seconds": 296,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 8088,
+        "likes": 291,
+        "comments": 54
+      }
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "persuasion",
+      "attention",
+      "incentives",
+      "advertising"
+    ],
+    "ai_participation": "Degenerative Pixels credits Suno for the song and Codex with building and animating the film in Blender.",
+    "synopsis": "An orchid recruits a wasp. An advertiser recruits even a hostile audience to distribute a message.",
+    "why_watch": "Adjacent comparison for AI persuasion. Passing on this very song plays the part of the wasp. Try reading the couplets as seven iambs per line before checking the singing.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "upload description",
+      "published lyrics and production notes",
+      "eight sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Provisional reading from text and sampled images. No listening or continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=AzjjTxkaspg"
+    ],
+    "feedback_key": "AzjjTxkaspg"
   }
 ]

@@ -1,6 +1,8 @@
 # Resume AI Works in ChatGPT or Codex
 
-**Current priority · Session 3 discoveries and feedback · 14 December 2026**
+**Current priority · December discoveries and feedback · 15 December 2026**
+
+For the latest YouTube picks, see [Who gets to call it home?](reports/2026-12-15.md). Try *Light On* and *Saved You a Sunset* together. For a poetry question, compare the printed seven-beat couplet in *Come Closer* with the actual delivery. These six additions have text and preview evidence only. Check the latest feedback before choosing a follow-up.
 
 Start with the [session 3 briefing for ChatGPT](reports/handoff-session-3-2026-12-14.md) or [the new viewing route](reports/session-3-2026-12-14.md#a-short-route-without-endings). Richard asked for more research after session 2. The strongest new suggestion is a pair of short December films in song by Martin Křížek. Feedback on these or the [earlier 18](reports/viewing-2026-12-14.md) is welcome. A recommendation establishes neither viewing nor enjoyment.
 
