@@ -1,10 +1,12 @@
 # Richard’s research digest
 
+**[December 15 · Late digest](reports/late-2026-12-15.md)** · Two Steiner tree arguments, a local certificate check, a disputed AI flow comparison, a laboratory jet experiment and five videos. Try [Zoom Out](https://www.youtube.com/watch?v=63gTEguQCVY) or the 6:57 route under Reports in the calendar.
+
 **[Open the private research calendar](https://research-calendar-rh26.rharriszzz.chatgpt.site)** · [Coverage and maintenance](calendar/README.md) · [Dated index](data/digest.json)
 
 Browse all four subjects in one calendar starting [August 1, 2026](https://research-calendar-rh26.rharriszzz.chatgpt.site/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
 
-**[Latest YouTube roundup](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md) · [Resume here](HANDOFF.md) · [Charter](OBJECTIVES.md) · [Progress](PROGRESS.md)**
+**[Earlier YouTube roundup](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md) · [Resume here](HANDOFF.md) · [Charter](OBJECTIVES.md) · [Progress](PROGRESS.md)**
 
 AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, and creative works about AI. The repository keeps its original name and private GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
 
@@ -18,7 +20,7 @@ We seek songs, music videos, short films, drama, thoughtful satire and poetry th
 
 Include **iambic and dactylic poetry** in print, recitation, spoken word and song when its ideas, emotional force, humour or craft also illuminate these themes. Listen for the pleasure of a pattern and the freedom a poet or performer finds within it. Other meters and free verse remain welcome.
 
-**Latest · 15 December 2026** · [Who gets to call it home?](reports/2026-12-15.md) pairs two new songs about AI and belonging, with four more leads including a Portuguese comedy and a possible iambic couplet.
+**Earlier · 15 December 2026** · [Who gets to call it home?](reports/2026-12-15.md) pairs two new songs about AI and belonging, with four more leads including a Portuguese comedy and a possible iambic couplet.
 
 [Session 3 viewing route and report](reports/session-3-2026-12-14.md) · [Short briefing for ChatGPT](reports/handoff-session-3-2026-12-14.md). Try the two *Red Thread* films in order. The report also revisits three memory songs and compares two Japanese performances.
 
@@ -30,7 +32,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 123 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 128 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 

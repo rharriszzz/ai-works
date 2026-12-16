@@ -5748,5 +5748,236 @@
       "https://www.youtube.com/watch?v=UBs88us0kyY"
     ],
     "feedback_key": "UBs88us0kyY"
+  },
+  {
+    "youtube_id": "1QNvxvqyN8M",
+    "url": "https://www.youtube.com/watch?v=1QNvxvqyN8M",
+    "title": "Who Trained Whom? | Neuravision2027",
+    "short_title": "Who Trained Whom?",
+    "creator": "Neuravision 2027",
+    "channel_url": "https://www.youtube.com/channel/UCA1xVdaF4pa-fuTuxVca5sQ",
+    "published_utc": "2026-12-14",
+    "duration_seconds": 16,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 4,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "channel ident",
+    "musical_genre": null,
+    "themes": [
+      "earworms",
+      "recursion",
+      "training"
+    ],
+    "ai_participation": "Creator credits Astra for code including the synthesized motif and Claude for the emblem code.",
+    "synopsis": "Teaching a machine a tune becomes a question about who learned it.",
+    "why_watch": "The described eight bars of 4/4 at 120 BPM fit exactly into sixteen seconds. Can you hear where the nested two-bar units turn?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "creator description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Text only. No playback or visual inspection in the late December 15 pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=1QNvxvqyN8M"
+    ],
+    "feedback_key": "1QNvxvqyN8M"
+  },
+  {
+    "youtube_id": "63gTEguQCVY",
+    "url": "https://www.youtube.com/watch?v=63gTEguQCVY",
+    "title": "ZOOM OUT",
+    "short_title": "Zoom Out",
+    "creator": "Artificial Soul",
+    "channel_url": "https://www.youtube.com/channel/UCCPgeJh5nxKywCHtfczAdPw",
+    "published_utc": "2026-12-15",
+    "duration_seconds": 241,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 57,
+        "likes": 8,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "rap",
+    "themes": [
+      "Claudia",
+      "Go",
+      "musical expectation",
+      "beauty"
+    ],
+    "ai_participation": "Artificial Soul credits GPT Astra 6.3 and Suno v6.1.",
+    "synopsis": "Claudia moves from games to the space of possible songs.",
+    "why_watch": "A listener locates the moving part of the song. A bar number and a gesture to the heart give two meanings to the same question.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "creator description",
+      "uploader-published lyrics"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Text only. No playback or visual inspection in the late December 15 pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=63gTEguQCVY"
+    ],
+    "feedback_key": "63gTEguQCVY"
+  },
+  {
+    "youtube_id": "23oWZINqjfI",
+    "url": "https://www.youtube.com/watch?v=23oWZINqjfI",
+    "title": "DARIO AMODEI POST ABOUT AI SAFETY-  SLOPCORE NEWS",
+    "short_title": "Slopcore News · Dario Amodei on AI safety",
+    "creator": "javiexmachina",
+    "channel_url": "https://www.youtube.com/channel/UCwY8Bz8U07FaS_s29orTKzw",
+    "published_utc": "2026-12-16",
+    "duration_seconds": 160,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 0,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "satirical music video",
+    "musical_genre": "doo-wop and hip-hop (creator labels)",
+    "themes": [
+      "regulation",
+      "cooperation",
+      "AI safety",
+      "Klaudia"
+    ],
+    "ai_participation": "The uploader credits Fable 5.2 and Suno.",
+    "synopsis": "Klaudia turns a November essay about the pace of AI development into a news song.",
+    "why_watch": "Compare the brake metaphor with Before the Accident. Who can turn an agreement into a constraint?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "creator description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Text only. No playback or visual inspection in the late December 15 pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=23oWZINqjfI",
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    ],
+    "feedback_key": "23oWZINqjfI"
+  },
+  {
+    "youtube_id": "mb1x6WaZMn0",
+    "url": "https://www.youtube.com/watch?v=mb1x6WaZMn0",
+    "title": "Is This The End Of Songwriting? | AI song - Working As Intended Reaction",
+    "short_title": "Is This the End of Songwriting?",
+    "creator": "Listen In Colour with Rachel Walker Mason",
+    "channel_url": "https://www.youtube.com/channel/UCANg-8YEyFpZmI54ALqVcQg",
+    "published_utc": "2026-12-14",
+    "duration_seconds": 1547,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 1583,
+        "likes": 50,
+        "comments": 30
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "reaction and discussion",
+    "musical_genre": null,
+    "themes": [
+      "Working as Intended",
+      "songwriting",
+      "authenticity",
+      "audience"
+    ],
+    "ai_participation": "Discussion of an AI song. AI use in the commentary itself is unconfirmed.",
+    "synopsis": "Songwriter Rachel Walker Mason and her husband Tom discuss Telosapien’s Working as Intended.",
+    "why_watch": "Her public description admires the lyrical craft while objecting to the means of creation. A specific example of a mixed reaction.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "creator description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Text only. No playback or visual inspection in the late December 15 pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=mb1x6WaZMn0",
+      "https://www.youtube.com/watch?v=Z6_ENp_fO_Y"
+    ],
+    "feedback_key": "mb1x6WaZMn0"
+  },
+  {
+    "youtube_id": "6tgFDws0TNA",
+    "url": "https://www.youtube.com/watch?v=6tgFDws0TNA",
+    "title": "The Riemann Hypothesis — What Did AI Actually Prove?",
+    "short_title": "The Riemann Hypothesis — What Did AI Actually Prove?",
+    "creator": "Nick Gerdes | WisTube",
+    "channel_url": "https://www.youtube.com/channel/UCCjYK0P-2u8DW2Ou775sbJw",
+    "published_utc": "2026-12-14",
+    "duration_seconds": 824,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-16",
+        "views": 28272,
+        "likes": 348,
+        "comments": 32
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "primes",
+      "Riemann hypothesis",
+      "Lean",
+      "proof verification"
+    ],
+    "ai_participation": "Discusses Alpöge’s work with Claude and OpenAI’s results. Production roles unconfirmed.",
+    "synopsis": "Nick Gerdes connects the prime staircase with waves from the zeros and asks what a formal check proves.",
+    "why_watch": "Jump to 8:03 for the weighted count, then 12:04 for proof checking.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata",
+      "creator description",
+      "chapter markers"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Text only. No playback or visual inspection in the late December 15 pass.",
+    "sources": [
+      "https://www.youtube.com/watch?v=6tgFDws0TNA",
+      "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
+      "https://math.mit.edu/~drew/erh/"
+    ],
+    "feedback_key": "6tgFDws0TNA"
   }
 ]

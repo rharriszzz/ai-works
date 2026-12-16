@@ -1,18 +1,20 @@
 # Resume Richard’s four-part research digest
 
+**[December 15 · Late digest](reports/late-2026-12-15.md)** · Two Steiner tree arguments, a local certificate check, a disputed AI flow comparison, a laboratory jet experiment and five videos. Try [Zoom Out](https://www.youtube.com/watch?v=63gTEguQCVY) or the 6:57 route under Reports in the calendar.
+
 **[Research calendar](https://research-calendar-rh26.rharriszzz.chatgpt.site) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 282 entries on 42 documented days through December 15. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 291 entries on 42 documented days through December 15. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
-For “anything new?” begin with the latest actual research checkpoint below. The website update is a continuity change. Check the last 24–48 hours unless Richard gives another interval. For each new digest or recovered historical report, update the index and rebuild the calendar. Keep delivery on demand.
+For “anything new?” begin with the late digest above. The website update is a continuity change. Check the last 24–48 hours unless Richard gives another interval. For each new digest or recovered historical report, update the index and rebuild the calendar. Keep delivery on demand.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
-**15 December 2026 · [Full YouTube digest](reports/digest-2026-12-15.md) · [Copyable ChatGPT prompt](prompts/update-chatgpt.md)**
+**15 December 2026 · [Earlier YouTube digest](reports/digest-2026-12-15.md) · [Copyable ChatGPT prompt](prompts/update-chatgpt.md)**
 
 Read [OBJECTIVES.md](OBJECTIVES.md) and [PROGRESS.md](PROGRESS.md), then the [15 recommendations and five-video route](reports/digest-2026-12-15.md). Richard expanded the charter on December 15. Use this repository for mathematics, science, AI research and releases, and creative works about AI. This replaces the earlier arts-only instructions in dated reports. The digest remains on demand.
 
-For a catch-up, use the existing material first. The latest selection includes four mathematics talks, five science presentations and six creative works. The AI proof verification discussion overlaps with mathematics. No separate model release survey took place. The [creative companion](reports/2026-12-15.md) covers the two songs about home and a candidate iambic passage. Codex sampled still images and text for these 15. No direct listening or continuous viewing took place in this pass.
+For the next check, compare against the late report and the preceding evening checkpoint. The local Steiner run used the supplied finite checker only. Check for a full independent replay and for a response to the HydroGym critique. The earlier afternoon selection includes four mathematics talks, five science presentations and six creative works. The AI proof verification discussion overlaps with mathematics. No separate model release survey took place. The [creative companion](reports/2026-12-15.md) covers the two songs about home and a candidate iambic passage. Codex sampled still images and text for these 15. No direct listening or continuous viewing took place in this pass.
 
 ChatGPT is Richard’s main interface for discovery and discussion. Codex can investigate specific questions through computation, source checks and audiovisual analysis. Never infer viewing or enjoyment from inclusion. Earlier [session 3 briefing](reports/handoff-session-3-2026-12-14.md) and [viewing guide](reports/viewing-2026-12-14.md) remain available.
 

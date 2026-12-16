@@ -1060,6 +1060,29 @@
         "5470AZ49V-Y",
         "AzjjTxkaspg"
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Late check · Steiner trees, jets and Zoom Out",
+      "path": "reports/late-2026-12-15.md",
+      "recommendations": [
+        "1QNvxvqyN8M",
+        "63gTEguQCVY",
+        "23oWZINqjfI",
+        "mb1x6WaZMn0",
+        "6tgFDws0TNA"
+      ],
+      "route": [
+        "1QNvxvqyN8M",
+        "63gTEguQCVY",
+        "23oWZINqjfI"
+      ],
+      "updates": [
+        "steiner-xu",
+        "steiner-forest",
+        "hydrogym-match",
+        "jet-sound"
+      ]
     }
   ],
   "items": {
@@ -3943,6 +3966,84 @@
       "url": "https://arxiv.org/abs/2611.21749",
       "published": "2026-11-16",
       "dateLabel": "Source date in history"
+    },
+    "steiner-xu": {
+      "title": "A 1.385-Approximation for Steiner Tree",
+      "creator": "Chang Xu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Proof check",
+      "summary": "A network cost bound below ln 4. The model-produced project includes a finite certificate with 80,857 leaves. The December 16 listing follows the December 14 release.",
+      "url": "https://hexagonmath.org/2612.02662v1",
+      "published": "2026-12-14",
+      "dateLabel": "First GitHub release",
+      "evidence": [
+        "Local rerun of the supplied checker passed 3,881,136 inequalities and rejected all three negative controls. No full Lean replay."
+      ],
+      "related": [
+        "https://github.com/LamKappa/research-results/blob/1e82787350fd1ff7a3c5cba955ad442c979df36c/results/steiner-tree/approximation/verification.md",
+        "https://github.com/LamKappa/research-results/blob/1e82787350fd1ff7a3c5cba955ad442c979df36c/results/steiner-tree/approximation/formal/ST/Addendum/Readback.lean#L48",
+        "https://github.com/LamKappa/research-results/blob/1e82787350fd1ff7a3c5cba955ad442c979df36c/results/steiner-tree/approximation/check_certificate.py"
+      ]
+    },
+    "steiner-forest": {
+      "title": "From Steiner Forest to Steiner Tree",
+      "creator": "Ilya and Mohammad Hajiaghayi",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Both reports improve on ln 4. How does moving an endpoint allow a cheaper exchange without counting a saving twice?",
+      "url": "https://arxiv.org/abs/2612.21415v1",
+      "published": "2026-12-14",
+      "dateLabel": "Submitted",
+      "evidence": [
+        "Abstract, section 11 and AI use statement. The authors credit Astra for mathematical and writing assistance."
+      ],
+      "related": [
+        "https://github.com/hajiaghayi/Steiner"
+      ]
+    },
+    "hydrogym-match": {
+      "title": "HydroGym · matching the upstream flow",
+      "creator": "Sergey Litvinov and colleagues",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "With matched flow conditions, a critique reports total drag reductions of 5.7% for reinforcement learning and 5.5% for opposition control. How do actuator costs compare?",
+      "url": "https://arxiv.org/abs/2612.20283",
+      "published": "2026-12-12",
+      "dateLabel": "Submitted · listed December 15",
+      "evidence": [
+        "Table 1 and methods in the critique. This remains a disputed comparison. No local flow simulation."
+      ],
+      "related": [
+        "https://arxiv.org/html/2612.20283v1",
+        "https://doi.org/10.1038/s41586-026-10917-6"
+      ]
+    },
+    "jet-sound": {
+      "title": "Experiments on the dynamics of reattaching jets",
+      "creator": "Chris J. Nicholls and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Experiment",
+      "summary": "Can a single radius predict how fast a bending jet responds to acoustic excitation when the curvature varies along the jet?",
+      "url": "https://arxiv.org/abs/2612.19427",
+      "published": "2026-12-11",
+      "dateLabel": "Submitted · listed December 15",
+      "evidence": [
+        "Preprint reporting particle imaging and pressure measurements. No independent replication checked."
+      ],
+      "related": [
+        "https://arxiv.org/html/2612.19427v1"
+      ]
     }
   },
   "undated": [
