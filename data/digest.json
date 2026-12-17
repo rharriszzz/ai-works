@@ -1170,6 +1170,15 @@
         "zamir-xy-sorting",
         "eynard-cat-wall"
       ]
+    },
+    {
+      "date": "2026-12-16",
+      "title": "One splitting move and three permanent lower bounds",
+      "path": "reports/late-2026-12-16.md",
+      "readings": [
+        "yokouchi-octal-split",
+        "hofmann-perm567"
+      ]
     }
   ],
   "items": {
@@ -4352,6 +4361,43 @@
       ],
       "related": [
         "https://arxiv.org/html/2612.23035v1"
+      ]
+    },
+    "yokouchi-octal-split": {
+      "title": "Periodicity and boundedness in finite octal games with one splitting digit",
+      "creator": "Yuya Yokouchi",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "published": "2026-12-17",
+      "dateLabel": "Hexagon date · seen December 16 in New York",
+      "url": "https://hexagonmath.org/2612.03073v1",
+      "summary": "One parameter controls when a heap may split. No algorithm can decide for the whole constructed family whether the sequence of game values eventually repeats.",
+      "evidence": [
+        "The author credits ChatGPT 6.3 Astra for constructions, proofs, writing, verification code and review. Lean checks are reported for formalized results. Human checking continues. No independent replay here."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.25306346"
+      ]
+    },
+    "hofmann-perm567": {
+      "title": "Machine-checked lower bounds for regular determinantal representations of the permanents of size 5, 6 and 7",
+      "creator": "Martin Hofmann",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "published": "2026-12-14",
+      "dateLabel": "Submitted December 14 · listed December 16",
+      "url": "https://arxiv.org/abs/2612.23453",
+      "summary": "To express these permanents as regular determinants of affine linear forms requires matrices of order at least 20, 23 and 26 respectively over infinite fields of characteristic other than two.",
+      "evidence": [
+        "The author reports Lean acceptance by four kernel implementations. The step dropping regularity over the complex numbers depends on a separate known theorem outside this formalization. No AI contribution established here."
+      ],
+      "related": [
+        "https://github.com/CeadeS/perm5"
       ]
     }
   },
