@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 16 evening · A 511-page proposal, sorting sums and a detector assumption](reports/evening-2026-12-16.md)** · Three readings. Start the next news check here.
+
 **[LateHolocene’s Hold Still · Who gets to move?](https://rharriszzz.github.io/ai-works/hold-still/)** · [Keats’s ode](https://poets.org/poem/ode-grecian-urn) · [Film](https://www.youtube.com/watch?v=y9RlD4GiNHY) · [Listening and timing notes](reports/hold-still-2026-12-16.md) · December 16 evening
 
 **[December 16 afternoon · Who is waiting at the door?](reports/afternoon-2026-12-16.md)** · [The Red Thread III](https://rharriszzz.github.io/ai-works/#entry=iiOfE_3e_HQ) · Six videos, four research items and the complete trilogy in 10:38 under Reports.
@@ -10,7 +12,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 16, 2026 · The public calendar combines all four subjects. The [report index](data/digest.json) now has 313 entries from 43 recorded days, including 109 explicit selections, and 61 separately labeled retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 16, 2026 · The public calendar combines all four subjects. The [report index](data/digest.json) now has 316 entries from 43 recorded days, including 109 explicit selections, and 61 separately labeled retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
