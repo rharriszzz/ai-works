@@ -1160,6 +1160,16 @@
         "y9RlD4GiNHY"
       ],
       "feature": "https://rharriszzz.github.io/ai-works/hold-still/"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "A 511-page proposal, sorting sums and a detector assumption",
+      "path": "reports/evening-2026-12-16.md",
+      "readings": [
+        "alweiss-polynomial-dhj",
+        "zamir-xy-sorting",
+        "eynard-cat-wall"
+      ]
     }
   ],
   "items": {
@@ -4289,6 +4299,59 @@
       "related": [
         "https://arxiv.org/pdf/2610.38917v2",
         "https://www.youtube.com/watch?v=rBkiqXSZHCo"
+      ]
+    },
+    "alweiss-polynomial-dhj": {
+      "title": "Polynomial density Hales–Jewett",
+      "creator": "Ryan Alweiss (submitter)",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Proposed proof",
+      "published": "2026-12-13",
+      "dateLabel": "Manuscript · Hexagon listing December 16",
+      "url": "https://hexagonmath.org/2612.02600v1",
+      "summary": "A 511-page proposed proof of a density conjecture. In the square-array example, a dense family must contain two patterns differing exactly on a block with the same index set for rows and columns.",
+      "evidence": [
+        "Alweiss attributes the entire manuscript to Codex using GPT-6.3 Astra Persistent. The listing reports no human understanding. No independent verification established."
+      ],
+      "related": [
+        "https://gowers.wordpress.com/2009/11/14/the-first-unknown-case-of-polynomial-dhj/"
+      ]
+    },
+    "zamir-xy-sorting": {
+      "title": "Sorting X+Y in O(n² log log n) Time",
+      "creator": "Or Zamir",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "published": "2026-12-16",
+      "dateLabel": "Hexagon listing",
+      "url": "https://hexagonmath.org/2612.02346v1",
+      "summary": "A randomized algorithm exploits the structure of all pairwise sums to approach the quadratic output size. The time guarantee is in expectation and with high probability.",
+      "evidence": [
+        "Hexagon abstract only. The author reports understanding all parts and primarily AI-generated text. The role in algorithm discovery is unclear. No external review established."
+      ]
+    },
+    "eynard-cat-wall": {
+      "title": "Collapsing the cat by crossing the wall",
+      "creator": "B. Eynard",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "published": "2026-10-09",
+      "dateLabel": "Submission · listed December 16",
+      "url": "https://arxiv.org/abs/2612.23035",
+      "summary": "A proposed detector model amplifies tiny differences into one dominant outcome. What distribution of the initial detector parameters would recover the Born probabilities?",
+      "evidence": [
+        "Section 4.2.7 assumes isotropically distributed complex coefficients. The real alternative gives a different law. Theoretical proposal only. No AI contribution established."
+      ],
+      "related": [
+        "https://arxiv.org/html/2612.23035v1"
       ]
     }
   },
