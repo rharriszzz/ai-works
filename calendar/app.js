@@ -6,6 +6,7 @@ const subjects = {
   mathematics: ['Mathematics','#265db4','#e8effd'],
   science: ['Science','#007462','#def3ee'],
   'ai-research': ['AI research','#7244a6','#f1eafb'],
+  'ai-society': ['AI and society','#993462','#fbe7f1'],
   arts: ['Creative works','#ad482c','#fcebe3']
 };
 const roles = {recommendations:'Recommendation', updates:'Research update', readings:'Reading', references:'Reference', studies:'Study', leads:'Lead', resources:'Resource', corrections:'Correction', retrospective:'Retrospective'};
@@ -45,13 +46,15 @@ function tile(k){
   if(k==='mathematics')shape=symbols(15,i=>'<rect x="16" y="16" width="36" height="36" transform="rotate('+i*6+' 34 34) scale('+(1-i*.044)+') translate('+(34/(1-i*.044)-34)+' '+(34/(1-i*.044)-34)+')"/>');
   if(k==='arts')shape=symbols(14,i=>'<path d="M'+(9+3.7*i)+' 34 v-'+(3+17*Math.sin(i/2)**2)+' v'+(6+34*Math.sin(i/2)**2)+'"/>');
   if(k==='ai-research')shape=symbols(8,i=>ellipse(34+10*Math.cos(i*Math.PI/4),34+10*Math.sin(i*Math.PI/4),13,9,45*i));
+  if(k==='ai-society')shape=ellipse(27,28,18,14,0)+ellipse(41,40,18,14,0)+
+    '<path d="M17 40l-3 8 11-6M51 52l3 8-11-6"/>'+symbols(3,i=>circle(27+i*7,34,1.6,'currentColor'));
   return '<svg class="art" viewBox="0 0 68 68" aria-hidden="true" style="background:'+subjects[k][2]+';color:'+subjects[k][1]+'" fill="none" stroke="currentColor" stroke-width="'+(k==='arts'?2.5:1.25)+'" stroke-linecap="round">'+shape+'</svg>';
 }
 const tiles = Object.fromEntries(Object.keys(subjects).map(k=>[k,tile(k)]));
 for(const i of items){
-  i.search=norm([i.id,i.original,i.title,i.creator,i.format,i.medium,i.summary,i.ai,...i.categories.map(names),...(i.tags||[]),...(i.notes||[]),...(i.evidence||[]),i.url,...(i.related||[]),...i.events.flatMap(e=>[reports[e.report].title,e.note])].join(' '));
+  i.search=norm([i.id,i.original,i.title,i.creator,i.format,i.medium,i.summary,i.ai,...i.categories.map(names),...(i.tags||[]),...(i.notes||[]),...(i.evidence||[]),...(i.moments||[]).map(m=>m.label),i.url,...(i.related||[]),...i.events.flatMap(e=>[reports[e.report].title,e.note])].join(' '));
 }
-$('sub').textContent='Four subjects  ·  '+countText(items.length)+'  ·  Since '+fmt(archive.start);
+$('sub').textContent=Object.keys(subjects).length+' subjects  ·  '+countText(items.length)+'  ·  Since '+fmt(archive.start);
 for(const f of [...new Set(items.map(i=>i.format))].sort())$('format').add(new Option(f,f));
 function resetDates(){
   const [min,max]=[archive.start,latest];
@@ -65,7 +68,7 @@ function resetDates(){
   state.day='';state.month=max.slice(0,7);
 }
 function reset(clearHash=true){
-  if(clearHash&&/^#(month|published|recorded)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
+  if(clearHash&&/^#(month|published|recorded|subject)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
   Object.assign(state,{saved:false,subject:'',report:null,route:false});
   $('kind').value=$('format').value=$('query').value='';
   resetDates();render();
@@ -97,7 +100,7 @@ function matching(){
     const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
-  const priority=['y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
+  const priority=['gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
     const route=state.report!=null && reports[state.report].route;
     if(state.route&&route)return route.indexOf(item.id);
@@ -125,9 +128,14 @@ function renderDates(days){
   $('days').innerHTML=html;
   $('thismonth').textContent=monthLabel(m).split(' ')[0]+' only';
 }
+function runtime(seconds){
+  const minutes=Math.floor(seconds/60);
+  const two=n=>String(n).padStart(2,'0');
+  return (minutes>=60?Math.floor(minutes/60)+':'+two(minutes%60):minutes)+':'+two(seconds%60);
+}
 function meta(i,role){
   const tags=i.categories.map(k=>'<strong style="--color:'+subjects[k][1]+'">'+names(k)+'</strong>').join(' ');
-  const duration=i.duration?Math.floor(i.duration/60)+':'+String(i.duration%60).padStart(2,'0'):'';
+  const duration=i.duration?runtime(i.duration):'';
   return '<div class="meta">'+tags+[i.format,duration,roles[role]].filter(Boolean).map(s=>'<span>'+escapeHTML(s)+'</span>').join('')+'</div>';
 }
 function saveControl(i){
@@ -137,12 +145,18 @@ function saveControl(i){
 }
 function routeLabel(report){
   const seconds=report.route.reduce((s,id)=>s+(byId.get(id).duration||0),0);
-  return report.route.length+' picks · '+Math.floor(seconds/60)+':'+String(seconds%60).padStart(2,'0');
+  return report.route.length+' picks · '+runtime(seconds);
 }
 const newest=reports.findLastIndex(r=>r.date===latest);
 const featured=reports[newest];
-$('latest').innerHTML=link(featured.feature||featured.url,featured.feature?'Read the essay ↗':'Read '+fmt(latest,{month:'short',day:'numeric'})+' digest ↗')+
-  (featured.route?'<button data-report="'+newest+'" data-route="1">'+routeLabel(featured)+'</button>':'');
+const newestItems=items.filter(i=>i.events.some(e=>e.report===newest));
+const lecture=newestItems.length===1&&newestItems[0].medium==='public lecture'?newestItems[0]:null;
+if(lecture){
+  $('latest').innerHTML=link(featured.url,'Read lecture notes')+link(lecture.url,'Watch lecture · '+runtime(lecture.duration));
+}else{
+  $('latest').innerHTML=link(featured.feature||featured.url,featured.feature?'Read the essay ↗':'Read '+fmt(latest,{month:'short',day:'numeric'})+' digest ↗')+
+    (featured.route?'<button data-report="'+newest+'" data-route="1">'+routeLabel(featured)+'</button>':'');
+}
 
 function render(){
   const {days,matches,counts}=matching();
@@ -194,6 +208,8 @@ function details(i){
     '<div class="actions">'+link(i.url||reports[events[0].report].url,i.url?label:'Read checkpoint','primary')+(i.essay?link(i.essay,'Read the essay'):'')+saveControl(i)+'</div>'+
     (i.warning?'<p class="warning">'+escapeHTML(i.warning)+'</p>':'')+
     lines([i.summary,...(i.notes||[])])+
+    (i.moments?.length?'<h3>Jump to a moment</h3><ul>'+i.moments.map(m=>
+      '<li>'+link(i.url+'&t='+m.seconds+'s',runtime(m.seconds)+' · '+m.label)+'</li>').join('')+'</ul>':'')+
     (i.ai?'<h3>AI contribution</h3>'+lines([i.ai]):'')+
     (i.evidence?'<h3>Evidence</h3>'+lines(i.evidence):'<h3>Evidence</h3><p>From the linked research checkpoint. No new verification during indexing.</p>')+
     '<h3>In the digest</h3><ul>'+list+'</ul>'+
@@ -210,7 +226,7 @@ async function copyText(value,b){
   }
 }
 function resume(){
-  const prompt='Continue my on-demand four-part digest from the latest main branch of https://github.com/rharriszzz/ai-works. Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the most recent dated checkpoint, including corrections. Use reports/history/README.md and data/digest.json for what was already covered and check the linked reports. Include mathematics, science, AI research and releases, and creative works about AI. Tell me the strongest changes since the last report, using New York dates and original sources. Distinguish earlier finds, announcements, new checks and corrections. Never infer that I watched or liked a recommendation.';
+  const prompt='Continue my on-demand digest from the latest main branch of https://github.com/rharriszzz/ai-works. Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the most recent dated checkpoint, including corrections. Use reports/history/README.md and data/digest.json for what was already covered and check the linked reports. Include mathematics, science, AI research and releases, creative works about AI, and AI and society. Look for firsthand accounts of how AI changes work, education and research. Tell me the strongest changes since the last report, using New York dates and original sources. Distinguish earlier finds, announcements, new checks and corrections. Never infer that I watched or liked a recommendation.';
   pop('<h2 id="dialog-title">Resume in ChatGPT</h2><p>Paste this into a new conversation with access to GitHub. The repository holds the latest research.</p><textarea id="prompt" aria-label="Continuity prompt" readonly>'+escapeHTML(prompt)+'</textarea><div class="actions"><button class="primary" id="copyPrompt">Copy prompt</button>'+link('https://chatgpt.com/','Open ChatGPT')+'</div>'+link(repo+'HANDOFF.md','Read the current handoff'));
   $('copyPrompt').onclick=()=>copyText(prompt,$('copyPrompt'));
 }
@@ -229,6 +245,11 @@ function reportList(){
 function hash(){
   const params=new URLSearchParams(location.hash.slice(1));
   const id=params.get('entry');
+  const subject=params.get('subject');
+  if(subject&&Object.hasOwn(subjects,subject)){
+    if(dialog.open)dialog.close();
+    reset(false);state.subject=subject;render();return;
+  }
   // Keep links shared before the two calendars were combined.
   const month=params.get('month')||params.get('recorded')||params.get('published');
   if(month&&/^\d{4}-(0[1-9]|1[0-2])$/.test(month)&&month>=archive.start.slice(0,7)&&month<=latest.slice(0,7)){
@@ -299,6 +320,7 @@ document.addEventListener('click',e=>{
     render();
     $('days').querySelector('[data-day="'+d.day+'"]')?.focus({preventScroll:true});
   }else if('subject' in d){
+    if(location.hash.startsWith('#subject='))history.replaceState(null,'',location.href.split('#')[0]);
     state.subject=d.subject===state.subject?'':d.subject;render();
     $('subjects').querySelector('[data-subject="'+d.subject+'"]').focus({preventScroll:true});
   }else if('report' in d){

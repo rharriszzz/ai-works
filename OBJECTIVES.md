@@ -4,14 +4,15 @@
 
 ## Where this fits
 
-Richard clarified the scope of his on-demand research digest on 14 December 2026. It covers four categories.
+Richard’s on-demand digest covers five subjects.
 
 1. Mathematical discoveries, verification, simplification and applications.
 2. Interesting theoretical and experimental science, whether or not AI contributed.
 3. AI research, model releases and important announcements.
 4. Interesting creative works about AI, particularly those involving substantial AI creative participation.
+5. AI and society, including the effects of AI on education, research practice, careers and intellectual life.
 
-On 15 December 2026 Richard expanded this repository to cover **all four categories**. This supersedes the arts-only remit in the [earlier ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) and dated reports. Preserve those documents as research history.
+Richard described the first four subjects on December 14, 2026 and expanded the repository to cover them on December 15. On December 17 he asked to expand the categories for [Alain Goriely’s Oxford lecture](reports/goriely-2026-12-17.md). AI and society is the new fifth subject. This supersedes the arts-only remit in the [earlier ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) and dated reports. Preserve those documents as research history.
 
 Save the results of future investigations across these subjects, including videos, papers, experiments, verification notes, announcements and corrections. Keep a dated report with direct sources, an explanation of what merits attention, what was checked and what remains open. Identify work spanning several areas once and cross-reference it. The digest is on demand, with no quota for any category.
 
@@ -19,8 +20,9 @@ Save the results of future investigations across these subjects, including video
 - **Science.** Ask what was predicted, what was measured and what else might explain the data. Value demonstrations that help someone test an idea. Include science independent of AI.
 - **AI research.** Record dates and primary sources. Separate announcements, public availability, evaluations, independent replication and speculation.
 - **Creative works.** Keep the arts research below as a distinct strand with its own evidence and evaluation criteria.
+- **AI and society.** Look for lectures, essays and studies grounded in the experience of people whose work is changing. Distinguish personal testimony, measured outcomes and forecasts. Cross-list technical subjects when relevant.
 
-## A searchable history across all four subjects
+## A searchable history across all five subjects
 
 On December 15 Richard asked for a combined [research calendar](calendar/README.md), initially starting August 1, 2026. Preserve the dates when items were recorded, source publication dates, original links, verification limits and later corrections. Use the same record across related subjects. A recommendation, catalogue entry or bookmark gives no evidence of viewing or enjoyment.
 

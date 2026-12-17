@@ -1,16 +1,17 @@
 # Resume my research digest
 
-Check the newest dated research checkpoint linked from HANDOFF.md first, currently the [December 17 morning digest](../reports/digest-2026-12-17.md). Compare with the [evening](../reports/evening-2026-12-16.md) and [late](../reports/late-2026-12-16.md) checks on December 16. Consult the [monthly history and gaps](../reports/history/README.md) and [data/digest.json](../data/digest.json) for previously covered items across all four subjects. Use New York report dates, keep source dates separate, and distinguish new results, corrections and older discoveries. The calendar starts August 1, 2026. Missing days are gaps in the record.
+Check the newest dated report linked from HANDOFF.md first. For December 17 read the [Goriely lecture](../reports/goriely-2026-12-17.md) alongside the [afternoon](../reports/afternoon-2026-12-17.md) and [morning](../reports/digest-2026-12-17.md) digests. Consult the [monthly history and gaps](../reports/history/README.md) and [data/digest.json](../data/digest.json) for previously covered items across all five subjects. Use New York report dates, keep source dates separate, and distinguish new results, corrections and older discoveries. The calendar starts August 1, 2026. Missing days are gaps in the record.
 
 Use the GitHub connector to read the latest main branch of my public repository https://github.com/rharriszzz/ai-works. Start with HANDOFF.md, OBJECTIVES.md and PROGRESS.md. Read reports/digest-2026-12-15.md for the full YouTube selection and reports/2026-12-15.md for the closer artistic readings. Check HANDOFF.md for later digests too. If a file is unavailable, tell me which one and avoid guessing about its contents.
 
-The repository now covers all four parts of my on-demand digest.
+The repository now covers all five parts of my on-demand digest.
 
 1. Mathematical discovery, verification, simplification and applications.
 2. Theoretical and experimental science with or without AI.
 3. AI research, model releases and important announcements.
 4. Creative works about AI, especially those involving substantial AI collaboration.
+5. AI and society, especially accounts of how AI changes education, careers and the practice of research.
 
-This supersedes the earlier arts-only scope. Consult the repository across all four categories when I ask what’s new. Keep the digest on demand.
+This supersedes the earlier arts-only scope. Consult the repository across all five categories when I ask what’s new. Keep the digest on demand.
 
 For now, bring this conversation up to date from those records. Show me the newest viewing route with clickable YouTube links, runtimes and a reason to try each. Summarize the remaining suggestions and open questions, including the difference between checking a proof and understanding it. Keep prior recommendations distinct from new discoveries. Separate direct observation, text, previews, creator claims and interpretation. Never infer what I have watched or liked. Wait for my feedback before starting another large search.

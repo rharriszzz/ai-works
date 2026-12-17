@@ -451,5 +451,13 @@
     ],
     "route": "Public searches for slopcore, Claudia, Claude Opus 5.5 music videos and AI memory films, plus repeat channel checks. Pair the pulse at the ticket barrier with the pulse in the audience and the turn toward the singer at the end of A Thousand Tabs Open.",
     "limits": "Twelve sampled preview images per new upload. Short listening windows in the report, none for Human Error. Seed 42 (03Nc2boWf2w) was still awaiting its premiere."
+  },
+  "goriely_2026_12_17": {
+    "report": "reports/goriely-2026-12-17.md",
+    "added_video_ids": [
+      "gnOr9TbViPk"
+    ],
+    "route": "Oxford Mathematics Public Lectures. Check the date of each talk separately from its upload date. Follow the paper on the slide at 46:40 through to its acknowledgements.",
+    "limits": "Full automatic captions, sampled pictures and selected playback with audio. The report gives the listening windows. The author confirms Codex assistance. A single-prompt solution remains unestablished."
   }
 }

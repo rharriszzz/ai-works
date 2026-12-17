@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = {'arts', 'ai-research', 'science', 'mathematics'}
+GROUPS = {'arts', 'ai-research', 'ai-society', 'science', 'mathematics'}
 ROLES = ('recommendations', 'updates', 'readings', 'references', 'studies', 'leads',
          'resources', 'corrections', 'retrospective')
 REPO = 'https://github.com/rharriszzz/ai-works/blob/main/'
@@ -42,6 +42,12 @@ def assemble(ledger):
         check(item['categories'] and set(item['categories']) <= GROUPS, key)
         if item.get('published'):
             day(item['published'])
+        previous = -1
+        for moment in item.get('moments', []):
+            t = moment['seconds']
+            check(type(t) is int and previous < t < item['duration']
+                  and moment['label'].strip(), f'Invalid video timestamp for {key}')
+            previous = t
         for url in [item.get('url'), item.get('essay'), *item.get('related', [])]:
             if url is not None:
                 parsed = urlsplit(url)
@@ -67,6 +73,7 @@ def assemble(ledger):
             published=w['published_utc'], dateLabel='Uploaded (UTC)', url=w['url'],
             duration=w['duration_seconds'], format='Video', essay=reading['url'] if reading else None, medium=w['format'],
             categories=w.get('categories', ['arts']), tags=w['themes'], summary=w['synopsis'],
+            **({'moments': w['moments']} if w.get('moments') else {}),
             notes=notes, ai=w['ai_participation'], evidence=evidence, warning=w['warning'],
             related=[u for u in w['sources'][1:] if '&lc=' not in u]))
     for stem, fmt in [('poems', 'Poem'), ('drama', 'Play')]:

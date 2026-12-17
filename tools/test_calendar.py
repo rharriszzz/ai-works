@@ -23,6 +23,20 @@ class CalendarTest(unittest.TestCase):
         self.assertEqual(set(self.items['twEZnlF8jdY']['categories']), {'mathematics', 'ai-research'})
         self.assertGreaterEqual(len(self.items['s91rdFlXHGI']['events']), 2)
 
+    def test_goriely_lecture(self):
+        item = self.items['gnOr9TbViPk']
+        self.assertEqual(item['categories'], ['ai-society', 'mathematics', 'ai-research'])
+        self.assertEqual(item['duration'], 3736)
+        self.assertEqual(item['published'], '2026-12-17')
+        self.assertIn(2869, [m['seconds'] for m in item['moments']])
+        self.assertTrue(any(self.data['reports'][e['report']]['url'].endswith(
+            '/goriely-2026-12-17.md') for e in item['events']))
+
+    def test_video_timestamp_bounds(self):
+        self.ledger['items']['paths'].update(duration=4, moments=[dict(seconds=4, label='End')])
+        with self.assertRaisesRegex(ValueError, 'Invalid video timestamp'):
+            calendar.assemble(self.ledger)
+
     def test_december_15_report(self):
         idx, report = next((n, r) for n, r in enumerate(self.data['reports'])
                            if r['url'].endswith('/digest-2026-12-15.md'))

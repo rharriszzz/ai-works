@@ -7279,5 +7279,108 @@
       "https://www.youtube.com/watch?v=DSIIdve_K28"
     ],
     "feedback_key": "DSIIdve_K28"
+  },
+  {
+    "youtube_id": "gnOr9TbViPk",
+    "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+    "title": "The day mathematics changed: the AI crisis - Alain Goriely",
+    "short_title": "The day mathematics changed · Alain Goriely",
+    "creator": "Oxford Mathematics",
+    "channel_url": "https://www.youtube.com/channel/UCLnGGRG__uGSPLBLzyhg8dQ",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 3736,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-17",
+        "views": 4768,
+        "likes": 244,
+        "comments": 22
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "public lecture",
+    "musical_genre": null,
+    "themes": [
+      "AI and society",
+      "Oxford Mathematics Public Lecture",
+      "Alain Goriely",
+      "mathematical practice",
+      "human understanding",
+      "education",
+      "careers",
+      "research culture",
+      "credit",
+      "Ericksen’s problem",
+      "Lean",
+      "Fermat",
+      "Riemann hypothesis",
+      "Erdős unit distances",
+      "struggle and joy"
+    ],
+    "ai_participation": "Goriely describes prompting models for demonstrations and credits ChatGPT for the closing inventory. Jingbei Bai separately discloses Codex assistance on the paper discussed at 46:30.",
+    "synopsis": "A colleague emails Alain Goriely a 214-page paper claiming to solve a problem they worked on for years. What does it feel like to read it? And what does it mean for the next generation of mathematicians?",
+    "why_watch": "At 47:49 listen for the change from “I” to “we”. Compare his answer to students at 57:19 with his questions about struggle and joy at 1:00:08.",
+    "warning": null,
+    "analyzed": [
+      "reviewed the full English automatic captions and sampled visuals across the lecture and closing credits",
+      "direct listening and Chrome playback excerpts, including 47:05–47:20, 47:44–48:09 and 1:00:02–1:00:17",
+      "checked Oxford’s event listing, the October withdrawal record and Bai’s acknowledgement on page 212"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected audio and video passages, with auto-captions across the talk. The lecture reflects the speaker’s perspective on December 3. No independent proof review.",
+    "sources": [
+      "https://www.youtube.com/watch?v=gnOr9TbViPk",
+      "https://www.maths.ox.ac.uk/node/86404",
+      "https://www.maths.ox.ac.uk/node/86773",
+      "https://mechanicsarxiv.org/index.php/engineering/preprint/view/155",
+      "https://mechanicsarxiv.org/index.php/engineering/preprint/download/155/165#page=212",
+      "https://github.com/openai/math/blob/main/history.md#october-7-2026",
+      "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+    ],
+    "moments": [
+      {
+        "seconds": 270,
+        "label": "The Lorenz attractor and the limits of a simulation"
+      },
+      {
+        "seconds": 955,
+        "label": "How many pairs of points can be one unit apart?"
+      },
+      {
+        "seconds": 1480,
+        "label": "Fermat’s Last Theorem at the summit"
+      },
+      {
+        "seconds": 2248,
+        "label": "The October 6 release"
+      },
+      {
+        "seconds": 2508,
+        "label": "The Riemann hypothesis at the base of the mountain"
+      },
+      {
+        "seconds": 2745,
+        "label": "The Ericksen problem becomes personal"
+      },
+      {
+        "seconds": 2869,
+        "label": "From “I” to “we”"
+      },
+      {
+        "seconds": 3435,
+        "label": "Why study mathematics now?"
+      },
+      {
+        "seconds": 3606,
+        "label": "Struggle, joy and creativity"
+      }
+    ],
+    "feedback_key": "gnOr9TbViPk"
   }
 ]

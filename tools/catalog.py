@@ -10,11 +10,12 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
 NOTES = DATA / 'reactions.jsonl'
 CATEGORIES = {'mathematics': 'Mathematics', 'science': 'Science',
-              'ai-research': 'AI research and releases', 'arts': 'Creative works about AI'}
+              'ai-research': 'AI research and releases', 'ai-society': 'AI and society',
+              'arts': 'Creative works about AI'}
 
 
 def categories(w):
-    # The original arts records predate the four-category digest.
+    # The original arts records predate the multi-subject digest.
     return w.get('categories', ['arts'])
 
 
@@ -75,7 +76,8 @@ def load():
 
 def label(w):
     m, s = divmod(w['duration_seconds'], 60)
-    return f"[{w['short_title']}]({w['url']}) · [{w['creator']}]({w['channel_url']}) · {m}:{s:02d}"
+    runtime = f"{m // 60}:{m % 60:02d}:{s:02d}" if m >= 60 else f"{m}:{s:02d}"
+    return f"[{w['short_title']}]({w['url']}) · [{w['creator']}]({w['channel_url']}) · {runtime}"
 
 
 def generate(rows):

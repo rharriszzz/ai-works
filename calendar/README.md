@@ -2,13 +2,15 @@
 
 [Open GitHub Pages](https://rharriszzz.github.io/ai-works/) · [Combined goals](../OBJECTIVES.md) · [Resume a conversation](../HANDOFF.md) · [Dated index](../data/digest.json)
 
-Browse all four subjects together from August 1, 2026. Choose a day, select a month or set both date fields. On a phone, tap the date range to expand it. **All dates** shows the full interval. **Reset** also clears the filters.
+Browse all five subjects together from August 1, 2026. Choose a day, select a month or set both date fields. On a phone, tap the date range to expand it. **All dates** shows the full interval. **Reset** also clears the filters.
 
 Search titles, topics, creators, credits, notes and source URLs. A slash focuses search. Choose **Recommendations** to see explicit selections. **Reports** opens the original notes, collections and the December 15 five-video route. Click an entry for its evidence, dates, sources and a link to that entry. A saved bookmark belongs to this browser. It conveys no reaction and never enters the Git repository. **Resume in ChatGPT** provides text to paste in a new chat with access to GitHub.
 
 ## Coverage through December 17, 2026
 
-[December 17 afternoon](../reports/afternoon-2026-12-17.md) · Use **Read Dec 17 digest** for the complete report or **3 picks · 11:18** for the songs. Five videos and six research entries are new.
+[Goriely’s Oxford lecture](../reports/goriely-2026-12-17.md) · Open the [calendar entry](https://rharriszzz.github.io/ai-works/#entry=gnOr9TbViPk) for nine time links or visit [AI and society](https://rharriszzz.github.io/ai-works/#subject=ai-society). A link of the form `#subject=ai-society` filters the entire calendar to one subject.
+
+[December 17 afternoon](../reports/afternoon-2026-12-17.md) · Under **Reports** choose **3 picks · 11:18** for the songs. Five videos and six research entries are new.
 
 [December 17 morning](../reports/digest-2026-12-17.md) · Choose the three works in 12:23 under Reports. Six creative videos, two mathematics presentations and eight research items.
 
@@ -24,7 +26,7 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 406 entries include 345 from the documented history, of which 122 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 407 entries include 346 from the documented history, of which 123 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 
@@ -32,7 +34,7 @@ The calendar keeps New York dates for replies and reports, UTC dates for video u
 
 1. Save the source and the New York report date in a dated Markdown file under `reports/`. Keep distinct morning, afternoon and evening rounds if needed. Preserve earlier reports and link later corrections.
 2. Add an object to `reports` in [digest.json](../data/digest.json) with `date`, `title`, `path` and lists of item IDs by role. The roles are `recommendations`, `updates`, `readings`, `references`, `studies`, `leads`, `resources`, `corrections` and `retrospective`. A report can include `notes` keyed by its item IDs to record changes in context and corrections. For a monthly history in `reports/history/YYYY-MM.md`, index one report per documented New York date. Use `anchor` for an exceptional section heading. Store leads without a defensible date under `undated` with a title, summary and source path. The optional `route` lists selected video IDs in order. Each ID can occur in multiple reports and once per report apart from the route. A multi-day search displays an item under its latest matching date. Its detail view preserves the other reports.
-3. Reuse the upload ID from [works.json](../data/works.json) or the URL from [poems.json](../data/poems.json) or [drama.json](../data/drama.json). For other material use a stable ID in `items` in the index. Include the subject tags, creator, format, short explanation, original URL and exact source date when known. Keep uncertainty explicit. For a film lead promoted to the full catalogue, use the same ID and remove the temporary item. Multi-subject records use one ID. When recovering an old recommendation, use the dated original report as evidence.
+3. Reuse the upload ID from [works.json](../data/works.json) or the URL from [poems.json](../data/poems.json) or [drama.json](../data/drama.json). For other material use a stable ID in `items` in the index. Include the subject tags, creator, format, short explanation, original URL and exact source date when known. Keep uncertainty explicit. For a film lead promoted to the full catalogue, use the same ID and remove the temporary item. Multi-subject records use one ID. Add optional `moments` to a video record for searchable links into the recording. The [method](../METHOD.md) describes the fields. When recovering an old recommendation, use the dated original report as evidence.
 4. Update [HANDOFF.md](../HANDOFF.md) and [PROGRESS.md](../PROGRESS.md). Run the checks below. Keep private reactions, browsing history, credentials and media out of these inputs.
 
 ## Build and publish

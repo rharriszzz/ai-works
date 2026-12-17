@@ -29,6 +29,12 @@ Each title opens the upload. Dates are UTC. Views, likes and comments are snapsh
 | [How Can Opening a Second Slit Stop Electrons Arriving?](https://www.youtube.com/watch?v=YUfYwnxg8Ak) · [Oddly Exact](https://www.youtube.com/channel/UC0ZFIuHsQAXT4tNGBi-eSjQ) · 7:46 | 2026-12-16 | 4 | — | — | 2026-12-16 | Wakil Sarfaraz asks why opening another path reduces the number of electrons reaching one small region. Compare 3:28 and 5:15. What changes if the two paths leave distinguishable records? |
 | [Do Films and TV Get Time Travel Right?](https://www.youtube.com/watch?v=stw6rux24AA) · [The Royal Institution](https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw) · 26:49 | 2026-12-16 | 1,660 | 60 | 10 | 2026-12-16 | Felix Flicker uses film plots to compare four ways of thinking about time travel. Try the same paradox under self-consistency at 1:19 and branching histories at 4:39. |
 
+## AI and society
+
+| Video and channel | Date | Views | Likes | Comments | As of | Why try it |
+|---|---|---:|---:|---:|---|---|
+| [The day mathematics changed · Alain Goriely](https://www.youtube.com/watch?v=gnOr9TbViPk) · [Oxford Mathematics](https://www.youtube.com/channel/UCLnGGRG__uGSPLBLzyhg8dQ) · 1:02:16 | 2026-12-17 | 4,768 | 244 | 22 | 2026-12-17 | A colleague emails Alain Goriely a 214-page paper claiming to solve a problem they worked on for years. What does it feel like to read it? And what does it mean for the next generation of mathematicians? At 47:49 listen for the change from “I” to “we”. Compare his answer to students at 57:19 with his questions about struggle and joy at 1:00:08. |
+
 ## References
 
 | Video and channel | Date | Views | Likes | Comments | As of | Why try it |

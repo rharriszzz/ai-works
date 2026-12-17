@@ -1,8 +1,10 @@
-# Resume Richard’s four-part research digest
+# Resume Richard’s research digest
+
+**[December 17 · Alain Goriely on the day mathematics changed](reports/goriely-2026-12-17.md)** · [Nine moments in the lecture](https://rharriszzz.github.io/ai-works/#entry=gnOr9TbViPk) · [AI and society](https://rharriszzz.github.io/ai-works/#subject=ai-society) joins the calendar as its fifth subject.
 
 **[December 17 afternoon · A pulse in the crowd, Smale’s fifth problem and Claude Conjectures](reports/afternoon-2026-12-17.md)** · [Three songs in 11:18](reports/afternoon-2026-12-17.md#three-songs-in-1118) · Five videos, six research entries and two listening follow-ups.
 
-**[December 17 morning · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across all four subjects.
+**[December 17 morning · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across the original four subjects.
 
 **[December 16 late · One splitting move and three permanent lower bounds](reports/late-2026-12-16.md)** · Two mathematics preprints.
 
@@ -18,11 +20,13 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 345 entries on 44 documented days through December 17. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 346 entries on 44 documented days through December 17. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
-For “anything new?” compare against both December 17 reports. Start with the [afternoon edition](reports/afternoon-2026-12-17.md). Look for human scrutiny of Chandler’s use of the effective Siegel result and the correspondence between the Lean criterion and the search sets in the paper. The 47 checks concern scalar inequalities only. Watch for ordinary word-cost analysis of Chen and Yin’s packed additions, independent tests of Claude Conjectures and human testing of the seven-stage proof guide. Google announced both Live models on December 16.
+For “anything new?” compare against the December 17 [Goriely lecture](reports/goriely-2026-12-17.md), [afternoon edition](reports/afternoon-2026-12-17.md) and [morning digest](reports/digest-2026-12-17.md). Include **AI and society** in future searches. Seek firsthand accounts and studies of how AI changes research, education and careers. Look for evidence about what students learn if given a construction and asked to prove it is optimal. Bai discloses Codex assistance on page 212. The number of prompts is unknown.
+
+For mathematics and releases, start with the afternoon edition. Look for human scrutiny of Chandler’s use of the effective Siegel result and the correspondence between the Lean criterion and the search sets in the paper. The 47 checks concern scalar inequalities only. Watch for ordinary word-cost analysis of Chen and Yin’s packed additions, independent tests of Claude Conjectures and human testing of the seven-stage proof guide. Google announced both Live models on December 16.
 
 For listening, compare the closing laptop in *The Last Human on the Internet* with the windows closing in *A Thousand Tabs Open*. The telephone conversation was heard in excerpts through 2:40. Both *Pick a Side* refrains and the closing question in *Altered or Synthetic Content* have now been sampled. Check the evidence table before extending those readings. A stereo comparison for tangentia’s moving point remains open.
 
@@ -32,7 +36,7 @@ GitHub Pages rebuilds from main. The repository, including the curated history, 
 
 **15 December 2026 · [Earlier YouTube digest](reports/digest-2026-12-15.md) · [Copyable ChatGPT prompt](prompts/update-chatgpt.md)**
 
-Read [OBJECTIVES.md](OBJECTIVES.md) and [PROGRESS.md](PROGRESS.md), then the [15 recommendations and five-video route](reports/digest-2026-12-15.md). Richard expanded the charter on December 15. Use this repository for mathematics, science, AI research and releases, and creative works about AI. This replaces the earlier arts-only instructions in dated reports. The digest remains on demand.
+Read [OBJECTIVES.md](OBJECTIVES.md) and [PROGRESS.md](PROGRESS.md), then the [15 recommendations and five-video route](reports/digest-2026-12-15.md). The charter expanded on December 15 and 17. Use this repository for all five subjects in the charter. This replaces the earlier arts-only instructions in dated reports. The digest remains on demand.
 
 The December 16 afternoon check covered the 158 prime-gap preprint, classical simulation of scrambling, hybrid atom optics and TrussTutor v2. Only the finite residue test and subtraction were checked for the prime claim. Look for independent proof review. MIT now reports all checkers finished for the edited readable edition. Track which estimate drives the rational abc tower. For Clean Cup, compare the accents of the two commands when Cassandra takes over. The local Steiner run used the supplied finite checker only. Check for a full independent replay and for a response to the HydroGym critique. The December 15 selection includes four mathematics talks, five science presentations and six creative works. The AI proof verification discussion overlaps with mathematics. No separate model release survey took place. The [creative companion](reports/2026-12-15.md) covers the two songs about home and a candidate iambic passage. Codex sampled still images and text for these 15. No direct listening or continuous viewing took place in this pass.
 

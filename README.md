@@ -1,8 +1,10 @@
 # Richard’s research digest
 
+**[December 17 · Alain Goriely on the day mathematics changed](reports/goriely-2026-12-17.md)** · [Nine moments in the lecture](https://rharriszzz.github.io/ai-works/#entry=gnOr9TbViPk) · [AI and society](https://rharriszzz.github.io/ai-works/#subject=ai-society) joins the calendar as its fifth subject.
+
 **[December 17 afternoon · A pulse in the crowd, Smale’s fifth problem and Claude Conjectures](reports/afternoon-2026-12-17.md)** · [Three songs in 11:18](reports/afternoon-2026-12-17.md#three-songs-in-1118) · Five videos, six research entries and two listening follow-ups.
 
-**[December 17 morning · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across all four subjects.
+**[December 17 morning · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across the original four subjects.
 
 [December 16 evening](reports/evening-2026-12-16.md) and [late mathematics notes](reports/late-2026-12-16.md) · Sorting sums, a detector assumption, splitting and permanent lower bounds.
 
@@ -16,11 +18,11 @@
 
 **[Open the research calendar](https://rharriszzz.github.io/ai-works/)** · [Coverage and maintenance](calendar/README.md) · [Dated index](data/digest.json)
 
-Browse all four subjects in one calendar starting [August 1, 2026](https://rharriszzz.github.io/ai-works/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
+Browse all five subjects in one calendar starting [August 1, 2026](https://rharriszzz.github.io/ai-works/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
 
 **[Earlier YouTube roundup](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md) · [Resume here](HANDOFF.md) · [Charter](OBJECTIVES.md) · [Progress](PROGRESS.md)**
 
-AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, and creative works about AI. The repository keeps its original name and GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
+AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, creative works about AI, and [AI and society](reports/catalog.md#ai-and-society). The repository keeps its original name and GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
 
 ## YouTube · 15 December 2026
 
@@ -44,7 +46,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 154 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 155 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 
