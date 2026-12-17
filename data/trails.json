@@ -410,5 +410,15 @@
     ],
     "route": "Martin# & C released film III of The Red Thread. The earlier search for that film is complete. Compared the door sequence around 2:18 with the earlier listening notes. Check the voice against the first film at 0:10 in a later listening session.",
     "limits": "Public metadata, text and 12 still previews per upload plus additional samples of film III. No audio. Seed 42 (03Nc2boWf2w) was still awaiting premiere."
+  },
+  "lateholocene_2026_12_16": {
+    "report": "reports/hold-still-2026-12-16.md",
+    "channel": "https://www.youtube.com/channel/UCAH_sLrNC3W8_zYIURSwlxQ",
+    "added_video_ids": [
+      "5djT6VegKIo",
+      "yOimin9a0oU",
+      "y9RlD4GiNHY"
+    ],
+    "note": "Resolved the creator through the AI Dating series and verified the channel video list. Part III is distinct from Nick Johnson’s LQlMVAPjGEU. Follow the numbered installments in order. Check automatic caption claims against the performed text."
   }
 }

@@ -8,6 +8,8 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 ## Coverage through December 16, 2026
 
+[December 16 evening](https://rharriszzz.github.io/ai-works/hold-still/) · Read the essay or play the three installments of AI Solves Aging in order (12:20).
+
 [December 16 afternoon](../reports/afternoon-2026-12-16.md) · Ten new items. The 10:38 route revisits two earlier films before the new finale.
 
 [December 16 midday](../reports/digest-2026-12-16.md) · Three songs in 9:57 and seven research updates.
@@ -16,7 +18,7 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 371 entries include 310 from the documented history, of which 106 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 374 entries include 313 from the documented history, of which 109 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 
@@ -40,8 +42,8 @@ node --check calendar/app.js
 git diff --check
 ```
 
-Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files and the three calendar templates. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
+Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files and the three calendar templates. It copies the explicitly listed essay at `calendar/hold-still/index.html` alongside the calendar. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
 
-The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes only the generated index.html. Check the deployment and compare the live file with the local build. The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
+The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar and the essay under `hold-still/`. Check the deployment and compare the live file with the local build. The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
 
 The [owner-only Sites mirror](https://research-calendar-rh26.rharriszzz.chatgpt.site) is a separate snapshot. Use the Sites skill to refresh the same project while preserving its audience. Bookmarks belong to the browser and site origin. They do not transfer between the mirror and GitHub Pages. Research remains on demand.

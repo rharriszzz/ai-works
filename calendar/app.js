@@ -97,7 +97,7 @@ function matching(){
     const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
-  const priority=['alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
+  const priority=['y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
     const route=state.report!=null && reports[state.report].route;
     if(state.route&&route)return route.indexOf(item.id);
@@ -141,7 +141,7 @@ function routeLabel(report){
 }
 const newest=reports.findLastIndex(r=>r.date===latest);
 const featured=reports[newest];
-$('latest').innerHTML=link(featured.url,'Read '+fmt(latest,{month:'short',day:'numeric'})+' digest ↗')+
+$('latest').innerHTML=link(featured.feature||featured.url,featured.feature?'Read the essay ↗':'Read '+fmt(latest,{month:'short',day:'numeric'})+' digest ↗')+
   (featured.route?'<button data-report="'+newest+'" data-route="1">'+routeLabel(featured)+'</button>':'');
 
 function render(){
@@ -191,7 +191,7 @@ function details(i){
   const label=i.url?.includes('youtube.com/watch')?'Watch on YouTube':'Open source';
   pop(meta(i)+'<h2 id="dialog-title">'+escapeHTML(i.title)+'</h2>'+
     lines([i.creator,i.published?(i.dateLabel||'Source date')+' · '+fmt(i.published):'Publication date unconfirmed'])+
-    '<div class="actions">'+link(i.url||reports[events[0].report].url,i.url?label:'Read checkpoint','primary')+saveControl(i)+'</div>'+
+    '<div class="actions">'+link(i.url||reports[events[0].report].url,i.url?label:'Read checkpoint','primary')+(i.essay?link(i.essay,'Read the essay'):'')+saveControl(i)+'</div>'+
     (i.warning?'<p class="warning">'+escapeHTML(i.warning)+'</p>':'')+
     lines([i.summary,...(i.notes||[])])+
     (i.ai?'<h3>AI contribution</h3>'+lines([i.ai]):'')+

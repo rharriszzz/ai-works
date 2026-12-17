@@ -1,5 +1,7 @@
 # Resume Richard’s four-part research digest
 
+**[LateHolocene’s Hold Still · Who gets to move?](https://rharriszzz.github.io/ai-works/hold-still/)** · [Keats’s ode](https://poets.org/poem/ode-grecian-urn) · [Film](https://www.youtube.com/watch?v=y9RlD4GiNHY) · [Listening and timing notes](reports/hold-still-2026-12-16.md) · December 16 evening
+
 **[December 16 afternoon · Who is waiting at the door?](reports/afternoon-2026-12-16.md)** · [The Red Thread III](https://rharriszzz.github.io/ai-works/#entry=iiOfE_3e_HQ) · Six videos, four research items and the complete trilogy in 10:38 under Reports.
 
 **[December 16 · Readable proofs, a glowing filament and Clean Cup](reports/digest-2026-12-16.md)** · [Public calendar](https://rharriszzz.github.io/ai-works/) · [Three songs in 9:57](reports/digest-2026-12-16.md#three-claudias-in-957)
@@ -8,7 +10,9 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 310 entries on 43 documented days through December 16. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 313 entries on 43 documented days through December 16. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+
+The evening pass was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
 For “anything new?” begin with the December 16 afternoon report and compare against midday too. GitHub Pages rebuilds from main. The repository, including the curated history, is public. Keep raw chat and local feedback out of commits. Check the last 24–48 hours unless Richard gives another interval. For each new digest or recovered historical report, update the index and rebuild the calendar. Keep delivery on demand.
 

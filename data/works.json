@@ -6464,5 +6464,212 @@
       "https://www.youtube.com/watch?v=E3iRi-n-20M"
     ],
     "feedback_key": "stw6rux24AA"
+  },
+  {
+    "youtube_id": "5djT6VegKIo",
+    "url": "https://www.youtube.com/watch?v=5djT6VegKIo",
+    "title": "Getting Old | AI Solves Aging Part I",
+    "short_title": "Getting Old",
+    "creator": "LateHolocene",
+    "channel_url": "https://www.youtube.com/channel/UCAH_sLrNC3W8_zYIURSwlxQ",
+    "published_utc": "2026-12-10",
+    "duration_seconds": 250,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-17",
+        "views": 3634,
+        "likes": 155,
+        "comments": 33
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "unassessed",
+    "themes": [
+      "aging",
+      "immortality",
+      "birthdays",
+      "AI Solves Aging"
+    ],
+    "ai_participation": "LateHolocene names Claude, Suno and Higgsfield for Part I.",
+    "synopsis": "The birthday party keeps going after AI finds a way to stop aging.",
+    "why_watch": "Watch the numbers above the party. What else has to change for a longer life to feel like a gift?",
+    "warning": null,
+    "analyzed": [
+      "public metadata",
+      "creator description",
+      "preview frames",
+      "automatic captions"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Text and preview frames only. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=5djT6VegKIo"
+    ],
+    "feedback_key": "5djT6VegKIo"
+  },
+  {
+    "youtube_id": "yOimin9a0oU",
+    "url": "https://www.youtube.com/watch?v=yOimin9a0oU",
+    "title": "Tell It Again | AI Solves Aging Part II",
+    "short_title": "Tell It Again",
+    "creator": "LateHolocene",
+    "channel_url": "https://www.youtube.com/channel/UCAH_sLrNC3W8_zYIURSwlxQ",
+    "published_utc": "2026-12-10",
+    "duration_seconds": 270,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-17",
+        "views": 4254,
+        "likes": 155,
+        "comments": 12
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "unassessed",
+    "themes": [
+      "memory",
+      "aging",
+      "identity",
+      "Claudia",
+      "AI Solves Aging"
+    ],
+    "ai_participation": "The creator describes using multiple AI tools and asks whether AI could invent a client’s memories.",
+    "synopsis": "A companion retells a long life to a man who has lost its beginning.",
+    "why_watch": "Track who wears yellow at the dance, then check the pronouns on the second telling.",
+    "warning": null,
+    "analyzed": [
+      "public metadata",
+      "creator description",
+      "preview frames",
+      "automatic captions"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Text and preview frames only. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=yOimin9a0oU"
+    ],
+    "feedback_key": "yOimin9a0oU"
+  },
+  {
+    "youtube_id": "y9RlD4GiNHY",
+    "url": "https://www.youtube.com/watch?v=y9RlD4GiNHY",
+    "title": "Hold Still | AI Solves Aging Part III",
+    "short_title": "Hold Still · AI Solves Aging III",
+    "creator": "LateHolocene",
+    "channel_url": "https://www.youtube.com/channel/UCAH_sLrNC3W8_zYIURSwlxQ",
+    "published_utc": "2026-12-11",
+    "duration_seconds": 220,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-17",
+        "views": 2261,
+        "likes": 78,
+        "comments": 9
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "animated music video",
+    "musical_genre": "electronic dance song",
+    "themes": [
+      "aging",
+      "Keats",
+      "ode",
+      "Greek pottery",
+      "Claudia",
+      "memory",
+      "iambic pentameter",
+      "AI Solves Aging"
+    ],
+    "ai_participation": "The onscreen maker’s signature names Claudia. LateHolocene credits John Keats for the source text. The production tools for Part III are unspecified.",
+    "synopsis": "A brush crosses a moving frieze. Each figure it passes stays young forever.",
+    "why_watch": "At 2:28 watch the empty swing. The music will come back. Can the people who left the town do the same?",
+    "warning": null,
+    "analyzed": [
+      "public metadata",
+      "creator description",
+      "preview frames",
+      "automatic captions",
+      "full soundtrack in successive windows",
+      "targeted video frames and on-screen text",
+      "comparison with Keats",
+      "local pulse and repetition checks"
+    ],
+    "audio": {
+      "windows_seconds": [
+        [
+          0,
+          55
+        ],
+        [
+          55,
+          112
+        ],
+        [
+          112,
+          171
+        ],
+        [
+          171,
+          220.07
+        ]
+      ],
+      "scope": "Full soundtrack, selected frame checks. Two subdivisions per estimated beat.",
+      "local_pulse_bpm": [
+        123.9,
+        125.9,
+        126.7,
+        127.5,
+        127.8
+      ],
+      "pulse_windows_seconds": [
+        [
+          0,
+          16
+        ],
+        [
+          50,
+          74
+        ],
+        [
+          107,
+          130
+        ],
+        [
+          154,
+          179
+        ],
+        [
+          202,
+          218
+        ]
+      ]
+    },
+    "analysis": null,
+    "confidence": "Sound heard throughout. Selected frames. Production roles unresolved.",
+    "sources": [
+      "https://www.youtube.com/watch?v=y9RlD4GiNHY",
+      "https://poets.org/poem/ode-grecian-urn",
+      "https://rharriszzz.github.io/ai-works/hold-still/",
+      "https://www.ngv.vic.gov.au/explore/collection/work/451/"
+    ],
+    "feedback_key": "y9RlD4GiNHY",
+    "close_reading": {
+      "url": "https://rharriszzz.github.io/ai-works/hold-still/",
+      "report": "reports/hold-still-2026-12-16.md",
+      "reading": "The brush suspends the lovers a breath apart. The same Greek compliment that appears beside the woman reappears in masculine form beside the visitor. A spectator has become a figure on the urn."
+    }
   }
 ]

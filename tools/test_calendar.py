@@ -84,6 +84,14 @@ class CalendarTest(unittest.TestCase):
             with self.assertRaises(ValueError):
                 calendar.report_url(name)
 
+    def test_lateholocene(self):
+        report = next(r for r in self.data['reports'] if r['url'].endswith('hold-still-2026-12-16.md'))
+        self.assertEqual(report['route'], ['5djT6VegKIo', 'yOimin9a0oU', 'y9RlD4GiNHY'])
+        self.assertEqual(sum(self.items[i]['duration'] for i in report['route']), 740)
+        self.assertEqual(report['feature'], self.items['y9RlD4GiNHY']['essay'])
+        self.assertFalse(self.items['LQlMVAPjGEU'].get('essay'))
+        self.assertIn('y9RlD4GiNHY', (calendar.ROOT / 'calendar/hold-still/index.html').read_text())
+
     def test_invalid_ledger(self):
         for key in ('bogus', 'beal'):
             ledger = calendar.load('digest')

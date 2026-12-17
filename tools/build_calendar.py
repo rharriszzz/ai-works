@@ -42,7 +42,7 @@ def assemble(ledger):
         check(item['categories'] and set(item['categories']) <= GROUPS, key)
         if item.get('published'):
             day(item['published'])
-        for url in [item.get('url'), *item.get('related', [])]:
+        for url in [item.get('url'), item.get('essay'), *item.get('related', [])]:
             if url is not None:
                 parsed = urlsplit(url)
                 check(parsed.scheme == 'https' and parsed.hostname and not parsed.username, key)
@@ -53,6 +53,9 @@ def assemble(ledger):
     for w in load('works'):
         evidence = [' · '.join(w['analyzed'])]
         notes = [w['why_watch']]
+        reading = w.get('close_reading')
+        if reading:
+            notes.append(reading['reading'])
         for session in ('session_2', 'session_3'):
             if session in w:
                 e = w[session]
@@ -62,7 +65,7 @@ def assemble(ledger):
         add(w['youtube_id'], dict(
             title=w['short_title'], original=w['title'], creator=w['creator'],
             published=w['published_utc'], dateLabel='Uploaded (UTC)', url=w['url'],
-            duration=w['duration_seconds'], format='Video', medium=w['format'],
+            duration=w['duration_seconds'], format='Video', essay=reading['url'] if reading else None, medium=w['format'],
             categories=w.get('categories', ['arts']), tags=w['themes'], summary=w['synopsis'],
             notes=notes, ai=w['ai_participation'], evidence=evidence, warning=w['warning'],
             related=[u for u in w['sources'][1:] if '&lc=' not in u]))
@@ -80,7 +83,7 @@ def assemble(ledger):
     reports = []
     for n, entry in enumerate(ledger['reports']):
         path = Path(entry['path'])
-        check(set(entry) <= {'title', 'path', 'date', 'route', 'notes', 'anchor', *ROLES}, str(path))
+        check(set(entry) <= {'title', 'path', 'date', 'route', 'notes', 'anchor', 'feature', *ROLES}, str(path))
         url = report_url(entry['path'])
         date_str = day(entry['date'])
         check(date_str >= ledger['start'], f'Before start: {date_str}')
@@ -107,6 +110,10 @@ def assemble(ledger):
                     event['note'] = notes[key]
                 records[key]['events'].append(event)
         check(set(notes) <= seen, f'Orphan note in {path}')
+        if 'feature' in entry:
+            check(entry['feature'] and any(records[k].get('essay') == entry['feature'] for k in seen),
+                  f'Unknown feature in {path}')
+            reports[n]['feature'] = entry['feature']
         route = entry.get('route', [])
         check(len(set(route)) == len(route) and set(route) <= seen, f'Bad route in {path}')
         if route:
@@ -138,4 +145,7 @@ if __name__ == '__main__':
     html = build()
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding='utf-8')
+    essay = dest.parent / 'hold-still/index.html'
+    essay.parent.mkdir(parents=True, exist_ok=True)
+    essay.write_bytes((ROOT / 'calendar/hold-still/index.html').read_bytes())
     print(f'Wrote {dest} ({dest.stat().st_size:,} bytes)')
