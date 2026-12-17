@@ -1,6 +1,8 @@
 # AI Works progress
 
-**[December 17 · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across all four subjects.
+**[December 17 afternoon · A pulse in the crowd, Smale’s fifth problem and Claude Conjectures](reports/afternoon-2026-12-17.md)** · [Three songs in 11:18](reports/afternoon-2026-12-17.md#three-songs-in-1118) · Five videos, six research entries and two listening follow-ups.
+
+**[December 17 morning · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across all four subjects.
 
 **[December 16 late · One splitting move and three permanent lower bounds](reports/late-2026-12-16.md)** · Two mathematics preprints.
 
@@ -16,7 +18,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 17, 2026 · The public calendar combines all four subjects. The [report index](data/digest.json) now has 334 entries from 44 recorded days, including 117 explicit selections, and 61 separately labeled retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 17, 2026 · The public calendar combines all four subjects. The [report index](data/digest.json) now has 406 distinct entries. Of these, 345 come from 44 documented days, including 122 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -24,25 +26,25 @@ December 17, 2026 · The public calendar combines all four subjects. The [report
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** Richard expanded AI Works to all four categories on December 15. The [catalogue](reports/catalog.md) contains 149 unique uploads, comprising 134 arts entries and fifteen presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** Richard expanded AI Works to all four categories on December 15. The [catalogue](reports/catalog.md) contains 154 unique uploads, comprising 139 arts entries and fifteen presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
 | [Mathematics](reports/digest-2026-12-15.md#mathematics) | Four talks on verification, prime gaps, topology and geometry | Which steps in the sieved random model would still hold for actual primes? |
 | [Science](reports/digest-2026-12-15.md#science) | Five presentations from acoustics to quantum materials | Which measurements would distinguish competing explanations of the spin behaviour? |
-| [AI research](reports/digest-2026-12-15.md#ai-research-and-verification) | A cross-reference to the proof verification talk and two independent accounts | Can a human reuse a step of the argument in another problem? A general release survey remains open. |
+| [AI research](reports/digest-2026-12-15.md#ai-research-and-verification) | A cross-reference to the proof verification talk and two independent accounts | Can a human reuse a step of the argument in another problem? See the [latest release checks](reports/afternoon-2026-12-17.md#ai-research-and-releases). |
 | [Creative works about AI](reports/2026-12-15.md) | Six recent leads, including two treatments of home | Does the performance of *Come Closer* sustain the proposed iambic pattern? |
 
 ## Creative research so far
 
 | Part of the question | What we have | What remains open |
 |---|---|---|
-| What is worth trying? | [134 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
+| What is worth trying? | [139 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
 | What makes the references work? | [Close readings](reports/session-2-2026-12-14.md) of all three songs and four comparisons covering memory, refusal, persuasion and human expression. | How much does a change of performer matter when the same words return? |
 | What can we substantiate? | [Listening experiments](reports/listening-2026-12-14.md) found recurring musical passages and tested the timing of pauses and returns. | Continuous picture review, exact vocal and harmonic transcriptions, and production credits for *Hold Still*. |
 | How does this serve the wider inquiry? | The arts strand is [one of four categories](OBJECTIVES.md#where-this-fits). ChatGPT is the main interface for recommendations and discussion. | Which questions from those conversations would benefit from closer listening, viewing or computational analysis by Codex? |
 
-Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 115 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
+Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 120 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
 
 ## Research history
 
@@ -73,3 +75,5 @@ Richard explicitly highlighted the way repeated phrases acquire different meanin
 After each research session, update the snapshot, append a dated entry with evidence links and move the most useful open questions into [HANDOFF.md](HANDOFF.md). Preserve earlier reports so readers can see why conclusions changed.
 
 - **December 17, morning.** [Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md) adds eight uploads and eight research items, with follow-ups to sorting pair sums and many-copy Bell tests. [A reproducible check](tools/poetry_check.py) matches all six published correlations and tests their sensitivity to leaving out a poem.
+
+- **December 17, afternoon.** [A pulse in the crowd](reports/afternoon-2026-12-17.md) adds five videos and six research items, including Claude Conjectures and yesterday’s Gemini Live releases. The report checks a photon-pair calculation, reruns 47 numerical checks for Smale’s fifth problem, examines one packed integer and revisits the two morning refrains. [Three songs in 11:18](reports/afternoon-2026-12-17.md#three-songs-in-1118) take us from a concert queue to a single listener and a thousand conversations.

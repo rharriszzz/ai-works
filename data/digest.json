@@ -1217,6 +1217,43 @@
         "06NCa6EeDNY",
         "ZLxqKUVj8LA"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "A pulse in the crowd, Smale’s fifth problem and Claude Conjectures",
+      "path": "reports/afternoon-2026-12-17.md",
+      "recommendations": [
+        "31qfTnyeE_I",
+        "CxLqIAsWTDQ",
+        "eY2Ti7gdzu8",
+        "UVZsmeuW_0Q",
+        "DSIIdve_K28"
+      ],
+      "updates": [
+        "smale-five-chandler",
+        "photon-widths",
+        "bell-pure-multipartite",
+        "claude-conjectures",
+        "gemini-live-duplex",
+        "openai-elections-2026"
+      ],
+      "references": [
+        "xy-chen-yin",
+        "bell-zhang",
+        "FwH4iZboE58",
+        "06NCa6EeDNY"
+      ],
+      "notes": {
+        "xy-chen-yin": "In a worked example from Lemma 49 a single packed value occupies 3,985 chunks of 16 bits. The authors count one exact addition. This gives no ordinary word-cost lower bound.",
+        "bell-zhang": "Compare the many-copy claim for distillable two-party states with the single-copy test for pure multipartite states in the afternoon report.",
+        "FwH4iZboE58": "Heard the changed line at 2:21. The singer fits the name of the beneficiary into the same few beats that first urged listeners to leave judgment outside.",
+        "06NCa6EeDNY": "The strongest stress contrast came in the spoken question near 2:39. The music resumes before the negative answer."
+      },
+      "route": [
+        "31qfTnyeE_I",
+        "CxLqIAsWTDQ",
+        "eY2Ti7gdzu8"
+      ]
     }
   ],
   "items": {
@@ -4470,7 +4507,8 @@
       "published": "2026-12-17",
       "dateLabel": "Hexagon listing",
       "evidence": [
-        "Abstract and section 1.1 compared with yesterday’s source. AI-generated text disclosed. No independent verification."
+        "Abstract and section 1.1 compared with yesterday’s source. AI-generated text disclosed. No independent verification.",
+        "Afternoon follow-up on Lemma 49 and the authors’ disclosure of GPT-6.3 Astra for literature search and proof generation. Only partial author checks reported."
       ],
       "related": [
         "https://hexagonmath.org/pdf/2612.03479v1",
@@ -4583,6 +4621,128 @@
         "Read the case study, especially pages 7–8. No independent verification of the physics."
       ],
       "related": []
+    },
+    "smale-five-chandler": {
+      "title": "A fully explicit solution to Smale’s fifth problem",
+      "creator": "Julius Chandler",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "An AI-generated proposal for deciding whether a two-variable polynomial has an integer zero. Curves with infinitely many solutions show why a single box search cannot cover every case.",
+      "url": "https://hexagonmath.org/2612.02811v1",
+      "published": "2026-12-15",
+      "dateLabel": "Manuscript · listed December 17",
+      "evidence": [
+        "Reran the author’s 47 scalar checks. All passed, and five controls failed as expected. No local Lean replay or independent proof review. The paper attributes its separate reviews to AI systems."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.02811v1#page=2",
+        "https://github.com/xttglobal/smale-fifth-problem/tree/752ebd2717c4598b8b111dbc7e31209636cc9e71",
+        "https://github.com/xttglobal/smale-fifth-problem/blob/752ebd2717c4598b8b111dbc7e31209636cc9e71/checks/running-time-explicit-check.py",
+        "https://math.mit.edu/~drew/alpoge-anon-claude/"
+      ],
+      "notes": [
+        "The Lean criterion assumes results of Poulakis and Gauss. The correspondence with the paper’s chosen search sets and the time estimate are written arguments."
+      ]
+    },
+    "photon-widths": {
+      "title": "Two measured widths and 28 ebits per photon pair",
+      "creator": "James Schneeloch and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A spread of 139 picoseconds in arrival-time difference and 1.287 hertz in summed frequency give a lower bound on energy-time entanglement.",
+      "url": "https://arxiv.org/abs/2612.24748",
+      "published": "2026-12-15",
+      "dateLabel": "Submitted",
+      "evidence": [
+        "Checked Figure 5 and equations 1b, 2 and 10. The rounded inputs yield 28.286 ebits, consistent with the reported 28.28 ± 0.02. No raw-data reanalysis."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.24748#page=5"
+      ],
+      "notes": [
+        "Halve the time difference and convert frequency to radians per second. Doubling either width reduces this bound by one ebit."
+      ]
+    },
+    "bell-pure-multipartite": {
+      "title": "Equivalence of genuine multipartite entanglement and nonlocality for pure states",
+      "creator": "Xiang Li, Oscar Scholin and Yukun Zhang",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "One copy per trial suffices for the proposed test on genuinely entangled pure states in finite dimensions. Allowing signaling within groups changes the claim for four or more parties.",
+      "url": "https://arxiv.org/abs/2612.27125",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted · listed December 17",
+      "evidence": [
+        "Read the definitions, Theorems 1 and 2 and AI disclosure. The authors report GPT and Claude assistance and their own verification. No independent proof replay."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.27125#page=4",
+        "https://arxiv.org/abs/2612.26335"
+      ]
+    },
+    "claude-conjectures": {
+      "title": "Claude Conjectures",
+      "creator": "Anthropic",
+      "categories": [
+        "ai-research",
+        "science"
+      ],
+      "format": "Announcement",
+      "summary": "Anthropic opened a catalogue of several hundred candidate discoveries in biology and announced up to $100 million in grants.",
+      "url": "https://www.anthropic.com/conjectures",
+      "published": "2026-12-17",
+      "dateLabel": "Announced",
+      "evidence": [
+        "Checked the announcement and catalogue landing page. The team reports preliminary in-house evidence for four selected ideas. No independent success rate established."
+      ],
+      "related": [
+        "https://conjectures.claude.com/"
+      ]
+    },
+    "gemini-live-duplex": {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "creator": "Google DeepMind",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Announcement",
+      "summary": "Google announced both models in AI Studio and the Live Interactions API, and Live 1 in its mobile Gemini app. Duplex can listen while speaking.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "published": "2026-12-16",
+      "dateLabel": "Announced · added December 17",
+      "evidence": [
+        "Provider announcement. No hands-on test or independent benchmark review."
+      ],
+      "related": [],
+      "notes": [
+        "Try changing one word mid-answer. Does the system take the correction and preserve the rest of the request?"
+      ]
+    },
+    "openai-elections-2026": {
+      "title": "Global post-election report",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Report",
+      "summary": "OpenAI reports nearly 15 million questions answered with live AP counts. Its cited independent study tested routine voting questions in June, a different measure.",
+      "url": "https://openai.com/index/global-post-election-report/",
+      "published": "2026-12-17",
+      "dateLabel": "Published",
+      "evidence": [
+        "Read the report and ISD study methods and results. GPT-5.5 scored 89.3% in English and 82% in Spanish for accurate and complete answers to routine questions. One reply per prompt."
+      ],
+      "related": [
+        "https://www.isdglobal.org/wp-content/uploads/2026/09/Chatbots-and-the-Ballot-Box-US-elections.pdf#page=12"
+      ]
     }
   },
   "undated": [

@@ -1,6 +1,8 @@
 # Resume Richard’s four-part research digest
 
-**[December 17 · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across all four subjects.
+**[December 17 afternoon · A pulse in the crowd, Smale’s fifth problem and Claude Conjectures](reports/afternoon-2026-12-17.md)** · [Three songs in 11:18](reports/afternoon-2026-12-17.md#three-songs-in-1118) · Five videos, six research entries and two listening follow-ups.
+
+**[December 17 morning · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across all four subjects.
 
 **[December 16 late · One splitting move and three permanent lower bounds](reports/late-2026-12-16.md)** · Two mathematics preprints.
 
@@ -16,11 +18,13 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 334 entries on 44 documented days through December 17. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 345 entries on 44 documented days through December 17. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
-For “anything new?” start with the December 17 morning report and compare against the December 16 evening and late reports. Watch for a per-word analysis of Chen and Yin’s packing trick and human testing of the seven-stage proof guide. The Persian poetry check reproduced the correlations for 32 poems from one generation setting. Keep stress, delivery and emotional effect separate. Revisit the two refrains in Pick a Side and the switch of stress in Altered or Synthetic Content. Check the listening limits in the report first.
+For “anything new?” compare against both December 17 reports. Start with the [afternoon edition](reports/afternoon-2026-12-17.md). Look for human scrutiny of Chandler’s use of the effective Siegel result and the correspondence between the Lean criterion and the search sets in the paper. The 47 checks concern scalar inequalities only. Watch for ordinary word-cost analysis of Chen and Yin’s packed additions, independent tests of Claude Conjectures and human testing of the seven-stage proof guide. Google announced both Live models on December 16.
+
+For listening, compare the closing laptop in *The Last Human on the Internet* with the windows closing in *A Thousand Tabs Open*. The telephone conversation was heard in excerpts through 2:40. Both *Pick a Side* refrains and the closing question in *Altered or Synthetic Content* have now been sampled. Check the evidence table before extending those readings. A stereo comparison for tangentia’s moving point remains open.
 
 GitHub Pages rebuilds from main. The repository, including the curated history, is public. Keep raw chat and local feedback out of commits. Check the last 24–48 hours unless Richard gives another interval. For each new digest or recovered historical report, update the index and rebuild the calendar. Keep delivery on demand.
 

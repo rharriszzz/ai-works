@@ -1,6 +1,8 @@
 # Richard’s research digest
 
-**[December 17 · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across all four subjects.
+**[December 17 afternoon · A pulse in the crowd, Smale’s fifth problem and Claude Conjectures](reports/afternoon-2026-12-17.md)** · [Three songs in 11:18](reports/afternoon-2026-12-17.md#three-songs-in-1118) · Five videos, six research entries and two listening follow-ups.
+
+**[December 17 morning · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across all four subjects.
 
 [December 16 evening](reports/evening-2026-12-16.md) and [late mathematics notes](reports/late-2026-12-16.md) · Sorting sums, a detector assumption, splitting and permanent lower bounds.
 
@@ -42,7 +44,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 149 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 154 uploads across the four subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 

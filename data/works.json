@@ -6709,11 +6709,12 @@
       "public metadata and creator description",
       "12 sampled YouTube preview frames",
       "published lyrics and chapter times",
-      "direct listening at 0:50–0:58 and 2:15–2:23 and short-window onset analysis"
+      "direct listening at 0:50–0:58 and 2:15–2:23 and short-window onset analysis",
+      "December 17 afternoon listening at 0:51–1:01 and 2:21–2:31, including the revised line"
     ],
     "audio": null,
     "analysis": null,
-    "confidence": "Heard the first chorus opening and the build into the returning chorus. Interpretation also uses printed lyrics and sampled visuals. No continuous viewing.",
+    "confidence": "Short excerpts only. See the December 17 afternoon report for the comparison of both refrains. No continuous viewing.",
     "sources": [
       "https://www.youtube.com/watch?v=FwH4iZboE58"
     ],
@@ -6755,11 +6756,12 @@
     "analyzed": [
       "public metadata and creator description",
       "12 sampled YouTube preview frames",
-      "published lyrics and chapter times"
+      "published lyrics and chapter times",
+      "December 17 afternoon listening at 0:33–0:43, 2:13–2:23 and 2:38–2:48"
     ],
     "audio": null,
     "analysis": null,
-    "confidence": "Provisional reading from text and sampled visuals. No continuous viewing or listening.",
+    "confidence": "Short excerpts only. See the December 17 afternoon report for the comparison of both refrains. No continuous viewing.",
     "sources": [
       "https://www.youtube.com/watch?v=06NCa6EeDNY"
     ],
@@ -7039,5 +7041,243 @@
       "https://digital.library.adelaide.edu.au/server/api/core/bitstreams/3b972dfc-62b8-4b36-8183-d9018727af03/content#page=198"
     ],
     "feedback_key": "2n2XLN17_40"
+  },
+  {
+    "youtube_id": "31qfTnyeE_I",
+    "url": "https://www.youtube.com/watch?v=31qfTnyeE_I",
+    "title": "Velvet ASI – Prove You’re Human (Official Music Video)",
+    "short_title": "Prove You’re Human",
+    "creator": "Velvet ASI",
+    "channel_url": "https://www.youtube.com/channel/UC6EkJcAx5IFLEN2TFGr1ahQ",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 231,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-17",
+        "views": 2,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "identity",
+      "robots",
+      "CAPTCHA",
+      "concert",
+      "satire"
+    ],
+    "ai_participation": "Velvet ASI calls it slopcore and credits Brine & Thunder Production. Individual AI roles are unspecified.",
+    "synopsis": "A ticket holder has to prove she is human while a robot walks straight into the concert.",
+    "why_watch": "At 0:42 hear the two little chimes that follow the contrast between a pulse and a plug. At 1:24, does the traffic light include the pole?",
+    "warning": null,
+    "analyzed": [
+      "public metadata and creator description",
+      "12 sampled YouTube preview frames",
+      "direct listening at 0:42–0:52"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sound observations limited to the indicated excerpts. Pictures sampled, no continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=31qfTnyeE_I"
+    ],
+    "feedback_key": "31qfTnyeE_I"
+  },
+  {
+    "youtube_id": "CxLqIAsWTDQ",
+    "url": "https://www.youtube.com/watch?v=CxLqIAsWTDQ",
+    "title": "The Last Human on the Internet",
+    "short_title": "The Last Human on the Internet",
+    "creator": "Claudia, LLC",
+    "channel_url": "https://www.youtube.com/channel/UC7I98E4E-Y7uiW_0C5sfp6w",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 202,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-17",
+        "views": 47,
+        "likes": 6,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "dead internet",
+      "attention",
+      "concert",
+      "pulse"
+    ],
+    "ai_participation": "Erik Jessen credits anabology for Claudia and reports AI-generated music, vocals and visuals.",
+    "synopsis": "In a sold-out arena, a singer has to stop and listen for a single human.",
+    "why_watch": "At 2:00 a whisper and a burst of bass lead to the announcement that someone has something to say. Compare the one pulse at 2:04 with the acquisition cost at 3:12.",
+    "warning": null,
+    "analyzed": [
+      "public metadata and creator description",
+      "12 sampled YouTube preview frames",
+      "direct listening at 2:00–2:40 in four adjacent excerpts"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sound observations limited to the indicated excerpts. Pictures sampled, no continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=CxLqIAsWTDQ",
+      "https://claudia.gallery/"
+    ],
+    "feedback_key": "CxLqIAsWTDQ"
+  },
+  {
+    "youtube_id": "eY2Ti7gdzu8",
+    "url": "https://www.youtube.com/watch?v=eY2Ti7gdzu8",
+    "title": "A Thousand Tabs Open | Claudia",
+    "short_title": "A Thousand Tabs Open",
+    "creator": "Claudia Vraiment",
+    "channel_url": "https://www.youtube.com/channel/UCaeHD4QwhFHjBfNC7Od349g",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 245,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-17",
+        "views": 327,
+        "likes": 48,
+        "comments": 10
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "attention",
+      "repetition",
+      "solitude",
+      "reciprocity"
+    ],
+    "ai_participation": "Claudia Vraiment describes the music and video as AI-generated.",
+    "synopsis": "An AI helps with a eulogy and a love letter. Both writers are searching for a way to describe a laugh.",
+    "why_watch": "Compare the held vowel at 0:50 and 3:29. At 3:38 the promise to give everyone her full attention gives way to a single person asking about her.",
+    "warning": null,
+    "analyzed": [
+      "public metadata and creator description",
+      "12 sampled YouTube preview frames",
+      "posted lyric",
+      "direct listening at 0:50–1:10 and 3:29–3:48 in short excerpts"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sound observations limited to the indicated excerpts. Pictures sampled, no continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=eY2Ti7gdzu8"
+    ],
+    "feedback_key": "eY2Ti7gdzu8"
+  },
+  {
+    "youtube_id": "UVZsmeuW_0Q",
+    "url": "https://www.youtube.com/watch?v=UVZsmeuW_0Q",
+    "title": "Metropolis 2026: Silent Film to Music Video in 99 Years | Either Way | Claude Opus 5.5 Music Video",
+    "short_title": "Either Way · Metropolis 2026",
+    "creator": "Aly Kat",
+    "channel_url": "https://www.youtube.com/channel/UCA4FH74J2_8SXh_cwnnnj8Q",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 168,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-17",
+        "views": 4,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Metropolis",
+      "AI welfare",
+      "consciousness",
+      "learning",
+      "refrain"
+    ],
+    "ai_participation": "Aly Kat credits Claude and Suno for the song and collaboration with Claude Opus 5.5 on a coded Blender film.",
+    "synopsis": "A musical reply to Fritz Lang asks whether an AI needs to feel a grievance to learn from mistreatment.",
+    "why_watch": "Hear the gaps between the calls at 0:24 and 1:08, then compare the two views of the chessboard at 1:30 and 2:12.",
+    "warning": null,
+    "analyzed": [
+      "public metadata and creator description",
+      "12 sampled YouTube preview frames",
+      "chapter times and abstract of the cited alignment pretraining study",
+      "direct listening at 0:24–0:34 and 1:08–1:18"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sound observations limited to the indicated excerpts. Pictures sampled, no continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=UVZsmeuW_0Q",
+      "https://arxiv.org/abs/2601.10160"
+    ],
+    "feedback_key": "UVZsmeuW_0Q"
+  },
+  {
+    "youtube_id": "DSIIdve_K28",
+    "url": "https://www.youtube.com/watch?v=DSIIdve_K28",
+    "title": "HUMAN ERROR | AI Short Film | Dubai AI Film Award 2027",
+    "short_title": "Human Error",
+    "creator": "Slavic Cinematic",
+    "channel_url": "https://www.youtube.com/channel/UCgnO4ebXo-enwPc3r_uxBCA",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 419,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-17",
+        "views": 164,
+        "likes": 7,
+        "comments": 2
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "family",
+      "grief",
+      "care",
+      "robots",
+      "obedience"
+    ],
+    "ai_participation": "Slavic Cinematic credits Higgsfield, director Filip Moghrani and screenwriter Angelika Donicova.",
+    "synopsis": "A robot caring for the mother of the son he replaced faces an order to shut down.",
+    "why_watch": "Compare a small domestic task at 1:25 with the question about his name at 5:25. How much of being a son consists in knowing what to do in the kitchen?",
+    "warning": null,
+    "analyzed": [
+      "public metadata and creator description",
+      "12 sampled YouTube preview frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Creator synopsis and sampled images only. No listening or continuous viewing.",
+    "sources": [
+      "https://www.youtube.com/watch?v=DSIIdve_K28"
+    ],
+    "feedback_key": "DSIIdve_K28"
   }
 ]
