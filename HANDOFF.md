@@ -1,6 +1,8 @@
 # Resume Richard’s four-part research digest
 
-**[December 16 evening · A 511-page proposal, sorting sums and a detector assumption](reports/evening-2026-12-16.md)** · Three readings. Start the next news check here.
+**[December 16 late · One splitting move and three permanent lower bounds](reports/late-2026-12-16.md)** · Two mathematics preprints. Begin the next check here.
+
+**[December 16 evening · A 511-page proposal, sorting sums and a detector assumption](reports/evening-2026-12-16.md)** · Three readings.
 
 **[LateHolocene’s Hold Still · Who gets to move?](https://rharriszzz.github.io/ai-works/hold-still/)** · [Keats’s ode](https://poets.org/poem/ode-grecian-urn) · [Film](https://www.youtube.com/watch?v=y9RlD4GiNHY) · [Listening and timing notes](reports/hold-still-2026-12-16.md) · December 16 evening
 
@@ -12,7 +14,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 316 entries on 43 documented days through December 16. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 318 entries on 43 documented days through December 16. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The evening pass was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
