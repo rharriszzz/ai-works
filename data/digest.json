@@ -1179,6 +1179,44 @@
         "yokouchi-octal-split",
         "hofmann-perm567"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Pick a Side, Persian meter and a readable proof",
+      "path": "reports/digest-2026-12-17.md",
+      "recommendations": [
+        "FwH4iZboE58",
+        "06NCa6EeDNY",
+        "A_IarYHKxVU",
+        "ZLxqKUVj8LA",
+        "Fw1rwTEjmqM",
+        "ejp7nDuZS2E",
+        "j2OwxOGwadU",
+        "2n2XLN17_40"
+      ],
+      "updates": [
+        "rh-reader",
+        "xy-chen-yin",
+        "liu-dedekind",
+        "bubble-clock",
+        "saturn-modes",
+        "bell-zhang",
+        "beyond-meter",
+        "mei-research"
+      ],
+      "references": [
+        "bell-copies",
+        "zamir-xy-sorting"
+      ],
+      "notes": {
+        "bell-copies": "A second account of the main claim is now on arXiv. See the Zhang, Wang and Chen paper and its Zenodo history.",
+        "zamir-xy-sorting": "The note now served at the PDF link credits ChatGPT with most of the proposed solution. Distinguish the auxiliary word model from the newer quadratic proposal."
+      },
+      "route": [
+        "FwH4iZboE58",
+        "06NCa6EeDNY",
+        "ZLxqKUVj8LA"
+      ]
     }
   ],
   "items": {
@@ -4399,6 +4437,152 @@
       "related": [
         "https://github.com/CeadeS/perm5"
       ]
+    },
+    "rh-reader": {
+      "title": "Preserving Human Understanding by Compressing for the Reader",
+      "creator": "Zhou Ziheng, Demetri Terzopoulos and Ying Nian Wu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Seven stages link to 113 theorem summaries in a guide to the Alpöge–Claude proof. Try the fourth stage first.",
+      "url": "https://arxiv.org/abs/2612.13303v2",
+      "published": "2026-12-16",
+      "dateLabel": "Version 2 · listed December 17",
+      "evidence": [
+        "Compared the two versions and the roadmap. Models stood in for intended readers. No local Lean rebuild."
+      ],
+      "related": [
+        "https://josephzz.github.io/Understanding-the-Riemann-Hypothesis-Proof/",
+        "https://github.com/JosephZZ/Understanding-the-Riemann-Hypothesis-Proof"
+      ]
+    },
+    "xy-chen-yin": {
+      "title": "Sorting X+Y in Quadratic Time",
+      "creator": "Yanqiao Chen and Mingxuan Yin",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed deterministic quadratic algorithm for ordering all pair sums. Its treatment of long packed integers matters for comparison with Zamir.",
+      "url": "https://hexagonmath.org/2612.03479v1",
+      "published": "2026-12-17",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "Abstract and section 1.1 compared with yesterday’s source. AI-generated text disclosed. No independent verification."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03479v1",
+        "https://hexagonmath.org/2612.02346v1"
+      ]
+    },
+    "liu-dedekind": {
+      "title": "An alternative proof of the extended Riemann hypothesis for Dedekind zeta functions",
+      "creator": "Baiying Liu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed combination of the covolume approach with arithmetic tensor geometry.",
+      "url": "https://arxiv.org/abs/2612.21460v2",
+      "published": "2026-12-15",
+      "dateLabel": "Version 2 · listed December 17",
+      "evidence": [
+        "Introduction and acknowledgments checked. Author reports Codex and Claude assistance. Lean formalization described as in progress."
+      ],
+      "related": []
+    },
+    "bubble-clock": {
+      "title": "A bubble that keeps half time",
+      "creator": "Kyoko Namura and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Experiment",
+      "summary": "A laser-driven microbubble can lock to the driving frequency or respond once every two cycles.",
+      "url": "https://arxiv.org/abs/2612.25736",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted · listed December 17",
+      "evidence": [
+        "Figure 4 discussion and methods. Experimental report with a separate thermal model. No local replication."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.25736"
+      ]
+    },
+    "saturn-modes": {
+      "title": "Why six sides in a Saturn-like jet?",
+      "creator": "Shun Furusawa",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "The fastest-growing wave in an idealized polar jet depends on its width and the neighbouring vortex.",
+      "url": "https://arxiv.org/abs/2612.26100",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted · listed December 17",
+      "evidence": [
+        "Linear stability model, abstract and figure discussion. Actual nonlinear polygon formation remains open."
+      ],
+      "related": []
+    },
+    "bell-zhang": {
+      "title": "Distillability Implies Many-Copy Bell Nonlocality",
+      "creator": "Yu-Xuan Zhang, Peng Wang and Jing-Ling Chen",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Second argument for the claim covered yesterday. In a qubit–qutrit system the number of copies required may grow without bound.",
+      "url": "https://arxiv.org/abs/2612.26335",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted · listed December 17",
+      "evidence": [
+        "Checked theorem overview, earlier Zenodo notice and AI disclosure for text organization. No proof verification."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.25008994",
+        "https://arxiv.org/abs/2612.24527"
+      ]
+    },
+    "beyond-meter": {
+      "title": "Beyond Meter · Persian poetry and the limits of an AI judge",
+      "creator": "Melika Nobakhtian and colleagues",
+      "categories": [
+        "ai-research",
+        "arts"
+      ],
+      "format": "Preprint",
+      "summary": "Four readers and an AI judge rate the same 32 poems. Their assessments agree more on freshness than emotion or the music of the words.",
+      "url": "https://arxiv.org/abs/2612.26638",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted · listed December 17",
+      "evidence": [
+        "Recomputed all six Table 3 correlations from released individual ratings plus a leave-one-poem-out check. One model and prompt condition."
+      ],
+      "related": [
+        "https://github.com/MelikaNobakhtian/persian-poetry-llm",
+        "https://arxiv.org/pdf/2612.26638"
+      ]
+    },
+    "mei-research": {
+      "title": "The cosmological wavefunction as a laboratory for AI research",
+      "creator": "Jiajie Mei",
+      "categories": [
+        "ai-research",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A research team found an obstruction and stopped. A human asked whether this answered the scientific question that prompted the task.",
+      "url": "https://arxiv.org/abs/2612.27063",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted · listed December 17",
+      "evidence": [
+        "Read the case study, especially pages 7–8. No independent verification of the physics."
+      ],
+      "related": []
     }
   },
   "undated": [

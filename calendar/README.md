@@ -6,7 +6,11 @@ Browse all four subjects together from August 1, 2026. Choose a day, select a mo
 
 Search titles, topics, creators, credits, notes and source URLs. A slash focuses search. Choose **Recommendations** to see explicit selections. **Reports** opens the original notes, collections and the December 15 five-video route. Click an entry for its evidence, dates, sources and a link to that entry. A saved bookmark belongs to this browser. It conveys no reaction and never enters the Git repository. **Resume in ChatGPT** provides text to paste in a new chat with access to GitHub.
 
-## Coverage through December 16, 2026
+## Coverage through December 17, 2026
+
+[December 17 morning](../reports/digest-2026-12-17.md) · Choose the three works in 12:23 under Reports. Six creative videos, two mathematics presentations and eight research items.
+
+[December 16 evening readings](../reports/evening-2026-12-16.md) and [late mathematics](../reports/late-2026-12-16.md) · Five additional readings.
 
 [December 16 evening](https://rharriszzz.github.io/ai-works/hold-still/) · Read the essay or play the three installments of AI Solves Aging in order (12:20).
 
@@ -18,7 +22,7 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 374 entries include 313 from the documented history, of which 109 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 395 entries include 334 from the documented history, of which 117 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 

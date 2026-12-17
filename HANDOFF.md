@@ -1,6 +1,8 @@
 # Resume Richard’s four-part research digest
 
-**[December 16 late · One splitting move and three permanent lower bounds](reports/late-2026-12-16.md)** · Two mathematics preprints. Begin the next check here.
+**[December 17 · Pick a Side, Persian meter and a readable proof](reports/digest-2026-12-17.md)** · [Three works in 12:23](reports/digest-2026-12-17.md#three-works-in-1223) · Eight videos and eight research items across all four subjects.
+
+**[December 16 late · One splitting move and three permanent lower bounds](reports/late-2026-12-16.md)** · Two mathematics preprints.
 
 **[December 16 evening · A 511-page proposal, sorting sums and a detector assumption](reports/evening-2026-12-16.md)** · Three readings.
 
@@ -14,11 +16,13 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 318 entries on 43 documented days through December 16. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 334 entries on 44 documented days through December 17. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
-The evening pass was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
+The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
-For “anything new?” begin with the December 16 afternoon report and compare against midday too. GitHub Pages rebuilds from main. The repository, including the curated history, is public. Keep raw chat and local feedback out of commits. Check the last 24–48 hours unless Richard gives another interval. For each new digest or recovered historical report, update the index and rebuild the calendar. Keep delivery on demand.
+For “anything new?” start with the December 17 morning report and compare against the December 16 evening and late reports. Watch for a per-word analysis of Chen and Yin’s packing trick and human testing of the seven-stage proof guide. The Persian poetry check reproduced the correlations for 32 poems from one generation setting. Keep stress, delivery and emotional effect separate. Revisit the two refrains in Pick a Side and the switch of stress in Altered or Synthetic Content. Check the listening limits in the report first.
+
+GitHub Pages rebuilds from main. The repository, including the curated history, is public. Keep raw chat and local feedback out of commits. Check the last 24–48 hours unless Richard gives another interval. For each new digest or recovered historical report, update the index and rebuild the calendar. Keep delivery on demand.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
