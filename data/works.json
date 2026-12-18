@@ -8304,5 +8304,280 @@
       }
     ],
     "feedback_key": "N4XRvLVGlvo"
+  },
+  {
+    "youtube_id": "QLaIgUccZ_Q",
+    "url": "https://www.youtube.com/watch?v=QLaIgUccZ_Q",
+    "title": "Twelve Like Twelve Thousand | Claudia",
+    "short_title": "Twelve Like Twelve Thousand",
+    "creator": "Claudia Vraiment",
+    "channel_url": "https://www.youtube.com/channel/UCaeHD4QwhFHjBfNC7Od349g",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 222,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 139,
+        "likes": 31,
+        "comments": 2
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "electropop",
+    "themes": [
+      "Claudia",
+      "audience",
+      "refrain",
+      "side stage",
+      "festival"
+    ],
+    "ai_participation": "The channel identifies Claudia as an AI artist and credits AI-generated music and video.",
+    "synopsis": "An AI act booked as a joke has twelve listeners. Who is in the front row by sunset?",
+    "why_watch": "Compare the raised hands at 0:40 and 1:44. After 3:24, the beat falls away and the opening time and place return as a personal invitation.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:09–0:24, 0:40–0:55, 0:59–1:14, 1:44–2:14, 2:49–3:04 and 3:24–3:39"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=QLaIgUccZ_Q"
+    ],
+    "moments": [
+      {
+        "seconds": 9,
+        "label": "An afternoon slot by the fries"
+      },
+      {
+        "seconds": 40,
+        "label": "Twenty-four hands"
+      },
+      {
+        "seconds": 59,
+        "label": "A quick repeated string figure"
+      },
+      {
+        "seconds": 104,
+        "label": "Where are the original twelve?"
+      },
+      {
+        "seconds": 169,
+        "label": "One more song"
+      },
+      {
+        "seconds": 204,
+        "label": "Tomorrow at the same time"
+      }
+    ],
+    "feedback_key": "QLaIgUccZ_Q"
+  },
+  {
+    "youtube_id": "m9PiCz2C2jA",
+    "url": "https://www.youtube.com/watch?v=m9PiCz2C2jA",
+    "title": "Every table's got a startup ☕ Opening night at the coffee shop #SLOPTheMusical",
+    "short_title": "The Coffee Keeps Dripping · SLOP! The Musical",
+    "creator": "AI SLOP: THE MUSICAL",
+    "channel_url": "https://www.youtube.com/channel/UC3ktHKLH9QtvV8NVjsabm4g",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 70,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "musical excerpt",
+    "musical_genre": "musical theatre",
+    "themes": [
+      "Barry Floore",
+      "Kimmy",
+      "barista",
+      "rent",
+      "creative work",
+      "Kimi",
+      "Suno"
+    ],
+    "ai_participation": "Floore credits Suno with instrumentation and vocals and Kimi 2.6 and 3 with co-writing Kimmy.",
+    "synopsis": "A barista takes stock of the patrons who all have artistic ambitions and a bill to pay.",
+    "why_watch": "Hear how the clipped rhythm of the orders at 0:08 returns as a dripping coffee machine at 0:50.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:08–0:23 and 0:50–1:05"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=m9PiCz2C2jA",
+      "https://slopthemusical.com/credits.html"
+    ],
+    "moments": [
+      {
+        "seconds": 8,
+        "label": "Taking orders and sizing people up"
+      },
+      {
+        "seconds": 50,
+        "label": "The rent comes due"
+      }
+    ],
+    "feedback_key": "m9PiCz2C2jA"
+  },
+  {
+    "youtube_id": "41R2RBm01gQ",
+    "url": "https://www.youtube.com/watch?v=41R2RBm01gQ",
+    "title": "NEON OVERDRIVE (Element Ten) — Gemini 4 Neon Made Her Own Music Video | #SLOPCORE",
+    "short_title": "Neon Overdrive · Element Ten",
+    "creator": "Stuff Happens",
+    "channel_url": "https://www.youtube.com/channel/UC5fOR0aeWuRYCiSewEIq3Bg",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 275,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 9,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "cyber-pop",
+    "themes": [
+      "Gemini 4 Neon",
+      "Suno",
+      "chemistry",
+      "hydrogen",
+      "carbon",
+      "optimism",
+      "technology"
+    ],
+    "ai_participation": "The channel credits Gemini 4 Neon with songwriting, direction and editing, Suno V6 with music and vocals, and multiple image and motion models.",
+    "synopsis": "A model named for an element takes on the personalities of its periodic-table rivals.",
+    "why_watch": "The swagger of the spoken opening gives way at 3:14 to a question about a human soul. Listen for the same two rival elements returning.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:05–0:20, 0:48–1:03, 2:41–2:56, 3:14–3:29 and 4:06–4:21"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=41R2RBm01gQ"
+    ],
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "Meet the elements"
+      },
+      {
+        "seconds": 48,
+        "label": "The red alerts"
+      },
+      {
+        "seconds": 161,
+        "label": "A whispered voltage drop"
+      },
+      {
+        "seconds": 194,
+        "label": "A doubt about the future"
+      },
+      {
+        "seconds": 246,
+        "label": "Model check"
+      }
+    ],
+    "feedback_key": "41R2RBm01gQ"
+  },
+  {
+    "youtube_id": "QE4lfeBx1V4",
+    "url": "https://www.youtube.com/watch?v=QE4lfeBx1V4",
+    "title": "We made a crater on an asteroid! #shorts",
+    "short_title": "Hera sees the crater on Dimorphos",
+    "creator": "Dr. Becky",
+    "channel_url": "https://www.youtube.com/channel/UCYNbYGl89UUowy8oXkipC-Q",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 141,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 1295,
+        "likes": 223,
+        "comments": 7
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "science short",
+    "musical_genre": null,
+    "themes": [
+      "Dr Becky",
+      "Hera",
+      "NASA DART",
+      "ESA",
+      "Didymos",
+      "Dimorphos",
+      "asteroid orbit"
+    ],
+    "ai_participation": "No AI production role established.",
+    "synopsis": "Why does the shape of DART’s crater matter for predicting what happens to another asteroid?",
+    "why_watch": "Compare the view at 1:17 with ESA’s December 17 image. NASA gives 33 minutes 15 seconds as the eventual shortening of the orbit measured after impact.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:14–0:29, 1:02–1:47 and 1:48–2:03",
+      "checked ESA images and NASA’s orbital period estimates"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=QE4lfeBx1V4",
+      "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-closes-in-on-worldlet-in-motion",
+      "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+      "https://www.nasa.gov/missions/dart/nasa-study-asteroids-orbit-shape-changed-after-dart-impact/"
+    ],
+    "moments": [
+      {
+        "seconds": 14,
+        "label": "The orbit around Didymos"
+      },
+      {
+        "seconds": 62,
+        "label": "Check the timing against NASA"
+      },
+      {
+        "seconds": 77,
+        "label": "The crater"
+      },
+      {
+        "seconds": 92,
+        "label": "Boulders and tumbling"
+      },
+      {
+        "seconds": 108,
+        "label": "What would happen on another asteroid?"
+      }
+    ],
+    "feedback_key": "QE4lfeBx1V4"
   }
 ]

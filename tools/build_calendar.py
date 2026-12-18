@@ -152,7 +152,8 @@ if __name__ == '__main__':
     html = build()
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding='utf-8')
-    essay = dest.parent / 'hold-still/index.html'
-    essay.parent.mkdir(parents=True, exist_ok=True)
-    essay.write_bytes((ROOT / 'calendar/hold-still/index.html').read_bytes())
+    for page in ('hold-still', 'rectangles'):
+        target = dest.parent / page / 'index.html'
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes((ROOT / 'calendar' / page / 'index.html').read_bytes())
     print(f'Wrote {dest} ({dest.stat().st_size:,} bytes)')

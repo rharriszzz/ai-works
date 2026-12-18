@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Twenty-nine dots · Richard’s research calendar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f4f7f6;color:#143239;font:16px/1.55 system-ui,sans-serif}
+a{color:#086a60;text-underline-offset:3px}
+header{background:#0f333b;color:#fff}
+nav,main,footer{max-width:1030px;margin:auto;padding-inline:clamp(16px,4vw,48px)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:62px;font-size:14px}
+nav a{color:white;text-decoration:none}nav span{color:#ffcb89}
+main{display:grid;grid-template-columns:1fr minmax(330px,456px);gap:clamp(28px,5vw,65px);padding-block:48px;align-items:start}
+h1{font:normal clamp(44px,5vw,60px)/1 Georgia,serif;letter-spacing:-.04em;margin:12px 0 20px}
+p{margin:12px 0}
+.lead{font-size:19px}.overline{text-transform:uppercase;font-size:12px;font-weight:bold;letter-spacing:.14em;color:#096c62}
+.controls{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 12px}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+.controls button{border:1px solid #bacfcc;border-radius:8px;background:white;font-size:14px;font-weight:600;padding:9px 13px}
+.controls button:first-child{background:#096c62;color:white;border-color:#096c62}
+button:disabled{opacity:.45;cursor:default}
+button:hover:enabled{filter:brightness(.94)}
+button:focus-visible,summary:focus-visible{outline:3px solid #ce662c;outline-offset:1px;z-index:1}
+.help,footer{font-size:14px;color:#466366}
+.panel{background:white;padding:clamp(12px,2vw,20px);border-radius:16px;box-shadow:0 5px 24px #1432390d;border:1px solid #d2e1de}
+.numbers{display:flex;justify-content:space-between;align-items:baseline;gap:6px;color:#476262;font-size:15px;margin-bottom:10px;font-variant-numeric:tabular-nums}
+.numbers b{color:#153e40;font-size:25px}
+#board{position:relative;aspect-ratio:1;display:grid;grid-template-columns:repeat(9,1fr);grid-template-rows:repeat(9,1fr);background:#c5d8d6;border:1px solid #c5d8d6}
+#board button{background:#f8fbfa;padding:0;border:0;box-shadow:inset 0 0 0 .5px #cadbd8;display:grid;place-items:center;min-width:0}
+#board button::before{content:"";display:block;width:10%;aspect-ratio:1;border-radius:50%;background:#c8d9d6}
+#board [aria-pressed=true]::before{width:54%;background:#087468}
+#board .bad{background:#fff0de}
+#board .bad::before{background:#b74616;border-radius:18%}
+svg{position:absolute;inset:0;pointer-events:none;width:100%;height:100%;stroke:#b74616;stroke-width:.065;stroke-dasharray:.14 .07;fill:none}
+#message{margin:10px 0 0;min-height:2.9em;font-size:14px;color:#096459;font-weight:550}
+details{border-top:1px solid #c3d7d3;padding-block:12px}
+summary{cursor:pointer;font-weight:650}
+aside{grid-row:2;grid-column:1/-1;max-width:740px}
+footer{padding-bottom:38px}
+@media(max-width:760px){main{grid-template-columns:1fr;padding-block:22px;gap:18px}aside{grid-row:auto}.panel{width:100%;max-width:460px;margin:auto}.lead{font-size:17px}.controls{margin-top:15px}.controls button{padding:8px 11px}h1{font-size:40px;margin:8px 0}nav{min-height:52px}.help{margin-bottom:0}}
+</style>
+</head>
+<body>
+<header><nav><a href="../">← Research calendar</a><span>18 December 2026</span></nav></header>
+<main>
+<section>
+<div class="overline">A combinatorics puzzle</div>
+<h1>Twenty-nine dots</h1>
+<p class="lead">Can you put 29 dots on a 9 × 9 grid without marking all four corners of any rectangle?</p>
+<p>Only rectangles with horizontal and vertical sides count. Squares count too. Tap a cell to add or remove a dot. A dashed line shows the first rectangle you need to break.</p>
+<div class="controls">
+<button id="start">Start with 20</button><button id="undo" disabled>Undo</button><button id="clear">Clear</button><button id="solve">Show 29</button>
+</div>
+<p class="help">Try the starting pattern or clear the board. Every move, including showing the solution, can be undone. Arrow keys move between cells.</p>
+</section>
+<section class="panel" aria-label="Interactive nine by nine grid">
+<div class="numbers"><span><b id="score">0</b> / 29 dots</span><span><b id="errors">0</b> <span id="noun">rectangles</span></span></div>
+<div id="board" role="group" aria-label="Toggle dots"><svg viewBox="0 0 9 9" aria-hidden="true"><rect id="box" width="0" height="0"/></svg></div>
+<p id="message" role="status"></p>
+</section>
+<aside>
+<details><summary>Hint · Think about two rows</summary>
+<p>Two rows can share one marked column. If they share two, you have a rectangle. Try seven rows with three dots each and two with four. That makes 29.</p>
+</details>
+<details><summary>Why is a thirtieth dot impossible?</summary>
+<p>Nine columns give 36 pairs of columns. A row with three dots uses three of those pairs. A row with four uses six. Each pair can appear in at most one row.</p>
+<p>For 30 dots, the fewest pairs are used when the rows are as even as possible. Moving a dot from a longer row to a row with at least two fewer dots reduces the pair count. So the minimum is six rows of three and three rows of four, using 6 × 3 + 3 × 6 = 36 pairs. Every column pair must occur exactly once. Turning the grid sideways gives the same result for rows.</p>
+<p>Consider a row with four dots. Its four columns must meet the eight other rows exactly once each. Every column has at least three dots, so each of those four columns must have exactly three. Thus the three four-dot rows put all 12 of their dots in the six three-dot columns.</p>
+<p>Even if spread perfectly evenly, that puts two of those dots in each of six columns. Those columns would use at least six pairs of the three long rows. Only three pairs exist. A rectangle is inevitable.</p>
+</details>
+<details><summary>Where did this pattern come from?</summary>
+<p>The example starts with a finite projective plane of order three. Its 13 points and 13 lines give 52 marks, one for every point on a line. Delete three points on one line and one point off it. Delete that line and the three lines joining the fourth point to the others. The deleted rows and columns overlap at nine marks, leaving 52 − 16 − 16 + 9 = 29.</p>
+<p>Jason Davies’s <a href="https://hexagonmath.org/2612.04024v1">December 18 preprint</a> proposes a general result for grids formed by deleting four rows and columns. The counting argument above is just for this board.</p>
+</details>
+</aside>
+</main>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/afternoon-2026-12-18.md">Read the afternoon report</a> · <a href="../#entry=rectangle-free">Open the calendar entry</a></footer>
+<script>
+const byId=id=>document.getElementById(id);
+const solved=['100010001','001001001','010010010','000000111','001010100','110001100','000111000','101100010','010100001'].join('').split('').map(x=>x==='1');
+const starter=solved.slice();
+for(const [row,col] of [[0,4],[1,8],[2,1],[3,6],[4,2],[5,0],[6,5],[7,7],[8,3]])starter[9*row+col]=false;
+const cells=[],past=[];
+let dots=starter.slice();
+function set(next){
+  if(next.every((v,i)=>v===dots[i]))return;
+  past.push(dots);dots=next;draw();
+}
+function draw(){
+  let count=0;
+  const bad=new Set(), box=byId('box');
+  box.setAttribute('width',0);
+  for(let a=0;a<9;a++)for(let b=a+1;b<9;b++){
+    const columns=[];
+    for(let c=0;c<9;c++)if(dots[9*a+c]&&dots[9*b+c])columns.push(c);
+    if(columns.length<2)continue;
+    if(count===0){
+      box.setAttribute('x',columns[0]+.5);box.setAttribute('y',a+.5);
+      box.setAttribute('width',columns[1]-columns[0]);box.setAttribute('height',b-a);
+    }
+    count+=columns.length*(columns.length-1)/2;
+    for(const c of columns){bad.add(9*a+c);bad.add(9*b+c)}
+  }
+  const n=dots.filter(Boolean).length;
+  cells.forEach((button,i)=>{
+    button.setAttribute('aria-pressed',dots[i]);
+    button.classList.toggle('bad',bad.has(i));
+    button.setAttribute('aria-label','Row '+(Math.floor(i/9)+1)+', column '+(i%9+1)+(bad.has(i)?', rectangle corner':''));
+  });
+  byId('undo').disabled=!past.length;
+  byId('score').textContent=n;byId('errors').textContent=count;
+  byId('noun').textContent=count===1?'rectangle':'rectangles';
+  byId('message').textContent=count?'Remove a highlighted corner to break the dashed rectangle.':
+    n===29?'All 29 dots fit. You’ve reached the maximum.':(29-n)+' more to go. No two rows share more than one marked column.';
+}
+for(let i=0;i<81;i++){
+  const button=document.createElement('button');
+  button.tabIndex=i===0?0:-1;
+  button.onclick=()=>{const next=dots.slice();next[i]=!next[i];set(next)};
+  button.onfocus=()=>cells.forEach(b=>b.tabIndex=b===button?0:-1);
+  button.onkeydown=e=>{
+    const step={ArrowUp:-9,ArrowDown:9,ArrowLeft:-1,ArrowRight:1}[e.key];
+    if(!step)return;
+    e.preventDefault();
+    if((step===1&&i%9===8)||(step===-1&&i%9===0))return;
+    cells[i+step]?.focus();
+  };
+  byId('board').append(button);cells.push(button);
+}
+byId('undo').onclick=()=>{if(past.length){dots=past.pop();draw()}};
+byId('start').onclick=()=>set(starter.slice());
+byId('solve').onclick=()=>set(solved.slice());
+byId('clear').onclick=()=>set(Array(81).fill(false));
+draw();
+</script>
+</body>
+</html>

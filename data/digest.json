@@ -1371,6 +1371,42 @@
         "StP8k73KuHU",
         "n6GKxRhunM8"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Twenty-nine dots and a question for the researchers",
+      "path": "reports/afternoon-2026-12-18.md",
+      "recommendations": [
+        "QLaIgUccZ_Q",
+        "m9PiCz2C2jA",
+        "41R2RBm01gQ",
+        "QE4lfeBx1V4"
+      ],
+      "updates": [
+        "rectangle-free",
+        "agent-oversight",
+        "google-review-2026",
+        "brocard-factorials",
+        "rocq4all",
+        "sturgill-sun",
+        "santa-claus",
+        "reversible-binary"
+      ],
+      "references": [
+        "frochte-ml",
+        "turan-triples",
+        "selberg-25"
+      ],
+      "notes": {
+        "frochte-ml": "Compare the proposed oral defense with OpenAI’s questions about researchers’ own recent decisions.",
+        "turan-triples": "The arXiv listing still showed version one at the afternoon check.",
+        "selberg-25": "The Hexagon listing still showed version one and the previously checked Zenodo archive showed version two."
+      },
+      "route": [
+        "QLaIgUccZ_Q",
+        "m9PiCz2C2jA",
+        "41R2RBm01gQ"
+      ]
     }
   ],
   "items": {
@@ -5278,6 +5314,155 @@
       ],
       "related": [
         "https://openai.com/index/gpt-6-for-everyone"
+      ]
+    },
+    "rectangle-free": {
+      "title": "Can you fit 29 dots without making a rectangle?",
+      "creator": "Jason Davies",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Try the nine-by-nine puzzle in Further sources. Davies proposes an exact bound after deleting four rows and four columns of a projective plane.",
+      "url": "https://hexagonmath.org/2612.04024v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "Constructed and checked a 29-dot example. The author’s pinned Python checker reproduced 365 marks with no rectangle on a 50 × 50 grid. No independent check of the general bound or Lean replay."
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/rectangles/",
+        "https://hexagonmath.org/pdf/2612.04024v1#page=12",
+        "https://github.com/jasondavies/zarankiewicz-ramsey/tree/3ae07d1efc959753880c901324a879ab60dd5b82"
+      ]
+    },
+    "agent-oversight": {
+      "title": "How well do researchers know what their agents did?",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-society",
+        "ai-research"
+      ],
+      "format": "Research report",
+      "summary": "OpenAI asked 94 researchers about decisions in their own Codex sessions. How would an unnoticed change in the dataset affect the question an experiment answers?",
+      "url": "https://openai.com/index/human-oversight-of-ai-research/",
+      "published": "2026-12-18",
+      "dateLabel": "Published",
+      "evidence": [
+        "540 questions. Researchers were unsure 43% of the time. They got 45% of the 266 attempted questions right. An internal comprehension study, with no estimate of the rate of erroneous research."
+      ],
+      "related": []
+    },
+    "google-review-2026": {
+      "title": "Google’s 2026 AI research review",
+      "creator": "James Manyika and Koray Kavukcuoglu · Google",
+      "categories": [
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Annual review",
+      "summary": "A pilot gave over 10,000 academic and nonprofit researchers in more than 100 countries access to the highest tier of Google Antigravity.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "published": "2026-12-18",
+      "dateLabel": "Published",
+      "evidence": [
+        "Google’s retrospective reports access. This figure cannot establish what researchers learned or delegated."
+      ],
+      "related": []
+    },
+    "brocard-factorials": {
+      "title": "When is n! + 1 a square?",
+      "creator": "Florent Tariolle",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A Lean proof gives exactly 4, 5 and 7. The challenge is to rule out all sufficiently large n. A separate group reports a successful rebuild.",
+      "url": "https://arxiv.org/abs/2612.26449",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted · listed December 17",
+      "evidence": [
+        "Independently excluded every n from 8 to 999,999 with 25 primes congruent to 1 modulo 4. The proof’s cutoff relies on a height inequality. No local Lean replay."
+      ],
+      "related": [
+        "https://erdosproblemaday.com/day/398-brocard-factorial-plus-one-square-lean-rebuilt",
+        "https://github.com/Tariolle/brocard-ramanujan",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/brocard_check.py"
+      ]
+    },
+    "rocq4all": {
+      "title": "Who checks the proof checker?",
+      "creator": "Rocq4All team",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Software announcement",
+      "summary": "A type checker for Lean and Rocq aims to rule out both accepting bad proofs and rejecting valid ones.",
+      "url": "https://discourse.rocq-prover.org/t/rocq4all-a-verified-type-checker-for-the-type-theories-of-lean-and-rocq/3315",
+      "published": "2026-12-16",
+      "dateLabel": "Announced",
+      "evidence": [
+        "Read the release and technical account. The project lists normalization and injectivity as assumptions where needed. No local test."
+      ],
+      "related": [
+        "https://github.com/MetaRocq/Rocq4All"
+      ]
+    },
+    "sturgill-sun": {
+      "title": "The prime congruence in Sun’s A179537 conjecture",
+      "creator": "Riley Sturgill",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "An alternating binomial sum has a remainder modulo the square of a prime that depends on quadratic residues modulo seven.",
+      "url": "https://hexagonmath.org/2612.04000v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "Matched all 168 primes below 1,000 by direct summation. The TeX archive checked lacked the companion Lean file. The all-integer conjecture is separate."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/sun_primes.py",
+        "https://hexagonmath.org/src/2612.04000v1",
+        "https://oeis.org/A179537"
+      ]
+    },
+    "santa-claus": {
+      "title": "It Ain’t Easy Being Santa Claus",
+      "creator": "Nisarg Shah and Vignesh Viswanathan",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "How do you divide indivisible gifts to make the least satisfied recipient as happy as possible? An approximation guarantee depends on the number of recipients.",
+      "url": "https://hexagonmath.org/2612.04013v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "The authors credit GPT‑6.3 Astra with the results under their supervision. Checked the statement and a two-child example. No formal replay."
+      ],
+      "related": [
+        "https://github.com/nisarg89/Lean/tree/main/manuscripts/SantaClaus"
+      ]
+    },
+    "reversible-binary": {
+      "title": "The dissipation cost of approximating a reversible binary movie",
+      "creator": "Mark Gladden · EQP AI",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A two-color record looks statistically the same backwards. Can the hidden mechanism producing it still require dissipation?",
+      "url": "https://hexagonmath.org/2612.03983v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "Theoretical model, manuscript dated November 26. Checked the inverse-error scaling claim and the limits on supplied formal evidence in section 8.3. No proof replay."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03983v1#page=11"
       ]
     }
   },
