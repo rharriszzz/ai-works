@@ -1331,6 +1331,46 @@
         "tTTMCmsaSF4",
         "SxVqFI9Q0qI"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Can you keep more than three quarters of the triples?",
+      "path": "reports/noon-2026-12-18.md",
+      "recommendations": [
+        "StP8k73KuHU",
+        "n6GKxRhunM8",
+        "DH_qfRXQfWg",
+        "03Nc2boWf2w",
+        "N4XRvLVGlvo"
+      ],
+      "updates": [
+        "turan-triples",
+        "selberg-25",
+        "liu-artin",
+        "hessler-proof",
+        "frochte-ml",
+        "rudkin-audit",
+        "ask-again",
+        "hip79431",
+        "gpt-live-12",
+        "intelligent-ui-engineering",
+        "bell-zhang"
+      ],
+      "references": [
+        "bell-copies",
+        "gnOr9TbViPk",
+        "archive-gpt-6-and-intelligent-ui"
+      ],
+      "notes": {
+        "bell-zhang": "Version 2 revises the description of the earlier Zenodo notes and explicitly acknowledges independent work by Barizien and colleagues.",
+        "bell-copies": "Zhang, Wang and Chen now describe this result as independently established in their own version 2, page 4.",
+        "gnOr9TbViPk": "Compare Goriely’s account of struggling with a problem with Frochte’s proposed oral defense and Rudkin and Sousounis’s study of student records.",
+        "archive-gpt-6-and-intelligent-ui": "OpenAI published an engineering account of the interactive response system on December 18."
+      },
+      "route": [
+        "StP8k73KuHU",
+        "n6GKxRhunM8"
+      ]
     }
   ],
   "items": {
@@ -4651,15 +4691,18 @@
       ],
       "format": "Preprint",
       "summary": "Second argument for the claim covered yesterday. In a qubit–qutrit system the number of copies required may grow without bound.",
-      "url": "https://arxiv.org/abs/2612.26335",
+      "url": "https://arxiv.org/abs/2612.26335v2",
       "published": "2026-12-16",
       "dateLabel": "Submitted · listed December 17",
       "evidence": [
-        "Checked theorem overview, earlier Zenodo notice and AI disclosure for text organization. No proof verification."
+        "Checked theorem overview, earlier Zenodo notice and AI disclosure for text organization. No proof verification.",
+        "December 18 comparison of v1 and v2. The note on page 4 explicitly acknowledges the independent result by Barizien and colleagues. The main claim is unchanged."
       ],
       "related": [
         "https://doi.org/10.5281/zenodo.25008994",
-        "https://arxiv.org/abs/2612.24527"
+        "https://arxiv.org/abs/2612.24527",
+        "https://arxiv.org/pdf/2612.26335v1#page=4",
+        "https://arxiv.org/pdf/2612.26335v2#page=4"
       ]
     },
     "beyond-meter": {
@@ -5046,6 +5089,196 @@
         "December 17 release notes. Eligible Plus, Pro and Business users aged 18 or over need watchOS 26 or later and the latest ChatGPT app on a paired iPhone. Availability on a specific account was not tested."
       ],
       "related": []
+    },
+    "turan-triples": {
+      "title": "Turán’s conjecture for complete 3-uniform hypergraphs",
+      "creator": "Jie Ma and Ziyuan Zhao",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Can you keep more than 75% of the triples in a large group while ensuring every five people are missing a trio? The authors report improvements for every forbidden size from five up. Four stays open.",
+      "url": "https://arxiv.org/abs/2612.29241v1",
+      "published": "2026-12-17",
+      "dateLabel": "Submitted · listed December 18",
+      "evidence": [
+        "The authors credit GPT‑6.3 Astra with finding the proof and report independent verification. Our separate enumeration checked 11,290 and 109,826 colorings in the two base cases. Both exact rational gains were positive. The general extension is a mathematical argument."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.29241v1#page=3",
+        "https://arxiv.org/pdf/2612.29241v1#page=9",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/turan_triples.py"
+      ]
+    },
+    "selberg-25": {
+      "title": "Zeros off the critical line in the full Selberg class",
+      "creator": "Adam Henriksson",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A degree-25 counterexample is proposed for a broad class of functions. The proof by cases leaves ordinary Riemann zeta undecided.",
+      "url": "https://hexagonmath.org/2612.03876v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "The paper credits GPT‑6.3 Astra. Checked 96 SHA-256 entries, the standalone file, the expanded theorem and the author’s replay logs. No local Lean replay or independent verification of the full argument."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03876v1#page=10",
+        "https://zenodo.org/records/25378276"
+      ]
+    },
+    "liu-artin": {
+      "title": "Two alternative proofs of Artin holomorphy and the extended Riemann hypothesis",
+      "creator": "Baiying Liu",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "The proposed arguments about Dedekind zeta and finite-order Hecke L-functions share an input from OpenAI’s tensor work. The scope differs from the full Selberg class.",
+      "url": "https://arxiv.org/abs/2612.28560v1",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted · listed December 18",
+      "evidence": [
+        "Read the theorem overview and dependency table. Codex and Claude assisted with reasoning and checks. The author describes Lean formalization as in progress. No proof replay."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.28560v1#page=5",
+        "https://arxiv.org/pdf/2612.28560v1#page=7"
+      ]
+    },
+    "hessler-proof": {
+      "title": "Where Did Surveyability Go? Wittgenstein, Lean, and the Machine-Checked Proof",
+      "creator": "John Hessler",
+      "categories": [
+        "ai-society",
+        "mathematics"
+      ],
+      "format": "Essay",
+      "summary": "If nobody reads an entire proof, which parts must a person still be able to inspect? Try comparing a theorem as printed with the definitions the proof checker uses.",
+      "url": "https://hexagonmath.org/2612.02954v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "A philosophical argument about statements, definitions and kernels. Hexagon lists a mixture of human and AI writing. Compare Henriksson’s expanded Lean statement."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.02954v1",
+        "https://zenodo.org/records/25378276"
+      ]
+    },
+    "frochte-ml": {
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "creator": "Jörg Frochte",
+      "categories": [
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "Give every student the same AI agent. Then take it away and ask which input they would remove from the model and why.",
+      "url": "https://arxiv.org/abs/2612.28743v1",
+      "published": "2026-12-17",
+      "dateLabel": "Submitted · listed December 18",
+      "evidence": [
+        "In a census of 224 German course descriptions, 120 of the 203 with a production outcome omitted an evaluation or interpretation outcome. The oral defense is a proposal. Teaching practice was not observed."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.28743v1#page=5",
+        "https://arxiv.org/pdf/2612.28743v1#page=7"
+      ]
+    },
+    "rudkin-audit": {
+      "title": "What can a student’s AI chat tell us about who checked the work?",
+      "creator": "Simon Rudkin and Panos Sousounis",
+      "categories": [
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "The authors matched postgraduate reports with AI conversations to look for decisions and verification that a polished submission might hide.",
+      "url": "https://arxiv.org/abs/2612.27280v1",
+      "published": "2026-10-28",
+      "dateLabel": "Submitted · listed December 18",
+      "evidence": [
+        "Only 7 of 41 process records showed explicit checks on evidence, claims or provenance. The authors stress that checks outside the recorded conversation may be invisible."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.27280v1#page=9"
+      ]
+    },
+    "ask-again": {
+      "title": "Ask Again · How Often Do Large Language Models Give a Different Creative Idea?",
+      "creator": "Richy I-chih Li",
+      "categories": [
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "How often does an identical prompt in a fresh session produce the same kind of idea? Compare the results with the refrain in Seed 42.",
+      "url": "https://arxiv.org/abs/2612.27661v1",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted · listed December 18",
+      "evidence": [
+        "Two model coders grouped 300 answers to five PISA items. Reported category match rates were 63% for problem solving and 10% for expressive tasks. This measures repetition, with no direct evaluation of artistic quality."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.27661v1",
+        "https://www.youtube.com/watch?v=03Nc2boWf2w"
+      ]
+    },
+    "hip79431": {
+      "title": "One point in Webb’s image becomes two brown dwarfs at Keck",
+      "creator": "Marvin Morgan and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "The companion to HIP 79431 splits into a pair roughly one Earth–Sun distance apart in projection. Could they have affected the inner giant planet’s orbit?",
+      "url": "https://arxiv.org/abs/2612.27749v1",
+      "published": "2026-12-17",
+      "dateLabel": "Submitted · listed December 18",
+      "evidence": [
+        "Figure 1 compares August and September observations. At 14.58 parsecs, 0.070 arcseconds gives 1.02 au projected. The dynamical history is uncertain."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.27749v1#page=2"
+      ]
+    },
+    "gpt-live-12": {
+      "title": "GPT‑Live‑1.2 with live video and screen sharing",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Release notes",
+      "summary": "ChatGPT can watch a diagram change while you talk. Mobile camera and screen sharing are listed for Plus, Pro, Business and Enterprise. Free and Go receive audio with Quip.",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "published": "2026-12-18",
+      "dateLabel": "Announced",
+      "evidence": [
+        "December 18 announcement and release notes. Sharing is on iOS and Android. Small text and quick movements may be missed. No individual account test."
+      ],
+      "related": [
+        "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      ]
+    },
+    "intelligent-ui-engineering": {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Engineering article",
+      "summary": "How can you move an exposure slider while the rest of the answer is still arriving? The star trails example illustrates the design.",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui/",
+      "published": "2026-12-18",
+      "dateLabel": "Published",
+      "evidence": [
+        "Read the engineering account of the server compiler, client execution and native controls. The product announcement was earlier."
+      ],
+      "related": [
+        "https://openai.com/index/gpt-6-for-everyone"
+      ]
     }
   },
   "undated": [

@@ -482,5 +482,17 @@
     ],
     "route": "Public channel feeds, YouTube, stage script, creator essay, Hexagon, arXiv listings, research repositories and release notes. Follow a new clip back to the full satire. Compare the two endings and the exchange after the opening number.",
     "limits": "Twelve still previews per upload and audio excerpts listed in the report. Finite counts, a dice example and part of a numerical certificate checked independently. December 18 arXiv batch pending."
+  },
+  "noon_2026_12_18": {
+    "report": "reports/noon-2026-12-18.md",
+    "added_video_ids": [
+      "StP8k73KuHU",
+      "n6GKxRhunM8",
+      "DH_qfRXQfWg",
+      "03Nc2boWf2w",
+      "N4XRvLVGlvo"
+    ],
+    "route": "December 18 arXiv listings, Hexagon subject feeds, research archives, official release notes and YouTube feeds. Recheck the Seed 42 premiere and follow the response in two short films.",
+    "limits": "Twelve sampled images per video, full soundtrack for Woman Laughing, Single and excerpts elsewhere. Direct rational enumeration for the two Turán base constructions. Selberg source, manifest and logs inspected without a local Lean replay."
   }
 }

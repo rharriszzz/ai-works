@@ -1,6 +1,8 @@
 # AI Works progress
 
-**[December 18 · Two changes of heart and 289 prime counts](reports/midnight-2026-12-18.md)** · [Two songs in 7:36](reports/midnight-2026-12-18.md#two-songs-in-736) · [The value of a human performance](https://www.youtube.com/watch?v=l3FJZzTTXl0&t=1084s) · Five videos and four research entries across all five subjects.
+**[December 18 midday · Can you keep more than three quarters of the triples?](reports/noon-2026-12-18.md)** · [Two picks in 3:56](reports/noon-2026-12-18.md#two-picks-in-356) · [Independent check](tools/turan_triples.py) · Five videos, ten readings and an update on Bell nonlocality.
+
+**[December 18 midnight · Two changes of heart and 289 prime counts](reports/midnight-2026-12-18.md)** · [Two songs in 7:36](reports/midnight-2026-12-18.md#two-songs-in-736) · [The value of a human performance](https://www.youtube.com/watch?v=l3FJZzTTXl0&t=1084s) · Five videos and four research entries across all five subjects.
 
 **[December 17 evening · Two songs from one prompt, and a puzzle for the blackboard](reports/evening-2026-12-17.md)** · [Three songs in 11:33](reports/evening-2026-12-17.md#three-songs-in-1133) · Four videos and eight research entries across all five subjects.
 
@@ -24,7 +26,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 18, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 428 distinct entries. Of these, 367 come from 45 documented days, including 130 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 18, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 443 distinct entries. Of these, 382 come from 45 documented days, including 135 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -32,7 +34,7 @@ December 18, 2026 · The public calendar combines all five subjects. The [report
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 164 unique uploads, comprising 146 arts entries and eighteen presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 169 unique uploads, comprising 150 arts entries and nineteen presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
@@ -46,12 +48,12 @@ December 18, 2026 · The public calendar combines all five subjects. The [report
 
 | Part of the question | What we have | What remains open |
 |---|---|---|
-| What is worth trying? | [146 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
+| What is worth trying? | [150 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
 | What makes the references work? | [Close readings](reports/session-2-2026-12-14.md) of all three songs and four comparisons covering memory, refusal, persuasion and human expression. | How much does a change of performer matter when the same words return? |
 | What can we substantiate? | [Listening experiments](reports/listening-2026-12-14.md) found recurring musical passages and tested the timing of pauses and returns. | Continuous picture review, exact vocal and harmonic transcriptions, and production credits for *Hold Still*. |
 | How does this serve the wider inquiry? | The arts strand is [one of five categories](OBJECTIVES.md#where-this-fits). ChatGPT is the main interface for recommendations and discussion. | Which questions from those conversations would benefit from closer listening, viewing or computational analysis by Codex? |
 
-Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 127 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
+Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 131 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
 
 ## Research history
 
@@ -90,3 +92,5 @@ After each research session, update the snapshot, append a dated entry with evid
 - **December 17, evening.** [Two songs from one prompt](reports/evening-2026-12-17.md) adds three creative works, a Roman telescope presentation and eight research entries. A search of 65,536 subsets checks a small Fibonacci example. The [feed checker](tools/check_new.py) compares public listings with the calendar and can keep a local snapshot for subsequent checks.
 
 - **December 18, midnight.** [Two changes of heart and 289 prime counts](reports/midnight-2026-12-18.md) follows a refrain into a scene after the song and compares Goriely with Alex Imas on human performance. An [independent sieve](tools/prime_digits.cpp) matched four tables. A [check of the roll calculation](tools/roll_cover.py) covers the tiling and shared edges in Part 2. Both proof proposals still need review.
+
+- **December 18, midday.** [Can you keep more than three quarters of the triples?](reports/noon-2026-12-18.md) covers the arXiv batch, GPT‑Live‑1.2, two student studies and five videos. The [independent check](tools/turan_triples.py) finds no forbidden group in 121,116 colorings across the two base cases and confirms positive gains with exact arithmetic. The Selberg archive checks concern the statement and files. An independent Lean replay remains open.

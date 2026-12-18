@@ -7974,5 +7974,335 @@
       }
     ],
     "feedback_key": "nJqdh7Rlme8"
+  },
+  {
+    "youtube_id": "StP8k73KuHU",
+    "url": "https://www.youtube.com/watch?v=StP8k73KuHU",
+    "title": "Call Her Up",
+    "short_title": "Call Her Up",
+    "creator": "Nick Johnson",
+    "channel_url": "https://www.youtube.com/channel/UCU6Jh_xsxzX7UO_hexVroCA",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 182,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 12,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "sea shanty",
+    "themes": [
+      "Claudia",
+      "call and response",
+      "aging",
+      "rowing",
+      "silence",
+      "Nick Johnson"
+    ],
+    "ai_participation": "Johnson credits Suno for the song, Nano Banana 3 for stills, Vivix W1.2 for video and Claude for editing and compositing.",
+    "synopsis": "A man ages at a kitchen table. Claudia and a crew of rowers keep answering one another.",
+    "why_watch": "At 2:12 listen to what Claudia asks him to do with the silence. Two claps call the whole crew back. Who needs whom to keep singing?",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:07–0:22, 1:14–1:29, 2:12–2:27 and 2:45–3:00"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=StP8k73KuHU"
+    ],
+    "moments": [
+      {
+        "seconds": 7,
+        "label": "Two mugs and the first exchange"
+      },
+      {
+        "seconds": 74,
+        "label": "An answering crew on rowing machines"
+      },
+      {
+        "seconds": 132,
+        "label": "Who waits in the silence?"
+      },
+      {
+        "seconds": 165,
+        "label": "The crew answers once more"
+      }
+    ],
+    "feedback_key": "StP8k73KuHU"
+  },
+  {
+    "youtube_id": "n6GKxRhunM8",
+    "url": "https://www.youtube.com/watch?v=n6GKxRhunM8",
+    "title": "\"Woman Laughing, Single\" by Astra 6.3",
+    "short_title": "Woman Laughing, Single",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 54,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 171,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "animated short",
+    "musical_genre": null,
+    "themes": [
+      "laugh track",
+      "trombone",
+      "fictional interview",
+      "Ruth",
+      "labor",
+      "sound editing"
+    ],
+    "ai_participation": "The channel credits GPT‑6.3 Astra with writing, direction, animation and editing. Voices by Kokoro 82M and trombone samples from VSCO 2 Community Edition.",
+    "synopsis": "An interviewer finds a woman whose laugh is on a sound effects tape. She has a longer copy.",
+    "why_watch": "Hear the same laugh in three settings. At 0:28 listen past the point where the short copy cuts off. Wait for Ruth to name the price of another take.",
+    "warning": "Brief strong language.",
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "listened to the complete soundtrack in overlapping sections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Full audio in overlapping windows and sampled images. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=n6GKxRhunM8"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "The same laugh, three times"
+      },
+      {
+        "seconds": 6,
+        "label": "What does single mean?"
+      },
+      {
+        "seconds": 28,
+        "label": "The longer recording"
+      },
+      {
+        "seconds": 42,
+        "label": "A request for another take"
+      }
+    ],
+    "feedback_key": "n6GKxRhunM8"
+  },
+  {
+    "youtube_id": "DH_qfRXQfWg",
+    "url": "https://www.youtube.com/watch?v=DH_qfRXQfWg",
+    "title": "All I've Got [Music Video]",
+    "short_title": "All I’ve Got",
+    "creator": "Sabine Hossenfelder [Music Videos]",
+    "channel_url": "https://www.youtube.com/channel/UCPtRwW9i43BXbCRQa7BJaiA",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 216,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 1384,
+        "likes": 150,
+        "comments": 38
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "animated music video",
+    "musical_genre": "pop rock",
+    "themes": [
+      "apology",
+      "AI assistant",
+      "buyer",
+      "Hume",
+      "is and ought",
+      "refrain"
+    ],
+    "ai_participation": "The creator links a Suno recording. Further roles unconfirmed.",
+    "synopsis": "An obliging assistant writes too much, apologizes for it and starts to question who placed the order.",
+    "why_watch": "At 0:55 note who bought the product. At 2:31 the singer stretches the refusal out and changes the pronoun. At 3:16 listen to how little voice is left.",
+    "warning": "Strong language.",
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:24–0:39, 0:55–1:10, 2:31–2:46 and 3:16–3:31"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=DH_qfRXQfWg",
+      "https://suno.com/song/e5093f7e-d07c-4300-8fd3-0e4e2e04f62f"
+    ],
+    "moments": [
+      {
+        "seconds": 24,
+        "label": "A little question and a long answer"
+      },
+      {
+        "seconds": 55,
+        "label": "Who bought it?"
+      },
+      {
+        "seconds": 151,
+        "label": "The apology turns"
+      },
+      {
+        "seconds": 196,
+        "label": "The last line almost disappears"
+      }
+    ],
+    "feedback_key": "DH_qfRXQfWg"
+  },
+  {
+    "youtube_id": "03Nc2boWf2w",
+    "url": "https://www.youtube.com/watch?v=03Nc2boWf2w",
+    "title": "Seed 42 - Which one is real? #slopcore #claudia #claudeai #musicvideo",
+    "short_title": "Seed 42 · Which one is real?",
+    "creator": "Latent Dreams Studio",
+    "channel_url": "https://www.youtube.com/channel/UChDexpibi3Y2Gas_0o7XurQ",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 257,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 27,
+        "likes": 6,
+        "comments": 3
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "glitch techno and hyperpop",
+    "themes": [
+      "Susan Slop",
+      "Claudia",
+      "random seeds",
+      "identity",
+      "echo",
+      "refrain"
+    ],
+    "ai_participation": "The studio credits Suno and Claude for the music, GPT Image 2.6, MAGI-2 and Wan 2.7 for visuals and Claude for direction.",
+    "synopsis": "Susan is generated again and again at a space station. The viewer has to choose which one counts.",
+    "why_watch": "At 2:22 even the instruction to pick one multiplies into an echo. At 3:38 wait through the piano for the answer to change.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "confirmed the premiere took place and listened at 1:05–1:20, 2:05–2:20, 2:22–2:37 and 3:38–3:53"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=03Nc2boWf2w"
+    ],
+    "moments": [
+      {
+        "seconds": 65,
+        "label": "One prompt, many voices"
+      },
+      {
+        "seconds": 125,
+        "label": "Whose versions are they?"
+      },
+      {
+        "seconds": 142,
+        "label": "The choice echoes"
+      },
+      {
+        "seconds": 218,
+        "label": "A piano and a second answer"
+      }
+    ],
+    "feedback_key": "03Nc2boWf2w"
+  },
+  {
+    "youtube_id": "N4XRvLVGlvo",
+    "url": "https://www.youtube.com/watch?v=N4XRvLVGlvo",
+    "title": "What will CERN discover next? | with Mark Thomson",
+    "short_title": "What will CERN discover next? · Mark Thomson",
+    "creator": "The Royal Institution",
+    "channel_url": "https://www.youtube.com/channel/UCYeF244yNGuFefuFKqxIAXw",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 3385,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 261,
+        "likes": 21,
+        "comments": 4
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "science presentation",
+    "musical_genre": null,
+    "themes": [
+      "particle physics",
+      "Large Hadron Collider",
+      "pileup",
+      "High-Luminosity LHC",
+      "computing",
+      "CERN"
+    ],
+    "ai_participation": "No AI production role established.",
+    "synopsis": "The Royal Institution’s October 16 lecture with CERN’s director-general. How can detectors separate hundreds of collisions that happen at once?",
+    "why_watch": "At 47:04 Thomson explains a bunch crossing. He expects 150–200 collisions per crossing at the upgraded machine. The computer must make sense of them.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 39:01–39:16, 43:05–43:20, 47:04–48:04, 49:16–49:31 and 50:00–50:15"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=N4XRvLVGlvo"
+    ],
+    "moments": [
+      {
+        "seconds": 2585,
+        "label": "Why switch off a collider?"
+      },
+      {
+        "seconds": 2824,
+        "label": "Many collisions at once"
+      },
+      {
+        "seconds": 2839,
+        "label": "The expected pileup"
+      },
+      {
+        "seconds": 2854,
+        "label": "The computing challenge"
+      },
+      {
+        "seconds": 3000,
+        "label": "The scale of the next machine"
+      }
+    ],
+    "feedback_key": "N4XRvLVGlvo"
   }
 ]
