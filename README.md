@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 17 evening · Two songs from one prompt, and a puzzle for the blackboard](reports/evening-2026-12-17.md)** · [Three songs in 11:33](reports/evening-2026-12-17.md#three-songs-in-1133) · Four videos and eight research entries across all five subjects.
+
 **[December 17 · Alain Goriely on the day mathematics changed](reports/goriely-2026-12-17.md)** · [Nine moments in the lecture](https://rharriszzz.github.io/ai-works/#entry=gnOr9TbViPk) · [AI and society](https://rharriszzz.github.io/ai-works/#subject=ai-society) joins the calendar as its fifth subject.
 
 **[December 17 afternoon · A pulse in the crowd, Smale’s fifth problem and Claude Conjectures](reports/afternoon-2026-12-17.md)** · [Three songs in 11:18](reports/afternoon-2026-12-17.md#three-songs-in-1118) · Five videos, six research entries and two listening follow-ups.
@@ -46,7 +48,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 155 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 159 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 
@@ -64,6 +66,8 @@ python3 tools/catalog.py notes
 Use the exact short title, full title or YouTube ID. Multiple reactions accumulate in **data/reactions.jsonl** with a UTC timestamp. You can edit or remove lines there. The file is local and ignored by Git, so keep a separate private backup if needed. No example was entered. There are no numerical ratings.
 
 ## Resume
+
+For quick discovery, [compare public feeds with the calendar](METHOD.md#checking-for-new-work). The checker only lists candidates.
 
 Begin with [HANDOFF.md](HANDOFF.md) for the latest research priorities.
 

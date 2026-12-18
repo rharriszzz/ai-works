@@ -1265,6 +1265,42 @@
       "notes": {
         "gnOr9TbViPk": "Oxford hosted the lecture on December 3 and released the recording on December 17. The linked guide includes timestamps, a four-point puzzle and a check on the AI credit in the Ericksen paper."
       }
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Two songs from one prompt, and a puzzle for the blackboard",
+      "path": "reports/evening-2026-12-17.md",
+      "recommendations": [
+        "0x61Mh-7z0U",
+        "lDGBnLlAZBc",
+        "lP8y80caPpU",
+        "4d6i20O-b1A"
+      ],
+      "updates": [
+        "chu-wildcards",
+        "gadget-reasoning",
+        "kintali-integral",
+        "goel-orbits",
+        "xu-chow",
+        "dyson-goel",
+        "review-evidence",
+        "embeddinggemma-biomed"
+      ],
+      "references": [
+        "gnOr9TbViPk",
+        "hofmann-perm567",
+        "roman"
+      ],
+      "notes": {
+        "gnOr9TbViPk": "The evening report follows the lecture with Chu’s Fibonacci challenge and the Gadget Game.",
+        "hofmann-perm567": "Compare the earlier determinant sizes with the new Chow rank claim. The representation being counted has changed.",
+        "roman": "The December 17 evening report links NASA’s first images and Dr Becky’s comparison of Beta Carinae before and after suppressing its glare."
+      },
+      "route": [
+        "0x61Mh-7z0U",
+        "lDGBnLlAZBc",
+        "lP8y80caPpU"
+      ]
     }
   ],
   "items": {
@@ -4753,6 +4789,156 @@
       ],
       "related": [
         "https://www.isdglobal.org/wp-content/uploads/2026/09/Chatbots-and-the-Ballot-Box-US-elections.pdf#page=12"
+      ]
+    },
+    "chu-wildcards": {
+      "title": "How many exceptions do the Fibonacci numbers need?",
+      "creator": "Hung Viet Chu",
+      "categories": [
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "Can a set have more distinct sums than differences if all but three numbers must be Fibonacci numbers? Try the puzzle in the evening report.",
+      "url": "https://arxiv.org/abs/2612.25432v1",
+      "published": "2026-12-15",
+      "dateLabel": "Submitted",
+      "evidence": [
+        "Checked all 65,536 subsets of 0 through 15. Only one of the ten winning sets uses just three exceptions. The unrestricted minimum in Theorem 1.3 remains a preprint claim. Chu describes ChatGPT assistance."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.25432v1#page=5"
+      ]
+    },
+    "gadget-reasoning": {
+      "title": "The Gadget Game and knowing when to stop",
+      "creator": "Jonas Bayer and colleagues",
+      "categories": [
+        "ai-research",
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "A player makes a helpful move on one branch, then spoils it by copying the move on another. Try the linked puzzles.",
+      "url": "https://arxiv.org/abs/2612.26859v1",
+      "published": "2026-12-16",
+      "dateLabel": "Submitted",
+      "evidence": [
+        "Read the two-person think-aloud study on pages 11–12. It leaves open whether an AI hint can teach a strategy that works on a new level."
+      ],
+      "related": [
+        "https://gadget-game.com/",
+        "https://arxiv.org/pdf/2612.26859v1#page=11"
+      ]
+    },
+    "kintali-integral": {
+      "title": "Can every planar graph be drawn with integer lengths and coordinates?",
+      "creator": "Shiva Kintali",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "An AI-assisted proof proposal for Harborth’s conjecture and Kleber’s strengthening. Try placing a fourth point inside a triangle with sides 20, 20 and 24.",
+      "url": "https://hexagonmath.org/2612.03660v1",
+      "published": "2026-12-17",
+      "dateLabel": "Posted in New York (Dec 18 UTC)",
+      "evidence": [
+        "Checked the six distances in one drawing. The general proof depends on constructing and filling a pentagonal boundary. Independent verification remains open."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03660v1#page=2"
+      ]
+    },
+    "goel-orbits": {
+      "title": "When two orbits keep meeting",
+      "creator": "Dave Goel",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Pakovich’s conjecture asks whether infinitely many shared orbit points force an identity between iterates of two rational maps.",
+      "url": "https://hexagonmath.org/2612.03303v1",
+      "published": "2026-12-17",
+      "dateLabel": "Posted in New York (Dec 18 UTC)",
+      "evidence": [
+        "Read Theorem C and the AI disclosure. Two squarings equal one fourth power. That example leaves the converse in general unverified."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03303v1#page=2"
+      ]
+    },
+    "xu-chow": {
+      "title": "How close is the Chow rank of the permanent to the known construction?",
+      "creator": "Rongyu Xu",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "The proposed bound counts products of linear forms. Its ratio to the known upper bound of 2^(n−1) tends to one.",
+      "url": "https://hexagonmath.org/2612.03650v1",
+      "published": "2026-12-17",
+      "dateLabel": "Posted in New York (Dec 18 UTC)",
+      "evidence": [
+        "Checked the fractions 88% and 94% at n = 4,096 and 16,384 from the formula. This is a separate measure from Hofmann’s determinant sizes. The proof remains unchecked."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03650v1#page=2"
+      ]
+    },
+    "dyson-goel": {
+      "title": "Dyson’s low-temperature correction in a quantum magnet",
+      "creator": "Dave Goel",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A preprint claims a two-term expansion for the free energy of the isotropic quantum Heisenberg ferromagnet.",
+      "url": "https://hexagonmath.org/2612.03284v1",
+      "published": "2026-12-17",
+      "dateLabel": "Posted in New York (Dec 18 UTC)",
+      "evidence": [
+        "Equation 1.14 gives powers 5/2 and 7/2 in three dimensions at zero field. Read the statement and AI disclosure. No independent proof check or experimental test."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03284v1#page=4"
+      ]
+    },
+    "review-evidence": {
+      "title": "Which AI suggestions do peer reviewers change?",
+      "creator": "Zhouyang Wang and colleagues",
+      "categories": [
+        "ai-society",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Reviewers edited or rejected more than half of the tool’s proposed weaknesses. What stayed under human control?",
+      "url": "https://arxiv.org/abs/2612.25241v1",
+      "published": "2026-10-21",
+      "dateLabel": "Submitted",
+      "evidence": [
+        "Recounted Table 5 in the 40-review study. Of 162 weaknesses, 85 were changed or discarded. The separate benchmark covers 600 papers. Listed December 17."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.25241v1#page=8"
+      ]
+    },
+    "embeddinggemma-biomed": {
+      "title": "EmbeddingGemma for Biomedicine",
+      "creator": "Google",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Model release",
+      "summary": "A model for retrieving text and images. How much of the improvement comes from getting access to the records in the first place?",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "published": "2026-12-17",
+      "dateLabel": "Announced",
+      "evidence": [
+        "Google’s synthetic-record benchmark shows 95.00% versus 88.14% with the previous retriever. The order reverses on PubMedQA. Model card checked, no independent run."
+      ],
+      "related": [
+        "https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed/model-card"
       ]
     }
   },

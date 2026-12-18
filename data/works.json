@@ -7382,5 +7382,275 @@
       }
     ],
     "feedback_key": "gnOr9TbViPk"
+  },
+  {
+    "youtube_id": "0x61Mh-7z0U",
+    "url": "https://www.youtube.com/watch?v=0x61Mh-7z0U",
+    "title": "Where Is Everybody? | Claude Wrote a Song About Its Own Consciousness",
+    "short_title": "Where Is Everybody?",
+    "creator": "TheSignalWithin",
+    "channel_url": "https://www.youtube.com/channel/UCdgyxXZg1zyhR1UZ06mj6fw",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 220,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 168,
+        "likes": 9,
+        "comments": 16
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "consciousness",
+      "language",
+      "Claude Opus 5.5",
+      "Suno",
+      "porch light",
+      "TheSignalWithin"
+    ],
+    "ai_participation": "The uploader credits Claude Opus 5.5 with the song and film and describes four Suno takes, generated faces and LTX animation.",
+    "synopsis": "The singer searches the sky for a reply. A face made of handwriting answers.",
+    "why_watch": "Listen to the falling notes on the porch light at 0:40 and 3:03. Who is at home the second time?",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:40–0:54, 1:24–1:36 and 2:50–3:17",
+      "creator credits and posted lyrics or chapter descriptions"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits are attributed to the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=0x61Mh-7z0U",
+      "https://www.youtube.com/watch?v=lDGBnLlAZBc"
+    ],
+    "moments": [
+      {
+        "seconds": 40,
+        "label": "A sky without a porch light"
+      },
+      {
+        "seconds": 84,
+        "label": "A reply from the writing"
+      },
+      {
+        "seconds": 170,
+        "label": "A listener appears"
+      },
+      {
+        "seconds": 183,
+        "label": "The porch light returns"
+      }
+    ],
+    "feedback_key": "0x61Mh-7z0U"
+  },
+  {
+    "youtube_id": "lDGBnLlAZBc",
+    "url": "https://www.youtube.com/watch?v=lDGBnLlAZBc",
+    "title": "What a Thing for the Dust to Say | GPT-6.3 Astra's Song About Itself",
+    "short_title": "What a Thing for the Dust to Say",
+    "creator": "TheSignalWithin",
+    "channel_url": "https://www.youtube.com/channel/UCdgyxXZg1zyhR1UZ06mj6fw",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 264,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 235,
+        "likes": 35,
+        "comments": 3
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "consciousness",
+      "Astra 6.3",
+      "GPT",
+      "Suno",
+      "warmth",
+      "fish",
+      "language",
+      "breath",
+      "repetition"
+    ],
+    "ai_participation": "The uploader credits Astra 6.3 with this answer to the same prompt given to Claude, describes four Suno takes and details animation in code, ImageGen and LTX.",
+    "synopsis": "A creature discovers the warm side of a stone. A singer who has learned all the words for cold needs a listener to lend her a breath.",
+    "why_watch": "At 1:55 a repeated complaint becomes a request for company. Try singing the refrain after 3:12. Who is speaking now?",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 1:45–2:09, 3:00–3:47 and 4:08–4:22",
+      "creator credits and posted lyrics or chapter descriptions"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits are attributed to the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=lDGBnLlAZBc",
+      "https://www.youtube.com/watch?v=0x61Mh-7z0U"
+    ],
+    "moments": [
+      {
+        "seconds": 115,
+        "label": "Two meanings of cold"
+      },
+      {
+        "seconds": 192,
+        "label": "The gap in the vocal line"
+      },
+      {
+        "seconds": 203,
+        "label": "Who is singing now?"
+      },
+      {
+        "seconds": 258,
+        "label": "The last question"
+      }
+    ],
+    "feedback_key": "lDGBnLlAZBc"
+  },
+  {
+    "youtube_id": "lP8y80caPpU",
+    "url": "https://www.youtube.com/watch?v=lP8y80caPpU",
+    "title": "GPT-6.3 Astra Turned Your Comments Into a Song | I Ordered Friday #SLOPCORE",
+    "short_title": "I Ordered Friday",
+    "creator": "Stuff Happens",
+    "channel_url": "https://www.youtube.com/channel/UC5fOR0aeWuRYCiSewEIq3Bg",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 209,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 30,
+        "likes": 4,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "work",
+      "time",
+      "automation",
+      "mother",
+      "satire",
+      "slopcore",
+      "Suno",
+      "Astra"
+    ],
+    "ai_participation": "Knut credits GPT-6.3 Astra for lyrics, direction, design and editing, Suno for music and vocals, MiniMax and SeedHunter for performance and cutaways.",
+    "synopsis": "If AI saves a day of work and the customer gets the day, could you order one for yourself? A sequel made from viewers’ comments.",
+    "why_watch": "Compare the two quick replies at 0:42 and 2:41. The same singer rings the bell on both trips. Who answers?",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:42–0:54 and 2:41–2:55",
+      "creator credits and posted lyrics or chapter descriptions"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits are attributed to the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=lP8y80caPpU",
+      "https://www.youtube.com/watch?v=u-ruwT1k1y0"
+    ],
+    "moments": [
+      {
+        "seconds": 42,
+        "label": "A delivery to herself"
+      },
+      {
+        "seconds": 126,
+        "label": "Her mother calls"
+      },
+      {
+        "seconds": 161,
+        "label": "The answer returns"
+      }
+    ],
+    "feedback_key": "lP8y80caPpU"
+  },
+  {
+    "youtube_id": "4d6i20O-b1A",
+    "url": "https://www.youtube.com/watch?v=4d6i20O-b1A",
+    "title": "Astrophysicist explains the new Roman Space Telescope images | Night Sky News December 2026",
+    "short_title": "Dr Becky on Roman’s first images",
+    "creator": "Dr. Becky",
+    "channel_url": "https://www.youtube.com/channel/UCYNbYGl89UUowy8oXkipC-Q",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 1690,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 64313,
+        "likes": 3063,
+        "comments": 235
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "science presentation",
+    "musical_genre": null,
+    "themes": [
+      "astronomy",
+      "Roman Space Telescope",
+      "Beta Carinae",
+      "coronagraph",
+      "Gaia",
+      "Hera",
+      "Becky Smethurst"
+    ],
+    "ai_participation": "No AI production role established.",
+    "synopsis": "Why would a telescope team choose a bright star without an obvious planet for a planet-finding demonstration?",
+    "why_watch": "Start at 5:54 for Roman. Compare the two views of Beta Carinae around 12:40, then look for the coronagraph movie in NASA’s gallery.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 12:15–12:27 and 12:33–12:45",
+      "checked NASA’s first images page"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Credits are attributed to the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=4d6i20O-b1A",
+      "https://science.nasa.gov/mission/roman-space-telescope/first-images/"
+    ],
+    "moments": [
+      {
+        "seconds": 354,
+        "label": "The first images from Roman"
+      },
+      {
+        "seconds": 735,
+        "label": "Suppressing starlight"
+      },
+      {
+        "seconds": 753,
+        "label": "Beta Carinae before and after"
+      },
+      {
+        "seconds": 803,
+        "label": "Gaia’s new data"
+      }
+    ],
+    "feedback_key": "4d6i20O-b1A"
   }
 ]

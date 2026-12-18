@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 17 evening · Two songs from one prompt, and a puzzle for the blackboard](reports/evening-2026-12-17.md)** · [Three songs in 11:33](reports/evening-2026-12-17.md#three-songs-in-1133) · Four videos and eight research entries across all five subjects.
+
 **[December 17 · Alain Goriely on the day mathematics changed](reports/goriely-2026-12-17.md)** · [Nine moments in the lecture](https://rharriszzz.github.io/ai-works/#entry=gnOr9TbViPk) · [AI and society](https://rharriszzz.github.io/ai-works/#subject=ai-society) joins the calendar as its fifth subject.
 
 **[December 17 afternoon · A pulse in the crowd, Smale’s fifth problem and Claude Conjectures](reports/afternoon-2026-12-17.md)** · [Three songs in 11:18](reports/afternoon-2026-12-17.md#three-songs-in-1118) · Five videos, six research entries and two listening follow-ups.
@@ -20,11 +22,13 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 346 entries on 44 documented days through December 17. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 358 entries on 44 documented days through December 17. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
-For “anything new?” compare against the December 17 [Goriely lecture](reports/goriely-2026-12-17.md), [afternoon edition](reports/afternoon-2026-12-17.md) and [morning digest](reports/digest-2026-12-17.md). Include **AI and society** in future searches. Seek firsthand accounts and studies of how AI changes research, education and careers. Look for evidence about what students learn if given a construction and asked to prove it is optimal. Bai discloses Codex assistance on page 212. The number of prompts is unknown.
+For “anything new?” start with the [December 17 evening edition](reports/evening-2026-12-17.md). Use `python3 tools/check_new.py --changes` for a fast first pass, then check coverage gaps, other sources and revisions as described in [the method](METHOD.md#checking-for-new-work). Look for a human review of Kintali’s pentagonal construction and Goel’s two claims, a replay of Chu’s reduction and evidence that a hint teaches a reusable strategy in the Gadget Game. For listening, compare who answers the bell in *I Ordered Friday* with who answers the telephone in *The Last Human on the Internet*. Check the premiere status of *Seed 42*.
+
+Also compare with the December 17 [Goriely lecture](reports/goriely-2026-12-17.md), [afternoon edition](reports/afternoon-2026-12-17.md) and [morning digest](reports/digest-2026-12-17.md). Include **AI and society** in future searches. Seek firsthand accounts and studies of how AI changes research, education and careers. Look for evidence about what students learn if given a construction and asked to prove it is optimal. Bai discloses Codex assistance on page 212. The number of prompts is unknown.
 
 For mathematics and releases, start with the afternoon edition. Look for human scrutiny of Chandler’s use of the effective Siegel result and the correspondence between the Lean criterion and the search sets in the paper. The 47 checks concern scalar inequalities only. Watch for ordinary word-cost analysis of Chen and Yin’s packed additions, independent tests of Claude Conjectures and human testing of the seven-stage proof guide. Google announced both Live models on December 16.
 

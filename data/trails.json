@@ -459,5 +459,16 @@
     ],
     "route": "Oxford Mathematics Public Lectures. Check the date of each talk separately from its upload date. Follow the paper on the slide at 46:40 through to its acknowledgements.",
     "limits": "Full automatic captions, sampled pictures and selected playback with audio. The report gives the listening windows. The author confirms Codex assistance. A single-prompt solution remains unestablished."
+  },
+  "evening_2026_12_17": {
+    "report": "reports/evening-2026-12-17.md",
+    "added_video_ids": [
+      "0x61Mh-7z0U",
+      "lDGBnLlAZBc",
+      "lP8y80caPpU",
+      "4d6i20O-b1A"
+    ],
+    "route": "Public channel feeds, YouTube searches, arXiv, Hexagon, Google AI, OpenAI, Anthropic, MIT and NASA. Compare two musical responses to the same prompt, then two trips to a doorbell.",
+    "limits": "Metadata, 12 still previews per video and listening windows in the report. Proof claims checked at statement and example level. Feed timestamps can differ from submission dates."
   }
 }

@@ -8,6 +8,8 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 ## Coverage through December 17, 2026
 
+[December 17 evening](../reports/evening-2026-12-17.md) · Choose **3 picks · 11:33** for the two songs from the same prompt and *I Ordered Friday*. Four videos and eight research entries are new.
+
 [Goriely’s Oxford lecture](../reports/goriely-2026-12-17.md) · Open the [calendar entry](https://rharriszzz.github.io/ai-works/#entry=gnOr9TbViPk) for nine time links or visit [AI and society](https://rharriszzz.github.io/ai-works/#subject=ai-society). A link of the form `#subject=ai-society` filters the entire calendar to one subject.
 
 [December 17 afternoon](../reports/afternoon-2026-12-17.md) · Under **Reports** choose **3 picks · 11:18** for the songs. Five videos and six research entries are new.
@@ -26,7 +28,7 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 407 entries include 346 from the documented history, of which 123 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 419 entries include 358 from the documented history, of which 127 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 

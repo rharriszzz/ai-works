@@ -1,5 +1,21 @@
 # Evidence and research handoff
 
+## Checking for new work
+
+Run `python3 tools/check_new.py --changes` for an on-demand first pass. It checks Hexagon, twelve arXiv subjects, Google AI, OpenAI and the twenty most recently catalogued YouTube channels. Four requests can run at once. It uses the Python standard library and requires time zone data for New York.
+
+Each row gives the feed time in New York, review status, source, title and link. It checks the past 48 hours of available entries, groups cross-listings, skips known URLs and video IDs, and flags higher paper versions. Unversioned calendar links are treated as version one, so verify what the earlier report actually read. A feed date can be an announcement date. Check the original for the submission date.
+
+The first `--changes` run lists all candidates. Each successful run replaces the ignored local `data/last-scan.tsv` with the complete candidate list before applying any title filter. A later run surfaces new links, versions and changed titles among those candidates. On a failed feed it names the source, exits with a nonzero status and keeps the previous snapshot. Run without `--changes` for a fresh list without writing a snapshot.
+
+```bash
+python3 tools/check_new.py --changes
+python3 tools/check_new.py --match '(?i)Gadget Game|Fibonacci|proof|poetry'
+python3 tools/check_new.py --hours 72 --channels 35
+```
+
+Use this to find leads. A short feed can roll over between checks. Hexagon’s [main feed](https://hexagonmath.org/feeds) holds only 50 works. Check subject listings, official release and verification pages, channels outside the sample and direct searches as well. Look separately for corrections to existing URLs and future premieres. The script leaves recommendations, publication and scheduling unchanged.
+
 ## Five-subject digest · 17 December 2026
 
 Follow the [current charter](OBJECTIVES.md) across all five areas. Keep dated reports in reports/ with links to research papers, announcements, verification records, presentations and other evidence. Record the publication date separately from the date discovered. Label preprints, distinguish models from observations and attribute independent checks. State what Codex or ChatGPT actually verified. Link earlier reports when a result changes. Record the latest report in HANDOFF.md and PROGRESS.md.

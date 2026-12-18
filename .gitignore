@@ -1,5 +1,7 @@
 data/reactions.jsonl
 data/interests.md
+data/last-scan.tsv
+data/last-scan.tsv.tmp
 __pycache__/
 *.vtt
 *.mp4
