@@ -1,4 +1,4 @@
-# Recommendation history · August 1 through December 17, 2026
+# Recommendation history · August 1 through December 18, 2026
 
 [Research calendar](https://rharriszzz.github.io/ai-works/) · [Index](../../data/digest.json) · [How to update it](../../calendar/README.md) · [Continue in ChatGPT](../../HANDOFF.md)
 
@@ -14,12 +14,12 @@ Choose a month to browse all five subjects. A calendar entry can represent a sin
 | [September](https://rharriszzz.github.io/ai-works/#month=2026-09) | 16 | 42 | 30 | 21 | [History](2026-09.md) | [Papers and discovery](recovered-2026-09.md) |
 | [October](https://rharriszzz.github.io/ai-works/#month=2026-10) | 13 | 72 | 63 | 13 | [History](2026-10.md) | [Papers, resources and releases](recovered-2026-10.md) |
 | [November](https://rharriszzz.github.io/ai-works/#month=2026-11) | 24 | 32 | 20 | 4 | [History](2026-11.md) | [Diophantine equations](recovered-2026-11.md) |
-| [December](https://rharriszzz.github.io/ai-works/#month=2026-12) | 14 | 252 | 245 | 88 | [History](2026-12.md) | [Evening](../chatgpt-to-codex-2026-12-15.md) · [Late](../late-2026-12-15.md) · [Dec 16](../digest-2026-12-16.md) · [Afternoon](../afternoon-2026-12-16.md) · [Hold Still](../hold-still-2026-12-16.md) · [Evening](../evening-2026-12-16.md) · [Late](../late-2026-12-16.md) · [Dec 17](../digest-2026-12-17.md) · [Afternoon](../afternoon-2026-12-17.md) · [Goriely](../goriely-2026-12-17.md) · [Evening](../evening-2026-12-17.md) |
-| Distinct across months | 85 | 419 | 358 | 127 | | |
+| [December](https://rharriszzz.github.io/ai-works/#month=2026-12) | 15 | 261 | 254 | 91 | [History](2026-12.md) | [Evening](../chatgpt-to-codex-2026-12-15.md) · [Late](../late-2026-12-15.md) · [Dec 16](../digest-2026-12-16.md) · [Afternoon](../afternoon-2026-12-16.md) · [Hold Still](../hold-still-2026-12-16.md) · [Evening](../evening-2026-12-16.md) · [Late](../late-2026-12-16.md) · [Dec 17](../digest-2026-12-17.md) · [Afternoon](../afternoon-2026-12-17.md) · [Goriely](../goriely-2026-12-17.md) · [Evening](../evening-2026-12-17.md) · [Dec 18](../midnight-2026-12-18.md) |
+| Distinct across months | 86 | 428 | 367 | 130 | | |
 
-The 358 records include studies, release notes, resources and corrections. Each ID counts once per column across the interval, even if it reappears in another month. **125** entries have evidence before December 14. These dates establish documented mentions or report dates. They cannot establish the earliest ever suggestion, a viewing or a reaction.
+The 367 records include studies, release notes, resources and corrections. Each ID counts once per column across the interval, even if it reappears in another month. **125** entries have evidence before December 14. These dates establish documented mentions or report dates. They cannot establish the earliest ever suggestion, a viewing or a reaction.
 
-The [61 retrospective selections](retrospective-2026-12-15.md) were chosen on December 15. They appear alongside the historical material in the calendar, beginning with NASA’s August 1 feature. Entry details retain the original dates. The historical record spans 44 days. The combined calendar spans 85 days with entries.
+The [61 retrospective selections](retrospective-2026-12-15.md) were chosen on December 15. They appear alongside the historical material in the calendar, beginning with NASA’s August 1 feature. Entry details retain the original dates. The historical record spans 45 days. The combined calendar spans 86 days with entries.
 
 ## Where to resume
 

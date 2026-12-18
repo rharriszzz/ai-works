@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 18 · Two changes of heart and 289 prime counts](reports/midnight-2026-12-18.md)** · [Two songs in 7:36](reports/midnight-2026-12-18.md#two-songs-in-736) · [The value of a human performance](https://www.youtube.com/watch?v=l3FJZzTTXl0&t=1084s) · Five videos and four research entries across all five subjects.
+
 **[December 17 evening · Two songs from one prompt, and a puzzle for the blackboard](reports/evening-2026-12-17.md)** · [Three songs in 11:33](reports/evening-2026-12-17.md#three-songs-in-1133) · Four videos and eight research entries across all five subjects.
 
 **[December 17 · Alain Goriely on the day mathematics changed](reports/goriely-2026-12-17.md)** · [Nine moments in the lecture](https://rharriszzz.github.io/ai-works/#entry=gnOr9TbViPk) · [AI and society](https://rharriszzz.github.io/ai-works/#subject=ai-society) joins the calendar as its fifth subject.
@@ -48,7 +50,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 159 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 164 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 

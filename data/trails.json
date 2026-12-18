@@ -470,5 +470,17 @@
     ],
     "route": "Public channel feeds, YouTube searches, arXiv, Hexagon, Google AI, OpenAI, Anthropic, MIT and NASA. Compare two musical responses to the same prompt, then two trips to a doorbell.",
     "limits": "Metadata, 12 still previews per video and listening windows in the report. Proof claims checked at statement and example level. Feed timestamps can differ from submission dates."
+  },
+  "midnight_2026_12_18": {
+    "report": "reports/midnight-2026-12-18.md",
+    "added_video_ids": [
+      "tTTMCmsaSF4",
+      "SxVqFI9Q0qI",
+      "l3FJZzTTXl0",
+      "mftzc6M1wtQ",
+      "nJqdh7Rlme8"
+    ],
+    "route": "Public channel feeds, YouTube, stage script, creator essay, Hexagon, arXiv listings, research repositories and release notes. Follow a new clip back to the full satire. Compare the two endings and the exchange after the opening number.",
+    "limits": "Twelve still previews per upload and audio excerpts listed in the report. Finite counts, a dice example and part of a numerical certificate checked independently. December 18 arXiv batch pending."
   }
 }

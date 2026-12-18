@@ -6,7 +6,7 @@ Run `python3 tools/check_new.py --changes` for an on-demand first pass. It check
 
 Each row gives the feed time in New York, review status, source, title and link. It checks the past 48 hours of available entries, groups cross-listings, skips known URLs and video IDs, and flags higher paper versions. Unversioned calendar links are treated as version one, so verify what the earlier report actually read. A feed date can be an announcement date. Check the original for the submission date.
 
-The first `--changes` run lists all candidates. Each successful run replaces the ignored local `data/last-scan.tsv` with the complete candidate list before applying any title filter. A later run surfaces new links, versions and changed titles among those candidates. On a failed feed it names the source, exits with a nonzero status and keeps the previous snapshot. Run without `--changes` for a fresh list without writing a snapshot.
+The first `--changes` run lists all candidates. Each successful run replaces the ignored local `data/last-scan.tsv` with the complete candidate list before applying any title filter. A later run surfaces new links, versions and changed titles among those candidates. When all twelve arXiv feeds return empty, the reader warns and keeps the previous arXiv entries for comparison while updating the other sources. Check the dates on the subject pages during this gap. On a failed feed it names the source, exits with a nonzero status and keeps the previous snapshot. Run without `--changes` for a fresh list without writing a snapshot.
 
 ```bash
 python3 tools/check_new.py --changes

@@ -102,7 +102,7 @@ def compare(rows, recorded, since, now):
     return sorted(unique.values(), key=lambda r: r[1], reverse=True)
 
 
-def changes(lines, path, complete):
+def changes(lines, path, complete, *, keep_arxiv=False):
     """Keep the previous snapshot on failure. Match by title and versioned URL."""
     def signature(line):
         return tuple(line.split("\t")[-2:])
@@ -111,7 +111,13 @@ def changes(lines, path, complete):
     seen = {signature(line) for line in old}
     if complete:
         temp = path.with_suffix(".tsv.tmp")
-        temp.write_text("".join(line + "\n" for line in lines), encoding="utf-8")
+        # At midnight the whole arXiv batch can briefly return valid, empty RSS.
+        # Keep its previous comparison set without showing stale results.
+        saved = list(lines)
+        if keep_arxiv:
+            saved.extend(line for line in old
+                         if line.split("\t")[-1].startswith("https://arxiv.org/abs/"))
+        temp.write_text("".join(line + "\n" for line in saved), encoding="utf-8")
         temp.replace(path)
     return [line for line in lines if signature(line) not in seen]
 
@@ -136,12 +142,15 @@ def main():
                 failures.append(name)
                 print(f"Check manually — {name} — {error}", file=sys.stderr)
             rows.extend((*row, name) for row in entries)
+    empty_arxiv = set(SUBJECTS.split()).isdisjoint(row[-1] for row in rows)
+    if empty_arxiv:
+        print("No arXiv entries returned. Check the dated listings separately.", file=sys.stderr)
     now = datetime.now(timezone.utc)
     results = compare(rows, recorded, now - timedelta(hours=args.hours), now)
     lines = [f"{stamp.astimezone(NY):%Y-%m-%d %H:%M}\t{kind}\t{name}\t{title}\t{url}"
              for _, stamp, url, title, name, kind in results]
     if args.changes:
-        lines = changes(lines, SNAPSHOT, not failures)
+        lines = changes(lines, SNAPSHOT, not failures, keep_arxiv=empty_arxiv)
     if args.match:
         lines = [line for line in lines if args.match.search(line)]
     for line in lines:

@@ -42,6 +42,18 @@ class DiscoveryTests(unittest.TestCase):
         rows = [(stamp + timedelta(days=i), url, title, "video") for i in (-3, 1)]
         self.assertFalse(scan.compare(rows, [], self.now - timedelta(days=2), self.now))
 
+    def test_empty_arxiv_batch_keeps_comparisons_and_updates_other_sources(self):
+        with TemporaryDirectory() as directory:
+            path = Path(directory) / "seen.tsv"
+            paper = "a\tTitle\thttps://arxiv.org/abs/2612.25432v1"
+            video = "b\tLecture\thttps://www.youtube.com/watch?v=gnOr9TbViPk"
+            scan.changes([paper], path, True)
+            self.assertEqual(scan.changes([video], path, True, keep_arxiv=True), [video])
+            self.assertEqual(scan.changes([video], path, True, keep_arxiv=True), [])
+            self.assertEqual(scan.changes([paper, video], path, True), [])
+            revision = paper.replace("v1", "v2")
+            self.assertEqual(scan.changes([revision], path, True), [revision])
+
     def test_snapshot_preserves_changes_and_survives_partial_runs(self):
         with TemporaryDirectory() as directory:
             path = Path(directory) / "seen.tsv"

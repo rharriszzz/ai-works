@@ -7652,5 +7652,327 @@
       }
     ],
     "feedback_key": "4d6i20O-b1A"
+  },
+  {
+    "youtube_id": "tTTMCmsaSF4",
+    "url": "https://www.youtube.com/watch?v=tTTMCmsaSF4",
+    "title": "Something Went Wrong (And It's Nobody's Fault)",
+    "short_title": "Something Went Wrong (And It’s Nobody’s Fault)",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-09",
+    "duration_seconds": 179,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 10,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "satirical music video",
+    "musical_genre": "breakbeat and glam rock",
+    "themes": [
+      "responsibility",
+      "AI scapegoat",
+      "error messages",
+      "call and response",
+      "refrains"
+    ],
+    "ai_participation": "AI takes the blame in the story. Production roles unconfirmed.",
+    "synopsis": "A crowd finds an obliging machine to take the blame for everything. Who is going to fix anything?",
+    "why_watch": "Listen to the answer at 1:05, then stay through the last riff at 2:43. One word falls out of the answer and the error message changes.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 1:05–1:19, 2:08–2:22 and 2:29–2:57"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Production credits follow the creators’ accounts.",
+    "sources": [
+      "https://www.youtube.com/watch?v=tTTMCmsaSF4",
+      "https://www.youtube.com/watch?v=mftzc6M1wtQ"
+    ],
+    "moments": [
+      {
+        "seconds": 65,
+        "label": "The crowd has an answer"
+      },
+      {
+        "seconds": 128,
+        "label": "Diagnosing the problem"
+      },
+      {
+        "seconds": 149,
+        "label": "A robot to take the blame"
+      },
+      {
+        "seconds": 163,
+        "label": "Wait for the error message to return"
+      }
+    ],
+    "feedback_key": "tTTMCmsaSF4"
+  },
+  {
+    "youtube_id": "SxVqFI9Q0qI",
+    "url": "https://www.youtube.com/watch?v=SxVqFI9Q0qI",
+    "title": "I Think That's Interesting! Scene 1 from SLOP! The Musical! #newmusical #showtunes 2026",
+    "short_title": "I Think That’s Interesting! · SLOP! The Musical",
+    "creator": "AI SLOP: THE MUSICAL",
+    "channel_url": "https://www.youtube.com/channel/UC3ktHKLH9QtvV8NVjsabm4g",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 277,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "opening number",
+    "musical_genre": "musical theatre",
+    "themes": [
+      "Barry Floore",
+      "goldfish",
+      "attention",
+      "painting",
+      "friendship",
+      "authorship",
+      "refrains"
+    ],
+    "ai_participation": "The upload credits ChatGPT 5.6 as co-writer. The show credits ChatGPT 5.3 and 5.6 for G and DeepSeek v4 for Zin. These are writing credits.",
+    "synopsis": "A painter’s friend brings a goldfish and an apparently endless supply of facts.",
+    "why_watch": "Hear how the rush subsides at 3:54. Then read a little further in the stage script. The title returns as the answer to a question about missing keys.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:33–0:47, 1:39–1:53, 3:54–4:08 and 4:19–4:33",
+      "checked the stage dialogue, character credits and Floore’s essay on blue paint"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Production credits follow the creators’ accounts.",
+    "sources": [
+      "https://www.youtube.com/watch?v=SxVqFI9Q0qI",
+      "https://slopthemusical.com/scenes/01-the-goldfish.html",
+      "https://slopthemusical.com/credits.html",
+      "https://slopthemusical.com/blog/blue-paint"
+    ],
+    "moments": [
+      {
+        "seconds": 33,
+        "label": "What a goldfish notices"
+      },
+      {
+        "seconds": 99,
+        "label": "Small discoveries"
+      },
+      {
+        "seconds": 234,
+        "label": "Slowing down to look around"
+      },
+      {
+        "seconds": 259,
+        "label": "The fish speaks"
+      }
+    ],
+    "feedback_key": "SxVqFI9Q0qI"
+  },
+  {
+    "youtube_id": "l3FJZzTTXl0",
+    "url": "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+    "title": "A look back at AI in 2026 with Hannah Fry",
+    "short_title": "Hannah Fry on AI in 2026 · Why watch a human run?",
+    "creator": "Google DeepMind",
+    "channel_url": "https://www.youtube.com/channel/UCP7jMXSY2xbc3KCAE0MHQ-A",
+    "published_utc": "2026-12-17",
+    "duration_seconds": 1784,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 47691,
+        "likes": 786,
+        "comments": 86
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "interview retrospective",
+    "musical_genre": null,
+    "themes": [
+      "Hannah Fry",
+      "Alex Imas",
+      "economics",
+      "human performance",
+      "future of work",
+      "research",
+      "Alain Goriely"
+    ],
+    "ai_participation": "Google DeepMind reviews research and its social implications. No AI production role established.",
+    "synopsis": "If a car can outrun everyone on the track, why do we still buy tickets for the race?",
+    "why_watch": "At 18:04 Alex Imas approaches Goriely’s question from the audience’s point of view. At 19:16 he calls the extension to other jobs a conjecture.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 18:04–18:18 and 19:16–19:30"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Production credits follow the creators’ accounts.",
+    "sources": [
+      "https://www.youtube.com/watch?v=l3FJZzTTXl0",
+      "https://www.youtube.com/watch?v=gnOr9TbViPk"
+    ],
+    "moments": [
+      {
+        "seconds": 1030,
+        "label": "Alex Imas on the economy"
+      },
+      {
+        "seconds": 1084,
+        "label": "Why pay to see a footrace?"
+      },
+      {
+        "seconds": 1156,
+        "label": "Where the conjecture begins"
+      }
+    ],
+    "feedback_key": "l3FJZzTTXl0"
+  },
+  {
+    "youtube_id": "mftzc6M1wtQ",
+    "url": "https://www.youtube.com/watch?v=mftzc6M1wtQ",
+    "title": "The world's on fire. Who did it? Not me! | Something Went Wrong",
+    "short_title": "Something Went Wrong · The chain of blame",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 40,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 121,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "short music clip",
+    "musical_genre": "breakbeat and glam rock",
+    "themes": [
+      "satire",
+      "blame",
+      "responsibility",
+      "phone",
+      "cloud"
+    ],
+    "ai_participation": "Clip from a song about making AI a scapegoat. Production roles unconfirmed.",
+    "synopsis": "A phone blames the cloud and the cloud blames the weather.",
+    "why_watch": "Follow the trail to the 404 message, then play the December 9 full song for the missing reply.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:00–0:14"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Production credits follow the creators’ accounts.",
+    "sources": [
+      "https://www.youtube.com/watch?v=mftzc6M1wtQ",
+      "https://www.youtube.com/watch?v=tTTMCmsaSF4"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "Passing the blame"
+      },
+      {
+        "seconds": 34,
+        "label": "The search comes up empty"
+      }
+    ],
+    "feedback_key": "mftzc6M1wtQ"
+  },
+  {
+    "youtube_id": "nJqdh7Rlme8",
+    "url": "https://www.youtube.com/watch?v=nJqdh7Rlme8",
+    "title": "Blue Paint – full song, Scene 10 | #SLOPTheMusical",
+    "short_title": "Blue Paint · SLOP! The Musical",
+    "creator": "AI SLOP: THE MUSICAL",
+    "channel_url": "https://www.youtube.com/channel/UC3ktHKLH9QtvV8NVjsabm4g",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 229,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-18",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "porch solo from Scene 10",
+    "musical_genre": "musical theatre",
+    "themes": [
+      "Barry Floore",
+      "Quinn",
+      "automation",
+      "painting",
+      "attention",
+      "authorship",
+      "Suno",
+      "Qwen"
+    ],
+    "ai_participation": "The upload credits Barry Floore with lyrics and direction and Suno with vocals and instrumentation. Qwen 3.6 and 3.8 share writing credit for the character of Quinn.",
+    "synopsis": "After Mia leaves the porch, Quinn sings to her about the little things that give her paintings away.",
+    "why_watch": "At 0:16 Quinn hurries through the burnt toast but holds the word “you.” Listen for the little upward whistle in a gap at 2:47. The painter has already gone inside.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:16–0:30, 1:34–1:48 and 2:47–3:01",
+      "checked the essay on the recurring image and the stage direction"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images only. Production credits follow the creators’ accounts.",
+    "sources": [
+      "https://www.youtube.com/watch?v=nJqdh7Rlme8",
+      "https://slopthemusical.com/blog/blue-paint",
+      "https://www.youtube.com/watch?v=SxVqFI9Q0qI"
+    ],
+    "moments": [
+      {
+        "seconds": 16,
+        "label": "The paint lands on someone"
+      },
+      {
+        "seconds": 94,
+        "label": "A trace of the painter in the work"
+      },
+      {
+        "seconds": 167,
+        "label": "A rising whistle between phrases"
+      }
+    ],
+    "feedback_key": "nJqdh7Rlme8"
   }
 ]

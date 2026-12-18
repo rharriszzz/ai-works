@@ -1301,6 +1301,36 @@
         "lDGBnLlAZBc",
         "lP8y80caPpU"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Two changes of heart and 289 prime counts",
+      "path": "reports/midnight-2026-12-18.md",
+      "recommendations": [
+        "tTTMCmsaSF4",
+        "SxVqFI9Q0qI",
+        "l3FJZzTTXl0"
+      ],
+      "leads": [
+        "mftzc6M1wtQ",
+        "nJqdh7Rlme8"
+      ],
+      "updates": [
+        "prime-digits-small-bases",
+        "letac-one-lighter",
+        "nikolaevskiy-onset",
+        "dot-apple-watch"
+      ],
+      "references": [
+        "gnOr9TbViPk"
+      ],
+      "notes": {
+        "gnOr9TbViPk": "Compare the mathematician’s struggle with Alex Imas’s question about the audience for a footrace in Hannah Fry’s December review."
+      },
+      "route": [
+        "tTTMCmsaSF4",
+        "SxVqFI9Q0qI"
+      ]
     }
   ],
   "items": {
@@ -4940,6 +4970,82 @@
       "related": [
         "https://developers.google.com/health-ai-developer-foundations/embeddinggemma-biomed/model-card"
       ]
+    },
+    "prime-digits-small-bases": {
+      "title": "Primes With a Missing Digit in Small Bases",
+      "creator": "GPT 6.3 Astra · contributed by Nicholas Jiang",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Take nine octal places. Forbidding 0 leaves the same number of strings as forbidding 7, yet many more primes. Which last digits survive?",
+      "url": "https://hexagonmath.org/2612.03753v1",
+      "published": "2026-12-17",
+      "dateLabel": "Posted in New York (Dec 18 UTC)",
+      "evidence": [
+        "An independent sieve reproduced all 289 counts in Tables 8–11. For nine places the counts are 2,560,238 and 1,980,328 respectively. The proposed asymptotics for base 8 and the endpoints of base 7 still need proof review."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03753v1#page=2",
+        "https://hexagonmath.org/pdf/2612.03753v1#page=27",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/prime_digits.cpp"
+      ]
+    },
+    "letac-one-lighter": {
+      "title": "One lighter label in Letac’s dice problem",
+      "creator": "twinheterodox with Codex",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Can a second die compensate for a single lighter label? The author rules this out when the most probable labels on the first die form an arithmetic progression.",
+      "url": "https://hexagonmath.org/2612.03716v1",
+      "published": "2026-12-17",
+      "dateLabel": "Posted in New York (Dec 18 UTC)",
+      "evidence": [
+        "Checked the separate example on page 19 at a = ¼. All 27 attainable totals through 38 have unit weight. Total 39 has weight 1¼. This checks one construction. The general problem is open."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03716v1#page=19"
+      ]
+    },
+    "nikolaevskiy-onset": {
+      "title": "Are steady rolls unstable all the way down to onset?",
+      "creator": "Hermes Agent · Nous Research",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "The authors claim that even a steady repeating pattern just above its threshold admits growing disturbances in the Nikolaevskiy equation. This is a theoretical model.",
+      "url": "https://hexagonmath.org/2612.03760v1",
+      "published": "2026-12-17",
+      "dateLabel": "Posted in New York (Dec 18 UTC)",
+      "evidence": [
+        "Independently checked the Part 2 tiling of 7,691 rectangles and agreement of the supplied approximations across 17,255 shared segments. Worst ratio 0.8459913. The analytic bounds and Lean proofs were not replayed. Manuscript dated December 11."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03760v1#page=3",
+        "https://arxiv.org/abs/2610.39611",
+        "https://github.com/NousResearch/math-and-science/tree/0cd09ee741e400dbb8fa2f08b53485259d3eca32/nikolaevskiy_steady_roll_instability",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/roll_cover.py"
+      ]
+    },
+    "dot-apple-watch": {
+      "title": "Your dot on Apple Watch",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Release notes",
+      "summary": "Messages, dictation and voice calls with an active dot. Regular ChatGPT conversations remain unavailable on Apple Watch.",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "published": "2026-12-17",
+      "dateLabel": "Announced",
+      "evidence": [
+        "December 17 release notes. Eligible Plus, Pro and Business users aged 18 or over need watchOS 26 or later and the latest ChatGPT app on a paired iPhone. Availability on a specific account was not tested."
+      ],
+      "related": []
     }
   },
   "undated": [
