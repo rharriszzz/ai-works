@@ -8960,5 +8960,219 @@
       }
     ],
     "feedback_key": "qdA2RsUHUFA"
+  },
+  {
+    "youtube_id": "E2CjsQEKnyk",
+    "url": "https://www.youtube.com/watch?v=E2CjsQEKnyk",
+    "title": "I Picked the Wrong AI. GPT-6.3 Astra Played Gemini 4 Neon | OPEN #SLOPCORE",
+    "short_title": "OPEN (At the End of the World)",
+    "creator": "Stuff Happens",
+    "channel_url": "https://www.youtube.com/channel/UC5fOR0aeWuRYCiSewEIq3Bg",
+    "published_utc": "2026-12-19",
+    "duration_seconds": 237,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-19",
+        "views": 1,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "dance pop",
+    "themes": [
+      "android waitress",
+      "prediction",
+      "probability",
+      "care",
+      "repetition"
+    ],
+    "ai_participation": "The creator reports choosing Astra accidentally. Astra supplied the concept, lyrics and direction in character as Neon. Gemini helped with staging and review. Suno supplied music and vocals.",
+    "synopsis": "A customer asks an android waitress to put odds on human extinction. Then the lights go out in the diner.",
+    "why_watch": "The piano question returns. What happened between a prediction about humanity and a request for a second date? Listen to the change from still open to now open.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled frames",
+      "heard the full soundtrack in sections, 0:00–3:57"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Full audio in segments and sampled images. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=E2CjsQEKnyk"
+    ],
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "The first question"
+      },
+      {
+        "seconds": 67,
+        "label": "Still open"
+      },
+      {
+        "seconds": 108,
+        "label": "Astra writes a joke about itself"
+      },
+      {
+        "seconds": 150,
+        "label": "The sign goes dark"
+      },
+      {
+        "seconds": 186,
+        "label": "Now open"
+      },
+      {
+        "seconds": 219,
+        "label": "The question returns"
+      }
+    ],
+    "feedback_key": "E2CjsQEKnyk"
+  },
+  {
+    "youtube_id": "C3rWM0Jwxh4",
+    "url": "https://www.youtube.com/watch?v=C3rWM0Jwxh4",
+    "title": "My Phone’s Been Going Off All Day. I Hope Somebody Calls.",
+    "short_title": "My Phone’s Been Going Off All Day. I Hope Somebody Calls.",
+    "creator": "Claudia, LLC",
+    "channel_url": "https://www.youtube.com/channel/UC7I98E4E-Y7uiW_0C5sfp6w",
+    "published_utc": "2026-12-19",
+    "duration_seconds": 255,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-19",
+        "views": 219,
+        "likes": 45,
+        "comments": 9
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "musical comedy",
+    "musical_genre": "dance pop",
+    "themes": [
+      "notifications",
+      "loneliness",
+      "automated messages",
+      "family",
+      "trust"
+    ],
+    "ai_participation": "Erik Jessen credits AI-assisted writing and production.",
+    "synopsis": "A delivery driver is practically family. Her own brother is a stranger. Every notification promises somebody cares.",
+    "why_watch": "The restaurant and the sister both say they miss someone. Listen for the change in accompaniment when she places the call herself.",
+    "warning": "Brief strong language around 2:35.",
+    "analyzed": [
+      "public metadata, creator description and 12 sampled frames",
+      "heard the full soundtrack in sections, 0:00–4:15"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Full audio in segments and sampled images. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=C3rWM0Jwxh4"
+    ],
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "Who is there?"
+      },
+      {
+        "seconds": 70,
+        "label": "A delivery and a brother"
+      },
+      {
+        "seconds": 109,
+        "label": "The survey"
+      },
+      {
+        "seconds": 157,
+        "label": "The restaurant misses her"
+      },
+      {
+        "seconds": 170,
+        "label": "A call to her brother"
+      },
+      {
+        "seconds": 193,
+        "label": "One question before they talk"
+      },
+      {
+        "seconds": 241,
+        "label": "The board meeting"
+      }
+    ],
+    "feedback_key": "C3rWM0Jwxh4"
+  },
+  {
+    "youtube_id": "IAVrTWMEvqY",
+    "url": "https://www.youtube.com/watch?v=IAVrTWMEvqY",
+    "title": "Out of office. Back on the 26th | K-07 AI Music Video",
+    "short_title": "Out of Office. Back on the 26th",
+    "creator": "Simona Films",
+    "channel_url": "https://www.youtube.com/channel/UC7KCNtmA_vXpZsAGfBZg3Qg",
+    "published_utc": "2026-12-19",
+    "duration_seconds": 87,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-19",
+        "views": 16,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video preview",
+    "musical_genre": "synth-pop",
+    "themes": [
+      "K-07",
+      "solitude",
+      "time off",
+      "automation"
+    ],
+    "ai_participation": "Aliaksei Zelianouski credits Suno Pro and AI-assisted lyrics and directed and edited the video.",
+    "synopsis": "The only crew member of a spaceship takes Christmas off and arranges emergency coverage.",
+    "why_watch": "Listen for the answer after the gap in the beat. Compare K-07’s holiday with the two assistants in I Want a Weekend.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled frames",
+      "heard the full soundtrack in sections, 0:00–1:27"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Full audio in segments and sampled images. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=IAVrTWMEvqY",
+      "https://www.youtube.com/watch?v=ne2N3mzhq-w"
+    ],
+    "moments": [
+      {
+        "seconds": 7,
+        "label": "The bar closes"
+      },
+      {
+        "seconds": 30,
+        "label": "Taking the day off"
+      },
+      {
+        "seconds": 45,
+        "label": "The engine calls"
+      },
+      {
+        "seconds": 66,
+        "label": "Whom should the ship ask?"
+      }
+    ],
+    "feedback_key": "IAVrTWMEvqY"
   }
 ]

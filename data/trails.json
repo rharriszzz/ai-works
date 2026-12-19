@@ -532,5 +532,15 @@
     ],
     "route": "38 regular feeds and 113 expanded feeds, dated arXiv listings, Alpöge’s posts, MIT, Sernau, Hexagon, MathWorld, Grantham’s computation, ESA, NASA and video channels.",
     "limits": "Checked the abc threshold, the finite prime-gap calculation and all 100 Lucas equation outputs. No new Lean verification. Complete audio for I Want a Weekend, excerpts of the other two videos and 12 preview images per upload."
+  },
+  "afternoon_2026_12_19": {
+    "report": "reports/afternoon-2026-12-19.md",
+    "added_video_ids": [
+      "E2CjsQEKnyk",
+      "C3rWM0Jwxh4",
+      "IAVrTWMEvqY"
+    ],
+    "route": "38 regular feeds and 113 expanded feeds, dated arXiv listings, public statements, MIT, the abc-lean pull request, Hexagon, OpenAI, GitHub, Zenodo, ESA and music channels.",
+    "limits": "Read selected paper sections. Replayed three blocks of the quadruple check and all five Catalan audit scripts. Heard three soundtracks in segments and inspected 12 frames per video. No complete Lean replay."
   }
 }
