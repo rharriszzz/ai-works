@@ -1480,6 +1480,41 @@
         "KgFjC6g00oo": "Compare the earlier question about missed directions with the two dials in part seven.",
         "hadamard-6852": "Version 2 refines the open question on smaller arrays. Both sets of construction data and file hashes for order 6,852 are unchanged."
       }
+    },
+    {
+      "date": "2026-12-19",
+      "title": "A written account of abc, a 156 prime gap and a puzzle about cubes",
+      "path": "reports/digest-2026-12-19.md",
+      "recommendations": [
+        "ne2N3mzhq-w",
+        "hIWrtf8RqaQ",
+        "qdA2RsUHUFA"
+      ],
+      "updates": [
+        "liu-abc",
+        "prime-gap-156",
+        "grantham-lucas",
+        "ma-factorials",
+        "entin-lcm",
+        "metop-sgb1",
+        "webb-hebe"
+      ],
+      "references": [
+        "alpoge-statement",
+        "sernau-rewrite",
+        "prime-gap-158",
+        "brocard-factorials"
+      ],
+      "notes": {
+        "alpoge-statement": "The latest public post I could confirm was Friday’s. Saturday’s abc paper is by Baiying Liu.",
+        "sernau-rewrite": "Liu worked from the earlier release. No independent replay of this rewrite found in the morning check.",
+        "prime-gap-158": "Song and Yue now use 34 marks spanning 156, down from 35 spanning 158.",
+        "brocard-factorials": "Ma studies which shifts give at least five solutions. Tariolle studies all solutions for the single shift A = 1."
+      },
+      "route": [
+        "ne2N3mzhq-w",
+        "hIWrtf8RqaQ"
+      ]
     }
   ],
   "items": {
@@ -5879,6 +5914,135 @@
         "Mathematical preprint. Read the statement and hypotheses. No local replay of the authors’ Lean proofs. The result does not rule out approximate symmetry in a working device."
       ],
       "related": []
+    },
+    "liu-abc": {
+      "title": "Why does the abc proof need such a large constant?",
+      "creator": "Baiying Liu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A 599-page written reconstruction of Project 11 by Alpöge, Anonymous and Claude. Page 10 shows how a single bound covers the small exceptions.",
+      "url": "https://hexagonmath.org/2612.03616v1",
+      "published": "2026-12-19",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "Compared the theorem and threshold calculation on pages 10, 11 and 18 with the original December 12 statement. Liu reports partial human understanding and assistance from Codex and Claude. This does not verify Sernau’s rewrite."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03616v1#page=10",
+        "https://hexagonmath.org/pdf/2612.03616v1#page=18",
+        "https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html"
+      ]
+    },
+    "prime-gap-156": {
+      "title": "Bounded gaps between primes · 156",
+      "creator": "Zhao Song and Song Yue",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Song and Yue reduce their proposed bound from 158 to 156 with 34 shifts. Jihao Liu previously claimed 156. The authors credit Gemini and Grok with calculations and lemmas.",
+      "url": "https://hexagonmath.org/2612.03065v1",
+      "published": "2026-12-14",
+      "dateLabel": "Manuscript · listed December 19",
+      "evidence": [
+        "Verified the eleven omitted residues, excluded all shorter spans for 34 marks and reproduced the score comparison exactly. The analytic estimates remain unchecked. Hexagon labels the listing v1 while the PDF margin reads v2."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03065v1#page=249",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/prime_gap_156.py",
+        "https://mathworld.wolfram.com/BoundedGapsBetweenPrimes.html"
+      ]
+    },
+    "grantham-lucas": {
+      "title": "Which Lucas numbers are differences of consecutive cubes?",
+      "creator": "Jon Grantham",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Grantham reports just 1, 7 and 3,571. The last is 35³ minus 34³. A seven-page paper reduces the question to a finite calculation.",
+      "url": "https://hexagonmath.org/2612.04367v1",
+      "published": "2026-12-01",
+      "dateLabel": "Manuscript · listed December 19",
+      "evidence": [
+        "Replayed the published script with PARI/GP 2.17.3. All 100 Thue results agreed with the original 2.11.4 transcript. The mathematical reduction was not independently verified."
+      ],
+      "related": [
+        "https://github.com/31and8191/D26/tree/8d03061ecd57981eed275188e426f515ec7979ce"
+      ]
+    },
+    "ma-factorials": {
+      "title": "How many shifts turn five factorials into squares?",
+      "creator": "Qiyuan Ma",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Ma argues that only finitely many integers A make n! + A a positive square for at least five positive values of n.",
+      "url": "https://hexagonmath.org/2612.04249v1",
+      "published": "2026-12-19",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "Uses the truncated Vojta inequality from OpenAI’s December preprint in dimensions up to five. Read the claim and assumptions. This gives no list of solutions for A = 1."
+      ],
+      "related": []
+    },
+    "entin-lcm": {
+      "title": "How fast does the least common multiple of polynomial values grow?",
+      "creator": "Alexei Entin and ChatGPT 6.3 Astra",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For irreducible cubics and quartics of degree d the paper proposes that the logarithm of the LCM of the first N values grows as (d − 1) N log N.",
+      "url": "https://hexagonmath.org/2612.04302v2",
+      "published": "2026-12-18",
+      "dateLabel": "Manuscript · version 2 listed December 19",
+      "evidence": [
+        "Read Hypothesis V. The paper assumes a geometric height inequality and states that it received AI review only. No independent verification that the hypotheses follow from the announced results."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04302v2#page=2"
+      ]
+    },
+    "metop-sgb1": {
+      "title": "Watch the MetOp-SG-B1 weather satellite launch",
+      "creator": "European Space Agency",
+      "categories": [
+        "science"
+      ],
+      "format": "Live coverage",
+      "summary": "Coverage is scheduled for December 19 at 7:10 p.m. Eastern. Ariane 6 is due to lift off from French Guiana at 7:36 p.m.",
+      "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+      "published": "2026-12-19",
+      "dateLabel": "ESA announcement",
+      "evidence": [
+        "ESA lists 01:10 and 01:36 CET on December 20. The schedule can change."
+      ],
+      "related": []
+    },
+    "webb-hebe": {
+      "title": "What lit up the helium in Hebe?",
+      "creator": "NASA and ESA",
+      "categories": [
+        "science"
+      ],
+      "format": "Research news",
+      "summary": "The galaxy appears as it was 440 million years after the Big Bang. The light from two clusters favors massive stars made almost entirely of hydrogen and helium.",
+      "url": "https://science.nasa.gov/missions/webb/evidence-stacks-up-nasas-webb-details-some-of-first-stars-to-form/",
+      "published": "2026-12-18",
+      "dateLabel": "Agency announcement",
+      "evidence": [
+        "Compared the agency reports on three studies. Population III stars are inferred from the spectra. The neighboring galaxy appears too distant to supply the needed radiation."
+      ],
+      "related": [
+        "https://www.esa.int/articles/about-us/directorates/science/webb/evidence-stacks-up-webb-details-some-of-first-stars-to-form"
+      ]
     }
   },
   "undated": [

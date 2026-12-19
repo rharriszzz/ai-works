@@ -522,5 +522,15 @@
     ],
     "route": "Alpöge’s public statement and timestamp, GitHub commit and source archive, MIT, Academic Comeback, Hexagon subject feeds, Sturgill’s table and Schumer’s revisions.",
     "limits": "Source counts and statement comparisons only for the rewrite. No Lean replay. Verified the excluded odd gap by finite arithmetic. Listened to three 15-second excerpts and checked 12 preview frames from Part 7."
+  },
+  "morning_2026_12_19": {
+    "report": "reports/digest-2026-12-19.md",
+    "added_video_ids": [
+      "ne2N3mzhq-w",
+      "hIWrtf8RqaQ",
+      "qdA2RsUHUFA"
+    ],
+    "route": "38 regular feeds and 113 expanded feeds, dated arXiv listings, Alpöge’s posts, MIT, Sernau, Hexagon, MathWorld, Grantham’s computation, ESA, NASA and video channels.",
+    "limits": "Checked the abc threshold, the finite prime-gap calculation and all 100 Lucas equation outputs. No new Lean verification. Complete audio for I Want a Weekend, excerpts of the other two videos and 12 preview images per upload."
   }
 }

@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 19 morning · A written account of abc, a 156 prime gap and a puzzle about cubes](reports/digest-2026-12-19.md)** · [The abc argument on page 10](https://hexagonmath.org/pdf/2612.03616v1#page=10) · [Prime gap check](tools/prime_gap_156.py) · [Two songs in 6:36](reports/digest-2026-12-19.md#two-songs-in-636-and-a-talk-about-language) · Three videos and seven readings.
+
 **[December 18 late · Levent Alpöge explains the release, and Luke Sernau publishes a rewrite](reports/late-2026-12-18.md)** · [Read Alpöge’s post](https://x.com/__alpoge__/status/2134034224642773475) · [Compare the two proofs](tools/sernau_imports.py) · [Part 7 on YouTube](https://www.youtube.com/watch?v=4Agt8OYyZm0) · One video and five readings.
 
 **[December 18 evening · A party of 136 and a storm made of words](reports/evening-2026-12-18.md)** · [Two picks in 4:33](reports/evening-2026-12-18.md#two-picks-in-433) · [Ramsey check](tools/ramsey_68.py) · [Sign checks](tools/sign_sequences.py) · Two videos and 13 readings.
@@ -58,7 +60,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 176 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 179 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 

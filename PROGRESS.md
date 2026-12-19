@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 19 morning · A written account of abc, a 156 prime gap and a puzzle about cubes](reports/digest-2026-12-19.md)** · [The abc argument on page 10](https://hexagonmath.org/pdf/2612.03616v1#page=10) · [Prime gap check](tools/prime_gap_156.py) · [Two songs in 6:36](reports/digest-2026-12-19.md#two-songs-in-636-and-a-talk-about-language) · Three videos and seven readings.
+
 **[December 18 late · Levent Alpöge explains the release, and Luke Sernau publishes a rewrite](reports/late-2026-12-18.md)** · [Read Alpöge’s post](https://x.com/__alpoge__/status/2134034224642773475) · [Compare the two proofs](tools/sernau_imports.py) · [Part 7 on YouTube](https://www.youtube.com/watch?v=4Agt8OYyZm0) · One video and five readings.
 
 **[December 18 evening · A party of 136 and a storm made of words](reports/evening-2026-12-18.md)** · [Two picks in 4:33](reports/evening-2026-12-18.md#two-picks-in-433) · [Ramsey check](tools/ramsey_68.py) · [Sign checks](tools/sign_sequences.py) · Two videos and 13 readings.
@@ -32,7 +34,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 18, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 476 distinct entries. Of these, 415 come from 45 documented days, including 142 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 19, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 486 distinct entries. Of these, 425 come from 46 documented days, including 145 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -40,7 +42,7 @@ December 18, 2026 · The public calendar combines all five subjects. The [report
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 176 unique uploads, comprising 155 arts entries and twenty-one presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 179 unique uploads, comprising 157 arts entries and twenty-two presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
@@ -54,12 +56,12 @@ December 18, 2026 · The public calendar combines all five subjects. The [report
 
 | Part of the question | What we have | What remains open |
 |---|---|---|
-| What is worth trying? | [155 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
+| What is worth trying? | [157 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
 | What makes the references work? | [Close readings](reports/session-2-2026-12-14.md) of all three songs and four comparisons covering memory, refusal, persuasion and human expression. | How much does a change of performer matter when the same words return? |
 | What can we substantiate? | [Listening experiments](reports/listening-2026-12-14.md) found recurring musical passages and tested the timing of pauses and returns. | Continuous picture review, exact vocal and harmonic transcriptions, and production credits for *Hold Still*. |
 | How does this serve the wider inquiry? | The arts strand is [one of five categories](OBJECTIVES.md#where-this-fits). ChatGPT is the main interface for recommendations and discussion. | Which questions from those conversations would benefit from closer listening, viewing or computational analysis by Codex? |
 
-Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 136 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
+Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 138 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
 
 ## Research history
 
@@ -106,3 +108,4 @@ After each research session, update the snapshot, append a dated entry with evid
 - **December 18, evening.** [A party of 136 and a storm made of words](reports/evening-2026-12-18.md) adds 13 readings and two videos. Checked two Ramsey graphs, both 6,852-square matrices and 363 rotations. The [feed reader](tools/check_new.py) now also collects three subject feeds to catch papers that leave the main list quickly.
 
 - **December 18, late.** [Alpöge’s statement and Sernau’s rewrite](reports/late-2026-12-18.md) add an application to Thue equations and part seven of Academic Comeback. [The source count](tools/sernau_imports.py) found 490 shared files between the abc and Riemann imports. [An independent arithmetic check](tools/odd_gap.py) confirmed Sturgill’s counterexample.
+- **December 19, morning.** [A written account of abc](reports/digest-2026-12-19.md) traces the bound on exceptions, checks the [minimum span of 34 admissible marks](tools/prime_gap_156.py) and reproduces all 100 computations in Grantham’s Lucas number paper. Two songs, Jennifer Hu’s talk, an Ariane 6 launch and new evidence about Hebe round out the morning.
