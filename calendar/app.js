@@ -100,7 +100,7 @@ function matching(){
     const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
-  const priority=[...(featured.route||[]),'gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
+  const priority=[...(featured.route||[]),'alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
     const route=state.report!=null && reports[state.report].route;
     if(state.route&&route)return route.indexOf(item.id);

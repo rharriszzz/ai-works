@@ -8707,5 +8707,65 @@
       }
     ],
     "feedback_key": "G7Ym9DmSz-A"
+  },
+  {
+    "youtube_id": "4Agt8OYyZm0",
+    "url": "https://www.youtube.com/watch?v=4Agt8OYyZm0",
+    "title": "The Riemann Hypothesis: Can Every Test Miss a Nonzero Signal? | Part 7",
+    "short_title": "Can Every Test Miss a Nonzero Signal? · Part 7",
+    "creator": "Academic Comeback",
+    "channel_url": "https://www.youtube.com/channel/UCochODhn4wqxBCpVZHUYn9w",
+    "published_utc": "2026-12-19",
+    "duration_seconds": 4993,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-19",
+        "views": 1,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "Riemann hypothesis",
+      "prime counting",
+      "detecting cancellation"
+    ],
+    "ai_participation": "Academic Comeback credits AI narration and follows the December 12 AI-assisted exposition of Alpöge’s Lean development.",
+    "synopsis": "Two dials move in opposite directions while their sum stays zero. How do you know that a family of mathematical tests can always detect a nonzero input?",
+    "why_watch": "Compare the first and last minute with the problem of measuring a wave at its zero crossing.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening at 0:00–0:15, 1:06:59–1:07:14 and 1:21:24–1:21:39"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Excerpts and sampled images. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=4Agt8OYyZm0",
+      "https://rh.academiccomeback.com/study/#part/7",
+      "https://github.com/academiccomeback/riemann-hypothesis-paper"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "Two dials, one reading"
+      },
+      {
+        "seconds": 4019,
+        "label": "Where would you place the test?"
+      },
+      {
+        "seconds": 4884,
+        "label": "What a second reading reveals"
+      }
+    ],
+    "feedback_key": "4Agt8OYyZm0"
   }
 ]

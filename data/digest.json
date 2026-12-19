@@ -1453,6 +1453,33 @@
         "qzILgU8Zj4U",
         "G7Ym9DmSz-A"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Levent Alpöge explains the release, and Luke Sernau publishes a rewrite",
+      "path": "reports/late-2026-12-18.md",
+      "recommendations": [
+        "4Agt8OYyZm0"
+      ],
+      "updates": [
+        "alpoge-statement",
+        "sernau-rewrite",
+        "thue-le",
+        "odd-gap-sturgill",
+        "vacuum-stellarator"
+      ],
+      "references": [
+        "alpoge",
+        "shortgrh",
+        "KgFjC6g00oo",
+        "hadamard-6852"
+      ],
+      "notes": {
+        "alpoge": "The December 16 MIT checks cover the earlier edition. The December 18 rewrite has its own checks and stated limits.",
+        "shortgrh": "Sernau’s earlier short proof and this new multi-theorem release are separate projects.",
+        "KgFjC6g00oo": "Compare the earlier question about missed directions with the two dials in part seven.",
+        "hadamard-6852": "Version 2 refines the open question on smaller arrays. Both sets of construction data and file hashes for order 6,852 are unchanged."
+      }
     }
   ],
   "items": {
@@ -5539,13 +5566,14 @@
       ],
       "format": "Preprint",
       "summary": "In a square of signs, any two rows have to agree in exactly half their positions. AI models helped find the construction.",
-      "url": "https://hexagonmath.org/2612.04079v1",
+      "url": "https://hexagonmath.org/2612.04079v2",
       "published": "2026-12-19",
       "dateLabel": "Hexagon UTC · December 18 in New York",
       "evidence": [
         "Reconstructed two full matrices from Tables 1 and 2. Matched both hashes and checked all 23,471,526 pairs of rows in each. No check of the full inequivalence count or general theorem."
       ],
       "related": [
+        "https://hexagonmath.org/2612.04079v1",
         "https://hexagonmath.org/pdf/2612.04079v1#page=6",
         "https://github.com/rharriszzz/ai-works/blob/main/tools/sign_sequences.py"
       ]
@@ -5751,6 +5779,104 @@
       "dateLabel": "OpenAI publication",
       "evidence": [
         "Customer account. Faster reviews and lower token use refer to GPT-5.6 versus GPT-5.5. Acceptance does not establish that each change was correct."
+      ],
+      "related": []
+    },
+    "alpoge-statement": {
+      "title": "Levent Alpöge explains the release of the Lean proofs",
+      "creator": "Levent Alpöge",
+      "categories": [
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Author statement",
+      "summary": "At 4:13 p.m. in New York, Alpöge apologized for the state of the files, described his reasons for delay and credited Luke Sernau with simplifying the proofs.",
+      "url": "https://x.com/__alpoge__/status/2134034224642773475",
+      "published": "2026-12-18",
+      "dateLabel": "Posted",
+      "evidence": [
+        "Read the public statement via a mirror and checked the timestamp. This is the author’s account. The post does not give the definition he discusses or announce another theorem."
+      ],
+      "related": [
+        "https://www.nitter.cf/__alpoge__/status/2134034224642773475",
+        "https://github.com/lsernau/abc-lean",
+        "https://math.mit.edu/~drew/alpoge-anon-claude/"
+      ]
+    },
+    "sernau-rewrite": {
+      "title": "abc, Riemann, Vojta and related theorems in one Lean project",
+      "creator": "Luke Sernau with Claude · proofs by Alpöge and collaborators",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Lean release",
+      "summary": "The rewritten files include ordinary RH, the Dirichlet and Dedekind extensions, explicit abc and decidability of the Skolem problem. The abc and Riemann files share 490 source files through imports.",
+      "url": "https://github.com/lsernau/abc-lean",
+      "published": "2026-12-18",
+      "dateLabel": "Initial commit",
+      "evidence": [
+        "Checked the pinned source, 287 named statement checks and the import counts. No local build. The December 16 MIT verification covers the earlier edition. See Sernau’s limits on auxiliary clauses and definitions."
+      ],
+      "related": [
+        "https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/Riemann.lean#L19-L46",
+        "https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/Abc.lean#L16-L35",
+        "https://github.com/lsernau/abc-lean/blob/6b1a33c1a32933e35fb9584b09ac00f74f4eea16/src/Theorems/Skolem.lean#L19-L35",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/sernau_imports.py"
+      ]
+    },
+    "thue-le": {
+      "title": "How often can a binary form represent a fixed integer?",
+      "creator": "Linh V. H. Le",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "The paper claims the fraction tends to zero at each fixed degree of at least three. Version two uses Sernau’s rewrite of the sharp Mordell estimate.",
+      "url": "https://hexagonmath.org/2612.04126v2",
+      "published": "2026-12-19",
+      "dateLabel": "Hexagon UTC · December 18 in New York",
+      "evidence": [
+        "Page four distinguishes the reported formal limit from the rate and leading constant argued in prose. Confirmed the cited revision and the 1,087-file dependency count. No Lean replay."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04126v2#page=4",
+        "https://github.com/linh-math-proofs/abc-lean-sharp-mordell/tree/31aad7951a1d171c59dde137c27361595d531c5e"
+      ]
+    },
+    "odd-gap-sturgill": {
+      "title": "A counterexample to the A114137 odd-gap conjecture",
+      "creator": "Riley Sturgill",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A 137-digit odd gap can never separate a power of two from the next odd semiprime. An entire arithmetic progression is also excluded.",
+      "url": "https://hexagonmath.org/2612.04148v1",
+      "published": "2026-12-19",
+      "dateLabel": "Hexagon UTC · December 18 in New York",
+      "evidence": [
+        "Manuscript dated October 4. Independently verified all 1,260 exponent classes and the size bound using the 44 primes from Table 1. No Lean replay."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/odd_gap.py",
+        "https://hexagonmath.org/pdf/2612.04148v1#page=3"
+      ]
+    },
+    "vacuum-stellarator": {
+      "title": "Can exterior vacuum fields have both exact quasisymmetry and twist?",
+      "creator": "Siddhartha Gadgil and Vamsi Pritham Pingali",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Under the paper’s exterior vacuum and tangency assumptions, exact quasisymmetry would prevent field lines from winding both ways around the torus.",
+      "url": "https://hexagonmath.org/2612.04185v1",
+      "published": "2026-12-19",
+      "dateLabel": "Hexagon UTC · December 18 in New York",
+      "evidence": [
+        "Mathematical preprint. Read the statement and hypotheses. No local replay of the authors’ Lean proofs. The result does not rule out approximate symmetry in a working device."
       ],
       "related": []
     }

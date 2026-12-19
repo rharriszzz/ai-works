@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 18 late · Levent Alpöge explains the release, and Luke Sernau publishes a rewrite](reports/late-2026-12-18.md)** · [Read Alpöge’s post](https://x.com/__alpoge__/status/2134034224642773475) · [Compare the two proofs](tools/sernau_imports.py) · [Part 7 on YouTube](https://www.youtube.com/watch?v=4Agt8OYyZm0) · One video and five readings.
+
 **[December 18 evening · A party of 136 and a storm made of words](reports/evening-2026-12-18.md)** · [Two picks in 4:33](reports/evening-2026-12-18.md#two-picks-in-433) · [Ramsey check](tools/ramsey_68.py) · [Sign checks](tools/sign_sequences.py) · Two videos and 13 readings.
 
 **[December 18 afternoon · Twenty-nine dots and a question for the researchers](reports/afternoon-2026-12-18.md)** · [Play the 9 × 9 puzzle](https://rharriszzz.github.io/ai-works/rectangles/) · [Three performances in 9:27](reports/afternoon-2026-12-18.md#three-performances-in-927) · Four videos and eight readings.
@@ -30,7 +32,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 18, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 470 distinct entries. Of these, 409 come from 45 documented days, including 141 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 18, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 476 distinct entries. Of these, 415 come from 45 documented days, including 142 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -38,7 +40,7 @@ December 18, 2026 · The public calendar combines all five subjects. The [report
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 175 unique uploads, comprising 155 arts entries and twenty presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 176 unique uploads, comprising 155 arts entries and twenty-one presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
@@ -102,3 +104,5 @@ After each research session, update the snapshot, append a dated entry with evid
 - **December 18, afternoon.** [Twenty-nine dots](reports/afternoon-2026-12-18.md) adds the [interactive rectangle puzzle](https://rharriszzz.github.io/ai-works/rectangles/), OpenAI’s oversight findings and three performances. The [factorial check](tools/brocard_check.py) uses different primes from the paper and the [direct binomial calculation](tools/sun_primes.py) tests all primes below 1,000. The cutoff and general congruence require separate proof checks.
 
 - **December 18, evening.** [A party of 136 and a storm made of words](reports/evening-2026-12-18.md) adds 13 readings and two videos. Checked two Ramsey graphs, both 6,852-square matrices and 363 rotations. The [feed reader](tools/check_new.py) now also collects three subject feeds to catch papers that leave the main list quickly.
+
+- **December 18, late.** [Alpöge’s statement and Sernau’s rewrite](reports/late-2026-12-18.md) add an application to Thue equations and part seven of Academic Comeback. [The source count](tools/sernau_imports.py) found 490 shared files between the abc and Riemann imports. [An independent arithmetic check](tools/odd_gap.py) confirmed Sturgill’s counterexample.
