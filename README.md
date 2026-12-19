@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 18 evening · A party of 136 and a storm made of words](reports/evening-2026-12-18.md)** · [Two picks in 4:33](reports/evening-2026-12-18.md#two-picks-in-433) · [Ramsey check](tools/ramsey_68.py) · [Sign checks](tools/sign_sequences.py) · Two videos and 13 readings.
+
 **[December 18 afternoon · Twenty-nine dots and a question for the researchers](reports/afternoon-2026-12-18.md)** · [Play the 9 × 9 puzzle](https://rharriszzz.github.io/ai-works/rectangles/) · [Three performances in 9:27](reports/afternoon-2026-12-18.md#three-performances-in-927) · Four videos and eight readings.
 
 **[December 18 midday · Can you keep more than three quarters of the triples?](reports/noon-2026-12-18.md)** · [Two picks in 3:56](reports/noon-2026-12-18.md#two-picks-in-356) · [Independent check](tools/turan_triples.py) · Five videos, ten readings and an update on Bell nonlocality.
@@ -54,7 +56,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 173 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) links 175 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 

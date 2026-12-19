@@ -16,10 +16,14 @@ from build_calendar import ROOT, assemble, load
 NY = ZoneInfo("America/New_York")
 SNAPSHOT = ROOT / "data" / "last-scan.tsv"
 SUBJECTS = "math.NT math.CO math.HO math.AP cs.CC quant-ph astro-ph.EP physics.flu-dyn cs.AI cs.CY cs.HC cs.CL"
+HEXAGON_SUBJECTS = ("math.CO", "math.NT", "math-ph")
 
 
 def feeds(works, channels):
     yield "Hexagon", "https://hexagonmath.org/rss/all"
+    # The all-subject feed can roll past fifty papers in just a few hours.
+    for code in HEXAGON_SUBJECTS:
+        yield "Hexagon " + code, "https://hexagonmath.org/rss/" + code
     yield "OpenAI", "https://openai.com/news/rss.xml"
     yield "Google AI", "https://blog.google/technology/ai/rss/"
     for code in SUBJECTS.split():

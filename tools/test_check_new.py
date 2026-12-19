@@ -31,6 +31,18 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual(url, "https://arxiv.org/abs/2612.25432v2")
         self.assertEqual(stamp.astimezone(scan.NY).hour, 0)
 
+    def test_hexagon_subject_feeds_fill_gaps_without_duplicates(self):
+        feeds = dict(scan.feeds([], 0))
+        for code in ("math.CO", "math.NT", "math-ph"):
+            self.assertEqual(feeds["Hexagon " + code], "https://hexagonmath.org/rss/" + code)
+        old = "https://hexagonmath.org/2612.04037v1"
+        new = "https://hexagonmath.org/2612.04069v1"
+        rows = [(self.now, new, "new", "Hexagon"),
+                (self.now, new, "new", "Hexagon math.CO"),
+                (self.now - timedelta(hours=3), old, "earlier", "Hexagon math.CO")]
+        result = scan.compare(rows, [], self.now - timedelta(days=1), self.now)
+        self.assertEqual([r[2] for r in result], [new, old])
+
     def test_youtube_uses_publication_and_exact_id(self):
         xml = """<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="urn:yt">
           <entry><yt:videoId>gnOr9TbViPk</yt:videoId><title>Oxford</title>

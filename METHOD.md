@@ -2,7 +2,7 @@
 
 ## Checking for new work
 
-Run `python3 tools/check_new.py --changes` for an on-demand first pass. It checks Hexagon, twelve arXiv subjects, Google AI, OpenAI and the twenty most recently catalogued YouTube channels. Four requests can run at once. It uses the Python standard library and requires time zone data for New York.
+Run `python3 tools/check_new.py --changes` for an on-demand first pass. It checks the general Hexagon feed and its combinatorics, number theory and mathematical physics feeds, twelve arXiv subjects, Google AI, OpenAI and the twenty most recently catalogued YouTube channels. Four requests can run at once. It uses the Python standard library and requires time zone data for New York.
 
 Each row gives the feed time in New York, review status, source, title and link. It checks the past 48 hours of available entries, groups cross-listings, skips known URLs and video IDs, and flags higher paper versions. Unversioned calendar links are treated as version one, so verify what the earlier report actually read. A feed date can be an announcement date. Check the original for the submission date.
 

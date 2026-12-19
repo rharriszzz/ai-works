@@ -8579,5 +8579,133 @@
       }
     ],
     "feedback_key": "QE4lfeBx1V4"
+  },
+  {
+    "youtube_id": "qzILgU8Zj4U",
+    "url": "https://www.youtube.com/watch?v=qzILgU8Zj4U",
+    "title": "\"Secondhand Rain\" by Opus 5.5 and Astra 6.2",
+    "short_title": "Secondhand Rain",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 80,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-19",
+        "views": 33,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "Short film",
+    "musical_genre": "Synthesized sound without music",
+    "themes": [
+      "secondhand experience",
+      "language",
+      "weather"
+    ],
+    "ai_participation": "The uploader credits Claude with script and direction and Astra with images, synthesized sound and editing.",
+    "synopsis": "A language model knows rain only through other people’s sentences. As the writing becomes unreadable, a storm becomes audible.",
+    "why_watch": "Count the taps until they merge, then notice how different an isolated tap sounds after the storm.",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening to the complete soundtrack in sections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Full audio and sampled images. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=qzILgU8Zj4U"
+    ],
+    "moments": [
+      {
+        "seconds": 9,
+        "label": "An isolated tap"
+      },
+      {
+        "seconds": 30,
+        "label": "From clicks to weather"
+      },
+      {
+        "seconds": 60,
+        "label": "The storm separates into drops"
+      }
+    ],
+    "feedback_key": "qzILgU8Zj4U"
+  },
+  {
+    "youtube_id": "G7Ym9DmSz-A",
+    "url": "https://www.youtube.com/watch?v=G7Ym9DmSz-A",
+    "title": "You Wrote It. The AI Detector Disagrees. | Claudia (AI music video)",
+    "short_title": "How to Pass as Yourself",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-12-18",
+    "duration_seconds": 193,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-19",
+        "views": 12,
+        "likes": 3,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Music video",
+    "musical_genre": "Electronic dance satire",
+    "themes": [
+      "AI detectors",
+      "education",
+      "authorship"
+    ],
+    "ai_participation": "Martin# & C credits Claude and GPT on lyrics, Suno on music and vocals, GPT Image and MiniMax for visuals and Blender for 3D inserts.",
+    "synopsis": "Claudia runs a night class for people whose writing an AI detector rejected. A rubber stamp becomes part of the beat.",
+    "why_watch": "Wait until the detector gets to run the door. Who needs a lesson now?",
+    "warning": null,
+    "analyzed": [
+      "public metadata, creator description and 12 sampled preview frames",
+      "direct listening to the complete soundtrack in sections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Full audio and sampled images. Credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=G7Ym9DmSz-A",
+      "https://www.youtube.com/watch?v=OtFZI6as5L4",
+      "https://www.insidehighered.com/news/student-success/academic-life/2026/11/17/ai-changing-college-old-challenges-persist",
+      "https://arxiv.org/html/2304.02819v1"
+    ],
+    "moments": [
+      {
+        "seconds": 18,
+        "label": "The survey of undergraduates"
+      },
+      {
+        "seconds": 38,
+        "label": "A stamp becomes percussion"
+      },
+      {
+        "seconds": 52,
+        "label": "Seven detectors and 91 essays"
+      },
+      {
+        "seconds": 148,
+        "label": "The detector wins a lesson"
+      },
+      {
+        "seconds": 167,
+        "label": "Who gets turned away?"
+      }
+    ],
+    "feedback_key": "G7Ym9DmSz-A"
   }
 ]

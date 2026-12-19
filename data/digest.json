@@ -1407,6 +1407,52 @@
         "m9PiCz2C2jA",
         "41R2RBm01gQ"
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "title": "A party of 136 and a storm made of words",
+      "path": "reports/evening-2026-12-18.md",
+      "recommendations": [
+        "qzILgU8Zj4U",
+        "G7Ym9DmSz-A"
+      ],
+      "updates": [
+        "ramsey-68",
+        "hadamard-6852",
+        "golay-106-130",
+        "student-voice-detectors",
+        "rectangle-completion",
+        "four-sums",
+        "prime-values-36",
+        "strong-immersion",
+        "graphene-cavity",
+        "ising-random-tc",
+        "bose-superfluid-limit",
+        "etched-inference",
+        "qodo-review"
+      ],
+      "references": [
+        "rectangle-free",
+        "OtFZI6as5L4",
+        "agent-oversight",
+        "turan-triples",
+        "selberg-25",
+        "brocard-factorials",
+        "sturgill-sun"
+      ],
+      "notes": {
+        "rectangle-free": "Compare the new all-column completion theorem with the 9 × 9 puzzle, which has lost both rows and columns.",
+        "OtFZI6as5L4": "The sequel reverses the direction of the test. Humans now queue for entry.",
+        "agent-oversight": "Compare whether people act on a finding with whether they can explain the choice.",
+        "turan-triples": "The arXiv record still showed v1. No new independent review found.",
+        "selberg-25": "Hexagon v1 and Zenodo v2 again. No independent replay found.",
+        "brocard-factorials": "No new review of the underlying height estimate found.",
+        "sturgill-sun": "The v1 download still contains main.tex alone."
+      },
+      "route": [
+        "qzILgU8Zj4U",
+        "G7Ym9DmSz-A"
+      ]
     }
   ],
   "items": {
@@ -5464,6 +5510,249 @@
       "related": [
         "https://hexagonmath.org/pdf/2612.03983v1#page=11"
       ]
+    },
+    "ramsey-68": {
+      "title": "A party of 136 and a lower bound for R(6,8)",
+      "creator": "Christopher Hamilton",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Two groups of 136 guests avoid both six mutual acquaintances and eight mutual strangers. Either shows R(6,8) ≥ 137.",
+      "url": "https://hexagonmath.org/2612.04069v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "Independently counted cliques in both text matrices and their complements. No red six or blue eight. The two red edge counts differ. The exact Ramsey number remains undetermined by this check."
+      ],
+      "related": [
+        "https://github.com/hamiltoneyeinc/verified-research/tree/072d027d8b41277035abeeda0606d5e7c818796d/experiments/ramsey-r68-n136/witnesses",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/ramsey_68.py"
+      ]
+    },
+    "hadamard-6852": {
+      "title": "Hadamard matrices of order 6852",
+      "creator": "Austin Schumer",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In a square of signs, any two rows have to agree in exactly half their positions. AI models helped find the construction.",
+      "url": "https://hexagonmath.org/2612.04079v1",
+      "published": "2026-12-19",
+      "dateLabel": "Hexagon UTC · December 18 in New York",
+      "evidence": [
+        "Reconstructed two full matrices from Tables 1 and 2. Matched both hashes and checked all 23,471,526 pairs of rows in each. No check of the full inequivalence count or general theorem."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04079v1#page=6",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/sign_sequences.py"
+      ]
+    },
+    "golay-106-130": {
+      "title": "Binary periodic Golay pairs of lengths 106 and 130",
+      "creator": "Artem Germanov",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Rotate two circles of signs by the same amount. Across both, matches balance mismatches at every nonzero shift.",
+      "url": "https://hexagonmath.org/2612.04083v1",
+      "published": "2026-12-19",
+      "dateLabel": "Hexagon UTC · December 18 in New York",
+      "evidence": [
+        "Recomputed 363 shifts from the printed signs and checked the distinct sum patterns for the two length-130 examples. Manuscript dated November 25."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04083v1#page=4",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/sign_sequences.py"
+      ]
+    },
+    "student-voice-detectors": {
+      "title": "When the risk of a false accusation changes how students write",
+      "creator": "Inside Higher Ed · Generation Lab",
+      "categories": [
+        "ai-society"
+      ],
+      "format": "Survey",
+      "summary": "One in four respondents reported changing how they write to avoid false flags from AI detectors. The finding turns up in Claudia’s night class.",
+      "url": "https://www.insidehighered.com/news/student-success/academic-life/2026/11/17/ai-changing-college-old-challenges-persist",
+      "published": "2026-11-17",
+      "dateLabel": "Survey report",
+      "evidence": [
+        "October survey of 5,034 undergraduates at 310 institutions. This measures reported behavior. The 91 TOEFL essays in the song come from a separate 2023 study."
+      ],
+      "related": [
+        "https://arxiv.org/html/2304.02819v1",
+        "https://www.youtube.com/watch?v=G7Ym9DmSz-A&t=18s"
+      ]
+    },
+    "rectangle-completion": {
+      "title": "Completing rectangle-free arrays to projective planes",
+      "creator": "Jason Davies",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Keep 13 columns and 12 rows. Can 47 marks avoiding rectangles force a unique completion to a full plane?",
+      "url": "https://hexagonmath.org/2612.04037v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "Checked the threshold at q = 3 and the condition that all columns remain. The afternoon puzzle removes four columns. Author reports Lean verification, no local replay."
+      ],
+      "related": [
+        "https://github.com/jasondavies/projection-plane-completion",
+        "https://hexagonmath.org/2612.04024v1"
+      ]
+    },
+    "four-sums": {
+      "title": "Four integers suffice for an infinite additive-square-free word",
+      "creator": "Chunqing Liu and Chuyu Liu",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Compare consecutive blocks of the same length anywhere in an infinite sequence. Can their sums always differ if just four values are available?",
+      "url": "https://hexagonmath.org/2612.04047v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "Independently tested all 6,561 length-eight ternary strings for the three-symbol obstruction. Infinite construction and Lean checks not replayed. Earlier documentation by December 13."
+      ],
+      "related": [
+        "https://github.com/google-deepmind/formal-papers/issues/106",
+        "https://hexagonmath.org/pdf/2612.04047v1#page=13"
+      ]
+    },
+    "prime-values-36": {
+      "title": "The primes as positive values of a polynomial of degree 36 in twelve variables",
+      "creator": "Daniele Corradetti",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "With first input k and all inputs nonnegative integers, the only possible positive output is k + 2, attainable exactly when prime.",
+      "url": "https://hexagonmath.org/2612.04060v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "Read Proposition 1.1 and checked the distinction between representing primes and efficiently generating them. Proof unverified."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04060v1#page=1"
+      ]
+    },
+    "strong-immersion": {
+      "title": "Finite graphs are well-quasi-ordered by strong immersion",
+      "creator": "Michael Nielsen",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed proof of the finite case of Nash-Williams’s 1965 conjecture. Can one network be routed through a later one without passing through another mapped vertex?",
+      "url": "https://hexagonmath.org/2612.04075v1",
+      "published": "2026-12-18",
+      "dateLabel": "Hexagon listing",
+      "evidence": [
+        "Read the statement, Appendix A and top-level Lean source. Nielsen reports kernel and Nanoda checks and says only models read every written proof in full. No independent replay here."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04075v1#page=24",
+        "https://github.com/cxhq/math/blob/37581df3fadf2f1194437581c3181b644df474ee/preprints/strong-immersion/v1/lean/PrintedTopLevel.lean"
+      ]
+    },
+    "graphene-cavity": {
+      "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
+      "creator": "Luojia Zhang, Andrew T. Pierce and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Experiment",
+      "summary": "A superconducting spectrometer for very cold samples reveals how a collective charge oscillation in graphene couples to light confined in a tiny cavity.",
+      "url": "https://doi.org/10.1126/science.aej8867",
+      "published": "2026-12-17",
+      "dateLabel": "Science publication",
+      "evidence": [
+        "Published abstract and Cornell report. Resonances down to 0.04 THz and an avoided crossing. No reanalysis of the spectra."
+      ],
+      "related": [
+        "https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response"
+      ]
+    },
+    "ising-random-tc": {
+      "title": "Any random magnetic field lowers the 3D Ising critical temperature",
+      "creator": "Dave Goel",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Do independent random fields at each site lower the temperature at which a cubic magnet can sustain long-range order?",
+      "url": "https://hexagonmath.org/2612.03684v1",
+      "published": "2026-12-19",
+      "dateLabel": "Hexagon UTC · December 18 in New York",
+      "evidence": [
+        "Mathematical model. Contributor reports no human understanding on Hexagon. Page one explicitly excludes the infinite-volume and continuum claims from Lean. Manuscript dated December 17."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03684v1#page=1"
+      ]
+    },
+    "bose-superfluid-limit": {
+      "title": "Superfluidity and condensation in a dilute three-dimensional gas",
+      "creator": "Dave Goel",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "The proposed transition temperatures agree to leading order as density tends to zero. The claim allows a difference at fixed density.",
+      "url": "https://hexagonmath.org/2612.04103v1",
+      "published": "2026-12-18",
+      "dateLabel": "December 18 archive v2",
+      "evidence": [
+        "Contributor reports no human understanding on Hexagon. Checked the first-page scope note. The Lean deduction assumes estimates and leaves the routing and coupling arguments outside it. No independent proof check."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04103v1#page=1",
+        "https://zenodo.org/records/25394513"
+      ]
+    },
+    "etched-inference": {
+      "title": "From better models to faster inference with Etched",
+      "creator": "OpenAI and Etched",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Engineering report",
+      "summary": "A model reportedly optimized a Kimi-K3 attention kernel to 97% of an estimated hardware ceiling within 28 hours.",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "published": "2026-12-18",
+      "dateLabel": "OpenAI report",
+      "evidence": [
+        "First-party result for a specific workload. A separate test of an already optimized implementation reports 14.2% higher per-chip prefill throughput."
+      ],
+      "related": []
+    },
+    "qodo-review": {
+      "title": "Which AI review findings do developers act on?",
+      "creator": "Qodo and OpenAI",
+      "categories": [
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Case study",
+      "summary": "Qodo says the share of bug findings acted on rose 20% in relative terms after moving from GPT-5.6 to GPT-6.",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "published": "2026-12-18",
+      "dateLabel": "OpenAI publication",
+      "evidence": [
+        "Customer account. Faster reviews and lower token use refer to GPT-5.6 versus GPT-5.5. Acceptance does not establish that each change was correct."
+      ],
+      "related": []
     }
   },
   "undated": [

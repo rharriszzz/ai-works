@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 18 evening · A party of 136 and a storm made of words](reports/evening-2026-12-18.md)** · [Two picks in 4:33](reports/evening-2026-12-18.md#two-picks-in-433) · [Ramsey check](tools/ramsey_68.py) · [Sign checks](tools/sign_sequences.py) · Two videos and 13 readings.
+
 **[December 18 afternoon · Twenty-nine dots and a question for the researchers](reports/afternoon-2026-12-18.md)** · [Play the 9 × 9 puzzle](https://rharriszzz.github.io/ai-works/rectangles/) · [Three performances in 9:27](reports/afternoon-2026-12-18.md#three-performances-in-927) · Four videos and eight readings.
 
 **[December 18 midday · Can you keep more than three quarters of the triples?](reports/noon-2026-12-18.md)** · [Two picks in 3:56](reports/noon-2026-12-18.md#two-picks-in-356) · [Independent check](tools/turan_triples.py) · Five videos, ten readings and an update on Bell nonlocality.
@@ -28,7 +30,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 18, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 455 distinct entries. Of these, 394 come from 45 documented days, including 139 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 18, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 470 distinct entries. Of these, 409 come from 45 documented days, including 141 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -36,7 +38,7 @@ December 18, 2026 · The public calendar combines all five subjects. The [report
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 173 unique uploads, comprising 153 arts entries and twenty presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 175 unique uploads, comprising 155 arts entries and twenty presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
@@ -50,12 +52,12 @@ December 18, 2026 · The public calendar combines all five subjects. The [report
 
 | Part of the question | What we have | What remains open |
 |---|---|---|
-| What is worth trying? | [153 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
+| What is worth trying? | [155 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
 | What makes the references work? | [Close readings](reports/session-2-2026-12-14.md) of all three songs and four comparisons covering memory, refusal, persuasion and human expression. | How much does a change of performer matter when the same words return? |
 | What can we substantiate? | [Listening experiments](reports/listening-2026-12-14.md) found recurring musical passages and tested the timing of pauses and returns. | Continuous picture review, exact vocal and harmonic transcriptions, and production credits for *Hold Still*. |
 | How does this serve the wider inquiry? | The arts strand is [one of five categories](OBJECTIVES.md#where-this-fits). ChatGPT is the main interface for recommendations and discussion. | Which questions from those conversations would benefit from closer listening, viewing or computational analysis by Codex? |
 
-Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 134 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
+Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 136 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
 
 ## Research history
 
@@ -98,3 +100,5 @@ After each research session, update the snapshot, append a dated entry with evid
 - **December 18, midday.** [Can you keep more than three quarters of the triples?](reports/noon-2026-12-18.md) covers the arXiv batch, GPT‑Live‑1.2, two student studies and five videos. The [independent check](tools/turan_triples.py) finds no forbidden group in 121,116 colorings across the two base cases and confirms positive gains with exact arithmetic. The Selberg archive checks concern the statement and files. An independent Lean replay remains open.
 
 - **December 18, afternoon.** [Twenty-nine dots](reports/afternoon-2026-12-18.md) adds the [interactive rectangle puzzle](https://rharriszzz.github.io/ai-works/rectangles/), OpenAI’s oversight findings and three performances. The [factorial check](tools/brocard_check.py) uses different primes from the paper and the [direct binomial calculation](tools/sun_primes.py) tests all primes below 1,000. The cutoff and general congruence require separate proof checks.
+
+- **December 18, evening.** [A party of 136 and a storm made of words](reports/evening-2026-12-18.md) adds 13 readings and two videos. Checked two Ramsey graphs, both 6,852-square matrices and 363 rotations. The [feed reader](tools/check_new.py) now also collects three subject feeds to catch papers that leave the main list quickly.
