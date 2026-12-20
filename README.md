@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 20 · Has the Birch and Swinnerton-Dyer conjecture been solved?](reports/bsd-2026-12-20.md)** · [Clay’s statement](https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf#page=2) · [MIT verification](https://math.mit.edu/~drew/openai-bsd/) · [All 40 logs](reports/bsd-2026-12-20.md#verification-record) · [Separate check of Sernau’s rewrite](https://math.mit.edu/~drew/abc-lean/)
+
 **[December 19 afternoon · Two new accounts of the Riemann hypothesis and a check you can do with 17](reports/afternoon-2026-12-19.md)** · [Try the arithmetic](tools/quadruple_exception.py) · [Three songs in 9:39](reports/afternoon-2026-12-19.md#three-songs-in-939) · [ESA live](https://www.youtube.com/watch?v=KctsOOi_jis) · Three videos and eight readings.
 
 **[December 19 morning · A written account of abc, a 156 prime gap and a puzzle about cubes](reports/digest-2026-12-19.md)** · [The abc argument on page 10](https://hexagonmath.org/pdf/2612.03616v1#page=10) · [Prime gap check](tools/prime_gap_156.py) · [Two songs in 6:36](reports/digest-2026-12-19.md#two-songs-in-636-and-a-talk-about-language) · Three videos and seven readings.

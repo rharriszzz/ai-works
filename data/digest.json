@@ -1558,6 +1558,22 @@
         "C3rWM0Jwxh4",
         "IAVrTWMEvqY"
       ]
+    },
+    {
+      "date": "2026-12-20",
+      "title": "Has the Birch and Swinnerton-Dyer conjecture been solved?",
+      "path": "reports/bsd-2026-12-20.md",
+      "updates": [
+        "bsd-rank",
+        "bsd-sutherland",
+        "sernau-sutherland"
+      ],
+      "references": [
+        "sernau-rewrite"
+      ],
+      "notes": {
+        "sernau-rewrite": "Update since the December 19 afternoon report. Sutherland has published independent checks of this exact release, with all 287 theorems passing."
+      }
     }
   ],
   "items": {
@@ -6243,6 +6259,71 @@
         "Checked the definition of success and the comparison at the same device setting. A theoretical bound for a specific model. Lavi credits GPT and Claude models with proof development."
       ],
       "related": []
+    },
+    "bsd-rank": {
+      "title": "Has the Birch and Swinnerton-Dyer conjecture been solved?",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and Lean proof",
+      "summary": "Very likely yes for the rank conjecture over the rationals, the question Wiles identifies as the Millennium Prize Problem. The stronger prediction for the leading coefficient remains open in general.",
+      "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
+      "published": "2026-12-19",
+      "dateLabel": "OpenAI release",
+      "evidence": [
+        "Compared page 1 of the 896-page paper with Wiles’s page 2, the Lean challenge and Sutherland’s verification. Clay continues to list BSD as unsolved. No local Lean replay or full manuscript review."
+      ],
+      "related": [
+        "https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf#page=2",
+        "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md",
+        "https://math.mit.edu/~drew/openai-bsd/",
+        "https://www.claymath.org/millennium-problems/rules/",
+        "https://github.com/openai/math/pull/10"
+      ]
+    },
+    "bsd-sutherland": {
+      "title": "BSD at MIT · What did the 40 checks cover?",
+      "creator": "Andrew Sutherland with Claude Code",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Verification record",
+      "summary": "Eight checks passed for the BSD rank statement. Five related challenges passed 40 checks in all. The full leading-coefficient formula in the release concerns global function fields.",
+      "url": "https://math.mit.edu/~drew/openai-bsd/",
+      "published": "2026-12-19",
+      "dateLabel": "Checks completed in New York",
+      "evidence": [
+        "Matched 40 published logs to five timelines, including the two explicit comparisons for weakBSD. The last BSD check finished at 11:24 p.m. Eastern on December 19. The verification page was updated at 12:02 a.m. on December 20."
+      ],
+      "related": [
+        "https://math.mit.edu/~drew/openai-bsd/record/check-bsd/timeline.txt",
+        "https://math.mit.edu/~drew/openai-bsd/record/check-bsd/BSD-comparator/log",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/bsd-2026-12-20.md#verification-record"
+      ]
+    },
+    "sernau-sutherland": {
+      "title": "Sutherland verifies the 287 theorems in Sernau’s rewrite",
+      "creator": "Andrew Sutherland with Claude Code",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Verification record",
+      "summary": "All 287 statements passed the formal checks. The team also derived 36 of the original 41 published Alpöge–Anonymous–Claude statements and four additional ones from the rewrite.",
+      "url": "https://math.mit.edu/~drew/abc-lean/",
+      "published": "2026-12-19",
+      "dateLabel": "Verification page updated in New York",
+      "evidence": [
+        "Read the verification and bridge reports for the December 18 initial commit. A review of the custom definitions against standard usage remains a separate question. This result concerns the abc-lean repository."
+      ],
+      "related": [
+        "https://math.mit.edu/~drew/abc-lean/bridges/index.html",
+        "https://math.mit.edu/~drew/abc-lean/explorer/index.html",
+        "https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
+      ]
     }
   },
   "undated": [

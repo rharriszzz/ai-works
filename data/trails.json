@@ -542,5 +542,10 @@
     ],
     "route": "38 regular feeds and 113 expanded feeds, dated arXiv listings, public statements, MIT, the abc-lean pull request, Hexagon, OpenAI, GitHub, Zenodo, ESA and music channels.",
     "limits": "Read selected paper sections. Replayed three blocks of the quadruple check and all five Catalan audit scripts. Heard three soundtracks in segments and inspected 12 frames per video. No complete Lean replay."
+  },
+  "bsd_2026_12_20": {
+    "report": "reports/bsd-2026-12-20.md",
+    "route": "OpenAI release 25d68c071b48, formalization scope 386, the rank challenge, Wiles’s official description, Clay status and prize rules, Sutherland’s five BSD timelines and 40 individual logs. Separate abc-lean and bridge reports from MIT.",
+    "limits": "Compared public statements, logs and release status. No local Lean replay or full proof review. New York dates for the report and completion times. The manuscripts carry the December 19 release date."
   }
 }
