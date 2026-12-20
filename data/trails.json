@@ -547,5 +547,13 @@
     "report": "reports/bsd-2026-12-20.md",
     "route": "OpenAI release 25d68c071b48, formalization scope 386, the rank challenge, Wiles’s official description, Clay status and prize rules, Sutherland’s five BSD timelines and 40 individual logs. Separate abc-lean and bridge reports from MIT.",
     "limits": "Compared public statements, logs and release status. No local Lean replay or full proof review. New York dates for the report and completion times. The manuscripts carry the December 19 release date."
+  },
+  "sawhney_sellke_2026_12_20": {
+    "report": "reports/sawhney-sellke-2026-12-20.md",
+    "added_video_ids": [
+      "1JvyLGd2Sfs"
+    ],
+    "route": "a16z’s September 8 interview, the YouTube chapters, selected captions and OpenAI’s August 1 release. Compare the closing discussion with Goriely’s answer to students.",
+    "limits": "Text sources only. No claim about individual work on the December BSD release."
   }
 }

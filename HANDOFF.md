@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 20 · When did the mathematicians step in?](reports/sawhney-sellke-2026-12-20.md)** · [Sawhney and Sellke at OpenAI](https://www.youtube.com/watch?v=1JvyLGd2Sfs) · [Ten time links](https://rharriszzz.github.io/ai-works/#entry=1JvyLGd2Sfs) · [Start at 35:10](https://www.youtube.com/watch?v=1JvyLGd2Sfs&t=2110s)
+
 **[December 20 · Has the Birch and Swinnerton-Dyer conjecture been solved?](reports/bsd-2026-12-20.md)** · [Clay’s statement](https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf#page=2) · [MIT verification](https://math.mit.edu/~drew/openai-bsd/) · [All 40 logs](reports/bsd-2026-12-20.md#verification-record) · [Separate check of Sernau’s rewrite](https://math.mit.edu/~drew/abc-lean/)
 
 **[December 19 afternoon · Two new accounts of the Riemann hypothesis and a check you can do with 17](reports/afternoon-2026-12-19.md)** · [Try the arithmetic](tools/quadruple_exception.py) · [Three songs in 9:39](reports/afternoon-2026-12-19.md#three-songs-in-939) · [ESA live](https://www.youtube.com/watch?v=KctsOOi_jis) · Three videos and eight readings.
@@ -38,9 +40,11 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 439 entries on 47 documented days through December 20. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 440 entries on 47 documented days through December 20. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
+
+The [Sawhney and Sellke interview](reports/sawhney-sellke-2026-12-20.md) is a September recording added December 20. Compare the account at 35:10 with OpenAI’s August release. Keep BSD credits separate.
 
 For “anything new?” start with the [December 20 BSD report](reports/bsd-2026-12-20.md). Check for corrections to [OpenAI’s math release](https://github.com/openai/math/blob/main/history.md), review of the formal statement by specialists and changes to [Clay’s listing](https://www.claymath.org/millennium-problems/). Keep the rank conjecture over the rationals distinct from the leading coefficient and the full formula over function fields. [Sutherland’s own index](https://math.mit.edu/~drew/) lists new verifications on separate pages.
 

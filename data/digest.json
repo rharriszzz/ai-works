@@ -1574,6 +1574,17 @@
       "notes": {
         "sernau-rewrite": "Update since the December 19 afternoon report. Sutherland has published independent checks of this exact release, with all 287 theorems passing."
       }
+    },
+    {
+      "date": "2026-12-20",
+      "title": "When did the mathematicians step in? · Sawhney and Sellke at OpenAI",
+      "path": "reports/sawhney-sellke-2026-12-20.md",
+      "recommendations": [
+        "1JvyLGd2Sfs"
+      ],
+      "notes": {
+        "1JvyLGd2Sfs": "September 8 interview. Start at 35:10 for the role of human judgment in OpenAI’s August results."
+      }
     }
   ],
   "items": {

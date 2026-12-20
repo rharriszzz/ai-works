@@ -9174,5 +9174,109 @@
       }
     ],
     "feedback_key": "IAVrTWMEvqY"
+  },
+  {
+    "youtube_id": "1JvyLGd2Sfs",
+    "url": "https://www.youtube.com/watch?v=1JvyLGd2Sfs",
+    "title": "Inside OpenAI’s Breakthroughs in Mathematical Reasoning",
+    "short_title": "OpenAI mathematicians Mehtaab Sawhney and Mark Sellke",
+    "creator": "a16z",
+    "channel_url": "https://www.youtube.com/channel/UC9cn0TuPq4dnbTY-CBsm8XA",
+    "published_utc": "2026-09-08",
+    "duration_seconds": 3916,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-20",
+        "views": 46674,
+        "likes": null,
+        "comments": 60
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "podcast interview",
+    "musical_genre": null,
+    "themes": [
+      "Mehtaab Sawhney",
+      "Mark Sellke",
+      "Lisha Li",
+      "OpenAI",
+      "AI and society",
+      "mathematical judgment",
+      "Astra",
+      "GPT-5",
+      "Erdős problems",
+      "sphere packing",
+      "spherical codes",
+      "non-sofic groups",
+      "research practice",
+      "mathematical taste",
+      "attribution"
+    ],
+    "ai_participation": "Sawhney and Sellke describe working with OpenAI models on research problems. The September interview predates the December BSD release.",
+    "synopsis": "Lisha Li asks two OpenAI mathematicians how they decide when to step in. A follow-up question about spherical codes leads to a result about packing spheres.",
+    "why_watch": "Start at 35:10 for the question that connected two results. At 1:00:01 the problem shifts to who will understand a proof well enough to teach it.",
+    "warning": null,
+    "analyzed": [
+      "checked the upload, a16z episode page, chapters and selected automatic English captions, including 35:10–38:10",
+      "compared the order of discovery with OpenAI’s August list of results",
+      "text sources only, without audio or video playback"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "The researchers describe their own experience. The 35:10 cue follows the captions. The other links use a16z’s chapter times. No independent proof review.",
+    "sources": [
+      "https://www.youtube.com/watch?v=1JvyLGd2Sfs",
+      "https://a16z.com/podcast/openai-researchers-on-the-future-of-mathematical-reasoning/",
+      "https://openai.com/index/ten-advances-in-mathematics/",
+      "https://www.youtube.com/watch?v=gnOr9TbViPk&t=3435s"
+    ],
+    "moments": [
+      {
+        "seconds": 50,
+        "label": "How Sawhney and Sellke came to OpenAI"
+      },
+      {
+        "seconds": 163,
+        "label": "An Erdős problem and a reference found in minutes"
+      },
+      {
+        "seconds": 591,
+        "label": "A change of course or a lucky attempt?"
+      },
+      {
+        "seconds": 704,
+        "label": "What a polished proof leaves out"
+      },
+      {
+        "seconds": 980,
+        "label": "Choosing problems and packing spheres"
+      },
+      {
+        "seconds": 2110,
+        "label": "The follow-up question that connected two results"
+      },
+      {
+        "seconds": 2177,
+        "label": "How much depends on what the researchers ask?"
+      },
+      {
+        "seconds": 2401,
+        "label": "What counts as mathematical taste?"
+      },
+      {
+        "seconds": 3452,
+        "label": "Collaboration, credit and checking the work"
+      },
+      {
+        "seconds": 3601,
+        "label": "Who will understand the proof well enough to explain it?"
+      }
+    ],
+    "feedback_key": "1JvyLGd2Sfs"
   }
 ]

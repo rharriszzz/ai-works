@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 20 · When did the mathematicians step in?](reports/sawhney-sellke-2026-12-20.md)** · [Sawhney and Sellke at OpenAI](https://www.youtube.com/watch?v=1JvyLGd2Sfs) · [Ten time links](https://rharriszzz.github.io/ai-works/#entry=1JvyLGd2Sfs) · [Start at 35:10](https://www.youtube.com/watch?v=1JvyLGd2Sfs&t=2110s)
+
 **[December 20 · Has the Birch and Swinnerton-Dyer conjecture been solved?](reports/bsd-2026-12-20.md)** · [Clay’s statement](https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf#page=2) · [MIT verification](https://math.mit.edu/~drew/openai-bsd/) · [All 40 logs](reports/bsd-2026-12-20.md#verification-record) · [Separate check of Sernau’s rewrite](https://math.mit.edu/~drew/abc-lean/)
 
 **[December 19 afternoon · Two new accounts of the Riemann hypothesis and a check you can do with 17](reports/afternoon-2026-12-19.md)** · [Try the arithmetic](tools/quadruple_exception.py) · [Three songs in 9:39](reports/afternoon-2026-12-19.md#three-songs-in-939) · [ESA live](https://www.youtube.com/watch?v=KctsOOi_jis) · Three videos and eight readings.

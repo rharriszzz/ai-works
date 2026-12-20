@@ -100,7 +100,7 @@ function matching(){
     const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
-  const priority=[...(featured.route||[]),'bsd-rank','bsd-sutherland','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','eto-tensors','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','metop-sgb1','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
+  const priority=[...(featured.route||[]),'1JvyLGd2Sfs','bsd-rank','bsd-sutherland','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','eto-tensors','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','metop-sgb1','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
     const route=state.report!=null && reports[state.report].route;
     if(state.route&&route)return route.indexOf(item.id);
@@ -150,9 +150,10 @@ function routeLabel(report){
 const newest=reports.findLastIndex(r=>r.date===latest);
 const featured=reports[newest];
 const newestItems=items.filter(i=>i.events.some(e=>e.report===newest));
-const lecture=newestItems.length===1&&newestItems[0].medium==='public lecture'?newestItems[0]:null;
-if(lecture){
-  $('latest').innerHTML=link(featured.url,'Read lecture notes')+link(lecture.url,'Watch lecture · '+runtime(lecture.duration));
+const singleVideo=newestItems.length===1&&newestItems[0].format==='Video'?newestItems[0]:null;
+const talk=singleVideo?.medium==='public lecture'?'lecture':singleVideo?.medium==='podcast interview'?'interview':null;
+if(talk){
+  $('latest').innerHTML=link(featured.url,'Read '+talk+' notes')+link(singleVideo.url,'Watch '+talk+' · '+runtime(singleVideo.duration));
 }else{
   $('latest').innerHTML=link(featured.feature||featured.url,featured.feature?'Read the essay ↗':'Read '+fmt(latest,{month:'short',day:'numeric'})+' digest ↗')+
     (featured.route?'<button data-report="'+newest+'" data-route="1">'+routeLabel(featured)+'</button>':'');
