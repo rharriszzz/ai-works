@@ -555,5 +555,29 @@
     ],
     "route": "a16z’s September 8 interview, the YouTube chapters, selected captions and OpenAI’s August 1 release. Compare the closing discussion with Goriely’s answer to students.",
     "limits": "Text sources only. No claim about individual work on the December BSD release."
+  },
+  "after_hold_still_2026_12_20": {
+    "report": "reports/after-hold-still-2026-12-20.md",
+    "added_video_ids": [
+      "coWRPekk1Gs"
+    ],
+    "revisited_video_ids": [
+      "eXqCFsJS6XE",
+      "NgRkyAIJx5s"
+    ],
+    "route": "Claudia Locker themes, the System Prompt uploads and a comparison of the first and last refrains in three songs.",
+    "limits": "All three soundtracks in sections, sampled frames. Emotional effects are interpretations."
+  },
+  "evening_2026_12_20": {
+    "report": "reports/evening-2026-12-20.md",
+    "added_video_ids": [
+      "UL4kMNEqIJo",
+      "2zmVA9vK_V0",
+      "qJI-P9Xf4v0",
+      "ErM6EZNoC64",
+      "U4C3aJNQ1wI"
+    ],
+    "route": "38 regular feeds, 115 with the wider channel list, Hexagon API, arXiv number theory listing, MIT, OpenAI, Clay, Alpöge, ESA and NASA.",
+    "limits": "Compared 48 logs and six timelines. Two local palindrome searches, 24 prime traces and 26 forecast probabilities. No Lean replay. Selected audio and frames for five videos."
   }
 }

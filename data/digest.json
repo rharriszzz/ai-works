@@ -1585,6 +1585,65 @@
       "notes": {
         "1JvyLGd2Sfs": "September 8 interview. Start at 35:10 for the role of human judgment in OpenAI’s August results."
       }
+    },
+    {
+      "date": "2026-12-20",
+      "title": "When the chorus stops being reassuring · Three songs after Hold Still",
+      "path": "reports/after-hold-still-2026-12-20.md",
+      "recommendations": [
+        "coWRPekk1Gs",
+        "eXqCFsJS6XE",
+        "NgRkyAIJx5s"
+      ],
+      "route": [
+        "coWRPekk1Gs",
+        "eXqCFsJS6XE",
+        "NgRkyAIJx5s"
+      ],
+      "notes": {
+        "coWRPekk1Gs": "A new find from December 8. Compare the first chorus with the last.",
+        "eXqCFsJS6XE": "First full listen. Follow the rising melody when the singer reaches the end of each form.",
+        "NgRkyAIJx5s": "Full listening follow-up to the December 14 excerpt. Compare the greetings at 0:10 and 4:38."
+      }
+    },
+    {
+      "date": "2026-12-20",
+      "title": "A sixth MIT check, two curves that change a sphere and a 36-digit puzzle",
+      "path": "reports/evening-2026-12-20.md",
+      "recommendations": [
+        "UL4kMNEqIJo",
+        "2zmVA9vK_V0",
+        "qJI-P9Xf4v0",
+        "ErM6EZNoC64",
+        "U4C3aJNQ1wI"
+      ],
+      "updates": [
+        "bsd-sutherland",
+        "baykur-sphere",
+        "palindrome-36",
+        "elliptic-coefficient",
+        "erdos-69-hong",
+        "erdos-713-ii",
+        "square-shifts",
+        "liu-workstation",
+        "santa-monica-sunsets",
+        "metop-sgb1"
+      ],
+      "references": [
+        "bsd-rank",
+        "regular-quadruples"
+      ],
+      "notes": {
+        "bsd-sutherland": "The added challenge covers elliptic curve RH. All 48 logs now match six timelines.",
+        "bsd-rank": "The new check uses the same proof export. The general leading-coefficient formula over the rationals remains open.",
+        "regular-quadruples": "Today’s companion paper studies square shifts. Its first result still awaits computation.",
+        "metop-sgb1": "New launch target after high-altitude winds · December 21 at 7:36 p.m. Eastern."
+      },
+      "route": [
+        "UL4kMNEqIJo",
+        "2zmVA9vK_V0",
+        "qJI-P9Xf4v0"
+      ]
     }
   ],
   "items": {
@@ -6087,12 +6146,13 @@
         "science"
       ],
       "format": "Live coverage",
-      "summary": "Coverage is scheduled for December 19 at 7:10 p.m. Eastern. Ariane 6 is due to lift off from French Guiana at 7:36 p.m.",
+      "summary": "High-altitude winds delayed Ariane 6 again. The new target for MetOp-SG-B1 is Monday, December 21 at 7:36 p.m. Eastern.",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "published": "2026-12-19",
-      "dateLabel": "ESA announcement",
+      "published": "2026-12-20",
+      "dateLabel": "Updated by ESA",
       "evidence": [
-        "ESA lists 01:10 and 01:36 CET on December 20. The schedule can change."
+        "Earlier schedule, superseded · ESA lists 01:10 and 01:36 CET on December 20. The schedule can change.",
+        "December 20 update · ESA lists December 22 at 01:36 CET. Check again before watching."
       ],
       "related": [
         "https://www.youtube.com/watch?v=KctsOOi_jis"
@@ -6295,24 +6355,28 @@
       ]
     },
     "bsd-sutherland": {
-      "title": "BSD at MIT · What did the 40 checks cover?",
+      "title": "BSD at MIT · Six challenges and 48 checks",
       "creator": "Andrew Sutherland with Claude Code",
       "categories": [
         "mathematics",
         "ai-research"
       ],
       "format": "Verification record",
-      "summary": "Eight checks passed for the BSD rank statement. Five related challenges passed 40 checks in all. The full leading-coefficient formula in the release concerns global function fields.",
+      "summary": "The rank statement passed eight checks. The sixth challenge isolates the elliptic curve Riemann hypothesis in the same proof, bringing the total to 48 passes.",
       "url": "https://math.mit.edu/~drew/openai-bsd/",
       "published": "2026-12-19",
-      "dateLabel": "Checks completed in New York",
+      "dateLabel": "First five challenges completed in New York",
       "evidence": [
-        "Matched 40 published logs to five timelines, including the two explicit comparisons for weakBSD. The last BSD check finished at 11:24 p.m. Eastern on December 19. The verification page was updated at 12:02 a.m. on December 20."
+        "Matched 40 published logs to five timelines, including the two explicit comparisons for weakBSD. The last BSD check finished at 11:24 p.m. Eastern on December 19. The verification page was updated at 12:02 a.m. on December 20.",
+        "December 20, 1:30 a.m. Eastern · Matched all 48 logs against six timelines. Compared the challenge definitions with OpenAI’s source and the theorem header with Main.lean. The new challenge omits symmetric powers. No local Lean replay."
       ],
       "related": [
         "https://math.mit.edu/~drew/openai-bsd/record/check-bsd/timeline.txt",
         "https://math.mit.edu/~drew/openai-bsd/record/check-bsd/BSD-comparator/log",
-        "https://github.com/rharriszzz/ai-works/blob/main/reports/bsd-2026-12-20.md#verification-record"
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/bsd-2026-12-20.md#verification-record",
+        "https://math.mit.edu/~drew/openai-bsd/#ellipticrh",
+        "https://math.mit.edu/~drew/openai-bsd/challenge/EllipticRH.lean",
+        "https://math.mit.edu/~drew/openai-bsd/record/check-erh/timeline.txt"
       ]
     },
     "sernau-sutherland": {
@@ -6335,6 +6399,166 @@
         "https://math.mit.edu/~drew/abc-lean/explorer/index.html",
         "https://github.com/lsernau/abc-lean/tree/6b1a33c1a32933e35fb9584b09ac00f74f4eea16"
       ]
+    },
+    "baykur-sphere": {
+      "title": "The Alpöge–Claude sphere in two drawings",
+      "creator": "R. İnanç Baykur",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "Only two of 27 curves change from one diagram to the next. Baykur checks the homotopy type of the candidate and shows the starting quotient is standard. The question of exotic smoothness goes further.",
+      "url": "https://hexagonmath.org/2612.04956v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "Read the opening, compared Figures 1 and 2 and checked the credits to ChatGPT Astra. The calculation files are available from the author on request."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04956v1#page=2",
+        "https://hexagonmath.org/pdf/2612.04956v1#page=3"
+      ]
+    },
+    "palindrome-36": {
+      "title": "A palindrome puzzle with two shortest failures",
+      "creator": "Tyler B. Hughes",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "No 000 or 111 allowed. Can you delete digits and leave a palindrome at least ¾ as long as the original length minus two? At length 36 two words allow only 25 digits.",
+      "url": "https://hexagonmath.org/2612.04607v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "AI-generated manuscript dated December 17. Two local searches agree on 126,491,968 eligible words through length 36, with just the given example and its complement failing. No Lean replay."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04607v1",
+        "https://arxiv.org/pdf/1901.07502v1#page=6",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/palindrome_check.cpp",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/palindrome_crosscheck.cpp"
+      ]
+    },
+    "elliptic-coefficient": {
+      "title": "What can the first eight primes tell us?",
+      "creator": "Floris Alderliefste, coordinator · GPT-6.3 Astra and Gemini Carbon",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Assuming the elliptic Riemann hypothesis, the paper bounds the leading coefficient for individual curves. For conductor 389 it reports 0.7588034 to 0.7595629. The general BSD formula remains open.",
+      "url": "https://hexagonmath.org/2612.05055v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "Recounted the 24 inputs in Section 5.1. No full interval calculation or independent analytic proof review. The listing reports no human understanding."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05055v1#page=7",
+        "https://math.mit.edu/~drew/openai-bsd/#ellipticrh",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/december20_checks.py"
+      ]
+    },
+    "erdos-69-hong": {
+      "title": "Erdős 69 in two pages",
+      "creator": "C. M. Hong",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Put a plus or minus sign in front of each 1/(2ᵖ − 1) for prime p. Hong gives a short argument that the sum must be irrational for every choice.",
+      "url": "https://hexagonmath.org/2612.05027v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "Read the statement and proof outline. This is a new proof proposal for a known result. The author reports Lean verification."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05027v1",
+        "https://doi.org/10.5281/zenodo.25462274"
+      ]
+    },
+    "erdos-713-ii": {
+      "title": "Can the exponent in an edge count be irrational?",
+      "creator": "Liying Kang, Yuanpei Wang and Xiamiao Zhao",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Erdős 713(ii) asks about a graph with one forbidden configuration. The authors report examples with an irrational growth exponent and a definite limiting coefficient.",
+      "url": "https://hexagonmath.org/2612.04865v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "Checked the introduction and authors’ repository. The team reports Lean and Nanoda checks and says a detailed manual audit of the paper is pending."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04865v1",
+        "https://github.com/Boyuan98/beyond-the-rational-scale"
+      ]
+    },
+    "square-shifts": {
+      "title": "What if we add four to every product?",
+      "creator": "Andrej Dujella, Matija Kazalicki and Siniša Slijepčević",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A sequel to the Diophantine quadruple puzzle. The authors’ result for a shift of four is conditional on a calculation still underway, estimated at 1.9 core-years.",
+      "url": "https://hexagonmath.org/2612.04827v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "Checked the abstract and Theorem A. The denominator-three question remains open in this account."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04827v1",
+        "https://hexagonmath.org/2612.04473v1"
+      ]
+    },
+    "liu-workstation": {
+      "title": "Which calculation should the machine try?",
+      "creator": "Xizhi Liu",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Research account",
+      "summary": "Liu describes using Codex on his workstation to investigate extremal graph problems. A tight numerical bound can still leave the shape of the best graph unclear.",
+      "url": "https://hexagonmath.org/2612.04793v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "Read the introduction and table of results. This is the author’s experience. No certificate replay."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.04793v1#page=1"
+      ]
+    },
+    "santa-monica-sunsets": {
+      "title": "A year of California sunsets",
+      "creator": "NASA Astronomy Picture of the Day",
+      "categories": [
+        "science"
+      ],
+      "format": "Photograph",
+      "summary": "With the camera facing west from Santa Monica, find the December and June extremes of the sunset arc.",
+      "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
+      "published": "2026-12-20",
+      "dateLabel": "Published",
+      "evidence": [
+        "NASA’s December 20 feature uses observations from December 2024 to December 2025."
+      ],
+      "related": []
     }
   },
   "undated": [

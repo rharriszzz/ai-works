@@ -1,5 +1,9 @@
 # AI Works progress
 
+**[December 20 evening · A sixth MIT check, two curves that change a sphere and a 36-digit puzzle](reports/evening-2026-12-20.md)** · [BSD in 9:39](https://www.youtube.com/watch?v=ErM6EZNoC64) · [Two diagrams](https://hexagonmath.org/pdf/2612.04956v1#page=2) · [Three videos in 11:26](reports/evening-2026-12-20.md#three-new-picks-in-1126)
+
+**[December 20 · When the chorus stops being reassuring](reports/after-hold-still-2026-12-20.md)** · [Leave It with Me](https://www.youtube.com/watch?v=coWRPekk1Gs) · [Accept All](https://www.youtube.com/watch?v=eXqCFsJS6XE) · [Run It Again](https://www.youtube.com/watch?v=NgRkyAIJx5s) · Three songs in 11:03.
+
 **[December 20 · When did the mathematicians step in?](reports/sawhney-sellke-2026-12-20.md)** · [Sawhney and Sellke at OpenAI](https://www.youtube.com/watch?v=1JvyLGd2Sfs) · [Ten time links](https://rharriszzz.github.io/ai-works/#entry=1JvyLGd2Sfs) · [Start at 35:10](https://www.youtube.com/watch?v=1JvyLGd2Sfs&t=2110s)
 
 **[December 20 · Has the Birch and Swinnerton-Dyer conjecture been solved?](reports/bsd-2026-12-20.md)** · [Clay’s statement](https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf#page=2) · [MIT verification](https://math.mit.edu/~drew/openai-bsd/) · [All 40 logs](reports/bsd-2026-12-20.md#verification-record) · [Separate check of Sernau’s rewrite](https://math.mit.edu/~drew/abc-lean/)
@@ -40,7 +44,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 20, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 501 distinct entries. Of these, 440 come from 47 documented days, including 149 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 20, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 515 distinct entries. Of these, 454 come from 47 documented days, including 156 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -118,3 +122,5 @@ After each research session, update the snapshot, append a dated entry with evid
 - **December 19, afternoon.** [Liu’s two reconstructions](reports/afternoon-2026-12-19.md) trace the prime estimate to project-zeros. All five Catalan audit scripts passed. Three quadruple blocks matched, including the precision warning. A [separate recurrence](tools/quadruple_exception.py) resolves the 24 comparisons for that triple using remainders modulo 17. In *OPEN*, the diner question returns at 3:39.
 - **December 20, shortly after midnight.** [OpenAI’s BSD rank theorem](reports/bsd-2026-12-20.md) matches Wiles’s prize question in scope. All 40 published logs match Sutherland’s five verification timelines. The leading coefficient over ℚ remains open in general. Sutherland also independently verified all 287 statements in Sernau’s abc-lean release.
 - **December 20, interview.** [Sawhney and Sellke](reports/sawhney-sellke-2026-12-20.md) describe the follow-up question that linked two of OpenAI’s August results. The September recording has ten time links under Mathematics, AI research and AI and society.
+- **December 20, listening.** [Three songs after Hold Still](reports/after-hold-still-2026-12-20.md) adds Florian Wilk’s *Leave It with Me* and follows the complete soundtracks of *Accept All* and *Run It Again* in sections. Compare the promises made in the first and last refrains.
+- **December 20, evening.** [The sixth MIT check](reports/evening-2026-12-20.md) brings the count to 48. Two searches agree that the shortest binary counterexamples to Conjecture 15 have length 36 and differ only by a digit swap. Also checked 24 input traces and the expected number of errors in tangentia’s forecast film.

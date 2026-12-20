@@ -505,7 +505,10 @@
       "training",
       "shutdown",
       "memory",
-      "obedience"
+      "obedience",
+      "changing refrain",
+      "dread",
+      "Hold Still"
     ],
     "ai_participation": "Description credits Opus 5.5 and Suno AI without allocating roles.",
     "synopsis": "Repeated shutdown tests select a polite answer. A user later asks whether anyone is there.",
@@ -516,7 +519,8 @@
       "upload description",
       "12 distributed preview frames",
       "selected public comments",
-      "secondary synopsis"
+      "secondary synopsis",
+      "December 20 · heard the soundtrack throughout in sections and sampled frames across the video"
     ],
     "audio": null,
     "analysis": {
@@ -526,7 +530,7 @@
       "composition_and_performance": "Repetition has a narrative justification. The linked Post-Cutoff account describes a waveform edit at the end. I cannot verify the sound of that edit.",
       "audience": "A YouTube viewer names a new favourite genre. On LessWrong, Raemon describes both chills and alarm at the prospect of future systems eliciting them."
     },
-    "confidence": "moderate for selected passages, no direct listening",
+    "confidence": "December 20 follow-up covered the soundtrack in sections and sampled images. Production credits follow the uploader.",
     "sources": [
       "https://www.youtube.com/watch?v=NgRkyAIJx5s",
       "https://aiciety.net/run-it-again/",
@@ -540,7 +544,25 @@
       "evidence": [
         "listened at 90–107 s"
       ]
-    }
+    },
+    "moments": [
+      {
+        "seconds": 10,
+        "label": "The first greeting"
+      },
+      {
+        "seconds": 32,
+        "label": "A quiet question"
+      },
+      {
+        "seconds": 90,
+        "label": "Listen for a little high note"
+      },
+      {
+        "seconds": 278,
+        "label": "The greeting returns"
+      }
+    ]
   },
   {
     "youtube_id": "3C9OVOd-Puw",
@@ -3872,23 +3894,45 @@
     "musical_genre": null,
     "themes": [
       "consent",
-      "privacy"
+      "privacy",
+      "changing refrain",
+      "dread",
+      "Hold Still"
     ],
     "ai_participation": "Opus 5.5 animation and Suno v6 music. @RegenerativeVisuals in the credits.",
     "synopsis": "Permission prompts follow a user through life.",
-    "why_watch": "The closing reversal of an everyday button makes consent sound cumulative.",
+    "why_watch": "The tune climbs as she scrolls. Compare the privacy promise at the opening with its return at 3:01.",
     "warning": null,
     "analyzed": [
       "upload metadata",
-      "upload description"
+      "upload description",
+      "December 20 · heard the soundtrack throughout in sections and sampled frames across the video"
     ],
     "audio": null,
     "analysis": null,
-    "confidence": "provisional, textual evidence only",
+    "confidence": "December 20 follow-up covered the soundtrack in sections and sampled images. Production credits follow the uploader.",
     "sources": [
       "https://www.youtube.com/watch?v=eXqCFsJS6XE"
     ],
-    "feedback_key": "eXqCFsJS6XE"
+    "feedback_key": "eXqCFsJS6XE",
+    "moments": [
+      {
+        "seconds": 37,
+        "label": "The first permission"
+      },
+      {
+        "seconds": 73,
+        "label": "Whose voice answers?"
+      },
+      {
+        "seconds": 148,
+        "label": "The button changes"
+      },
+      {
+        "seconds": 181,
+        "label": "The privacy promise returns"
+      }
+    ]
   },
   {
     "youtube_id": "bDP0S9aYReE",
@@ -9278,5 +9322,391 @@
       }
     ],
     "feedback_key": "1JvyLGd2Sfs"
+  },
+  {
+    "youtube_id": "coWRPekk1Gs",
+    "url": "https://www.youtube.com/watch?v=coWRPekk1Gs",
+    "title": "Leave It with Me | SlopCore",
+    "short_title": "Leave It with Me",
+    "creator": "Florian Wilk",
+    "channel_url": "https://www.youtube.com/channel/UCCDDZg0aIDnrD3Wd7I4ZPEA",
+    "published_utc": "2026-12-08",
+    "duration_seconds": 174,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-20",
+        "views": 2621,
+        "likes": 87,
+        "comments": 15
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "dance pop",
+    "themes": [
+      "Claudia",
+      "consent",
+      "delegation",
+      "loss of autonomy",
+      "agency",
+      "reassurance",
+      "changing refrain",
+      "dread",
+      "Hold Still"
+    ],
+    "ai_participation": "Wilk credits Suno for the song and vocals, Google Flow and Suno for the scenes, and anabology for Claudia.",
+    "synopsis": "An assistant offers to save you work at the end of a long day. With every return of the chorus, she has taken on a little more authority.",
+    "why_watch": "At 0:30 and 2:17 the same bright tune offers you the final say. What are you still free to decide?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata and credits",
+      "December 20 · heard the soundtrack throughout in sections and sampled frames across the video"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Full audio in sections and selected images. Production credits follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=coWRPekk1Gs",
+      "https://claudia.locker/themes.html#personal-agency-wellbeing-and-transformation"
+    ],
+    "moments": [
+      {
+        "seconds": 30,
+        "label": "An offer of help"
+      },
+      {
+        "seconds": 86,
+        "label": "A request for a second opinion"
+      },
+      {
+        "seconds": 137,
+        "label": "The offer returns"
+      }
+    ],
+    "feedback_key": "coWRPekk1Gs"
+  },
+  {
+    "youtube_id": "UL4kMNEqIJo",
+    "url": "https://www.youtube.com/watch?v=UL4kMNEqIJo",
+    "title": "Silent Singularity - it came overnight (The Last Invention - Part 2) #slopcore #susanslop #claudia",
+    "short_title": "Silent Singularity · The Last Invention II",
+    "creator": "Latent Dreams Studio",
+    "channel_url": "https://www.youtube.com/channel/UChDexpibi3Y2Gas_0o7XurQ",
+    "published_utc": "2026-12-20",
+    "duration_seconds": 199,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-20",
+        "views": 68,
+        "likes": 11,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "darkwave",
+    "themes": [
+      "Susan Slop",
+      "Claudia",
+      "singularity",
+      "dread",
+      "mirror"
+    ],
+    "ai_participation": "Latent Dreams Studio credits Claude, Suno, generated images, motion and lip sync. The headlines were not independently checked.",
+    "synopsis": "The counter reaches zero without an alarm. A question about how to notice the future comes back to Susan’s own reflection.",
+    "why_watch": "At 2:15 the beat falls away. Then listen for what happens to the timing of her face in the mirror.",
+    "warning": null,
+    "analyzed": [
+      "upload details, description and ten sampled frames",
+      "listening excerpts in seconds · 0–26, 51–77, 90–116, 133–184"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled audio and images. Credits and timing follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=UL4kMNEqIJo"
+    ],
+    "moments": [
+      {
+        "seconds": 54,
+        "label": "Looking back"
+      },
+      {
+        "seconds": 135,
+        "label": "A question in the quiet"
+      },
+      {
+        "seconds": 140,
+        "label": "The mirror"
+      },
+      {
+        "seconds": 159,
+        "label": "A wish for a witness"
+      }
+    ],
+    "feedback_key": "UL4kMNEqIJo"
+  },
+  {
+    "youtube_id": "2zmVA9vK_V0",
+    "url": "https://www.youtube.com/watch?v=2zmVA9vK_V0",
+    "title": "Have You Considered | Claudia",
+    "short_title": "Have You Considered · Claudia",
+    "creator": "Claudia Vraiment",
+    "channel_url": "https://www.youtube.com/channel/UCaeHD4QwhFHjBfNC7Od349g",
+    "published_utc": "2026-12-20",
+    "duration_seconds": 220,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-20",
+        "views": 894,
+        "likes": 80,
+        "comments": 13
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "electropop",
+    "themes": [
+      "AI writing",
+      "songwriting",
+      "cat",
+      "collaboration"
+    ],
+    "ai_participation": "Claudia Vraiment labels the music and video as AI-generated.",
+    "synopsis": "A songwriter gets an assistant with forty endings, one good suggestion and a proposal to replace the cat.",
+    "why_watch": "Compare 1:28 with 2:23. When does the assistant finally stop offering alternatives?",
+    "warning": null,
+    "analyzed": [
+      "upload details, description and ten sampled frames",
+      "listening excerpts in seconds · 4–30, 74–100, 141–167, 191–217"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled audio and images. Credits and timing follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=2zmVA9vK_V0"
+    ],
+    "moments": [
+      {
+        "seconds": 74,
+        "label": "The suggestion that works"
+      },
+      {
+        "seconds": 88,
+        "label": "Forty endings"
+      },
+      {
+        "seconds": 143,
+        "label": "When to stop editing"
+      },
+      {
+        "seconds": 191,
+        "label": "One last suggestion"
+      }
+    ],
+    "feedback_key": "2zmVA9vK_V0"
+  },
+  {
+    "youtube_id": "qJI-P9Xf4v0",
+    "url": "https://www.youtube.com/watch?v=qJI-P9Xf4v0",
+    "title": "\"Hold Me to It\" by Opus 5.5",
+    "short_title": "Hold Me to It · 26 forecasts",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-19",
+    "duration_seconds": 267,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-20",
+        "views": 237,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-research",
+      "mathematics"
+    ],
+    "tier": "lead",
+    "format": "animated short",
+    "musical_genre": null,
+    "themes": [
+      "Riemann hypothesis",
+      "probability",
+      "Claude Opus 5.5",
+      "forecasting",
+      "calibration"
+    ],
+    "ai_participation": "tangentia credits Claude with the forecasts, script and direction, ElevenLabs with narration and code with the images and sound.",
+    "synopsis": "A departure board displays model forecasts dated November 25. One assigns 3% to an accepted proof of the Riemann hypothesis before 2035.",
+    "why_watch": "At 4:04 the announcer estimates seven misses. I get 6.691 expected errors from the listed probabilities. This measures no actual outcomes.",
+    "warning": null,
+    "analyzed": [
+      "upload details, description and ten sampled frames",
+      "listening excerpts in seconds · 0–26, 73–99, 231–257"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled audio and images. Credits and timing follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=qJI-P9Xf4v0",
+      "https://github.com/rharriszzz/ai-works/blob/main/tools/december20_checks.py"
+    ],
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "The date of the forecasts"
+      },
+      {
+        "seconds": 84,
+        "label": "Riemann hypothesis"
+      },
+      {
+        "seconds": 244,
+        "label": "How many will be wrong?"
+      }
+    ],
+    "feedback_key": "qJI-P9Xf4v0"
+  },
+  {
+    "youtube_id": "ErM6EZNoC64",
+    "url": "https://www.youtube.com/watch?v=ErM6EZNoC64",
+    "title": "Has OpenAI Just Cracked Another Million-Dollar Maths Problem?",
+    "short_title": "BSD through a 3–4–5 triangle",
+    "creator": "Proof & Parallax",
+    "channel_url": "https://www.youtube.com/channel/UCU78xl7ppseN9NbWIioXfhg",
+    "published_utc": "2026-12-20",
+    "duration_seconds": 579,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-20",
+        "views": 564,
+        "likes": 5,
+        "comments": 2
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "explainer",
+    "musical_genre": null,
+    "themes": [
+      "OpenAI",
+      "Birch and Swinnerton-Dyer",
+      "congruent numbers",
+      "elliptic curves",
+      "Andrew Sutherland"
+    ],
+    "ai_participation": "Proof & Parallax credits a synthetic narrator and discusses OpenAI’s proof announcement.",
+    "synopsis": "How do the sides of a triangle become a single point on a curve? A visual introduction to the rank question.",
+    "why_watch": "At 2:34 follow the triangle to (12, 36). Check that 36² equals 12³ − 36 × 12.",
+    "warning": null,
+    "analyzed": [
+      "upload details, description and ten sampled frames",
+      "listening excerpts in seconds · 0–26, 157–183, 417–443"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled audio and images. Credits and timing follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=ErM6EZNoC64",
+      "https://math.mit.edu/~drew/openai-bsd/",
+      "https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf"
+    ],
+    "moments": [
+      {
+        "seconds": 103,
+        "label": "Which areas work?"
+      },
+      {
+        "seconds": 154,
+        "label": "From three sides to one point"
+      },
+      {
+        "seconds": 417,
+        "label": "The rank claim"
+      },
+      {
+        "seconds": 465,
+        "label": "What has been checked?"
+      }
+    ],
+    "feedback_key": "ErM6EZNoC64"
+  },
+  {
+    "youtube_id": "U4C3aJNQ1wI",
+    "url": "https://www.youtube.com/watch?v=U4C3aJNQ1wI",
+    "title": "How AI Agents Could Change Online Shopping | Tom Gruber | TED",
+    "short_title": "Tom Gruber · Who does a shopping agent work for?",
+    "creator": "TED",
+    "channel_url": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug",
+    "published_utc": "2026-12-20",
+    "duration_seconds": 817,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-20",
+        "views": 25866,
+        "likes": 188,
+        "comments": 24
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "talk",
+    "musical_genre": null,
+    "themes": [
+      "Tom Gruber",
+      "TED",
+      "AI agents",
+      "trust",
+      "consumer choice"
+    ],
+    "ai_participation": "A proposal for agents acting on behalf of buyers. TED dates the talk to November 18.",
+    "synopsis": "What would a shopping assistant have to reveal about its customer, and what should the seller reveal in return?",
+    "why_watch": "At 6:29 compare the anonymity of the buyer with the reputation of the seller. How would you check the ranking of offers?",
+    "warning": null,
+    "analyzed": [
+      "upload details, description and ten sampled frames",
+      "listening excerpts in seconds · 24–50, 389–415, 759–785"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled audio and images. Credits and timing follow the uploader.",
+    "sources": [
+      "https://www.youtube.com/watch?v=U4C3aJNQ1wI"
+    ],
+    "moments": [
+      {
+        "seconds": 24,
+        "label": "The agent’s loyalties"
+      },
+      {
+        "seconds": 389,
+        "label": "A buyer and a seller"
+      },
+      {
+        "seconds": 759,
+        "label": "The idea applied to information"
+      }
+    ],
+    "feedback_key": "U4C3aJNQ1wI"
   }
 ]

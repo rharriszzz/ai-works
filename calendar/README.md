@@ -8,6 +8,10 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 ## Coverage through December 20, 2026
 
+[December 20 evening](../reports/evening-2026-12-20.md) · [48 checks](https://rharriszzz.github.io/ai-works/#entry=bsd-sutherland) · [Palindrome puzzle](https://rharriszzz.github.io/ai-works/#entry=palindrome-36) · **3 picks · 11:26** for Susan, Claudia and the forecast board.
+
+[December 20 · Three songs after Hold Still](../reports/after-hold-still-2026-12-20.md) · Choose **3 picks · 11:03** for *Leave It with Me*, *Accept All* and *Run It Again*.
+
 [December 20 interview guide](../reports/sawhney-sellke-2026-12-20.md) · [Ten time links for Sawhney and Sellke](https://rharriszzz.github.io/ai-works/#entry=1JvyLGd2Sfs) · [How one result led to another at 35:10](https://www.youtube.com/watch?v=1JvyLGd2Sfs&t=2110s)
 
 [December 20 BSD report](../reports/bsd-2026-12-20.md) · [OpenAI’s claim](https://rharriszzz.github.io/ai-works/#entry=bsd-rank) · [MIT verification](https://rharriszzz.github.io/ai-works/#entry=bsd-sutherland) · [Sernau follow-up](https://rharriszzz.github.io/ai-works/#entry=sernau-sutherland)
@@ -46,7 +50,7 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 501 entries include 440 from the documented history, of which 149 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 515 entries include 454 from the documented history, of which 156 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 

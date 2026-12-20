@@ -82,7 +82,7 @@ Repeated shutdown tests select a polite answer. A user later asks whether anyone
 
 **Reception**  A YouTube viewer names a new favourite genre. On LessWrong, Raemon describes both chills and alarm at the prospect of future systems eliciting them.
 
-*Evidence includes upload metadata, upload description, 12 distributed preview frames, selected public comments, secondary synopsis.* [aiciety.net 1](https://aiciety.net/run-it-again/) · [postcutoff.com 2](https://postcutoff.com/v/regenerate-run-it-again-opus-5-5-music-video/) · [lesswrong.com 3](https://www.lesswrong.com/posts/o7wPsYgRtDLbpH32v/hello-world-ai-doompop) · [reply 4](https://www.youtube.com/watch?v=NgRkyAIJx5s&lc=UgwbV_efsesrIchhj4l4AaABAg)
+*Evidence includes upload metadata, upload description, 12 distributed preview frames, selected public comments, secondary synopsis, December 20 · heard the soundtrack throughout in sections and sampled frames across the video.* [aiciety.net 1](https://aiciety.net/run-it-again/) · [postcutoff.com 2](https://postcutoff.com/v/regenerate-run-it-again-opus-5-5-music-video/) · [lesswrong.com 3](https://www.lesswrong.com/posts/o7wPsYgRtDLbpH32v/hello-world-ai-doompop) · [reply 4](https://www.youtube.com/watch?v=NgRkyAIJx5s&lc=UgwbV_efsesrIchhj4l4AaABAg)
 
 ## [My AI Boyfriend and Me](https://www.youtube.com/watch?v=3C9OVOd-Puw) · [Talented Turtle Productions](https://www.youtube.com/channel/UCmxc6GpLUheWeCMXi-noe0A) · 2:28
 
