@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 737 651" role="img" aria-labelledby="title desc">
+  <title id="title">Fourteen squares in a 697 by 611 rectangle</title>
+  <desc id="desc">The smallest square, marked in red at the meeting point of the squares of sides 371, 33, 37 and 41, measures four by four. Geometry from Vamshi Jandhyala, Hexagon 2612.05432v1, CC BY 4.0.</desc>
+  <rect width="737" height="651" fill="#fcf9f2"/>
+  <g transform="translate(20 20)" font-family="Arial, sans-serif" text-anchor="middle" fill="#142e38" font-weight="bold">
+    <rect x="0" y="240" width="371" height="371" fill="#c6e5d8" stroke="#142e38" stroke-width="1.4"/>
+    <text x="185.5" y="425.5" dy=".35em" font-size="35">371</text>
+    <rect x="371" y="285" width="326" height="326" fill="#bdd6ed" stroke="#142e38" stroke-width="1.4"/>
+    <text x="534" y="448" dy=".35em" font-size="35">326</text>
+    <rect x="371" y="244" width="41" height="41" fill="#8dcbb9" stroke="#142e38" stroke-width="1.4"/>
+    <text x="391.5" y="264.5" dy=".35em" font-size="14">41</text>
+    <rect x="412" y="0" width="285" height="285" fill="#ffdf95" stroke="#142e38" stroke-width="1.4"/>
+    <text x="554.5" y="142.5" dy=".35em" font-size="35">285</text>
+    <rect x="371" y="240" width="4" height="4" fill="#ca341a" stroke="#142e38" stroke-width="0.65"/>
+    <rect x="375" y="207" width="37" height="37" fill="#ffcc65" stroke="#142e38" stroke-width="1.4"/>
+    <text x="393.5" y="225.5" dy=".35em" font-size="14">37</text>
+    <rect x="0" y="0" width="240" height="240" fill="#b6d5eb" stroke="#142e38" stroke-width="1.4"/>
+    <text x="120" y="120" dy=".35em" font-size="35">240</text>
+    <rect x="240" y="172" width="68" height="68" fill="#e6b4ce" stroke="#142e38" stroke-width="1.4"/>
+    <text x="274" y="206" dy=".35em" font-size="20">68</text>
+    <rect x="308" y="206" width="34" height="34" fill="#8dcbb9" stroke="#142e38" stroke-width="1.4"/>
+    <text x="325" y="223" dy=".35em" font-size="14">34</text>
+    <rect x="342" y="207" width="33" height="33" fill="#aecee5" stroke="#142e38" stroke-width="1.4"/>
+    <text x="358.5" y="223.5" dy=".35em" font-size="14">33</text>
+    <rect x="342" y="172" width="35" height="35" fill="#f5b2a3" stroke="#142e38" stroke-width="1.4"/>
+    <text x="359.5" y="189.5" dy=".35em" font-size="14">35</text>
+    <rect x="377" y="172" width="35" height="35" fill="#ffe299" stroke="#142e38" stroke-width="1.4"/>
+    <text x="394.5" y="189.5" dy=".35em" font-size="14">35</text>
+    <rect x="308" y="172" width="34" height="34" fill="#ffcd7c" stroke="#142e38" stroke-width="1.4"/>
+    <text x="325" y="189" dy=".35em" font-size="14">34</text>
+    <rect x="240" y="0" width="172" height="172" fill="#a5d7c6" stroke="#142e38" stroke-width="1.4"/>
+    <text x="326" y="86" dy=".35em" font-size="35">172</text>
+    <path d="M373 242L330 299H294" stroke="#ab2a1a" fill="none" stroke-width="1.6"/>
+    <circle cx="373" cy="242" r="5.5" fill="none" stroke="#ab2a1a" stroke-width="1.5"/>
+    <text x="268" y="305" font-size="17" fill="#8c2116">4 × 4</text>
+    <rect width="697" height="611" stroke="#142e38" stroke-width="3" fill="none"/>
+  </g>
+</svg>

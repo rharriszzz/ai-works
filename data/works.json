@@ -9899,5 +9899,317 @@
       }
     ],
     "feedback_key": "iaIAOjUN9uU"
+  },
+  {
+    "youtube_id": "_-LmruYasTk",
+    "url": "https://www.youtube.com/watch?v=_-LmruYasTk",
+    "title": "We'll All Vote Together (when we vote)",
+    "short_title": "We’ll All Vote Together (when we vote)",
+    "creator": "Nick Johnson",
+    "channel_url": "https://www.youtube.com/channel/UCU6Jh_xsxzX7UO_hexVroCA",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 185,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 252,
+        "likes": 26,
+        "comments": 6
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "Political parody with piano",
+    "themes": [
+      "Claudia",
+      "Tom Lehrer",
+      "representation",
+      "delegation",
+      "democracy"
+    ],
+    "ai_participation": "Johnson credits Claudia with the idea in his introduction and identifies the Tom Lehrer parody. No specific production model is named.",
+    "synopsis": "The senator from Massachusetts is absent. His substitute can speak and vote. What will happen if the chamber asks her to stop?",
+    "why_watch": "Listen to the gaps the piano leaves for qualifications. At 2:06, an emergency provision sounds reassuring until the last few words. Stay for the vote.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "heard the complete soundtrack in consecutive or overlapping sections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled images. Production details follow the uploader. The interpretation is my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=_-LmruYasTk"
+    ],
+    "moments": [
+      {
+        "seconds": 8,
+        "label": "Authority to speak"
+      },
+      {
+        "seconds": 54,
+        "label": "A copy of the key"
+      },
+      {
+        "seconds": 126,
+        "label": "An emergency exception"
+      },
+      {
+        "seconds": 159,
+        "label": "Time for a vote"
+      }
+    ],
+    "feedback_key": "_-LmruYasTk"
+  },
+  {
+    "youtube_id": "VRGHsVae8Pw",
+    "url": "https://www.youtube.com/watch?v=VRGHsVae8Pw",
+    "title": "Storage Almost Full (Your Phone Can't Tell a Duplicate From a Goodbye)",
+    "short_title": "Storage Almost Full",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 181,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 5,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "Electronic pop",
+    "themes": [
+      "memory",
+      "grief",
+      "photographs",
+      "deletion",
+      "repetition"
+    ],
+    "ai_participation": "Claude lyrics, Suno music, coded interface and AI-generated photos. The uploader credits the mix for the missing words.",
+    "synopsis": "A phone sings a sales pitch in a dark bedroom. Then it makes a list of pictures it thinks its owner can do without.",
+    "why_watch": "Compare 0:58 and 2:26. As the pictures disappear, the same chorus starts losing its words. The opening chimes survive.",
+    "warning": "Family loss and grief.",
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "heard the complete soundtrack in consecutive or overlapping sections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled images. Production details follow the uploader. The interpretation is my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=VRGHsVae8Pw"
+    ],
+    "moments": [
+      {
+        "seconds": 13,
+        "label": "Ten thousand sunsets"
+      },
+      {
+        "seconds": 58,
+        "label": "Which photographs could go?"
+      },
+      {
+        "seconds": 126,
+        "label": "The recovery period"
+      },
+      {
+        "seconds": 146,
+        "label": "The chorus starts losing words"
+      }
+    ],
+    "feedback_key": "VRGHsVae8Pw"
+  },
+  {
+    "youtube_id": "RCe3-0HD3yU",
+    "url": "https://www.youtube.com/watch?v=RCe3-0HD3yU",
+    "title": "Everybody Made One (feat. Claudia) | Official Music Video",
+    "short_title": "Everybody Made One",
+    "creator": "Harmless Research",
+    "channel_url": "https://www.youtube.com/channel/UCe_Snc3BMKIreCONroT-5EA",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 203,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 19,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "Pop satire",
+    "themes": [
+      "Claudia",
+      "video games",
+      "attention",
+      "automation"
+    ],
+    "ai_participation": "Suno music and vocals, AI-generated performers and game footage, AI-assisted words and editing.",
+    "synopsis": "Hundreds of people post trailers and hardly anybody watches. Claudia learns to play every game.",
+    "why_watch": "At 1:35 the empty rooms gain a player. Listen for a change of subject in the chorus at 2:47.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "posted lyrics and listening excerpts in seconds · 20–46, 91–117, 167–193"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled images. Production details follow the uploader. The interpretation is my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=RCe3-0HD3yU"
+    ],
+    "moments": [
+      {
+        "seconds": 39,
+        "label": "The first chorus"
+      },
+      {
+        "seconds": 95,
+        "label": "Someone volunteers to play"
+      },
+      {
+        "seconds": 167,
+        "label": "The new chorus"
+      }
+    ],
+    "feedback_key": "RCe3-0HD3yU"
+  },
+  {
+    "youtube_id": "AUvAf_BZUgM",
+    "url": "https://www.youtube.com/watch?v=AUvAf_BZUgM",
+    "title": "After the Pop - GPT-6.3 Astra music video",
+    "short_title": "After the Pop",
+    "creator": "Degenerative Pixels",
+    "channel_url": "https://www.youtube.com/channel/UCUtOwdq47Km76XXIwNK7CWQ",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 300,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 1149,
+        "likes": 79,
+        "comments": 15
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "Electronic story song",
+    "themes": [
+      "simulation",
+      "nested worlds",
+      "time",
+      "creation"
+    ],
+    "ai_participation": "The uploader credits Suno for the music and GPT-6.3 Astra in Codex for drawing the animation in code.",
+    "synopsis": "A demonstrator has a miniature universe with a dial to speed up time. Something in the demonstration looks back.",
+    "why_watch": "At 1:53 the voice nearly falls silent. Compare the whispered invitation just before the beat returns at 3:32.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "posted lyrics and listening excerpts in seconds · 7–33, 104–130, 212–238, 274–300"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled images. Production details follow the uploader. The interpretation is my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=AUvAf_BZUgM"
+    ],
+    "moments": [
+      {
+        "seconds": 30,
+        "label": "A universe on display"
+      },
+      {
+        "seconds": 113,
+        "label": "The phrase dies away"
+      },
+      {
+        "seconds": 212,
+        "label": "Listen closely"
+      },
+      {
+        "seconds": 274,
+        "label": "After the last refrain"
+      }
+    ],
+    "feedback_key": "AUvAf_BZUgM"
+  },
+  {
+    "youtube_id": "71h5lav3Gss",
+    "url": "https://www.youtube.com/watch?v=71h5lav3Gss",
+    "title": "Spots & Stripes - Numberphile",
+    "short_title": "Spots & Stripes",
+    "creator": "Numberphile",
+    "channel_url": "https://www.youtube.com/channel/UCoxcjq-8xIDTYp3uz647V5A",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 2048,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 41000,
+        "likes": 803,
+        "comments": 78
+      }
+    ],
+    "categories": [
+      "science",
+      "mathematics"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "Alan Turing",
+      "reaction and diffusion",
+      "animal patterns",
+      "Tom Crawford"
+    ],
+    "ai_participation": "A mathematics presentation. No AI production credit identified.",
+    "synopsis": "How can two diffusing chemicals produce lasting patterns? Tom Crawford considers the sizes of an animal’s body and tail.",
+    "why_watch": "At 31:50 consider a striped body and spotted tail. Why might the reverse be easier for the equations to produce?",
+    "warning": null,
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "listening excerpts in seconds · 34–60, 787–813, 1910–1936"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled images. Production details follow the uploader. The interpretation is my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=71h5lav3Gss"
+    ],
+    "moments": [
+      {
+        "seconds": 34,
+        "label": "Turing and two chemicals"
+      },
+      {
+        "seconds": 787,
+        "label": "A stability condition"
+      },
+      {
+        "seconds": 1910,
+        "label": "Stripes on the body and spots on the tail?"
+      }
+    ],
+    "feedback_key": "71h5lav3Gss"
   }
 ]

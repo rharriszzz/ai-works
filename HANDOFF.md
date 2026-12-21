@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 21 afternoon · A shorter Fermat proof, a new look inside BSD and Nick Johnson’s stand-in for a senator](reports/afternoon-2026-12-21.md)** · [Two songs in 6:06](reports/afternoon-2026-12-21.md#two-songs-in-606) · [The 14 squares](reports/tiling-697.svg) · [Fermat scores](https://andrewvsutherland2.github.io/FLTspeedrun/)
+
 **[Sunday night into December 21 · Two questions from 1277 and a tournament for 64](reports/overnight-2026-12-21.md)** · [BSD in action](https://rharriszzz.github.io/ai-works/#entry=khawwam) · [Check all 1,953 cycles](tools/tournament_64.py) · [Two videos in 7:33](reports/overnight-2026-12-21.md#two-videos-in-733)
 
 **[December 20 evening · A sixth MIT check, two curves that change a sphere and a 36-digit puzzle](reports/evening-2026-12-20.md)** · [BSD in 9:39](https://www.youtube.com/watch?v=ErM6EZNoC64) · [Two diagrams](https://hexagonmath.org/pdf/2612.04956v1#page=2) · [Three videos in 11:26](reports/evening-2026-12-20.md#three-new-picks-in-1126)
@@ -46,7 +48,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 468 entries on 48 documented days through December 21. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 488 entries on 48 documented days through December 21. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -54,7 +56,9 @@ The [three songs after Hold Still](reports/after-hold-still-2026-12-20.md) have 
 
 The [Sawhney and Sellke interview](reports/sawhney-sellke-2026-12-20.md) is a September recording added December 20. Compare the account at 35:10 with OpenAI’s August release. Keep BSD credits separate.
 
-For “anything new?” start with the [December 21 overnight report](reports/overnight-2026-12-21.md). Check for a completed run of Sussman’s two procedures, independent review of the new sphere packing bound and scrutiny of the eight-page cycle–clique proof. Compare the beginning and end of the jingle. The direct channel listings worked when most YouTube feeds were unavailable.
+For “anything new?” start with the [December 21 afternoon report](reports/afternoon-2026-12-21.md). Check both FLT records, the inputs to Goel’s extension and Li’s Proposition 2.4, review of Eto’s identification of the zeta functions and the status of MetOp-SG-B1. Compare the pause in Johnson’s vote with the gaps in the last chorus of Storage Almost Full. All 115 feeds responded again.
+
+Compare the [December 21 overnight report](reports/overnight-2026-12-21.md). Check for a completed run of Sussman’s two procedures, independent review of the new sphere packing bound and scrutiny of the eight-page cycle–clique proof. Compare the beginning and end of the jingle. The direct channel listings worked when most YouTube feeds were unavailable.
 
 Compare with the [December 20 evening report](reports/evening-2026-12-20.md). MIT’s sixth challenge isolates elliptic curve RH, with 48 passes overall. Check for a review of Baykur’s diagrams, updates on the D(4) finite test, formal statement review for Erdős 713(ii) and the new ESA launch target on Monday at 7:36 p.m. Eastern. Compare the mirror in Silent Singularity with the earlier Hold Still. The [December 20 BSD report](reports/bsd-2026-12-20.md) preserves the original 40 checks. Check for corrections to [OpenAI’s math release](https://github.com/openai/math/blob/main/history.md), review of the formal statement by specialists and changes to [Clay’s listing](https://www.claymath.org/millennium-problems/). Keep the rank conjecture over the rationals distinct from the leading coefficient and the full formula over function fields. [Sutherland’s own index](https://math.mit.edu/~drew/) lists new verifications on separate pages.
 

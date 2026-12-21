@@ -1683,6 +1683,53 @@
         "FLkb1Gi_ej0",
         "Ezd1aR183MI"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "A shorter Fermat proof, a new look inside BSD and Nick Johnson’s stand-in for a senator",
+      "path": "reports/afternoon-2026-12-21.md",
+      "recommendations": [
+        "_-LmruYasTk",
+        "VRGHsVae8Pw",
+        "RCe3-0HD3yU",
+        "AUvAf_BZUgM",
+        "71h5lav3Gss"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "eto-bsd",
+        "totally-real-bsd",
+        "bsd-outside-reading",
+        "wildberger-grh",
+        "alpoge-17",
+        "squared-697",
+        "sun-seventeen",
+        "nonsquare-quadruples",
+        "ramsey-odd",
+        "li-fixed-residue",
+        "voyager-ada",
+        "ada-cosmos",
+        "ada-mirror",
+        "constitution-v2",
+        "metop-sgb1"
+      ],
+      "references": [
+        "bsd-sutherland",
+        "ramsey-cycle-short",
+        "LQlMVAPjGEU",
+        "khawwam"
+      ],
+      "notes": {
+        "metop-sgb1": "Arianespace and ESA still target December 21 at 7:36 p.m. Eastern.",
+        "bsd-sutherland": "Still 48 passes across six challenges. See Eto on the dependency structure inside the rank proof.",
+        "ramsey-cycle-short": "The new odd-cycle result fixes the cycle length while the clique grows.",
+        "LQlMVAPjGEU": "Compare the role of consent here with representation in Johnson’s new political parody.",
+        "khawwam": "Compare two special equations with the general algorithm Sun’s new paper considers."
+      },
+      "route": [
+        "_-LmruYasTk",
+        "VRGHsVae8Pw"
+      ]
     }
   ],
   "items": {
@@ -6816,6 +6863,294 @@
       "related": [
         "https://arxiv.org/pdf/2612.30941v1"
       ]
+    },
+    "flt-speedrun": {
+      "title": "How short can a proof of Fermat’s Last Theorem get?",
+      "creator": "Andrew Sutherland",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Proof competition",
+      "summary": "At record 20 the main proof used 32,565,172 canonical bytes beyond Mathlib. That is 53.52% below the original and 3.99% below Sunday’s final seed. The second board counts library dependencies too.",
+      "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
+      "published": "2026-12-21",
+      "dateLabel": "Announced at MIT",
+      "evidence": [
+        "Checked the score components and reported passes in both lists and the record 20 verdict. A lower byte count need not imply a more readable argument. Scores change."
+      ],
+      "related": [
+        "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/16"
+      ]
+    },
+    "eto-bsd": {
+      "title": "A Riemann hypothesis inside the BSD proof",
+      "creator": "Tokuhiro Eto, sponsor",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The written case cites earlier work. The Lean proof reportedly derives the result it needs for the rational numbers and certain auxiliary fields internally.",
+      "url": "https://hexagonmath.org/2612.05339v1",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Pages 21–22 describe two dependency counts. Section 6 connects the internal zeta functions to the classical ones by a calculation outside Lean. No independent replay."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05339v1",
+        "https://hexagonmath.org/pdf/2612.05339v1#page=21"
+      ]
+    },
+    "totally-real-bsd": {
+      "title": "BSD rank over every totally real field?",
+      "creator": "Dave Goel",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed extension of the rank equality to elliptic curves over totally real number fields. The formal statement takes earlier results and arithmetic identifications as inputs.",
+      "url": "https://hexagonmath.org/2612.05509v1",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Footnote 2 lists 16 unconditional checks and 12 conditional ones. The main theorem belongs to the latter group."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05509v1",
+        "https://github.com/david44hello/paper_bsd_rank_totally_real/tree/v2/lean"
+      ]
+    },
+    "bsd-outside-reading": {
+      "title": "An outside reading of OpenAI’s five statements",
+      "creator": "Vlad Podoliako",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Statement review",
+      "summary": "Claude agents searched for unintended interpretations of the definitions, focusing on the global function-field and surface cases.",
+      "url": "https://www.alphaxiv.org/abs/2612.outside-reading-openai-bsd-statement-files.pdf",
+      "published": "2026-12-20",
+      "dateLabel": "Report dated",
+      "evidence": [
+        "The report lists 11 compiled tests and 15 left unrun. The author discloses no specialist review."
+      ],
+      "related": []
+    },
+    "wildberger-grh": {
+      "title": "Do six versions of the same conjecture agree?",
+      "creator": "Tyler Wildberger",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The proposed equivalence covers six formulations of the generalized Riemann hypothesis for Dirichlet functions. It does not prove the conjecture.",
+      "url": "https://hexagonmath.org/2612.05378v1",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "The revision on page 1 lacks CrossLabGRHBridge.lean. Found the six-way statement at line 1630 in the later version linked here. Manuscript dated December 18."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05378v1",
+        "https://github.com/TWildberger/frontier-fc-bridges/tree/58fee3e22f32c673d5a0960830fd57a63a1e1145",
+        "https://github.com/TWildberger/frontier-fc-bridges/blob/1ca64644930596b41413d3ebc082e527e5219bfc/CrossLabGRHBridge.lean#L1630"
+      ]
+    },
+    "alpoge-17": {
+      "title": "Levent Alpöge at 17",
+      "creator": "Aparna R. Paul · Society for Science",
+      "categories": [
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Profile",
+      "summary": "Noam Elkies recalls the corrections Alpöge spotted in Harvard’s Math 55. Look at the last sentence in his Science Talent Search profile from 2010.",
+      "url": "https://www.societyforscience.org/blog/levent-alpoge/",
+      "published": "2026-12-18",
+      "dateLabel": "Published",
+      "evidence": [
+        "Earlier profile found today, including a photograph and an interview with his teacher."
+      ],
+      "related": []
+    },
+    "squared-697": {
+      "title": "Can doubling a rectangle save a square?",
+      "creator": "Vamshi Jandhyala",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A 697 × 611 rectangle and its double each need exactly 14 squares. Look for the tiny 4 × 4 piece. The September construction now has a matching lower bound.",
+      "url": "https://hexagonmath.org/2612.05432v1",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Checked all 425,867 cells and ran a separate spanning-tree test on 2,540,591 graphs from the same plantri generator. No matching ratio through 13 squares."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05432v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/tiling-697.svg",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/squared_rectangle.cpp",
+        "https://mathoverflow.net/a/515613"
+      ]
+    },
+    "sun-seventeen": {
+      "title": "Hilbert’s tenth problem over the rationals in 17 unknowns",
+      "creator": "Zhi-Wei Sun",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Sun proposes lowering the variable count from 27 to 17. The question concerns a single algorithm that can decide whether any such polynomial has a rational zero.",
+      "url": "https://hexagonmath.org/2612.05565v1",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Read Theorem 1.1 and the parameter count. A height inequality from OpenAI’s Vojta preprint is one of the inputs."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05565v1"
+      ]
+    },
+    "nonsquare-quadruples": {
+      "title": "Multiply any two, then add seven",
+      "creator": "Goran Dražić",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Try 1, 18, 29 and 93. The paper proposes that only finitely many quadruples work for each fixed nonsquare integer shift.",
+      "url": "https://hexagonmath.org/2612.05536v1",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "The six square roots are 5, 6, 10, 23, 41 and 52. The AI-assisted general argument awaits full human review."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05536v1"
+      ]
+    },
+    "ramsey-odd": {
+      "title": "Fixed odd cycle, growing clique",
+      "creator": "Jie Ma, Dhruv Mubayi and Fulin Yang",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The authors propose matching exponents for odd cycles against cliques. For a cycle of length five their exponent is 3/2.",
+      "url": "https://hexagonmath.org/2612.05532v1",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Read the main claim and the disclosure crediting GPT-6.3 Astra with the proof. The overnight Ramsey result had a different range of parameters."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05532v1"
+      ]
+    },
+    "li-fixed-residue": {
+      "title": "An exponent of 0.50025 for a fixed residue",
+      "creator": "Runbo Li",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed step past the square root in the distribution of primes. The nonzero residue must stay fixed as the modulus varies.",
+      "url": "https://hexagonmath.org/2612.05578v1",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Proposition 2.4 cites a Claude-generated estimate. The Hexagon source listing supplies the manuscript and bibliography. I could not verify the separate input."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05578v1",
+        "https://hexagonmath.org/api/v1/works/2612.05578v1/source"
+      ]
+    },
+    "voyager-ada": {
+      "title": "Voyager begins with GPT-Ada",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Program announcement",
+      "summary": "OpenAI announced a partnership program giving selected organizations access to experimental AI capabilities. The initial model is GPT-Ada.",
+      "url": "https://openai.com/index/voyager/",
+      "published": "2026-12-21",
+      "dateLabel": "Published",
+      "evidence": [
+        "The system card describes an invitation-only preview. Partner accounts and demonstrations are first-party evidence."
+      ],
+      "related": [
+        "https://deploymentsafety.openai.com/gpt-ada",
+        "https://openai.com/index/gpt-ada-physics/"
+      ]
+    },
+    "ada-cosmos": {
+      "title": "If an extra dimension stretches, will it spring back?",
+      "creator": "G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A model of accelerated cosmic expansion in M-theory puts earlier ideas together with help from GPT-Ada. Stability is the central test.",
+      "url": "https://arxiv.org/abs/2612.30255",
+      "published": "2026-12-18",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "The preprint states assumptions about local sources. The December 21 announcement names the AI model. No observational test here."
+      ],
+      "related": [
+        "https://openai.com/index/gpt-ada-physics/"
+      ]
+    },
+    "ada-mirror": {
+      "title": "A grid for space, a continuous clock for particles",
+      "creator": "Nathaniel Craig",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "How do you prevent unwanted mirror particles from altering a calculation? Craig describes two ways of arranging the interactions.",
+      "url": "https://cdn.openai.com/pdf/e30847dd-30ae-4b10-94c2-d0797c97be47/hamiltonian-formulation-of-chiral-lattice-gauge-theories.pdf",
+      "published": "2026-12-21",
+      "dateLabel": "Announced",
+      "evidence": [
+        "Read the abstract alongside OpenAI’s account. A full real-time Standard Model simulation remains a goal."
+      ],
+      "related": [
+        "https://openai.com/index/gpt-ada-physics/"
+      ]
+    },
+    "constitution-v2": {
+      "title": "When should one AI agent question another?",
+      "creator": "Anthropic",
+      "categories": [
+        "ai-society",
+        "ai-research"
+      ],
+      "format": "Training guidance",
+      "summary": "Claude’s revised constitution discusses working with other agents, including other copies of Claude, and seeking human approval as a project evolves.",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "published": "2026-12-21",
+      "dateLabel": "Published",
+      "evidence": [
+        "The announcement distinguishes training goals from observed behavior. No measurements of compliance in long projects."
+      ],
+      "related": []
     }
   },
   "undated": [
