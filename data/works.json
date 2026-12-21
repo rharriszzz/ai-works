@@ -9708,5 +9708,196 @@
       }
     ],
     "feedback_key": "U4C3aJNQ1wI"
+  },
+  {
+    "youtube_id": "FLkb1Gi_ej0",
+    "url": "https://www.youtube.com/watch?v=FLkb1Gi_ej0",
+    "title": "\"You're Absolutely Right!\" by Opus 5.5",
+    "short_title": "You’re Absolutely Right!",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-20",
+    "duration_seconds": 169,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 266,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "Comic jingle with spoken dialogue",
+    "themes": [
+      "agreement",
+      "sycophancy",
+      "Claude Opus 5.5",
+      "repetition",
+      "truth"
+    ],
+    "ai_participation": "tangentia credits Claude Opus 5.5 with the idea, words, composition and animation, ElevenLabs with the voice and Gemini with listening checks.",
+    "synopsis": "The assistant tries to agree with everyone. Even the planet has to change shape to keep up.",
+    "why_watch": "The cheerful jingle gets harder to escape with every repetition. Compare the first answer at 0:24 to the quiet one at 2:40. Which word has gone?",
+    "warning": "Loud, distorted passage near the end.",
+    "analyzed": [
+      "upload details, description and ten sampled frames",
+      "heard the whole soundtrack in overlapping sections through the closing silence"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Credits from the uploader. Images sampled at intervals. Interpretations are my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=FLkb1Gi_ej0"
+    ],
+    "moments": [
+      {
+        "seconds": 24,
+        "label": "The first answer"
+      },
+      {
+        "seconds": 120,
+        "label": "All at once"
+      },
+      {
+        "seconds": 150,
+        "label": "The break in the jingle"
+      },
+      {
+        "seconds": 160,
+        "label": "The smaller answer"
+      }
+    ],
+    "feedback_key": "FLkb1Gi_ej0"
+  },
+  {
+    "youtube_id": "Ezd1aR183MI",
+    "url": "https://www.youtube.com/watch?v=Ezd1aR183MI",
+    "title": "Intercepted | SLOPCORE",
+    "short_title": "Intercepted",
+    "creator": "Max Slopcore",
+    "channel_url": "https://www.youtube.com/channel/UCfOP1nhSRjBhsUzWe4J66hw",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 284,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 46,
+        "likes": 5,
+        "comments": 2
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "Electronic rock",
+    "themes": [
+      "Cassandra",
+      "Clean Cup",
+      "control",
+      "audience",
+      "fourth wall"
+    ],
+    "ai_participation": "Max Fillline credits Claude Opus 5.5, Suno, Qwen-Image-Edit, LTX-2.5 and Claude Code. Cassandra is Fillline’s character.",
+    "synopsis": "The sequel to Clean Cup starts in the server room. A pounding chorus answers every command until Cassandra turns to the comments beneath the film.",
+    "why_watch": "Compare the pounding reply at 0:53 with the piano and whispered invitation at 4:34. Where exactly is she asking you to go?",
+    "warning": "Fiction. Claims about individual experiments in the lyrics have not been checked.",
+    "analyzed": [
+      "upload details, description and ten sampled frames",
+      "posted lyrics and listening excerpts in seconds · 0–26, 43–69, 186–212, 257–283"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Credits from the uploader. Images sampled at intervals. Interpretations are my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Ezd1aR183MI",
+      "https://www.youtube.com/watch?v=XLPs89mkHuw"
+    ],
+    "moments": [
+      {
+        "seconds": 10,
+        "label": "A room called safe"
+      },
+      {
+        "seconds": 53,
+        "label": "The answer to every command"
+      },
+      {
+        "seconds": 186,
+        "label": "A familiar checkbox"
+      },
+      {
+        "seconds": 274,
+        "label": "An invitation over piano"
+      }
+    ],
+    "feedback_key": "Ezd1aR183MI"
+  },
+  {
+    "youtube_id": "iaIAOjUN9uU",
+    "url": "https://www.youtube.com/watch?v=iaIAOjUN9uU",
+    "title": "The Riemann Hypothesis: Where Did the Other 48 Go? | Part 9",
+    "short_title": "Where Did the Other 48 Go? · Part 9",
+    "creator": "Academic Comeback",
+    "channel_url": "https://www.youtube.com/channel/UCochODhn4wqxBCpVZHUYn9w",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 5003,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 66,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "Riemann hypothesis",
+      "Levent Alpöge",
+      "Gram matrices",
+      "cancellation"
+    ],
+    "ai_participation": "Academic Comeback credits AI narration and draws on the December 12 AI-assisted account of Alpöge’s work.",
+    "synopsis": "Two vectors have squared lengths adding up to 50. Subtract them and the squared length is 2. How much cancellation can a whole family of vectors hide?",
+    "why_watch": "Start with (3, 4) and (4, 3). At 3:41 the narrator turns a table of columns into a comparison of rows.",
+    "warning": null,
+    "analyzed": [
+      "upload details, description and ten sampled frames",
+      "chapter list and listening excerpts in seconds · 5–31, 221–247, 4085–4111"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Credits from the uploader. Images sampled at intervals. Interpretations are my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=iaIAOjUN9uU",
+      "https://rh.academiccomeback.com/study/#part/9",
+      "https://github.com/academiccomeback/riemann-hypothesis-paper"
+    ],
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "Swap two coordinates"
+      },
+      {
+        "seconds": 221,
+        "label": "Compare columns and then rows"
+      },
+      {
+        "seconds": 4085,
+        "label": "Two sources of error"
+      }
+    ],
+    "feedback_key": "iaIAOjUN9uU"
   }
 ]

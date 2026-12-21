@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[Sunday night into December 21 · Two questions from 1277 and a tournament for 64](reports/overnight-2026-12-21.md)** · [BSD in action](https://rharriszzz.github.io/ai-works/#entry=khawwam) · [Check all 1,953 cycles](tools/tournament_64.py) · [Two videos in 7:33](reports/overnight-2026-12-21.md#two-videos-in-733)
+
 **[December 20 evening · A sixth MIT check, two curves that change a sphere and a 36-digit puzzle](reports/evening-2026-12-20.md)** · [BSD in 9:39](https://www.youtube.com/watch?v=ErM6EZNoC64) · [Two diagrams](https://hexagonmath.org/pdf/2612.04956v1#page=2) · [Three videos in 11:26](reports/evening-2026-12-20.md#three-new-picks-in-1126)
 
 **[December 20 · When the chorus stops being reassuring](reports/after-hold-still-2026-12-20.md)** · [Leave It with Me](https://www.youtube.com/watch?v=coWRPekk1Gs) · [Accept All](https://www.youtube.com/watch?v=eXqCFsJS6XE) · [Run It Again](https://www.youtube.com/watch?v=NgRkyAIJx5s) · Three songs in 11:03.
@@ -44,7 +46,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 20, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 515 distinct entries. Of these, 454 come from 47 documented days, including 156 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 21, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 529 distinct entries. Of these, 468 come from 48 documented days, including 159 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -52,7 +54,7 @@ December 20, 2026 · The public calendar combines all five subjects. The [report
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 182 unique uploads, comprising 160 arts entries and twenty-two presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 192 unique uploads, comprising 166 arts entries and 26 presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
@@ -124,3 +126,5 @@ After each research session, update the snapshot, append a dated entry with evid
 - **December 20, interview.** [Sawhney and Sellke](reports/sawhney-sellke-2026-12-20.md) describe the follow-up question that linked two of OpenAI’s August results. The September recording has ten time links under Mathematics, AI research and AI and society.
 - **December 20, listening.** [Three songs after Hold Still](reports/after-hold-still-2026-12-20.md) adds Florian Wilk’s *Leave It with Me* and follows the complete soundtracks of *Accept All* and *Run It Again* in sections. Compare the promises made in the first and last refrains.
 - **December 20, evening.** [The sixth MIT check](reports/evening-2026-12-20.md) brings the count to 48. Two searches agree that the shortest binary counterexamples to Conjecture 15 have length 36 and differ only by a digit swap. Also checked 24 input traces and the expected number of errors in tangentia’s forecast film.
+
+- **December 21, overnight.** [Two questions from 1277](reports/overnight-2026-12-21.md) compares the published Lean audit with OpenAI’s source and the status of actual execution. [A separate program](tools/tournament_64.py) confirms every pair of rounds in Yuu’s tournament forms a single cycle. Three uploads and eleven readings across all five subjects.

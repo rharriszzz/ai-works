@@ -1644,6 +1644,45 @@
         "2zmVA9vK_V0",
         "qJI-P9Xf4v0"
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Two questions from 1277 and a tournament for 64",
+      "path": "reports/overnight-2026-12-21.md",
+      "recommendations": [
+        "FLkb1Gi_ej0",
+        "Ezd1aR183MI",
+        "iaIAOjUN9uU"
+      ],
+      "updates": [
+        "khawwam",
+        "tournament-64",
+        "ramsey-cycle-short",
+        "triangle-bsd",
+        "positive-bsd-goel",
+        "packing-strict",
+        "erdos-69-words",
+        "refuto",
+        "bell-self-test",
+        "lessons-ten-minutes",
+        "thirty-birds"
+      ],
+      "references": [
+        "bsd-sutherland",
+        "erdos-69-hong",
+        "XLPs89mkHuw",
+        "ErM6EZNoC64"
+      ],
+      "notes": {
+        "bsd-sutherland": "Still 48 passes across six challenges. Sussman’s application uses the same OpenAI source tree under lean/OAI.",
+        "erdos-69-hong": "Hong has posted two more arguments, including a local result on binary patterns.",
+        "XLPs89mkHuw": "The sequel Intercepted begins in Cassandra’s server room.",
+        "ErM6EZNoC64": "Compare Sunday’s triangle of area 6 with the rational example for 5."
+      },
+      "route": [
+        "FLkb1Gi_ej0",
+        "Ezd1aR183MI"
+      ]
     }
   ],
   "items": {
@@ -6559,6 +6598,224 @@
         "NASA’s December 20 feature uses observations from December 2024 to December 2025."
       ],
       "related": []
+    },
+    "khawwam": {
+      "title": "Two questions from 1277 and a new use for BSD",
+      "creator": "Jacob Sussman",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Can a given positive rational be written as a cube plus a square, or as two cubes, using positive rationals? Sussman reports connecting both decisions in Lean to OpenAI’s proof of the rank conjecture.",
+      "url": "https://hexagonmath.org/2612.05289v2",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Read the audit for both statements. The Lean source tree under lean/OAI matches MIT’s revision. The author reports no completed run or speed bound, even for 3/8."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05289v2",
+        "https://github.com/jacobalansussman/al-khawwam-lean",
+        "https://github.com/jacobalansussman/al-khawwam-lean/blob/cfcb1af405f1f5de7dcb9c8e0621117e6c791f53/verification/logs/FinalIntegrationAudit.log"
+      ]
+    },
+    "tournament-64": {
+      "title": "A tournament for 64 players",
+      "creator": "Yuu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In a round robin, pick any two rounds and alternate between opponents. You will meet all 64 players before returning to the start. Table 1 gives the first round.",
+      "url": "https://hexagonmath.org/2612.05220v2",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "An independent calculation checked 2,016 distinct matches and all 1,953 pairs of rounds. This verifies the construction at 64. The general conjecture remains open."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05220v2",
+        "https://hexagonmath.org/pdf/2612.05220v2#page=2",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/tournament_64.py"
+      ]
+    },
+    "ramsey-cycle-short": {
+      "title": "A cycle, a clique and 3,099 cases avoided",
+      "creator": "Yaojun Chen, Yanbo Zhang and Yunqing Zhang",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "The authors propose an eight-page proof of the cycle–clique Ramsey theorem. Getting one extra vertex in a clique in the main case saves the final computer check.",
+      "url": "https://arxiv.org/abs/2612.30807v1",
+      "published": "2026-12-18",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "Checked the page counts, the outline on page 2 and the 3,099 cases in OpenAI’s 41-page September manuscript. No full proof review."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.30807v1",
+        "https://github.com/openai/math/tree/main/preprints/Cycle-clique-Ramsey-numbers-September-25-2026"
+      ]
+    },
+    "triangle-bsd": {
+      "title": "Which numbers can be the area of a rational right triangle?",
+      "creator": "Jacob Sussman, sponsor",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For squarefree positive integers with remainder 5, 6 or 7 modulo 8, the paper formalizes the existence of rational sides under weak BSD for the corresponding curve.",
+      "url": "https://hexagonmath.org/2612.05207v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Checked the theorem header and README. Weak BSD is an explicit assumption here. For area 5 try 3/2, 20/3 and 41/6."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05207v1",
+        "https://github.com/jacobalansussman/congruent-numbers-lean"
+      ]
+    },
+    "positive-bsd-goel": {
+      "title": "The rank question in positive characteristic",
+      "creator": "Dave Goel",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed rank equality and finiteness theorem for abelian varieties over finitely generated fields of positive characteristic. The field of rational numbers has characteristic zero.",
+      "url": "https://hexagonmath.org/2612.05102v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Footnote 2 describes the geometric inputs assumed by the formal verification. The manuscript’s claims go further than the checks."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05102v1",
+        "https://github.com/david44hello/paper_bsd-rank-tate-shafarevich-positive-characteristic/tree/v3"
+      ]
+    },
+    "packing-strict": {
+      "title": "A stricter density bound for irregular sphere packings?",
+      "creator": "Toru Tanaka, sponsor",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "An AI-generated argument claims a strict saving in the exponential rate even when sphere centers need not form a lattice. The size of the saving remains unspecified.",
+      "url": "https://hexagonmath.org/2612.05232v1",
+      "published": "2026-12-20",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Read the disclosure and inspected the formal statement. The sponsor reports Lean verification and no human technical review at submission."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05232v1",
+        "https://github.com/tomato414941/truth-mines/blob/e2f7f237d30e357facb1d7e07cbbb0070087f13e/TruthMines/SpherePackingArc/Main.lean"
+      ]
+    },
+    "erdos-69-words": {
+      "title": "Erdős 69 · How long until a binary pattern comes back?",
+      "creator": "C. M. Hong",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Two further proofs of irrationality. The second gives a proposed bound on gaps between appearances of any fixed string of bits in the signed sum.",
+      "url": "https://hexagonmath.org/2612.05315v1",
+      "published": "2026-12-21",
+      "dateLabel": "Listed on Hexagon · New York",
+      "evidence": [
+        "Compared the statements with Sunday’s two-page paper. A local lower bound on counts need not give the expected frequency in every window."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05315v1",
+        "https://hexagonmath.org/2612.05027v1"
+      ]
+    },
+    "refuto": {
+      "title": "Refuto · When 812 proofs miss a changed definition",
+      "creator": "Yifeng He and collaborators",
+      "categories": [
+        "ai-research",
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "Researchers deliberately weakened the definition of graph degeneracy at zero. All 812 theorems still checked. Which claims would actually detect the change?",
+      "url": "https://arxiv.org/abs/2612.29792v1",
+      "published": "2026-12-17",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "Read the experiment and its assumptions. The original definition was correct. This is a deliberate test of what the theorems constrain."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.29792v1"
+      ]
+    },
+    "bell-self-test": {
+      "title": "How much can a Bell experiment tell us about an unknown state?",
+      "creator": "Yunguang Han and Xingyuan Bu",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The authors propose self-tests for all pure entangled states in finite dimensions, allowing for complex conjugation. No extra observers are required.",
+      "url": "https://arxiv.org/abs/2612.30464v1",
+      "published": "2026-12-18",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "The theory uses exact probabilities. Rare outcomes can amplify experimental error. The authors credit ChatGPT for help with proof strategy and writing."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.30464v1"
+      ]
+    },
+    "lessons-ten-minutes": {
+      "title": "Ten minutes to prepare a sixth-grade math lesson",
+      "creator": "Jason Schweid, Peter Coe, Lisa Keller and Laurence Holt",
+      "categories": [
+        "ai-society",
+        "ai-research"
+      ],
+      "format": "Education study",
+      "summary": "In 28 of 40 comparisons coaches rated the AI-generated lesson at least as usable as its published counterpart for a beginning teacher.",
+      "url": "https://arxiv.org/abs/2612.31081v1",
+      "published": "2026-12-18",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "Fourteen coaches participated. The reported 95% interval is 55–83%. Two authors work for the developer. No measure of student learning."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.31081v1"
+      ]
+    },
+    "thirty-birds": {
+      "title": "Thirty birds and Dedekind’s missing numbers",
+      "creator": "Kiumars Kaveh and Vijay M. Patankar",
+      "categories": [
+        "mathematics",
+        "arts"
+      ],
+      "format": "Mathematical essay",
+      "summary": "In Attar’s Persian poem the birds are looking for a king. Their discovery offers an analogy for representing a missing number by a set of familiar ones.",
+      "url": "https://arxiv.org/abs/2612.30941v1",
+      "published": "2026-12-18",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "Read the opening story and the comparison of ideals with Dedekind cuts. This is an expository essay."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.30941v1"
+      ]
     }
   },
   "undated": [

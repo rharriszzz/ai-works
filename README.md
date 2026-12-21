@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[Sunday night into December 21 · Two questions from 1277 and a tournament for 64](reports/overnight-2026-12-21.md)** · [BSD in action](https://rharriszzz.github.io/ai-works/#entry=khawwam) · [Check all 1,953 cycles](tools/tournament_64.py) · [Two videos in 7:33](reports/overnight-2026-12-21.md#two-videos-in-733)
+
 **[December 20 evening · A sixth MIT check, two curves that change a sphere and a 36-digit puzzle](reports/evening-2026-12-20.md)** · [BSD in 9:39](https://www.youtube.com/watch?v=ErM6EZNoC64) · [Two diagrams](https://hexagonmath.org/pdf/2612.04956v1#page=2) · [Three videos in 11:26](reports/evening-2026-12-20.md#three-new-picks-in-1126)
 
 **[December 20 · When the chorus stops being reassuring](reports/after-hold-still-2026-12-20.md)** · [Leave It with Me](https://www.youtube.com/watch?v=coWRPekk1Gs) · [Accept All](https://www.youtube.com/watch?v=eXqCFsJS6XE) · [Run It Again](https://www.youtube.com/watch?v=NgRkyAIJx5s) · Three songs in 11:03.

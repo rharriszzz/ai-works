@@ -579,5 +579,15 @@
     ],
     "route": "38 regular feeds, 115 with the wider channel list, Hexagon API, arXiv number theory listing, MIT, OpenAI, Clay, Alpöge, ESA and NASA.",
     "limits": "Compared 48 logs and six timelines. Two local palindrome searches, 24 prime traces and 26 forecast probabilities. No Lean replay. Selected audio and frames for five videos."
+  },
+  "overnight_2026_12_21": {
+    "report": "reports/overnight-2026-12-21.md",
+    "added_video_ids": [
+      "FLkb1Gi_ej0",
+      "Ezd1aR183MI",
+      "iaIAOjUN9uU"
+    ],
+    "route": "December 21 arXiv listings, 254 Hexagon listings, MIT, OpenAI, Clay, ESA and direct YouTube channel checks after feed errors.",
+    "limits": "Checked every pairing and two-round cycle in the K64 schedule, read the audit for the two 1277 problems and compared the OpenAI source trees. No Lean rerun. Heard the jingle in sections and excerpts of the other two uploads. Sampled video frames."
   }
 }
