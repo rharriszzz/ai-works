@@ -601,5 +601,14 @@
     ],
     "route": "115 feeds including the 38 regular sources, 272 additional Hexagon listings, OpenAI, Anthropic, MIT, Clay, Alpöge, Arianespace and ESA.",
     "limits": "Listened to both featured songs throughout in sections and three other uploads in excerpts. Sampled ten frames apiece. Checked the tiling with independent determinant code and the same graph generator. Read formal statements and verdicts without running Lean."
+  },
+  "late_afternoon_2026_12_21": {
+    "report": "reports/late-afternoon-2026-12-21.md",
+    "added_video_ids": [
+      "K7enIJzQWcE",
+      "4gsmmg3MSFk"
+    ],
+    "route": "All 115 feeds, original Hexagon papers, pinned geometry and graph data, MIT, Clay, Quanta, OpenAI, Fermat records, ESA and Arianespace.",
+    "limits": "Ten frames and three listening intervals per video. Checked two decks of cards, the octagon margin, tile placement, a 27-vertex example and triple coverage. No Lean or SAT replay. Alpöge search limited to indexed material."
   }
 }

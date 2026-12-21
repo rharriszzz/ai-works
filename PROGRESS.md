@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 21 late afternoon · An octagon beats the bound, and every one of 351 changes fails](reports/late-afternoon-2026-12-21.md)** · [Two decks](reports/late-afternoon-2026-12-21.md#same-number-of-edges-different-pictures) · [Two voices in 14:45](reports/late-afternoon-2026-12-21.md#two-voices-in-1445) · [Fermat](https://rharriszzz.github.io/ai-works/#entry=flt-speedrun) · [New launch time](https://rharriszzz.github.io/ai-works/#entry=metop-sgb1)
+
 **[December 21 afternoon · A shorter Fermat proof, a new look inside BSD and Nick Johnson’s stand-in for a senator](reports/afternoon-2026-12-21.md)** · [Two songs in 6:06](reports/afternoon-2026-12-21.md#two-songs-in-606) · [The 14 squares](reports/tiling-697.svg) · [Fermat scores](https://andrewvsutherland2.github.io/FLTspeedrun/)
 
 **[Sunday night into December 21 · Two questions from 1277 and a tournament for 64](reports/overnight-2026-12-21.md)** · [BSD in action](https://rharriszzz.github.io/ai-works/#entry=khawwam) · [Check all 1,953 cycles](tools/tournament_64.py) · [Two videos in 7:33](reports/overnight-2026-12-21.md#two-videos-in-733)
@@ -48,7 +50,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 21, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 549 distinct entries. Of these, 488 come from 48 documented days, including 164 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 21, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 558 distinct entries. Of these, 497 come from 48 documented days, including 166 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -131,3 +133,5 @@ After each research session, update the snapshot, append a dated entry with evid
 
 - **December 21, overnight.** [Two questions from 1277](reports/overnight-2026-12-21.md) compares the published Lean audit with OpenAI’s source and the status of actual execution. [A separate program](tools/tournament_64.py) confirms every pair of rounds in Yuu’s tournament forms a single cycle. Three uploads and eleven readings across all five subjects.
 - **December 21, afternoon.** [Fermat, BSD and a new Nick Johnson song](reports/afternoon-2026-12-21.md) adds five uploads and fifteen readings. The [tiling calculation](tools/squared_rectangle.cpp) uses exact determinants on 2,540,591 graphs. Both opening songs were heard in full in sections.
+
+- **December 21, late afternoon.** [The octagon, 351 changes and two voices](reports/late-afternoon-2026-12-21.md) adds seven reading entries and two videos. The [finite checks](tools/late21_checks.py) cover two decks, the octagon margin, 9,513 tiles, the book example and 560 trios. Arianespace postponed the flight to Tuesday. Quanta’s interviews add context for BSD.

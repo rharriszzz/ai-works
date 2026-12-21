@@ -1720,15 +1720,52 @@
         "khawwam"
       ],
       "notes": {
-        "metop-sgb1": "Arianespace and ESA still target December 21 at 7:36 p.m. Eastern.",
+        "metop-sgb1": "The Monday target given at this check was superseded later the same afternoon.",
         "bsd-sutherland": "Still 48 passes across six challenges. See Eto on the dependency structure inside the rank proof.",
         "ramsey-cycle-short": "The new odd-cycle result fixes the cycle length while the clique grows.",
         "LQlMVAPjGEU": "Compare the role of consent here with representation in Johnson’s new political parody.",
-        "khawwam": "Compare two special equations with the general algorithm Sun’s new paper considers."
+        "khawwam": "Compare two special equations with the general algorithm Sun’s new paper considers.",
+        "flt-speedrun": "At the afternoon check the two records were 32,565,172 beyond Mathlib and 157,699,921 including dependencies."
       },
       "route": [
         "_-LmruYasTk",
         "VRGHsVae8Pw"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "An octagon beats the bound, and every one of 351 changes fails",
+      "path": "reports/late-afternoon-2026-12-21.md",
+      "recommendations": [
+        "K7enIJzQWcE",
+        "4gsmmg3MSFk"
+      ],
+      "updates": [
+        "same-edge-counts",
+        "octagon-turan",
+        "books-28",
+        "squares-disjoint",
+        "cover-16-7-3",
+        "quanta-bsd",
+        "hadfield-unique",
+        "flt-speedrun"
+      ],
+      "corrections": [
+        "metop-sgb1"
+      ],
+      "references": [
+        "bsd-sutherland",
+        "squared-697"
+      ],
+      "notes": {
+        "flt-speedrun": "xuanji reduced the total including Mathlib by 3.20%. The main board is unchanged.",
+        "metop-sgb1": "Weather postponement to Tuesday, December 22 at 7:36 p.m. Eastern.",
+        "bsd-sutherland": "The six sets of eight checks are unchanged. See Quanta for mathematicians’ early reactions.",
+        "squared-697": "Compare fixing the rectangle with fixing the inventory of square tiles."
+      },
+      "route": [
+        "K7enIJzQWcE",
+        "4gsmmg3MSFk"
       ]
     }
   ],
@@ -6232,16 +6269,18 @@
         "science"
       ],
       "format": "Live coverage",
-      "summary": "High-altitude winds delayed Ariane 6 again. The new target for MetOp-SG-B1 is Monday, December 21 at 7:36 p.m. Eastern.",
+      "summary": "High winds aloft delayed Ariane 6 again. The latest target is Tuesday, December 22 at 7:36 p.m. Eastern, or December 23 at 00:36 UTC.",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "published": "2026-12-20",
+      "published": "2026-12-21",
       "dateLabel": "Updated by ESA",
       "evidence": [
         "Earlier schedule, superseded · ESA lists 01:10 and 01:36 CET on December 20. The schedule can change.",
-        "December 20 update · ESA lists December 22 at 01:36 CET. Check again before watching."
+        "December 20 update · ESA lists December 22 at 01:36 CET. Check again before watching.",
+        "December 21 late afternoon · ESA and Arianespace agree on the new Tuesday target. Check before watching."
       ],
       "related": [
-        "https://www.youtube.com/watch?v=KctsOOi_jis"
+        "https://www.youtube.com/watch?v=KctsOOi_jis",
+        "https://newsroom.arianespace.com/flight-va272-launch-rescheduled-543329/?lang=eng"
       ]
     },
     "webb-hebe": {
@@ -6872,16 +6911,18 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "At record 20 the main proof used 32,565,172 canonical bytes beyond Mathlib. That is 53.52% below the original and 3.99% below Sunday’s final seed. The second board counts library dependencies too.",
+      "summary": "The library-inclusive record fell to 152,657,982 bytes, down 5,041,939. The main board still stands at 32,565,172 bytes beyond a fixed library.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
       "evidence": [
-        "Checked the score components and reported passes in both lists and the record 20 verdict. A lower byte count need not imply a more readable argument. Scores change."
+        "Checked the score components and reported passes in both lists and the record 20 verdict. A lower byte count need not imply a more readable argument. Scores change.",
+        "Compared both record lists and the axioms record 20 release. Recalculated byte totals and checked the reported passes. No kernel rerun."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/16"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/16",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0020"
       ]
     },
     "eto-bsd": {
@@ -7151,6 +7192,143 @@
         "The announcement distinguishes training goals from observed behavior. No measurements of compliance in long projects."
       ],
       "related": []
+    },
+    "octagon-turan": {
+      "title": "A regular octagon beats the conjectured limit",
+      "creator": "D. V. Gorbachev",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Slide two half-size octagons past each other. The volume under their fractional overlap is a quarter of the original area. Gorbachev reports a positive definite function that exceeds it by more than 10⁻¹¹ at unit inradius.",
+      "url": "https://hexagonmath.org/2612.05609v1",
+      "published": "2026-12-21",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "The author credits GPT-6.3 Astra and reports checking the proof. I verified the last numerical margin. Fourier positivity and the full proof need independent review."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05609v1#page=5",
+        "https://arxiv.org/pdf/2510.10172#page=2"
+      ]
+    },
+    "books-28": {
+      "title": "Change one of 351 pairs and a book appears",
+      "creator": "Christopher Hamilton",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Does a colouring of all pairs force four red triangles sharing an edge or ten blue triangles sharing an edge? The paper claims the threshold is 28 vertices.",
+      "url": "https://hexagonmath.org/2612.05623v1",
+      "published": "2026-12-21",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "I checked the 27-vertex example from yowayani517. Each single colour change creates a forbidden book. I have not rerun the exclusion at 28."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/late21_checks.py",
+        "https://github.com/hamiltoneyeinc/book-ramsey-b410"
+      ]
+    },
+    "squares-disjoint": {
+      "title": "One square of every size, several rectangles",
+      "creator": "Sinity with OpenAI Codex and Claude",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Can the squares from 1 through n tile several rectangles without any singleton group? The paper claims yes for all sufficiently large n. A removable square on the end of a rectangle can fill a gap elsewhere.",
+      "url": "https://hexagonmath.org/2612.05604v1",
+      "published": "2026-12-21",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "I checked all 9,513 tile placements in 283 square patterns and three donor boards. The full existence proof and least possible n are separate questions."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/late21_checks.py",
+        "https://github.com/Sinity/consecutive-squares",
+        "https://mathoverflow.net/questions/332294"
+      ]
+    },
+    "cover-16-7-3": {
+      "title": "Sixteen people, seven seats and all 560 trios",
+      "creator": "Eric Dwares",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "R. Belic found a schedule with 24 meetings in 1998. A new paper claims that no schedule of 23 can cover every trio.",
+      "url": "https://hexagonmath.org/2612.05611v1",
+      "published": "2026-12-21",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "I checked coverage and multiplicities. 349 triples occur exactly once. I did not replay the computer-assisted lower bound."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/late21_checks.py",
+        "https://doi.org/10.5281/zenodo.25500168"
+      ]
+    },
+    "quanta-bsd": {
+      "title": "What do number theorists make of the BSD method?",
+      "creator": "Konstantin Kakaes · Quanta Magazine",
+      "categories": [
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Interview report",
+      "summary": "Samit Dasgupta and Bartosz Naskręcki discuss the originality of arithmetic tensor geometry. Look for the link to communication complexity.",
+      "url": "https://www.quantamagazine.org/updates/transformation/openai-claims-another-millennium-prize-problem/",
+      "published": "2026-12-21",
+      "dateLabel": "Published",
+      "evidence": [
+        "Expert impressions of a method while the detailed mathematics is still being studied. MIT reports 48 passes on six formal statements. Clay still lists BSD as unsolved."
+      ],
+      "related": [
+        "https://math.mit.edu/~drew/openai-bsd/",
+        "https://www.claymath.org/millennium-problems/"
+      ]
+    },
+    "hadfield-unique": {
+      "title": "Unique Games without repeating the last game",
+      "creator": "Stuart Hadfield",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Hadfield separates what each decoder can infer from its own message. Stronger detection of noise is meant to dispense with a repetition step in OpenAI’s proof.",
+      "url": "https://hexagonmath.org/2612.05593v1",
+      "published": "2026-12-21",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Read the statement and outline. I have not independently checked the reduction."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05593v1#page=1"
+      ]
+    },
+    "same-edge-counts": {
+      "title": "Two decks, identical edge counts, different pictures",
+      "creator": "Tuomas Peronvuo",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Two preprints",
+      "summary": "Draw with replacement from 1223 or 1123. Link each card to later smaller ones. Both decks give the same distribution of edge totals at every sample size. Two disjoint pairs occur twice as often with the first deck in four draws.",
+      "url": "https://hexagonmath.org/2612.05633v1",
+      "published": "2026-12-21",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Checked the reversal argument and all 256 four-draw outcomes per deck. The companion result on two-step graphons is a separate claim."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05633v1#page=2",
+        "https://hexagonmath.org/2612.05632v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/late21_checks.py"
+      ]
     }
   },
   "undated": [

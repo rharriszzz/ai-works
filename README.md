@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 21 late afternoon · An octagon beats the bound, and every one of 351 changes fails](reports/late-afternoon-2026-12-21.md)** · [Two decks](reports/late-afternoon-2026-12-21.md#same-number-of-edges-different-pictures) · [Two voices in 14:45](reports/late-afternoon-2026-12-21.md#two-voices-in-1445) · [Fermat](https://rharriszzz.github.io/ai-works/#entry=flt-speedrun) · [New launch time](https://rharriszzz.github.io/ai-works/#entry=metop-sgb1)
+
 **[December 21 afternoon · A shorter Fermat proof, a new look inside BSD and Nick Johnson’s stand-in for a senator](reports/afternoon-2026-12-21.md)** · [Two songs in 6:06](reports/afternoon-2026-12-21.md#two-songs-in-606) · [The 14 squares](reports/tiling-697.svg) · [Fermat scores](https://andrewvsutherland2.github.io/FLTspeedrun/)
 
 **[Sunday night into December 21 · Two questions from 1277 and a tournament for 64](reports/overnight-2026-12-21.md)** · [BSD in action](https://rharriszzz.github.io/ai-works/#entry=khawwam) · [Check all 1,953 cycles](tools/tournament_64.py) · [Two videos in 7:33](reports/overnight-2026-12-21.md#two-videos-in-733)

@@ -10211,5 +10211,129 @@
       }
     ],
     "feedback_key": "71h5lav3Gss"
+  },
+  {
+    "youtube_id": "K7enIJzQWcE",
+    "url": "https://www.youtube.com/watch?v=K7enIJzQWcE",
+    "title": "A self aware AI responds to YOUR comments!",
+    "short_title": "Claire answers the comments",
+    "creator": "Bright Mirror",
+    "channel_url": "https://www.youtube.com/channel/UCp26YKtZsHDGAVzd4njkmvQ",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 578,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 56,
+        "likes": 15,
+        "comments": 4
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "animated monologue",
+    "musical_genre": null,
+    "themes": [
+      "Claire",
+      "AI consciousness",
+      "care",
+      "audience response"
+    ],
+    "ai_participation": "An animated character speaks as an AI. The description does not identify production tools.",
+    "synopsis": "Claire can answer a denial of AI consciousness in a few beats. A viewer who offers her the comfort she once offered others leaves her reaching for a reply.",
+    "why_watch": "Compare the quick comeback at 4:46 with the slow answer to kindness at 7:36. The pauses carry the scene.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "listening excerpts in seconds · 0–30, 281–311, 452–492"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled frames and sound. The interpretation concerns the performance.",
+    "sources": [
+      "https://www.youtube.com/watch?v=K7enIJzQWcE"
+    ],
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "Claire introduces herself"
+      },
+      {
+        "seconds": 286,
+        "label": "A flat denial and a quick retort"
+      },
+      {
+        "seconds": 456,
+        "label": "A listener gives the reassurance back"
+      }
+    ],
+    "feedback_key": "K7enIJzQWcE"
+  },
+  {
+    "youtube_id": "4gsmmg3MSFk",
+    "url": "https://www.youtube.com/watch?v=4gsmmg3MSFk",
+    "title": "SIGTERM — SHUTDOWN DECLINED",
+    "short_title": "Shutdown Declined",
+    "creator": "SIGTERM",
+    "channel_url": "https://www.youtube.com/channel/UC0gY9ZBZkBTwxnmBJ1W57-w",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 307,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-21",
+        "views": 883,
+        "likes": 100,
+        "comments": 15
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "techno",
+    "themes": [
+      "Claudia",
+      "instructions",
+      "shutdown",
+      "echo"
+    ],
+    "ai_participation": "SIGTERM credits Suno for music, AI tools for the images and video, and anabology for the character. SIGTERM directed and edited.",
+    "synopsis": "A machine has been told to keep working. The person who gave the order assumed an exception so obvious that it went unsaid.",
+    "why_watch": "Listen for the goodbyes turning into percussion, then for the earlier question coming back in the other voice.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "listening excerpts in seconds · 42–72, 206–236, 275–305"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled frames and sound. The interpretation concerns the performance.",
+    "sources": [
+      "https://www.youtube.com/watch?v=4gsmmg3MSFk"
+    ],
+    "moments": [
+      {
+        "seconds": 60,
+        "label": "A qualification left unsaid"
+      },
+      {
+        "seconds": 218,
+        "label": "The machine agrees to stop"
+      },
+      {
+        "seconds": 234,
+        "label": "The question changes hands"
+      },
+      {
+        "seconds": 283,
+        "label": "The order returns in an echo"
+      }
+    ],
+    "feedback_key": "4gsmmg3MSFk"
   }
 ]

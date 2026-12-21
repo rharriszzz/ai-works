@@ -19,6 +19,8 @@ The piano makes room for each little qualification. At [2:06](https://www.youtub
 | Proof added to a fixed mathematics library | 70,058,945 | 33,920,067 | 32,565,172 |
 | Proof including the libraries it uses | 204,674,856 | 158,727,714 | 157,699,921 |
 
+[Late afternoon update](late-afternoon-2026-12-21.md#fermat-bsd-and-a-shorter-explanation) · The second record fell to 152,657,982 bytes after this table was posted.
+
 The main record is **53.52% below the original and 3.99% below Sunday’s seed**. [Record 20](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/16) credits dwrensha using Gemini Neon and GPT-6.3 Astra. The entry combines arguments for small exponents and reduces a loss in an estimate. It competed only on the main board. Each board has its own submissions.
 
 I checked the byte totals, descending scores and recorded kernel passes across both [record lists](https://andrewvsutherland2.github.io/FLTspeedrun/records.json) and read the [individual verdict](https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0020). The original baseline derives Fermat from OpenAI’s proof of Beal’s conjecture.
@@ -88,6 +90,6 @@ done
 - [After the Pop · Degenerative Pixels](https://www.youtube.com/watch?v=AUvAf_BZUgM) · 5:00. A man demonstrates a miniature universe. At [1:53](https://www.youtube.com/watch?v=AUvAf_BZUgM&t=113s) the musical phrase almost dies away. At [3:32](https://www.youtube.com/watch?v=AUvAf_BZUgM&t=212s) listen for the whispered instruction before the beat comes back.
 - [Spots & Stripes · Numberphile](https://www.youtube.com/watch?v=71h5lav3Gss) · 34:08. At [31:50](https://www.youtube.com/watch?v=71h5lav3Gss&t=1910s) Tom Crawford considers an unusual combination, a striped body with a spotted tail. Return to [0:34](https://www.youtube.com/watch?v=71h5lav3Gss&t=34s) for Turing’s model.
 
-[Arianespace](https://newsroom.arianespace.com/flight-va272-launch-rescheduled/?lang=eng) and [ESA](https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6) still target **7:36 p.m. Eastern tonight** for MetOp-SG-B1. [Watch the launch](https://www.youtube.com/watch?v=KctsOOi_jis).
+**Late afternoon update.** The [Monday launch target](https://newsroom.arianespace.com/flight-va272-launch-rescheduled/?lang=eng) for MetOp-SG-B1 has been superseded. [Arianespace now targets Tuesday, December 22 at 7:36 p.m. Eastern](https://newsroom.arianespace.com/flight-va272-launch-rescheduled-543329/?lang=eng). [Watch the launch](https://www.youtube.com/watch?v=KctsOOi_jis).
 
 **Coverage.** All 115 feeds responded, including the regular 38. I screened 272 Hexagon listings since the overnight check. The arXiv list still covers Monday. I inspected selected papers, statements and verification records without replaying Lean. I heard both opening songs throughout in sections and listened to excerpts of the other three videos. I sampled ten frames of each. Production credits come from upload descriptions.
