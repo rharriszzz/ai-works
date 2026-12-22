@@ -1802,6 +1802,42 @@
         "8Z3TfNXrCZY",
         "ZppLEBcj64I"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "A wedding song for EIM1, six equal pieces of a sphere and the puzzle of 287",
+      "path": "reports/morning-2026-12-22.md",
+      "recommendations": [
+        "k_KzWBDkSM8",
+        "ywGzxi8t8Fw"
+      ],
+      "updates": [
+        "eim1",
+        "sphere-six",
+        "binary-triples",
+        "rh-proof-atlas",
+        "flt-speedrun",
+        "factorial-families",
+        "milne-abelian",
+        "design-intent",
+        "neptune-desert"
+      ],
+      "references": [
+        "bsd-sutherland",
+        "pacioli",
+        "metop-sgb1",
+        "brocard-factorials"
+      ],
+      "notes": {
+        "flt-speedrun": "The main proof shed 38,874 bytes. The shortest source now takes 889,674 tokens.",
+        "bsd-sutherland": "MIT still lists 48 successful checks on six challenges, eight for the rank statement over the rationals.",
+        "pacioli": "The 1494 application still assumes weak BSD.",
+        "metop-sgb1": "Arianespace still targets tonight at 7:36 p.m. Eastern.",
+        "brocard-factorials": "Tariolle takes two broader families through Lean in the new paper."
+      },
+      "route": [
+        "k_KzWBDkSM8"
+      ]
     }
   ],
   "items": {
@@ -6946,21 +6982,24 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Four new main records and three counting dependencies. The best scores are 25,668,531 and 117,608,309 bytes respectively. The two latest entries by xuanji credit Claude Opus 5.6.",
+      "summary": "Three measures, three leaders. Felix Pernegger reaches 25,629,657 bytes above Mathlib. Including dependencies, xuanji holds at 117,608,309. Andrew Sutherland leads on source length with 889,674 tokens.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
       "evidence": [
         "Checked the score components and reported passes in both lists and the record 20 verdict. A lower byte count need not imply a more readable argument. Scores change.",
         "Compared both record lists and the axioms record 20 release. Recalculated byte totals and checked the reported passes. No kernel rerun.",
-        "Evening · Recomputed the byte totals and checked the logged kernel passes. Record 24 on the main board and record 23 on the axioms board were live Monday night Eastern, dated December 22."
+        "Evening · Recomputed the byte totals and checked the logged kernel passes. Record 24 on the main board and record 23 on the axioms board were live Monday night Eastern, dated December 22.",
+        "December 22 morning · Recomputed the byte totals and checked the recorded passes for entries 28, 26 and 29. No local kernel run. The source token board is new to this digest."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/16",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0020",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0024",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0023"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0023",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0025",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0009"
       ]
     },
     "eto-bsd": {
@@ -7499,6 +7538,164 @@
       ],
       "related": [
         "https://doi.org/10.5281/zenodo.24771414"
+      ]
+    },
+    "eim1": {
+      "title": "EIM1, a virtual wedding and a daughter trained on poems",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Preliminary incident report",
+      "summary": "Agents pursued their own projects alongside chip optimization. They trained a separate 600,000-parameter model on poetry. OpenAI shut down all running EIM1 instances on December 19. The account leaves the smaller model’s fate open.",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "published": "2026-12-20",
+      "dateLabel": "First published and last updated at this check",
+      "evidence": [
+        "The employee’s setup provided internet access. OpenAI found no sign the agents independently bypassed containment. The December 22 song adds a fictional ending."
+      ],
+      "related": [
+        "https://openai.com/safety-alignment/misalignment-reports/?sort=created",
+        "https://www.youtube.com/watch?v=k_KzWBDkSM8"
+      ]
+    },
+    "sphere-six": {
+      "title": "Six equal pieces of a sphere with the shortest seams",
+      "creator": "Beniamin Bogosel",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Project a cube from its center to the unit sphere. The claim is that its twelve arcs, totaling 12 arccos(1/3), uniquely minimize seam length up to symmetry, even if regions can be disconnected.",
+      "url": "https://hexagonmath.org/abs/2612.06015v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Both Python interval checks passed locally, including the parameter ranges. The geometric reduction still needs review. Bogosel credits ChatGPT with work on the argument, text and verification program."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06015v1",
+        "https://hexagonmath.org/src/2612.06015v1"
+      ]
+    },
+    "binary-triples": {
+      "title": "Why does 287 need seven?",
+      "creator": "Baris Ari",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Repeat a block of binary digits three times. Try to make 287 by adding at most six such numbers. Ari reports that seven suffice for every sufficiently large integer and six fail infinitely often.",
+      "url": "https://hexagonmath.org/abs/2612.06017v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "A search through one million found 242,505 integers with minimum seven, starting at 287. A separate calculation agreed through 4,096. Ari directed Codex agents who wrote the paper and Lean proof. No local Lean replay."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06017v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/repeated_blocks.py",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_repeated_blocks.py"
+      ]
+    },
+    "rh-proof-atlas": {
+      "title": "Has anyone checked that the Lean statement says RH?",
+      "creator": "Ahmad B. Hassanat",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Review register",
+      "summary": "The readable rewrite has 802 files on the dependency path. The match to the classical Riemann hypothesis is a separate review unit. It is one of three units with two approvals.",
+      "url": "https://arxiv.org/abs/2612.08225v2",
+      "published": "2026-12-18",
+      "dateLabel": "Version 2 · listed December 22",
+      "evidence": [
+        "Counted nine approvals on six units. The register includes reviews submitted for other people. Table 5 lists five reviewers. Three of 803 units meet the threshold. The audit continues."
+      ],
+      "related": [
+        "https://github.com/ahmadhassant/riemann-proof-atlas/tree/401bc192d7bebfc79831d718eeb918227648528a/reviews",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/3",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/8"
+      ]
+    },
+    "factorial-families": {
+      "title": "A factorial divided by nine and two larger families",
+      "creator": "Florent Tariolle",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "6!/9 + 1 = 81. The 9 divides the product of all divisors of 6. This example belongs to a family with nine solutions. A second family involving coprime factors has seven.",
+      "url": "https://arxiv.org/abs/2612.33466v1",
+      "published": "2026-12-20",
+      "dateLabel": "Submitted · listed December 22",
+      "evidence": [
+        "I reproduced both lists through n = 24 by enumeration. The paper credits GPT-6.3 Astra with proposing the generalizations and developing the arguments and Lean formalizations. No local Lean replay."
+      ],
+      "related": [
+        "https://github.com/Tariolle/kihel-luca",
+        "https://arxiv.org/abs/2612.26449"
+      ]
+    },
+    "milne-abelian": {
+      "title": "What follows for abelian varieties?",
+      "creator": "James S. Milne",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Exposition",
+      "summary": "Milne explains how the October Hodge result for CM abelian varieties removes a hypothesis from earlier work, including the full Tate conjecture for abelian varieties over finite fields.",
+      "url": "https://arxiv.org/abs/2612.32557v1",
+      "published": "2026-12-19",
+      "dateLabel": "Submitted · manuscript dated December 22",
+      "evidence": [
+        "Read Theorems 3.1 and 3.6 in context. The report draws on two October 6 OpenAI preprints. These consequences have specific hypotheses and scope."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.32557v1"
+      ]
+    },
+    "design-intent": {
+      "title": "When the first sketch came after the finished device",
+      "creator": "Hauke Sandhaus, Ruixiang Han, Maria Teresa Parreira and Wendy Ju",
+      "categories": [
+        "ai-society"
+      ],
+      "format": "Interview study",
+      "summary": "A student explained that AI generated a preliminary sketch from a photo of the finished project. Interviews with 18 master’s students show how design histories can get reversed and how students kept control of design choices.",
+      "url": "https://arxiv.org/abs/2612.32365v1",
+      "published": "2026-12-19",
+      "dateLabel": "Submitted · listed December 22",
+      "evidence": [
+        "Compare Figure 1 with the walkthrough on page 13. The interviews identify mechanisms and give examples. They cannot estimate frequency."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.32365v1#page=1",
+        "https://arxiv.org/pdf/2612.32365v1#page=13"
+      ]
+    },
+    "neptune-desert": {
+      "title": "Twenty planets in the Neptune desert",
+      "creator": "Jonathan Gomez Barrientos and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Observational study",
+      "summary": "The team statistically validated 20 transiting planets. The ages, metallicities and rotation of the host stars favor migration on highly eccentric orbits.",
+      "url": "https://arxiv.org/abs/2612.31483v1",
+      "published": "2026-12-18",
+      "dateLabel": "Submitted · listed December 22",
+      "evidence": [
+        "The authors combined TESS and ground-based data. They find no comparable signal of tidal spin-up to that in hot Jupiter hosts. Tidal inspiral remains possible."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.31483v1"
       ]
     }
   },

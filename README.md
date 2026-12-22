@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 22 morning · A wedding song for EIM1, six equal pieces of a sphere and the puzzle of 287](reports/morning-2026-12-22.md)** · [Watch in 4:30](https://www.youtube.com/watch?v=k_KzWBDkSM8) · [The Riemann review](https://rharriszzz.github.io/ai-works/#entry=rh-proof-atlas) · [Check a million sums](tools/repeated_blocks.py)
+
 **[December 21 night · Fermat shrinks again, a question from 1494 and a game of three rows](reports/night-2026-12-21.md)** · [Play Three rows](https://rharriszzz.github.io/ai-works/pawns/) · [The 339-term check](tools/pacioli.py) · [Two short films in 3:47](reports/night-2026-12-21.md#two-short-films-in-347)
 
 **[December 21 late afternoon · An octagon beats the bound, and every one of 351 changes fails](reports/late-afternoon-2026-12-21.md)** · [Two decks](reports/late-afternoon-2026-12-21.md#same-number-of-edges-different-pictures) · [Two voices in 14:45](reports/late-afternoon-2026-12-21.md#two-voices-in-1445) · [Fermat](https://rharriszzz.github.io/ai-works/#entry=flt-speedrun) · [New launch time](https://rharriszzz.github.io/ai-works/#entry=metop-sgb1)

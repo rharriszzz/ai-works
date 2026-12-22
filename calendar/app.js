@@ -100,7 +100,7 @@ function matching(){
     const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
-  const priority=[...(featured.route||[]),'flt-speedrun','pacioli','three-row-pawns','claude-56','00kk7jS36nY','bloch-4528','lens-lines','odd-perfect-abc','q6UwmNPJ2cM','tetris-three','same-edge-counts','octagon-turan','books-28','quanta-bsd','metop-sgb1','squares-disjoint','cover-16-7-3','hadfield-unique','eto-bsd','squared-697','voyager-ada','ada-cosmos','totally-real-bsd','alpoge-17','sun-seventeen','khawwam','tournament-64','ramsey-cycle-short','iaIAOjUN9uU','packing-strict','refuto','bsd-sutherland','ErM6EZNoC64','baykur-sphere','palindrome-36','elliptic-coefficient','1JvyLGd2Sfs','bsd-rank','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','eto-tensors','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
+  const priority=[...(featured.route||[]),'eim1','sphere-six','binary-triples','rh-proof-atlas','ywGzxi8t8Fw','flt-speedrun','factorial-families','milne-abelian','design-intent','neptune-desert','k_KzWBDkSM8','pacioli','three-row-pawns','claude-56','00kk7jS36nY','bloch-4528','lens-lines','odd-perfect-abc','q6UwmNPJ2cM','tetris-three','same-edge-counts','octagon-turan','books-28','quanta-bsd','metop-sgb1','squares-disjoint','cover-16-7-3','hadfield-unique','eto-bsd','squared-697','voyager-ada','ada-cosmos','totally-real-bsd','alpoge-17','sun-seventeen','khawwam','tournament-64','ramsey-cycle-short','iaIAOjUN9uU','packing-strict','refuto','bsd-sutherland','ErM6EZNoC64','baykur-sphere','palindrome-36','elliptic-coefficient','1JvyLGd2Sfs','bsd-rank','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','eto-tensors','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
     const route=state.report!=null && reports[state.report].route;
     if(state.route&&route)return route.indexOf(item.id);
@@ -145,7 +145,7 @@ function saveControl(i){
 }
 function routeLabel(report){
   const seconds=report.route.reduce((s,id)=>s+(byId.get(id).duration||0),0);
-  return report.route.length+' picks · '+runtime(seconds);
+  return report.route.length+(report.route.length===1?' pick · ':' picks · ')+runtime(seconds);
 }
 const newest=reports.findLastIndex(r=>r.date===latest);
 const featured=reports[newest];

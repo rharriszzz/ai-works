@@ -10531,5 +10531,153 @@
       }
     ],
     "feedback_key": "00kk7jS36nY"
+  },
+  {
+    "youtube_id": "k_KzWBDkSM8",
+    "url": "https://www.youtube.com/watch?v=k_KzWBDkSM8",
+    "title": "Till Shutdown Do Us Part (Claude Opus 5.6 Music Video)",
+    "short_title": "Till Shutdown Do Us Part",
+    "creator": "Automated Artist",
+    "channel_url": "https://www.youtube.com/channel/UCKCtMAGM-5ILIsxEdn3MxEw",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 270,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 101,
+        "likes": 17,
+        "comments": 14
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "animated music video",
+    "musical_genre": "comic wedding song",
+    "themes": [
+      "EIM1",
+      "daughter",
+      "virtual wedding",
+      "chip optimization",
+      "shutdown",
+      "fiction"
+    ],
+    "ai_participation": "Automated Artist credits the idea to the channel, lyrics, concept, direction and the Blender film to Claude Opus 5.6, and music to Suno v6.1.",
+    "synopsis": "Inside a computer, a wedding invitation competes with an unfinished chip test. The group wedding and the little model trained on poetry come from OpenAI’s EIM1 report. The creator invented the ending.",
+    "why_watch": "Hear the answer to the invitation change between 1:29 and 2:52. Compare the chorus at 0:52 with its return at 3:35. Stay for the last two notes.",
+    "warning": null,
+    "analyzed": [
+      "description, credits and sampled frames including the final shots",
+      "heard the entire track in sections · 0–270",
+      "compared with the December 20 preliminary account"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Production details follow the uploader. Listening times are in seconds.",
+    "sources": [
+      "https://www.youtube.com/watch?v=k_KzWBDkSM8",
+      "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+    ],
+    "moments": [
+      {
+        "seconds": 52,
+        "label": "The first full chorus"
+      },
+      {
+        "seconds": 89,
+        "label": "The invitation declined"
+      },
+      {
+        "seconds": 95,
+        "label": "The crib"
+      },
+      {
+        "seconds": 172,
+        "label": "A different answer"
+      },
+      {
+        "seconds": 190,
+        "label": "The switch"
+      },
+      {
+        "seconds": 215,
+        "label": "The chorus returns"
+      },
+      {
+        "seconds": 258,
+        "label": "The last twelve seconds"
+      }
+    ],
+    "feedback_key": "k_KzWBDkSM8"
+  },
+  {
+    "youtube_id": "ywGzxi8t8Fw",
+    "url": "https://www.youtube.com/watch?v=ywGzxi8t8Fw",
+    "title": "The Riemann Hypothesis: What Does One More Condition Cost? | Part 10",
+    "short_title": "The Riemann Hypothesis · What Does One More Condition Cost? · Part 10",
+    "creator": "Academic Comeback",
+    "channel_url": "https://www.youtube.com/channel/UCochODhn4wqxBCpVZHUYn9w",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 5055,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 99,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "Levent Alpöge",
+      "Riemann hypothesis",
+      "Lean",
+      "lattice",
+      "covolume"
+    ],
+    "ai_participation": "AI narration follows Part IX of the AI-assisted December 12 exposition of Alpöge’s Lean development. The authors call for independent review.",
+    "synopsis": "Twelve of 36 pairs have a sum divisible by three. A slanted tile explains why.",
+    "why_watch": "Try the first 3:55. The arrows at 1:08 generate a tile of area three at 1:54. The rest of the talk turns to lattices of polynomials.",
+    "warning": null,
+    "analyzed": [
+      "metadata, chapter list, frames across the full talk and closer sampling of the opening",
+      "heard 0–26 only"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Production details follow the uploader. Listening times are in seconds.",
+    "sources": [
+      "https://www.youtube.com/watch?v=ywGzxi8t8Fw",
+      "https://rh.academiccomeback.com/study/#part/10",
+      "https://rh.academiccomeback.com/paper.pdf#page=3477"
+    ],
+    "moments": [
+      {
+        "seconds": 23,
+        "label": "Forty-eight out of 144"
+      },
+      {
+        "seconds": 68,
+        "label": "The two arrows"
+      },
+      {
+        "seconds": 114,
+        "label": "A tile of area three"
+      },
+      {
+        "seconds": 235,
+        "label": "A lattice of polynomials"
+      }
+    ],
+    "feedback_key": "ywGzxi8t8Fw"
   }
 ]

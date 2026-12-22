@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 22 morning · A wedding song for EIM1, six equal pieces of a sphere and the puzzle of 287](reports/morning-2026-12-22.md)** · [Watch in 4:30](https://www.youtube.com/watch?v=k_KzWBDkSM8) · [The Riemann review](https://rharriszzz.github.io/ai-works/#entry=rh-proof-atlas) · [Check a million sums](tools/repeated_blocks.py)
+
 **[December 21 night · Fermat shrinks again, a question from 1494 and a game of three rows](reports/night-2026-12-21.md)** · [Play Three rows](https://rharriszzz.github.io/ai-works/pawns/) · [The 339-term check](tools/pacioli.py) · [Two short films in 3:47](reports/night-2026-12-21.md#two-short-films-in-347)
 
 **[December 21 late afternoon · An octagon beats the bound, and every one of 351 changes fails](reports/late-afternoon-2026-12-21.md)** · [Two decks](reports/late-afternoon-2026-12-21.md#same-number-of-edges-different-pictures) · [Two voices in 14:45](reports/late-afternoon-2026-12-21.md#two-voices-in-1445) · [Fermat](https://rharriszzz.github.io/ai-works/#entry=flt-speedrun) · [New launch time](https://rharriszzz.github.io/ai-works/#entry=metop-sgb1)
@@ -52,7 +54,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 507 entries on 48 documented days through December 21. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 517 entries on 49 documented days through December 22. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -60,7 +62,9 @@ The [three songs after Hold Still](reports/after-hold-still-2026-12-20.md) have 
 
 The [Sawhney and Sellke interview](reports/sawhney-sellke-2026-12-20.md) is a September recording added December 20. Compare the account at 35:10 with OpenAI’s August release. Keep BSD credits separate.
 
-For “anything new?” start with the [December 21 night report](reports/night-2026-12-21.md). Compare the Fermat scores of 25,668,531 and 117,608,309. Check the Tuesday arXiv list, whether Sussman’s 1494 application has been built against the BSD proof, and the latest on [Tuesday’s flight](https://newsroom.arianespace.com/flight-va272-launch-rescheduled-543329/?lang=eng). Compare the pause in *My Fastest Face* with the voice at 2:48 in *End of the Chat*. Keep the new [pawn game](calendar/pawns/index.html) in both deployments.
+For “anything new?” start with the [December 22 morning report](reports/morning-2026-12-22.md). Check for a fuller [EIM1 report](https://openai.com/safety-alignment/misalignment-reports/?sort=created), especially evidence about the smaller model. The song’s ending is fiction. Compare the [Riemann review](https://github.com/ahmadhassant/riemann-proof-atlas/tree/main/reviews) with three of 803 units and nine approvals. Watch for independent checks of Bogosel’s geometry. The three Fermat leaders stand at 25,629,657 bytes above Mathlib, 117,608,309 with dependencies and 889,674 source tokens. Check the [launch](https://newsroom.arianespace.com/flight-va272-launch-rescheduled-543329/?lang=eng) scheduled for 7:36 p.m. Eastern on December 22.
+
+Earlier · [December 21 night report](reports/night-2026-12-21.md). Compare the Fermat scores of 25,668,531 and 117,608,309. Check the Tuesday arXiv list, whether Sussman’s 1494 application has been built against the BSD proof, and the latest on [Tuesday’s flight](https://newsroom.arianespace.com/flight-va272-launch-rescheduled-543329/?lang=eng). Compare the pause in *My Fastest Face* with the voice at 2:48 in *End of the Chat*. Keep the new [pawn game](calendar/pawns/index.html) in both deployments.
 
 Compare the [December 21 late afternoon report](reports/late-afternoon-2026-12-21.md). Compare Peronvuo’s two-group theorem with his two-deck example. Watch for independent checks of Gorbachev’s octagon proof, the upper bound for books and the exclusion of 23 meetings. The Fermat record counting dependencies fell to 152,657,982. The launch moved to Tuesday, December 22 at 7:36 p.m. Eastern. Check the latest notice before watching. Compare Claire at 7:36 with the return of the question at 3:54 in *Shutdown Declined*.
 
