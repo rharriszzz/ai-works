@@ -6307,16 +6307,28 @@
       "public upload metadata",
       "upload description and chapter times",
       "12 sampled YouTube preview frames",
-      "creator-posted lyrics"
+      "creator-posted lyrics",
+      "December 21 follow-up · sampled eight frames at 150–185 seconds and heard 157–187 seconds"
     ],
     "audio": null,
     "analysis": null,
-    "confidence": "Text and sampled visuals only. Creator credits reported. No playback or independent listening in this pass.",
+    "confidence": "December 16 used text and sampled visuals. Direct listening on December 21 covers the last 30 seconds.",
     "sources": [
       "https://www.youtube.com/watch?v=ZppLEBcj64I",
-      "https://claudia.gallery/claudia/"
+      "https://claudia.gallery/claudia/",
+      "https://www.youtube.com/watch?v=CpZgU-ZhrL8"
     ],
-    "feedback_key": "ZppLEBcj64I"
+    "feedback_key": "ZppLEBcj64I",
+    "moments": [
+      {
+        "seconds": 168,
+        "label": "A new introduction"
+      },
+      {
+        "seconds": 180,
+        "label": "Two cups in the empty booth"
+      }
+    ]
   },
   {
     "youtube_id": "BpMuj0YXixA",
@@ -10335,5 +10347,189 @@
       }
     ],
     "feedback_key": "4gsmmg3MSFk"
+  },
+  {
+    "youtube_id": "8Z3TfNXrCZY",
+    "url": "https://www.youtube.com/watch?v=8Z3TfNXrCZY",
+    "title": "\"My Fastest Face\" by Astra 6.2",
+    "short_title": "My Fastest Face",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-21",
+    "duration_seconds": 40,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 231,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "animated short",
+    "musical_genre": null,
+    "themes": [
+      "kart racing",
+      "replay",
+      "best lap",
+      "timing",
+      "sound design"
+    ],
+    "ai_participation": "tangentia credits GPT-6.2 Astra with direction, animation and coding the sounds.",
+    "synopsis": "In an empty swimming pool a kart driver races a replay of her best lap. The other driver’s face reveals something that a stopwatch could never tell her.",
+    "why_watch": "At 0:20 the motor noise gives way to a sustained tone. Give the driver a few seconds after the close-up.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "heard throughout, 0–40"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled frames. Production details follow the creator. Listening times are in seconds.",
+    "sources": [
+      "https://www.youtube.com/watch?v=8Z3TfNXrCZY"
+    ],
+    "moments": [
+      {
+        "seconds": 12,
+        "label": "Two karts seen from above"
+      },
+      {
+        "seconds": 20,
+        "label": "The clatter falls away"
+      },
+      {
+        "seconds": 28,
+        "label": "A face full of holes"
+      },
+      {
+        "seconds": 35,
+        "label": "A laugh, then the motor"
+      }
+    ],
+    "feedback_key": "8Z3TfNXrCZY"
+  },
+  {
+    "youtube_id": "q6UwmNPJ2cM",
+    "url": "https://www.youtube.com/watch?v=q6UwmNPJ2cM",
+    "title": "Fable and Astra 6.3 made an infinite painted world simulator. Part 2",
+    "short_title": "Painted Worlds, part 2",
+    "creator": "Dream in Code",
+    "channel_url": "https://www.youtube.com/channel/UCifb9cZ3bWTER7TpN-1JJ0Q",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 510,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 153,
+        "likes": 19,
+        "comments": 9
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "software demonstration",
+    "musical_genre": null,
+    "themes": [
+      "painting",
+      "simulation",
+      "styles",
+      "palettes"
+    ],
+    "ai_participation": "Dream in Code credits Fable and Astra 6.3.",
+    "synopsis": "A walk through 25 combinations of style and palette, including a turquoise lake and a canal in the rain.",
+    "why_watch": "Compare the marks in the water at the opening with the reflections at 6:08. The creator considers letting viewers choose which styles appear most often.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "listening excerpts · 0–15, 354–375"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled frames. Production details follow the creator. Listening times are in seconds.",
+    "sources": [
+      "https://www.youtube.com/watch?v=q6UwmNPJ2cM"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "The swans on the lake"
+      },
+      {
+        "seconds": 138,
+        "label": "An eclipse beside the Eiffel Tower"
+      },
+      {
+        "seconds": 368,
+        "label": "Pink fireworks over the canal"
+      }
+    ],
+    "feedback_key": "q6UwmNPJ2cM"
+  },
+  {
+    "youtube_id": "00kk7jS36nY",
+    "url": "https://www.youtube.com/watch?v=00kk7jS36nY",
+    "title": "How AI Solved a 4-Dimensional Mystery",
+    "short_title": "How AI Solved a 4-Dimensional Mystery",
+    "creator": "Nick Gerdes | WisTube",
+    "channel_url": "https://www.youtube.com/channel/UCCjYK0P-2u8DW2Ou775sbJw",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 831,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 12,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "smooth Poincaré conjecture",
+      "Alpöge",
+      "Faber and Murphy",
+      "83 vertices"
+    ],
+    "ai_participation": "Written and produced by Nick Gerdes. AI-assisted mathematics is the subject.",
+    "synopsis": "Nick Gerdes compares two routes to an exotic four-sphere and illustrates a later construction starting from 83 vertices.",
+    "why_watch": "Listen to the comparison at 8:03, then watch how the narrator singles out five vertices at 11:02. The animation illustrates the argument.",
+    "warning": null,
+    "analyzed": [
+      "upload metadata, description and ten sampled frames",
+      "listening excerpts · 483–509, 662–686"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled frames. Production details follow the creator. Listening times are in seconds.",
+    "sources": [
+      "https://www.youtube.com/watch?v=00kk7jS36nY"
+    ],
+    "moments": [
+      {
+        "seconds": 166,
+        "label": "The fifth coordinate"
+      },
+      {
+        "seconds": 483,
+        "label": "Alpöge and the other construction"
+      },
+      {
+        "seconds": 662,
+        "label": "Five points out of 83"
+      }
+    ],
+    "feedback_key": "00kk7jS36nY"
   }
 ]

@@ -1758,7 +1758,7 @@
         "squared-697"
       ],
       "notes": {
-        "flt-speedrun": "xuanji reduced the total including Mathlib by 3.20%. The main board is unchanged.",
+        "flt-speedrun": "At this check the records were 32,565,172 above Mathlib and 152,657,982 including dependencies. Both improved again that night.",
         "metop-sgb1": "Weather postponement to Tuesday, December 22 at 7:36 p.m. Eastern.",
         "bsd-sutherland": "The six sets of eight checks are unchanged. See Quanta for mathematicians’ early reactions.",
         "squared-697": "Compare fixing the rectangle with fixing the inventory of square tiles."
@@ -1766,6 +1766,41 @@
       "route": [
         "K7enIJzQWcE",
         "4gsmmg3MSFk"
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Fermat shrinks again, a question from 1494 and a game of three rows",
+      "path": "reports/night-2026-12-21.md",
+      "recommendations": [
+        "8Z3TfNXrCZY",
+        "q6UwmNPJ2cM",
+        "00kk7jS36nY",
+        "ZppLEBcj64I"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "pacioli",
+        "three-row-pawns",
+        "claude-56",
+        "bloch-4528",
+        "odd-perfect-abc",
+        "lens-lines",
+        "tetris-three"
+      ],
+      "references": [
+        "bsd-sutherland",
+        "metop-sgb1"
+      ],
+      "notes": {
+        "ZppLEBcj64I": "Tonight’s short prompted a return to the original. Heard the final 30 seconds and checked the cups in the last shot.",
+        "flt-speedrun": "Both boards set records tonight. The main proof shrank by 21.18% and the total including dependencies by 22.96%.",
+        "bsd-sutherland": "Still 48 checks across six challenges. Pacioli’s problem is a separate application.",
+        "metop-sgb1": "Arianespace still targets Tuesday, December 22 at 7:36 p.m. Eastern."
+      },
+      "route": [
+        "8Z3TfNXrCZY",
+        "ZppLEBcj64I"
       ]
     }
   ],
@@ -6911,18 +6946,21 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "The library-inclusive record fell to 152,657,982 bytes, down 5,041,939. The main board still stands at 32,565,172 bytes beyond a fixed library.",
+      "summary": "Four new main records and three counting dependencies. The best scores are 25,668,531 and 117,608,309 bytes respectively. The two latest entries by xuanji credit Claude Opus 5.6.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
       "evidence": [
         "Checked the score components and reported passes in both lists and the record 20 verdict. A lower byte count need not imply a more readable argument. Scores change.",
-        "Compared both record lists and the axioms record 20 release. Recalculated byte totals and checked the reported passes. No kernel rerun."
+        "Compared both record lists and the axioms record 20 release. Recalculated byte totals and checked the reported passes. No kernel rerun.",
+        "Evening · Recomputed the byte totals and checked the logged kernel passes. Record 24 on the main board and record 23 on the axioms board were live Monday night Eastern, dated December 22."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/16",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0020"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0020",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0024",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0023"
       ]
     },
     "eto-bsd": {
@@ -7328,6 +7366,139 @@
         "https://hexagonmath.org/pdf/2612.05633v1#page=2",
         "https://hexagonmath.org/2612.05632v1",
         "https://github.com/rharriszzz/ai-works/blob/main/tools/late21_checks.py"
+      ]
+    },
+    "pacioli": {
+      "title": "A question from 1494 about the area of a right triangle",
+      "creator": "Jacob Sussman",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Can a given positive rational number be the area of a right triangle with rational sides? One search looks for a triangle, the other for evidence against it. Weak BSD guarantees that one finishes.",
+      "url": "https://hexagonmath.org/2612.05753v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon (UTC)",
+      "evidence": [
+        "I checked the Lean statement and reproduced the three numerical tests for area one and the example for six. WeakBSD remains an explicit premise. The two projects have not been compiled together."
+      ],
+      "related": [
+        "https://github.com/jacobalansussman/pacioli-congruent-lean/blob/1417908f/PacioliCongruent/Race.lean",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/pacioli.py",
+        "https://hexagonmath.org/pdf/2612.05753v1#page=13"
+      ]
+    },
+    "three-row-pawns": {
+      "title": "Three rows · Can you force a win?",
+      "creator": "Vamshi Jandhyala",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Take any number of counters in one row or column. Whoever takes the last wins. Try 3 × 5, then 3 × 3. Can the same player win both?",
+      "url": "https://hexagonmath.org/2612.05640v1",
+      "published": "2026-12-21",
+      "dateLabel": "Posted on Hexagon (UTC)",
+      "evidence": [
+        "Early December paper posted on Hexagon today. Two solvers agree on all 33,280 positions for these two sizes. I checked the openings through nine columns without replaying the unbounded proof."
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/pawns/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/pawns.py",
+        "https://github.com/jvvk/mathematics/tree/three-row-pawns-v2/three-row-pawns"
+      ]
+    },
+    "claude-56": {
+      "title": "Claude Opus 5.6 and Sonnet 5.6",
+      "creator": "Anthropic",
+      "categories": [
+        "ai-research",
+        "mathematics"
+      ],
+      "format": "Model release",
+      "summary": "The two new Fermat entries credit Opus 5.6. Sonnet 5.6 is available on the free plan. Both models are offered on paid plans, subject to workspace settings.",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "published": "2026-12-21",
+      "dateLabel": "Announced",
+      "evidence": [
+        "Compared the release, availability notes and submissions. The contest measures individual proofs, with no controlled comparison between models."
+      ],
+      "related": [
+        "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+        "https://andrewvsutherland2.github.io/FLTspeedrun/"
+      ]
+    },
+    "bloch-4528": {
+      "title": "How big a disk can you guarantee?",
+      "creator": "PeiFeng Zeng",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed increase in the lower bound for Bloch’s constant from 0.452015 to 0.4528. The proof adapts the disk center to different cases.",
+      "url": "https://hexagonmath.org/2612.05771v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon (UTC)",
+      "evidence": [
+        "I read the endpoint statement and the account of the Lean verification. I did not rerun the proof."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05771v1#page=7"
+      ]
+    },
+    "odd-perfect-abc": {
+      "title": "A tighter exponent for factors of an odd perfect number",
+      "creator": "Haozun Huang",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "The exponent drops from 1/3 to 9/28 using effective abc. The constant is enormous. Whether any odd perfect number exists is still open.",
+      "url": "https://hexagonmath.org/2612.05683v1",
+      "published": "2026-12-21",
+      "dateLabel": "Posted on Hexagon (UTC)",
+      "evidence": [
+        "Checked the difference of 1/84 and read the paper’s account of the adapter to the abc theorem. No Lean replay."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.25506833"
+      ]
+    },
+    "lens-lines": {
+      "title": "Two gravitational lenses, one signal",
+      "creator": "Lin Tao",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "In a thin-lens model, two different mass distributions can have identical complex amplification at every frequency along an entire line of source positions. A sideways shift can distinguish them.",
+      "url": "https://hexagonmath.org/2612.05774v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon (UTC)",
+      "evidence": [
+        "A mathematical example. Detectability with present instruments is open."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05774v1"
+      ]
+    },
+    "tetris-three": {
+      "title": "Even three rows suffice in offline Tetris",
+      "creator": "Yan Ru Pei",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "A December 2 manuscript posted to Hexagon tonight claims NP-completeness for survival and clearing when the starting board and full piece sequence are known.",
+      "url": "https://hexagonmath.org/2612.05726v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon (UTC)",
+      "evidence": [
+        "Checked the scope of the rotation assumptions. Two rows remain a separate question."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.24771414"
       ]
     }
   },

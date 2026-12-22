@@ -610,5 +610,15 @@
     ],
     "route": "All 115 feeds, original Hexagon papers, pinned geometry and graph data, MIT, Clay, Quanta, OpenAI, Fermat records, ESA and Arianespace.",
     "limits": "Ten frames and three listening intervals per video. Checked two decks of cards, the octagon margin, tile placement, a 27-vertex example and triple coverage. No Lean or SAT replay. Alpöge search limited to indexed material."
+  },
+  "night_2026_12_21": {
+    "report": "reports/night-2026-12-21.md",
+    "added_video_ids": [
+      "8Z3TfNXrCZY",
+      "q6UwmNPJ2cM",
+      "00kk7jS36nY"
+    ],
+    "route": "115 feeds and 125 Hexagon postings since late afternoon, arXiv listings, Claude release, MIT, OpenAI, Clay, Alpöge, Fermat records and Arianespace.",
+    "limits": "Listened throughout the kart film and in excerpts elsewhere. Sampled frames. Checked the two small pawn boards independently, computed openings through nine columns and checked the area-one sum. No Lean rerun."
   }
 }

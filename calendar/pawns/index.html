@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Three rows · Richard’s research calendar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f5f6ef;color:#153938;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:42rem;margin:2.2rem auto;padding:0 1.15rem 2rem}
+header,nav,.actions{display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap}
+header{padding-bottom:1rem;border-bottom:1px solid #ccd8cc;font-size:.92rem}
+a{color:#09685c;text-underline-offset:3px}
+header a{font-weight:650;text-decoration:none}
+h1{font:normal clamp(2.7rem,9vw,4rem)/1.05 Georgia,serif;letter-spacing:-.035em;margin:1.8rem 0 .6rem}
+p{margin:0 0 1.2rem}
+button{border:1px solid #b5c8bd;background:transparent;color:inherit;border-radius:9px;padding:.55rem .9rem;font:600 .96rem/1.4 system-ui;cursor:pointer;min-height:44px}
+button[aria-pressed=true],#take{background:#09675e;color:white;border-color:#09675e}
+button:disabled{cursor:default;opacity:.48}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c84a12;outline-offset:3px}
+section{background:#fffefa;border:1px solid #cedbd1;border-radius:20px;padding:clamp(.7rem,3.1vw,1.4rem);box-shadow:0 8px 21px #173e3010}
+#board{margin:1rem 0;background:#123e3b;padding:2.5%;border-radius:14px;display:grid;grid-template-columns:repeat(var(--n),1fr);gap:3px}
+#board.three{padding-inline:21.5%}
+#board button{display:grid;place-items:center;padding:0;background:#20504c;aspect-ratio:1.17;border:0;min-height:0;border-radius:9px;opacity:1}
+#board button:focus-visible{outline-color:#ffca7d;outline-offset:-3px}
+#board button:before{content:"";width:54%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 32% 24%,#fffdf0 0,#ffe7af 64%,#dfb677);box-shadow:0 4px #ae8047,0 7px 8px #082f2abc;transition:transform .12s}
+#board button[aria-pressed=true]:before{background:#f29a60;box-shadow:0 0 0 4px #fff9e5,0 6px 6px #082f2a;transform:translateY(-3px) scale(.9)}
+#board button.gone:before{width:15%;background:#58807a;box-shadow:none}
+#board button.last:before{background:transparent;box-shadow:0 0 0 2px #f5b77d;width:40%}
+#board button:not(:disabled):hover{background:#366760}
+#status{font-weight:600;margin-bottom:.8rem;min-height:3em}
+.actions{justify-content:flex-start}#take{margin-left:auto}
+details{padding:1rem .15rem;border-bottom:1px solid #cfdbd1}
+summary{cursor:pointer;font-weight:650}
+details p{margin:.8rem 0 .25rem}
+footer{font-size:.92rem;margin:1.3rem 0}
+@media(max-width:430px){main{margin:1rem auto;padding:0 .7rem 1.6rem}button{padding:.5rem .7rem}.actions{gap:.3rem}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<main>
+<header><a href="../index.html#entry=three-row-pawns">Research calendar</a><span>December 21, 2026</span></header>
+<h1>Three rows</h1>
+<p>Take any number of counters from <strong>one row or one column</strong>. Gaps are allowed. Take the last counter to win.</p>
+<section aria-label="Play against the computer">
+<nav aria-label="Board size"><div><button id="five">3 × 5</button> <button id="three">3 × 3</button></div><button id="reset">Start over</button></nav>
+<div id="board" role="group" aria-label="Counters"></div>
+<p id="status" role="status" aria-live="polite"></p>
+<div class="actions"><button id="undo">Undo</button><button id="hint">Hint</button><button id="take">Take</button></div>
+</section>
+<details><summary>Why compare these two boards?</summary>
+<p>On the small board, the second player can always win. On the large one, try removing just two counters in a row. All 30 winning openings have that form. Find one, then see if you can finish the game.</p>
+<p>Vamshi Jandhyala’s paper reports a rule for every odd width above three. Leave exactly three counters in one row and keep the other two rows full.</p></details>
+<details><summary>How the computer plays</summary><p>The computer checks all legal choices until it finds a move that leaves you with no winning reply. If every move loses against perfect play, it takes a single counter. The rings show its last move. Undo restores the position before your last turn.</p><p>This game solves the two small boards directly. The general result requires a separate argument.</p></details>
+<footer><a href="https://hexagonmath.org/2612.05640v1">Read the paper</a> · <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/pawns.py">Independent check through 3 × 9</a></footer>
+</main>
+<script>
+'use strict';
+function solver(n){
+  const lines=[];
+  for(let r=0;r<3;r++) lines.push(((1<<n)-1)<<(n*r));
+  for(let c=0;c<n;c++) lines.push((1|(1<<n)|(1<<(2*n)))<<c);
+  const cache=new Map([[0,0]]);
+  function best(board){
+    if(cache.has(board))return cache.get(board);
+    for(const line of lines){
+      const avail=line&board;
+      for(let m=avail;m;m=(m-1)&avail){
+        if(!best(board^m)){cache.set(board,m);return m;}
+      }
+    }
+    cache.set(board,0);return 0;
+  }
+  return {best,valid:m=>m!==0&&lines.some(line=>(line&m)===m)};
+}
+const el=id=>document.getElementById(id);
+let n,game,left,pick,last,log;
+function draw(msg){
+  const focus=document.activeElement?.dataset.cell;
+  const grid=el('board');
+  grid.replaceChildren();
+  for(let k=0;k<n*3;k++){
+    const b=document.createElement('button'), bit=1<<k;
+    b.dataset.cell=String(k);
+    b.disabled=!(left&bit);
+    b.className=b.disabled?'gone'+((last&bit)?' last':''):'';
+    b.setAttribute('aria-label','Row '+(1+Math.floor(k/n))+', column '+(1+k%n)+(b.disabled?(last&bit?', taken by computer':', empty'):''));
+    b.setAttribute('aria-pressed',String(!!(pick&bit)));
+    b.onclick=()=>{pick^=bit;draw();};
+    grid.appendChild(b);
+  }
+  if(focus!==undefined)grid.children[focus]?.focus({preventScroll:true});
+  const count=pick.toString(2).split('1').length-1;
+  el('take').disabled=!game.valid(pick);
+  el('take').textContent=count?'Take '+count:'Take';
+  el('undo').disabled=!pick&&!log.length;
+  el('hint').disabled=!left;
+  el('status').textContent=msg||(pick?(game.valid(pick)?'Select more or press Take. Tap a selected counter to put it back.':'Choose a single row or a single column. Tap again to deselect.'):'Your move. Select one or more counters.');
+}
+function start(width){
+  n=width;game=solver(n);left=(1<<(3*n))-1;pick=last=0;log=[];
+  el('board').style.setProperty('--n',n);
+  el('board').classList.toggle('three',n===3);
+  el('five').setAttribute('aria-pressed',n===5);
+  el('three').setAttribute('aria-pressed',n===3);
+  draw();
+}
+el('take').onclick=()=>{
+  if(!game.valid(pick))return;
+  log.push([left,last]);left^=pick;pick=last=0;
+  if(!left)return draw('You took the last counter. You win!');
+  last=game.best(left)||(left&-left);
+  left^=last;
+  draw(left?'Your move. The rings show what the computer took.':'The computer took the last counter. Try Undo to explore a different move.');
+};
+el('undo').onclick=()=>{if(pick)pick=0;else if(log.length)[left,last]=log.pop();draw();};
+el('hint').onclick=()=>{pick=game.best(left);draw(pick?'A winning move is selected. Press Take to try it.':'Every move loses against perfect play. Try a different opening or board.');};
+el('reset').onclick=()=>start(n);
+el('three').onclick=()=>start(3);
+el('five').onclick=()=>start(5);
+start(5);
+</script>
+</html>
