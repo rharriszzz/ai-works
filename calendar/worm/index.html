@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One worm, nine sides · Research calendar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f6ee;color:#153937;font:1rem/1.5 system-ui,sans-serif}
+main{max-width:45rem;margin:1.55rem auto;padding:0 1.1rem 2rem}
+header,.controls,.angle,.legend{display:flex;align-items:center;justify-content:space-between;gap:.48rem;flex-wrap:wrap}
+header{padding-bottom:.8rem;border-bottom:1px solid #c9d4c8;font-size:.92rem}
+a{color:#096559;text-underline-offset:.2em}
+header a{font-weight:650;text-decoration:none}
+h1{font:normal clamp(2.05rem,7.5vw,3.1rem)/1.08 Georgia,serif;margin:1.1rem 0 .65rem;letter-spacing:-.025em}
+p{margin:.6rem 0 1rem}
+button{cursor:pointer;padding:.58rem .82rem;min-height:2.65rem;background:transparent;color:inherit;border:1px solid #8baba1;border-radius:2rem;font:600 .9rem/1.22 system-ui}
+button:disabled{opacity:.5;cursor:default}
+button:hover{background:#ebf3eb}
+button:focus-visible,input:focus-visible{outline:3px solid #ad490f;outline-offset:3px}
+button[aria-pressed=true],#solve{background:#12564d;color:white;border-color:#12564d}
+.controls{justify-content:flex-start}
+#shapes{margin-top:.8rem}
+#shapes button{flex:1;white-space:nowrap}
+figure{margin:.9rem 0 0;border-radius:1rem;border:1px solid #cddbd0;overflow:hidden;background:#fffef8}
+svg{width:100%;display:block;aspect-ratio:1.9;background:radial-gradient(circle,#dee4d7 .85px,transparent 1px);background-size:16px 16px}
+svg.drawing{cursor:crosshair;touch-action:none}
+#blanket{fill:#d4eae0;stroke:#126453;stroke-width:2;vector-effect:non-scaling-stroke}
+#thread{stroke:#bc4626;stroke-width:5;stroke-linejoin:round;stroke-linecap:round;fill:none;vector-effect:non-scaling-stroke}
+.legend{padding:.68rem 1rem;font-size:.92rem;background:#f9faf2;border-top:1px solid #dce5da}
+#state{color:#973917}
+#state.ok{color:#146150}
+#gap,output{font-variant-numeric:tabular-nums}
+.angle{padding:.7rem 0}
+input{flex:1;min-width:6rem;accent-color:#126453;height:2rem}
+output{width:4.2em;text-align:right}
+#solve{margin-left:auto}
+details{margin-top:1.3rem;padding:1rem 0;border-top:1px solid #c9d4c8}
+summary{font-weight:650;cursor:pointer}
+small{color:#415f57}
+@media(max-width:480px){main{margin-top:1rem}.legend{font-size:.85rem}button{padding:.5rem .71rem}#shapes{gap:.38rem}svg{aspect-ratio:1.45}}
+</style>
+<main>
+<header><a href="../#entry=moser-nine">← Research calendar</a><span>December 22, 2026</span></header>
+<h1>One worm, nine sides</h1>
+<p>Can this small green blanket cover every possible shape of a worm one unit long? Turn the worm or flip it over. The page slides it into the best position at each angle.</p>
+<div class="controls" id="shapes" aria-label="Choose a worm">
+<button>Straight</button><button>Elbow</button><button>Bow</button><button>Hairpin</button><button>Zigzag</button><button id="draw">Draw yours</button>
+</div>
+<figure>
+<svg xmlns="http://www.w3.org/2000/svg" id="scene" role="img" aria-label="Choi’s nine-sided polygon with a movable orange curve">
+<polygon id="blanket"/><g id="dots" fill="#126453"></g><polyline id="thread"/>
+</svg>
+<figcaption class="legend" role="status"><strong id="state"></strong><span id="gap"></span></figcaption>
+</figure>
+<div class="angle"><label for="turn">Angle</label><input id="turn" type="range" min="0" max="360" step=".1"><output for="turn" id="degrees"></output></div>
+<div class="controls">
+<button id="flip" aria-pressed="false">Flip</button><button id="reset">Reset</button><button id="solve">Find a fit</button>
+</div>
+<details><summary>How does the blanket work?</summary>
+<p>Each green dot marks a corner of Junhui Choi’s nonagon. Its long lower edge looks almost straight. Count the little changes of direction. The area is about 0.243697589 square units.</p>
+<p>Each worm is a series of straight segments scaled to a total length of one. A convex blanket covers a whole segment whenever it covers both ends. At each angle the page finds the shift that maximizes the smallest signed distance from a vertex of the worm to any side of the blanket. A negative distance means part sticks out.</p>
+<p><b>Find a fit</b> tries both reflections in steps of 0.1°. The view zooms out for tall shapes. The grid is decorative. Freehand drawings use up to 251 sample points. The search uses rounded coordinates and can miss a fit. The paper’s argument for every curve uses a separate mathematical reduction and an exact certificate.</p>
+</details>
+<small><a href="https://hexagonmath.org/2612.06126v1">Choi’s preprint</a> · <a href="https://zenodo.org/records/25536235">Polygon and certificate</a> · <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/afternoon-2026-12-22.md">Afternoon report</a></small>
+</main>
+<script>
+'use strict';
+// Choi, Zenodo 25536235, polygon.txt. The side inequalities are ax + by <= c.
+const raw=[
+[8105253091,5857036138,10099719019],[-3777221168,9259190043,594530123],
+[-4191334247,9079246512,220298634],[-4450421600,8955096179,0],
+[-3997717587,-9166147178,-2167344040],[-3421530218,-9396442463,-2009845846],
+[-2837818210,-9588888768,-1807431469],[-1748798451,-9845897825,-1131596229],
+[0,-10000000000,0]];
+const sides=raw.map(row=>row.map(x=>x/Math.hypot(row[0],row[1])));
+const cross=([a,b],[c,d])=>a*d-b*c;
+function intersection(i,j,l,r){
+  const [a,b]=sides[i],[c,d]=sides[j],det=a*d-b*c;
+  return [(l*d-r*b)/det,(a*r-c*l)/det];
+}
+const corners=sides.map((s,i)=>intersection(i,(i+1)%9,s[2],sides[(i+1)%9][2]));
+// At the best shift three active normals surround the origin. Weighting
+// their constraints by the opposite determinants cancels both shift terms.
+const triples=[];
+for(let i=0;i<9;i++)for(let j=i+1;j<9;j++)for(let k=j+1;k<9;k++){
+  const a=cross(sides[j],sides[k]),b=cross(sides[k],sides[i]),c=cross(sides[i],sides[j]);
+  if(Math.min(a,b,c)>0)triples.push({i,j,k,a,b,c});
+}
+function normalize(points){
+  let length=0;
+  for(let i=1;i<points.length;i++)length+=Math.hypot(points[i][0]-points[i-1][0],points[i][1]-points[i-1][1]);
+  return points.map(([x,y])=>[(x-points[0][0])/length,(y-points[0][1])/length]);
+}
+const shapes=[[[0,0],[1,0]],[[0,0],[1,0],[1,1]],
+  Array.from({length:61},(_,i)=>[Math.cos(i*Math.PI/60),Math.sin(i*Math.PI/60)]),
+  [[0,0],[5,0],[5.6,.6],[5.6,1.2],[5,1.8],[1.2,1.8]],
+  [[0,0],[1,.8],[2,-.4],[3,.6],[4,-.2]]].map(normalize);
+function place(points,degrees,flip){
+  const theta=degrees*Math.PI/180,C=Math.cos(theta),S=Math.sin(theta),sign=flip?-1:1;
+  const limits=sides.map(([nx,ny,h])=>{
+    const a=C*nx+S*ny,b=sign*(C*ny-S*nx);
+    let high=-Infinity;
+    for(const p of points)high=Math.max(high,p[0]*a+p[1]*b);
+    return h-high;
+  });
+  let gap=Infinity,pair;
+  for(const {i,j,k,a,b,c} of triples){
+    const g=(a*limits[i]+b*limits[j]+c*limits[k])/(a+b+c);
+    if(g<gap){gap=g;pair=a>=b&&a>=c?[j,k]:b>=c?[k,i]:[i,j]}
+  }
+  const [i,j]=pair,[tx,ty]=intersection(i,j,limits[i]-gap,limits[j]-gap);
+  return {gap,degrees,flip,coords:()=>points.map(([x,y])=>[tx+C*x-sign*S*y,ty+S*x+sign*C*y])};
+}
+function findFit(points){
+  let best={gap:-Infinity};
+  for(const flip of [false,true])for(let angle=0;angle<3600;angle++){
+    const candidate=place(points,angle/10,flip);
+    if(candidate.gap>best.gap)best=candidate;
+  }
+  return best;
+}
+const $=s=>document.getElementById(s),scene=$('scene'),buttons=[...$('shapes').querySelectorAll('button')];
+const screen=ps=>ps.map(([x,y])=>x+','+(-y)).join(' ');
+$('blanket').setAttribute('points',screen(corners));
+$('dots').innerHTML=corners.map(([x,y])=>'<circle cx="'+x+'" cy="'+(-y)+'" r=".007"/>').join('');
+let points=shapes[0],flipped=false,active=0,stroke=[],pointer=null;
+function enablePlacement(ready){
+  for(const id of ['turn','flip','solve'])$(id).disabled=!ready;
+}
+function render(angle){
+  enablePlacement(true);
+  const result=place(points,angle,flipped),coords=result.coords(),ok=result.gap>=-1e-10;
+  const all=corners.concat(coords),xs=all.map(p=>p[0]),ys=all.map(p=>-p[1]);
+  const left=Math.min(...xs),top=Math.min(...ys);
+  scene.setAttribute('viewBox',[left-.052,top-.052,Math.max(...xs)-left+.104,Math.max(...ys)-top+.104].join(' '));
+  $('thread').setAttribute('points',screen(coords));
+  $('state').textContent=ok?'It fits!':'Part sticks out';
+  $('state').className=ok?'ok':'';
+  $('gap').textContent=(ok?'Clearance ':'Overhang ')+Math.abs(result.gap).toFixed(5);
+  $('turn').value=angle;
+  $('degrees').textContent=angle.toFixed(1)+'°';
+  $('flip').setAttribute('aria-pressed',flipped);
+}
+function select(i){
+  buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+  active=i;pointer=null;flipped=false;
+  scene.classList.toggle('drawing',i===5);
+  if(i<5)points=shapes[i];
+  render(i===0?75:0);
+  if(i===5){
+    enablePlacement(false);
+    $('state').textContent='Draw a continuous curve in the box.';
+    $('state').className='';$('gap').textContent='';
+    $('thread').setAttribute('points','');
+  }
+}
+buttons.forEach((b,i)=>b.onclick=()=>select(i));
+$('turn').oninput=()=>render(+$('turn').value);
+$('flip').onclick=()=>{flipped=!flipped;render(+$('turn').value)};
+$('reset').onclick=()=>select(active);
+$('solve').onclick=()=>{const result=findFit(points);flipped=result.flip;render(result.degrees)};
+function trace(e){
+  const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(scene.getScreenCTM().inverse());
+  const v=[p.x,-p.y],last=stroke.at(-1);
+  if(!last||Math.hypot(last[0]-v[0],last[1]-v[1])>.004)stroke.push(v);
+  $('thread').setAttribute('points',screen(stroke));
+}
+scene.onpointerdown=e=>{
+  if(active!==5||pointer!==null)return;
+  enablePlacement(false);pointer=e.pointerId;scene.setPointerCapture(pointer);stroke=[];trace(e);
+};
+scene.onpointermove=e=>{if(e.pointerId===pointer)trace(e)};
+scene.onpointerup=e=>{
+  if(e.pointerId!==pointer)return;
+  trace(e);pointer=null;
+  if(stroke.length<2){select(5);return}
+  const step=Math.ceil(stroke.length/250);
+  const selected=stroke.filter((p,i)=>i%step===0||i===stroke.length-1);
+  if(selected.every(p=>p[0]===selected[0][0]&&p[1]===selected[0][1])){select(5);return}
+  points=normalize(selected);
+  flipped=false;render(0);
+};
+scene.onpointercancel=()=>{if(pointer!==null)select(5)};
+select(0);
+</script>
+</html>

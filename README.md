@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 22 afternoon · Smale’s thirteenth problem, a blanket for every worm and a change of launch date](reports/afternoon-2026-12-22.md)** · [Fit a worm](https://rharriszzz.github.io/ai-works/worm/) · [90 million sums](tools/four_binary_squares.py) · [Two songs in 6:50](reports/afternoon-2026-12-22.md#two-songs-in-650)
+
 **[December 22 morning · A wedding song for EIM1, six equal pieces of a sphere and the puzzle of 287](reports/morning-2026-12-22.md)** · [Watch in 4:30](https://www.youtube.com/watch?v=k_KzWBDkSM8) · [The Riemann review](https://rharriszzz.github.io/ai-works/#entry=rh-proof-atlas) · [Check a million sums](tools/repeated_blocks.py)
 
 **[December 21 night · Fermat shrinks again, a question from 1494 and a game of three rows](reports/night-2026-12-21.md)** · [Play Three rows](https://rharriszzz.github.io/ai-works/pawns/) · [The 339-term check](tools/pacioli.py) · [Two short films in 3:47](reports/night-2026-12-21.md#two-short-films-in-347)

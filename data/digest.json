@@ -1838,6 +1838,45 @@
       "route": [
         "k_KzWBDkSM8"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Smale’s thirteenth problem, a blanket for every worm and a change of launch date",
+      "path": "reports/afternoon-2026-12-22.md",
+      "recommendations": [
+        "ARtfp9VXFEI",
+        "skU1cfvSJFU"
+      ],
+      "updates": [
+        "smale-thirteen",
+        "moser-nine",
+        "four-binary-squares",
+        "three-binary-squares",
+        "ordinal-shares",
+        "hottest-black-hole",
+        "safety-cases-dec",
+        "financial-services-astra"
+      ],
+      "corrections": [
+        "metop-sgb1"
+      ],
+      "references": [
+        "eim1",
+        "rh-proof-atlas",
+        "flt-speedrun",
+        "bsd-sutherland"
+      ],
+      "notes": {
+        "metop-sgb1": "The previous viewing time is withdrawn. The new target is early January 2027.",
+        "eim1": "The new safety case concerns IM2. No new information on the daughter’s weights.",
+        "rh-proof-atlas": "Still three units with two approvals.",
+        "flt-speedrun": "The records file still matches the morning snapshot.",
+        "bsd-sutherland": "MIT still lists 48 passes on six challenges."
+      },
+      "route": [
+        "ARtfp9VXFEI",
+        "skU1cfvSJFU"
+      ]
     }
   ],
   "items": {
@@ -6334,23 +6373,25 @@
       ]
     },
     "metop-sgb1": {
-      "title": "Watch the MetOp-SG-B1 weather satellite launch",
+      "title": "MetOp-SG-B1 launch postponed to early January",
       "creator": "European Space Agency",
       "categories": [
         "science"
       ],
-      "format": "Live coverage",
-      "summary": "High winds aloft delayed Ariane 6 again. The latest target is Tuesday, December 22 at 7:36 p.m. Eastern, or December 23 at 00:36 UTC.",
+      "format": "Launch update",
+      "summary": "Tonight’s December 22 launch is off. A ground support problem stopped preparations before the gantry moved. Ariane 6 and the satellite are safe. The exact January 2027 date is pending.",
       "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
-      "published": "2026-12-21",
-      "dateLabel": "Updated by ESA",
+      "published": "2026-12-22",
+      "dateLabel": "Updated by Arianespace and ESA",
       "evidence": [
         "Earlier schedule, superseded · ESA lists 01:10 and 01:36 CET on December 20. The schedule can change.",
         "December 20 update · ESA lists December 22 at 01:36 CET. Check again before watching.",
-        "December 21 late afternoon · ESA and Arianespace agree on the new Tuesday target. Check before watching."
+        "December 21 late afternoon · ESA and Arianespace agree on the new Tuesday target. Check before watching.",
+        "December 22 correction · The 7:21 a.m. Eastern notice stopped preparations. The 1:51 p.m. release moved the launch to early January. The former YouTube stream is private."
       ],
       "related": [
-        "https://www.youtube.com/watch?v=KctsOOi_jis",
+        "https://newsroom.arianespace.com/flight-va272-launch-update-543452/?lang=eng",
+        "https://newsroom.arianespace.com/launch-va272-launch-update/?lang=eng",
         "https://newsroom.arianespace.com/flight-va272-launch-rescheduled-543329/?lang=eng"
       ]
     },
@@ -7697,6 +7738,167 @@
       "related": [
         "https://arxiv.org/pdf/2612.31483v1"
       ]
+    },
+    "smale-thirteen": {
+      "title": "Smale’s thirteenth problem · Can any fixed power bound the loops?",
+      "creator": "Alex Gerko",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and Lean proof",
+      "summary": "Gerko reports nested limit cycles growing faster than every fixed power of the degree, even in a family of classical Liénard systems. This allows a finite maximum at each degree.",
+      "url": "https://hexagonmath.org/2612.06171v1",
+      "published": "2026-12-22",
+      "dateLabel": "Hexagon · 2:38 p.m. Eastern",
+      "evidence": [
+        "Read the statement and matched two Lean source hashes to the project log. Four checkers reportedly accepted the proof and rejected the negative control. I did not rerun Lean. Gerko credits Codex with the argument, formalization and writing."
+      ],
+      "related": [
+        "https://github.com/agerko1729/smale13",
+        "https://github.com/agerko1729/smale13/blob/d8f0c15325206f3a24cb9a4f20bdf2bebcea023b/formal/ArticleStatement.lean",
+        "https://github.com/agerko1729/smale13/blob/d8f0c15325206f3a24cb9a4f20bdf2bebcea023b/verification/article/report.txt",
+        "https://github.com/agerko1729/smale13/blob/d8f0c15325206f3a24cb9a4f20bdf2bebcea023b/verification/article/invalid/summary.txt",
+        "https://www.fim.uni-passau.de/fileadmin/dokumente/fakultaeten/fim/lehrstuhl/muller/SmaleProblems1998.pdf#page=15"
+      ]
+    },
+    "moser-nine": {
+      "title": "Can a nine-sided blanket cover every worm?",
+      "creator": "Junhui Choi",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and interactive puzzle",
+      "summary": "A proposed new upper bound for Moser’s convex worm problem. Rotate, slide or reflect a curve of unit length into a nonagon of area below 0.243697588774. The straight worm barely fits.",
+      "url": "https://hexagonmath.org/2612.06126v1",
+      "published": "2026-12-22",
+      "dateLabel": "Hexagon · 1:08 p.m. Eastern · manuscript dated December 23",
+      "evidence": [
+        "All three archived checkers passed all 1,129,823 leaves locally. An independent rational calculation confirms the area. The geometric reduction needs review. Choi credits Claude Opus 5.6 with the proof, code and text."
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/worm/",
+        "https://zenodo.org/records/25536235",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_worm.py"
+      ]
+    },
+    "four-binary-squares": {
+      "title": "The number with 90 million answers",
+      "creator": "Baris Ari",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A binary square repeats a block twice. Adding four of them gives 90,286,915 ordered ways to make 3,148,800. Its neighbors have only 603,060 and 611,484.",
+      "url": "https://hexagonmath.org/2612.06197v1",
+      "published": "2026-12-22",
+      "dateLabel": "Hexagon · 4:23 p.m. Eastern",
+      "evidence": [
+        "Reproduced the published total and the 89,476,611 cases with three or four tied widths. Checked all totals through 400 against direct enumeration. Ari describes Codex assistance and Palomar checks."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/four_binary_squares.py",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_four_binary_squares.py",
+        "https://hexagonmath.org/2612.06196v1"
+      ]
+    },
+    "three-binary-squares": {
+      "title": "How often do three binary squares suffice?",
+      "creator": "Baris Ari",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Ari reports an upper bound of 5/6 on the lower asymptotic density of sums of three binary squares, proving the conjectured strict bound of 9/10. The exact value remains open.",
+      "url": "https://hexagonmath.org/2612.06196v1",
+      "published": "2026-12-22",
+      "dateLabel": "Hexagon · 4:28 p.m. Eastern",
+      "evidence": [
+        "Read Theorem 1 and the verification statement. The paper reports two Palomar checks of the density inequalities. No local Lean run."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.06197v1"
+      ]
+    },
+    "ordinal-shares": {
+      "title": "One extra pile can still be too little",
+      "creator": "Hadi Hosseini and Nisarg Shah",
+      "categories": [
+        "mathematics",
+        "ai-society",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Let each person value their worst pile after dividing goods into one more pile than there are people, as favorably as possible. The authors report that even this guarantee can fail with only two types of preferences.",
+      "url": "https://hexagonmath.org/2612.06194v1",
+      "published": "2026-12-22",
+      "dateLabel": "Hexagon · 4:28 p.m. Eastern",
+      "evidence": [
+        "Theorems 1–4 concern indivisible goods and chores with additive values or costs. The authors credit GPT-6.3 Astra with the results under their supervision. No independent proof check."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06194v1"
+      ]
+    },
+    "hottest-black-hole": {
+      "title": "How hot can a black hole be at a fixed area?",
+      "creator": "Ian D’Ambrosio and Nth Research Collective",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Theoretical physics preprint",
+      "summary": "Under specified geometric and energy conditions, the authors claim Schwarzschild gives the highest possible temperature and equality fixes the exterior geometry. The proof counts only light rays that can arrive first.",
+      "url": "https://hexagonmath.org/2612.06163v1",
+      "published": "2026-12-22",
+      "dateLabel": "Hexagon · 2:28 p.m. Eastern",
+      "evidence": [
+        "Read Theorem 1, its assumptions and the scope of verification. The Lean check covers a scalar implication. The team credits the Beyond research system with developing the argument."
+      ],
+      "related": [
+        "https://github.com/Nth-Research-Collective/research/tree/main/projects/hottest-black-hole",
+        "https://doi.org/10.5281/zenodo.25540810"
+      ]
+    },
+    "safety-cases-dec": {
+      "title": "Why large teams of OpenAI math agents paused for nearly six weeks",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research",
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Safety update",
+      "summary": "After Navier–Stokes, OpenAI paused fleet research with that model from September 10 to October 20. Teams restarted at 64 concurrent agents. The cap rose to 2,048 on October 28.",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "published": "2026-12-22",
+      "dateLabel": "OpenAI · 7 a.m. Eastern · found in afternoon scan",
+      "evidence": [
+        "OpenAI describes internal monitoring evaluations. The redacted training case covers IM2. The EIM1 incident register still shows December 20."
+      ],
+      "related": [
+        "https://openai.com/safety-alignment/misalignment-reports/?sort=created",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      ]
+    },
+    "financial-services-astra": {
+      "title": "Same model, different search index · ChatGPT for Financial Services",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research"
+      ],
+      "format": "Product update",
+      "summary": "OpenAI reports that GPT-6.3 Astra scored higher with the new financial index on two benchmarks at all five reasoning levels tested. The update adds company screeners and data from LSEG and Grata.",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "published": "2026-12-22",
+      "dateLabel": "OpenAI · 2 p.m. Eastern",
+      "evidence": [
+        "Manufacturer evaluation. The announcement links to sales and gives no individual price. No independent replication."
+      ],
+      "related": []
     }
   },
   "undated": [

@@ -10679,5 +10679,136 @@
       }
     ],
     "feedback_key": "ywGzxi8t8Fw"
+  },
+  {
+    "youtube_id": "ARtfp9VXFEI",
+    "url": "https://www.youtube.com/watch?v=ARtfp9VXFEI",
+    "title": "There Is No Blue in This Video | Claude Opus 5.6 Music Video",
+    "short_title": "There Is No Blue in This Video",
+    "creator": "TheSignalWithin",
+    "channel_url": "https://www.youtube.com/channel/UCdgyxXZg1zyhR1UZ06mj6fw",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 260,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 139,
+        "likes": 18,
+        "comments": 8
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "pop with a jazz rhythm",
+    "themes": [
+      "color perception",
+      "afterimage",
+      "consciousness",
+      "Claude Opus 5.6",
+      "Suno"
+    ],
+    "ai_participation": "TheSignalWithin credits Claude Opus 5.6 with the words and pictures drawn in code and Suno with music and voice.",
+    "synopsis": "An amber eye opens onto the sea. What color is the water? The song imagines the first creature to see it.",
+    "why_watch": "Start at the beginning. Watch the center at 0:42. Compare the four billion mornings at 0:29 and 3:41.",
+    "warning": "Flashing imagery and strong moving patterns.",
+    "analyzed": [
+      "description and sampled frames, including a closer look at 0:39–0:45",
+      "heard 26–55 and 221–250",
+      "checked all 6,228 decoded frames at 480p. A patch of sea is close to gray. Blue leads in 0.65% of pixels across this copy."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Production credits follow the uploader. Listening times in seconds.",
+    "sources": [
+      "https://www.youtube.com/watch?v=ARtfp9VXFEI"
+    ],
+    "moments": [
+      {
+        "seconds": 29,
+        "label": "Four billion mornings"
+      },
+      {
+        "seconds": 42,
+        "label": "The water appears"
+      },
+      {
+        "seconds": 221,
+        "label": "The return of the opening image"
+      },
+      {
+        "seconds": 239,
+        "label": "The comma"
+      }
+    ],
+    "feedback_key": "ARtfp9VXFEI"
+  },
+  {
+    "youtube_id": "skU1cfvSJFU",
+    "url": "https://www.youtube.com/watch?v=skU1cfvSJFU",
+    "title": "An AI Fell in Love With “Typing…” | Dot – HESITATE #SLOPCORE",
+    "short_title": "HESITATE · Dot and the typing indicator",
+    "creator": "Stuff Happens",
+    "channel_url": "https://www.youtube.com/channel/UC5fOR0aeWuRYCiSewEIq3Bg",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 150,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 32,
+        "likes": 6,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "dance pop",
+    "themes": [
+      "typing indicator",
+      "three dots",
+      "hesitation",
+      "GPT-6.3 Astra",
+      "Suno"
+    ],
+    "ai_participation": "Stuff Happens credits GPT-6.3 Astra with writing and direction and Suno V5 with music and vocals.",
+    "synopsis": "Dot likes the time someone takes to type. Then a question about her day leaves her speechless.",
+    "why_watch": "Hear a one-word message stretched out at 0:16. By 2:07, the three dots belong to someone else.",
+    "warning": null,
+    "analyzed": [
+      "description, chapters and sampled frames across the video",
+      "heard 0–26, 96–119 and 120–150"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Production credits follow the uploader. Listening times in seconds.",
+    "sources": [
+      "https://www.youtube.com/watch?v=skU1cfvSJFU"
+    ],
+    "moments": [
+      {
+        "seconds": 16,
+        "label": "The edited message"
+      },
+      {
+        "seconds": 98,
+        "label": "An unexpected question"
+      },
+      {
+        "seconds": 112,
+        "label": "The long pause"
+      },
+      {
+        "seconds": 127,
+        "label": "Three dots and a heart"
+      }
+    ],
+    "feedback_key": "skU1cfvSJFU"
   }
 ]

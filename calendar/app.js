@@ -100,12 +100,12 @@ function matching(){
     const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
-  const priority=[...(featured.route||[]),'eim1','sphere-six','binary-triples','rh-proof-atlas','ywGzxi8t8Fw','flt-speedrun','factorial-families','milne-abelian','design-intent','neptune-desert','k_KzWBDkSM8','pacioli','three-row-pawns','claude-56','00kk7jS36nY','bloch-4528','lens-lines','odd-perfect-abc','q6UwmNPJ2cM','tetris-three','same-edge-counts','octagon-turan','books-28','quanta-bsd','metop-sgb1','squares-disjoint','cover-16-7-3','hadfield-unique','eto-bsd','squared-697','voyager-ada','ada-cosmos','totally-real-bsd','alpoge-17','sun-seventeen','khawwam','tournament-64','ramsey-cycle-short','iaIAOjUN9uU','packing-strict','refuto','bsd-sutherland','ErM6EZNoC64','baykur-sphere','palindrome-36','elliptic-coefficient','1JvyLGd2Sfs','bsd-rank','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','eto-tensors','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
+  const priority=[...(featured.route||[]),'metop-sgb1','smale-thirteen','moser-nine','four-binary-squares','three-binary-squares','ordinal-shares','safety-cases-dec','financial-services-astra','hottest-black-hole','eim1','sphere-six','binary-triples','rh-proof-atlas','ywGzxi8t8Fw','flt-speedrun','factorial-families','milne-abelian','design-intent','neptune-desert','k_KzWBDkSM8','pacioli','three-row-pawns','claude-56','00kk7jS36nY','bloch-4528','lens-lines','odd-perfect-abc','q6UwmNPJ2cM','tetris-three','same-edge-counts','octagon-turan','books-28','quanta-bsd','squares-disjoint','cover-16-7-3','hadfield-unique','eto-bsd','squared-697','voyager-ada','ada-cosmos','totally-real-bsd','alpoge-17','sun-seventeen','khawwam','tournament-64','ramsey-cycle-short','iaIAOjUN9uU','packing-strict','refuto','bsd-sutherland','ErM6EZNoC64','baykur-sphere','palindrome-36','elliptic-coefficient','1JvyLGd2Sfs','bsd-rank','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','eto-tensors','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
     const route=state.report!=null && reports[state.report].route;
     if(state.route&&route)return route.indexOf(item.id);
     const position=priority.indexOf(item.id);
-    return position<0?100+Object.keys(roles).indexOf(role):position;
+    return position<0?priority.length+Object.keys(roles).indexOf(role):position;
   }
   matches.sort((a,b)=>b.date.localeCompare(a.date)||order(a)-order(b)||a.item.title.localeCompare(b.item.title));
   return {days,matches,counts};
@@ -206,7 +206,7 @@ function details(i){
   const label=i.url?.includes('youtube.com/watch')?'Watch on YouTube':'Open source';
   pop(meta(i)+'<h2 id="dialog-title">'+escapeHTML(i.title)+'</h2>'+
     lines([i.creator,i.published?(i.dateLabel||'Source date')+' · '+fmt(i.published):'Publication date unconfirmed'])+
-    '<div class="actions">'+link(i.url||reports[events[0].report].url,i.url?label:'Read checkpoint','primary')+(i.essay?link(i.essay,'Read the essay'):'')+(i.id==='three-row-pawns'?link('pawns/index.html','Play Three rows'):'')+saveControl(i)+'</div>'+
+    '<div class="actions">'+link(i.url||reports[events[0].report].url,i.url?label:'Read checkpoint','primary')+(i.essay?link(i.essay,'Read the essay'):'')+(i.id==='moser-nine'?link('worm/index.html','Try fitting a worm'):'')+(i.id==='three-row-pawns'?link('pawns/index.html','Play Three rows'):'')+saveControl(i)+'</div>'+
     (i.warning?'<p class="warning">'+escapeHTML(i.warning)+'</p>':'')+
     lines([i.summary,...(i.notes||[])])+
     (i.moments?.length?'<h3>Jump to a moment</h3><ul>'+i.moments.map(m=>
