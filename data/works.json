@@ -10810,5 +10810,82 @@
       }
     ],
     "feedback_key": "skU1cfvSJFU"
+  },
+  {
+    "youtube_id": "Pv1J7eaj8ho",
+    "url": "https://www.youtube.com/watch?v=Pv1J7eaj8ho",
+    "title": "Physicists Break The Most Famous Rule Of Quantum Physics",
+    "short_title": "Physicists Break The Most Famous Rule Of Quantum Physics",
+    "creator": "Sabine Hossenfelder",
+    "channel_url": "https://www.youtube.com/channel/UC1yNl2E66ZzKApQdRuTQ4tw",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 399,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 260726,
+        "likes": 6109,
+        "comments": 536
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "educational presentation",
+    "musical_genre": null,
+    "themes": [
+      "experimental physics",
+      "quantum mechanics",
+      "Heisenberg uncertainty principle",
+      "retrodiction",
+      "rubidium",
+      "spin oscillator",
+      "weak measurement"
+    ],
+    "ai_participation": "The video explains a physics experiment. The description makes no AI production claim.",
+    "synopsis": "What if the missing measurement lies in the middle of a record? Sabine Hossenfelder explains a 21% retrospective advantage for two components of atomic spin.",
+    "why_watch": "Start at 3:03 for the missing reading and hear the verdict at 4:20. The description corrects the 3:56 narration to about two million probe pulses per second.",
+    "warning": null,
+    "analyzed": [
+      "upload, correction in the description and frames sampled throughout",
+      "heard 0–330, including the complete science discussion",
+      "compared with Figures 1–3 and Supplement S7 of arXiv 2611.08104"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Inspected the video and preprint. No independent analysis of the experimental records.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Pv1J7eaj8ho",
+      "https://arxiv.org/abs/2611.08104",
+      "https://arxiv.org/pdf/2611.08104v1#page=5"
+    ],
+    "moments": [
+      {
+        "seconds": 65,
+        "label": "The scatter on repeating the experiment"
+      },
+      {
+        "seconds": 183,
+        "label": "The missing middle reading"
+      },
+      {
+        "seconds": 204,
+        "label": "The rubidium experiment"
+      },
+      {
+        "seconds": 236,
+        "label": "Pulse rate corrected in the description"
+      },
+      {
+        "seconds": 260,
+        "label": "Why quantum mechanics still holds"
+      },
+      {
+        "seconds": 295,
+        "label": "Confidence in the experimental analysis"
+      }
+    ],
+    "feedback_key": "Pv1J7eaj8ho"
   }
 ]

@@ -43,6 +43,21 @@ class DiscoveryTests(unittest.TestCase):
         result = scan.compare(rows, [], self.now - timedelta(days=1), self.now)
         self.assertEqual([r[2] for r in result], [new, old])
 
+    def test_physics_channel_stays_visible_without_duplicate_fetches(self):
+        prefix = "https://www.youtube.com/feeds/videos.xml?channel_id="
+        main = "UC1yNl2E66ZzKApQdRuTQ4tw"
+        other = "UC" + "A" * 22
+        works = [dict(channel_url="https://www.youtube.com/channel/" + key, creator=key)
+                 for key in (other, main)]
+        for sample in (works, works[::-1], works[:1]):
+            urls = [url for _, url in scan.feeds(sample, 1) if url.startswith(prefix)]
+            self.assertCountEqual(urls, [prefix + main, prefix + other])
+        no_video = dict(scan.feeds(works, 0))
+        self.assertFalse(any(url.startswith(prefix) for url in no_video.values()))
+        for field in ("quant-ph", "physics.atom-ph", "gr-qc", "hep-ex", "astro-ph.CO",
+                      "physics.optics", "cond-mat.quant-gas", "hep-ph", "cond-mat.str-el"):
+            self.assertEqual(no_video[field], "https://rss.arxiv.org/rss/" + field)
+
     def test_youtube_uses_publication_and_exact_id(self):
         xml = """<feed xmlns="http://www.w3.org/2005/Atom" xmlns:yt="urn:yt">
           <entry><yt:videoId>gnOr9TbViPk</yt:videoId><title>Oxford</title>

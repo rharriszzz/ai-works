@@ -15,7 +15,13 @@ from build_calendar import ROOT, assemble, load
 
 NY = ZoneInfo("America/New_York")
 SNAPSHOT = ROOT / "data" / "last-scan.tsv"
-SUBJECTS = "math.NT math.CO math.HO math.AP cs.CC quant-ph astro-ph.EP physics.flu-dyn cs.AI cs.CY cs.HC cs.CL"
+SUBJECTS = (
+    "math.NT math.CO math.HO math.AP cs.CC quant-ph astro-ph.EP physics.flu-dyn "
+    "cs.AI cs.CY cs.HC cs.CL gr-qc astro-ph.CO hep-ex hep-ph physics.atom-ph "
+    "physics.optics cond-mat.quant-gas cond-mat.str-el"
+)
+# Keep science coverage independent of which channels were catalogued last.
+PINNED_CHANNELS = {"UC1yNl2E66ZzKApQdRuTQ4tw": "Sabine Hossenfelder"}
 HEXAGON_SUBJECTS = ("math.CO", "math.NT", "math-ph")
 
 
@@ -28,12 +34,16 @@ def feeds(works, channels):
     yield "Google AI", "https://blog.google/technology/ai/rss/"
     for code in SUBJECTS.split():
         yield code, "https://rss.arxiv.org/rss/" + code
-    recent = {}
+    if not channels:
+        return
+    selected = PINNED_CHANNELS.copy()
     for work in reversed(works):
         channel = work["channel_url"].rsplit("/", 1)[-1]
         if re.fullmatch(r"UC[\w-]{22}", channel):
-            recent.setdefault(channel, work["creator"])
-    for channel, name in list(recent.items())[:channels]:
+            selected.setdefault(channel, work["creator"])
+            if len(selected) == len(PINNED_CHANNELS) + channels:
+                break
+    for channel, name in selected.items():
         yield name, "https://www.youtube.com/feeds/videos.xml?channel_id=" + channel
 
 
@@ -129,7 +139,7 @@ def changes(lines, path, complete, *, keep_arxiv=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--hours", type=int, default=48)
-    parser.add_argument("--channels", type=int, default=20, help="most recently catalogued channels")
+    parser.add_argument("--channels", type=int, default=20, help="recent channels in addition to pinned channels (0 disables YouTube)")
     parser.add_argument("--match", type=re.compile, help="regular expression on the displayed line")
     parser.add_argument("--changes", action="store_true",
                         help="show changes since last --changes and refresh the local snapshot")

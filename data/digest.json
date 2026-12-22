@@ -1877,6 +1877,20 @@
         "ARtfp9VXFEI",
         "skU1cfvSJFU"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "What did the extra 21% buy?",
+      "path": "reports/physics-2026-12-22.md",
+      "recommendations": [
+        "Pv1J7eaj8ho"
+      ],
+      "updates": [
+        "spin-retrodiction"
+      ],
+      "route": [
+        "Pv1J7eaj8ho"
+      ]
     }
   ],
   "items": {
@@ -7899,6 +7913,28 @@
         "Manufacturer evaluation. The announcement links to sales and gives no individual price. No independent replication."
       ],
       "related": []
+    },
+    "spin-retrodiction": {
+      "title": "Reconstructing two components of atomic spin in hindsight",
+      "creator": "Peiying Li, Junlei Duan, Suotang Jia, Klaus Mølmer and Yanhong Xiao",
+      "categories": [
+        "science"
+      ],
+      "format": "Experimental physics preprint",
+      "summary": "Earlier and later light pulses help reconstruct a past spin measurement. The group reports a 21% reduction in the inferred uncertainty product relative to the reference bound over 1.4 hours. The usual limit on predictions still holds.",
+      "url": "https://arxiv.org/abs/2611.08104",
+      "published": "2026-11-05",
+      "dateLabel": "Submitted to arXiv · discussed by Sabine Hossenfelder on December 22",
+      "evidence": [
+        "Figure 3 tests directions between the two spin axes. The supplement compares earlier data alone with both sides of the verification interval. Checked the reported −1.01 dB conversion and pulse rate. The experiment has not been independently reproduced here."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2611.08104v1#page=5",
+        "https://arxiv.org/pdf/2611.08104v1#page=17",
+        "https://www.youtube.com/watch?v=Pv1J7eaj8ho",
+        "https://www.nature.com/articles/s41467-020-19495-1",
+        "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.104.022204"
+      ]
     }
   },
   "undated": [
