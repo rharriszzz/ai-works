@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 23 morning · The missing paragraph, a shorter Fermat proof and 2,219](reports/morning-2026-12-23.md)** · [Three videos in 20:46](reports/morning-2026-12-23.md#three-videos-in-2046) · [Two physics experiments](reports/morning-2026-12-23.md#two-ways-to-quiet-quantum-noise) · [Repdigit check](tools/repdigits.py)
+
 **[December 22 night · A repair to the Mandelbrot argument and a 28% cut in Fermat](reports/night-2026-12-22.md)** · [A cube puzzle](reports/night-2026-12-22.md#a-cube-puzzle) · [Noise from billiard balls](reports/night-2026-12-22.md#noise-from-billiard-balls) · [Two songs in 5:49](reports/night-2026-12-22.md#two-songs-in-549)
 
 **[December 22 evening · A worm that has to flip, three Fermat records and a question from Claudia](reports/evening-2026-12-22.md)** · [Try the mirror test](https://rharriszzz.github.io/ai-works/worm/#flip) · [Exact check](tools/worm_flip.py) · [Two videos in 5:38](reports/evening-2026-12-22.md#two-videos-in-538)

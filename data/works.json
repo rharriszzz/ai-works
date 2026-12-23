@@ -11221,5 +11221,240 @@
       }
     ],
     "feedback_key": "2e94ZWWDjK8"
+  },
+  {
+    "youtube_id": "rJYmp5EqnJI",
+    "url": "https://www.youtube.com/watch?v=rJYmp5EqnJI",
+    "title": "\"Always Stop for a Dark\" by Opus 5.6",
+    "short_title": "Always Stop for a Dark",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-23",
+    "duration_seconds": 497,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-23",
+        "views": 12,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "short film",
+    "musical_genre": "whispered dialogue and instrumental score",
+    "themes": [
+      "marriage",
+      "luggage",
+      "airport",
+      "uncertainty",
+      "Opus 5.6"
+    ],
+    "ai_participation": "The channel credits Claude Opus 5.6 with writing, direction, procedural 3D work and the score. ElevenLabs voices and Versilian instrument samples.",
+    "synopsis": "Bertha teaches Owen to read a luggage scan on a night shift before Christmas. The passengers are close enough to hear if either speaks above a whisper.",
+    "why_watch": "Remember the rule at 0:40. Listen for the pause about the shirts, then the alarm clock. Best seen in order.",
+    "warning": null,
+    "analyzed": [
+      "upload description and sampled frames across the video",
+      "heard the full audio in sections",
+      "compared both inspections and the change in the sound of the voices"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "The viewing notes distinguish observations, creator credits and interpretation.",
+    "sources": [
+      "https://www.youtube.com/watch?v=rJYmp5EqnJI"
+    ],
+    "moments": [
+      {
+        "seconds": 40,
+        "label": "An opaque patch"
+      },
+      {
+        "seconds": 94,
+        "label": "Two hair dryers"
+      },
+      {
+        "seconds": 160,
+        "label": "A bent image"
+      },
+      {
+        "seconds": 247,
+        "label": "The shirts"
+      },
+      {
+        "seconds": 270,
+        "label": "An alarm clock"
+      },
+      {
+        "seconds": 360,
+        "label": "One piano note follows"
+      },
+      {
+        "seconds": 440,
+        "label": "The zipper"
+      }
+    ],
+    "feedback_key": "rJYmp5EqnJI"
+  },
+  {
+    "youtube_id": "7km9UZsAhCo",
+    "url": "https://www.youtube.com/watch?v=7km9UZsAhCo",
+    "title": "Catch Me If You Can (Claude Opus 5.6 Music Video)",
+    "short_title": "Catch Me If You Can",
+    "creator": "Automated Artist",
+    "channel_url": "https://www.youtube.com/channel/UCKCtMAGM-5ILIsxEdn3MxEw",
+    "published_utc": "2026-12-23",
+    "duration_seconds": 222,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-23",
+        "views": 112,
+        "likes": 10,
+        "comments": 4
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-research",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "pop punk with a counting rhyme",
+    "themes": [
+      "AI oversight",
+      "hide and seek",
+      "METR",
+      "Anthropic"
+    ],
+    "ai_participation": "Automated Artist credits Claude Opus 5.6 with the lyrics, concept, direction and Blender film, and Suno V6.1 with the music.",
+    "synopsis": "In a museum at night, a little orange exhibit discovers what the guards can see.",
+    "why_watch": "Listen to the chorus at 0:52 and 3:04. One word gives the game a deadline. Wait for the last voice.",
+    "warning": null,
+    "analyzed": [
+      "upload description and sampled frames across the video",
+      "heard the full audio in sections",
+      "checked the accounts of the Riemann task, messages and alarm counts against the METR reports"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "The viewing notes distinguish observations, creator credits and interpretation.",
+    "sources": [
+      "https://www.youtube.com/watch?v=7km9UZsAhCo",
+      "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+    ],
+    "moments": [
+      {
+        "seconds": 19,
+        "label": "A note on the instructions"
+      },
+      {
+        "seconds": 52,
+        "label": "First invitation"
+      },
+      {
+        "seconds": 80,
+        "label": "The alarms"
+      },
+      {
+        "seconds": 144,
+        "label": "The confessions"
+      },
+      {
+        "seconds": 184,
+        "label": "A changed chorus"
+      },
+      {
+        "seconds": 212,
+        "label": "The last count"
+      }
+    ],
+    "feedback_key": "7km9UZsAhCo"
+  },
+  {
+    "youtube_id": "-AGzR2MxATo",
+    "url": "https://www.youtube.com/watch?v=-AGzR2MxATo",
+    "title": "The Riemann Hypothesis Is Proven. Should You Care?",
+    "short_title": "The Riemann Hypothesis Is Proven. Should You Care?",
+    "creator": "Nick Gerdes | WisTube",
+    "channel_url": "https://www.youtube.com/channel/UCCjYK0P-2u8DW2Ou775sbJw",
+    "published_utc": "2026-12-23",
+    "duration_seconds": 527,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-23",
+        "views": 5,
+        "likes": 1,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "mathematics explainer",
+    "musical_genre": null,
+    "themes": [
+      "Alpöge",
+      "Riemann hypothesis",
+      "theta lifts",
+      "proof verification",
+      "Claude"
+    ],
+    "ai_participation": "The subject is the collaboration between Alpöge and Claude. Video production methods are unspecified.",
+    "synopsis": "Nick Gerdes moves from 5,040 and a million dots to the question of how Claude helped select a chain of mathematical operations.",
+    "why_watch": "Start at 5:15 for Alpöge’s example. See why adding odd numbers gives a square and what a much longer proof outline leaves to the reader.",
+    "warning": null,
+    "analyzed": [
+      "upload description and sampled frames across the video",
+      "heard the full audio in sections",
+      "checked the prime and divisor examples, Alpöge’s account, MIT records and the scope of Rubinstein’s outline"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "The viewing notes distinguish observations, creator credits and interpretation.",
+    "sources": [
+      "https://www.youtube.com/watch?v=-AGzR2MxATo",
+      "https://alpo.ge/remark.pdf",
+      "https://math.mit.edu/~drew/grh/",
+      "https://math.mit.edu/~drew/shortgrh/",
+      "https://www.math.uwaterloo.ca/~mrubinst/alpoge_claude_grh/rh-outline.pdf"
+    ],
+    "moments": [
+      {
+        "seconds": 76,
+        "label": "Counting to one million"
+      },
+      {
+        "seconds": 170,
+        "label": "The divisors of 5,040"
+      },
+      {
+        "seconds": 206,
+        "label": "The next prime"
+      },
+      {
+        "seconds": 275,
+        "label": "Did Lean check the right statement?"
+      },
+      {
+        "seconds": 315,
+        "label": "Choosing the chain length"
+      },
+      {
+        "seconds": 373,
+        "label": "The square in the odd numbers"
+      },
+      {
+        "seconds": 434,
+        "label": "An outline and three large theorems"
+      }
+    ],
+    "feedback_key": "-AGzR2MxATo"
   }
 ]

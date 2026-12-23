@@ -1969,6 +1969,45 @@
         "2MDlEZMIBPM",
         "OTYWw9emfx8"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "The missing paragraph, a shorter Fermat proof and 2,219",
+      "path": "reports/morning-2026-12-23.md",
+      "recommendations": [
+        "rJYmp5EqnJI",
+        "-AGzR2MxATo",
+        "7km9UZsAhCo"
+      ],
+      "updates": [
+        "mandelbrot-local",
+        "flt-speedrun",
+        "repdigit-threshold",
+        "single-spin-squeeze",
+        "quantum-grating",
+        "rh-proof-atlas",
+        "five-epsilon",
+        "metr-anthropic-dec"
+      ],
+      "references": [
+        "eim1",
+        "bsd-sutherland",
+        "spin-retrodiction",
+        "smale-thirteen",
+        "cube-tours"
+      ],
+      "notes": {
+        "mandelbrot-local": "Compare page 156 of the earlier satellite paper with page 51 of the revised companion.",
+        "flt-speedrun": "The largest change is a 59.1% cut when dependencies count.",
+        "rh-proof-atlas": "Ten approvals now cover seven units. Three have two approvals.",
+        "eim1": "December 20 is still the latest update. The new METR stories concern separate work at Anthropic.",
+        "spin-retrodiction": "No new revision of the spin experiment discussed by Hossenfelder found."
+      },
+      "route": [
+        "rJYmp5EqnJI",
+        "-AGzR2MxATo",
+        "7km9UZsAhCo"
+      ]
     }
   ],
   "items": {
@@ -7115,7 +7154,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "xuanji’s entry 33 cut the proof above Mathlib by 28.046% to 18,316,119 bytes. Deicyde’s entry 30 set the other two records at 113,868,772 bytes including dependencies and 887,886 source tokens.",
+      "summary": "Deicyde’s three separate versions lead with 18,284,246 bytes above Mathlib, 46,533,767 including dependencies and 768,010 source tokens. The second score fell 59.1% since last night.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7125,7 +7164,8 @@
         "Evening · Recomputed the byte totals and checked the logged kernel passes. Record 24 on the main board and record 23 on the axioms board were live Monday night Eastern, dated December 22.",
         "December 22 morning · Recomputed the byte totals and checked the recorded passes for entries 28, 26 and 29. No local kernel run. The source token board is new to this digest.",
         "December 22 evening · Recomputed byte totals, checked tokens and read both kernel passes for each directory. The submission credits GPT-6 through Codex. No local kernel replay.",
-        "December 22 night · Verified the merge, added the three byte counts and read the Lean and con-ron passes. The entry credits Claude Opus 5.6. No local kernel replay."
+        "December 22 night · Verified the merge, added the three byte counts and read the Lean and con-ron passes. The entry credits Claude Opus 5.6. No local kernel replay.",
+        "December 23 morning · Checked the merges, the component totals and the judges’ passes on both kernels. The submissions credit GPT-6 via Codex and build on work including Claude-assisted entries. No local kernel runs for Fermat."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7136,7 +7176,11 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0025",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0009",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/30",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/33#issuecomment-7977180120"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/33#issuecomment-7977180120",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/32#issuecomment-7977479575",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/35#issuecomment-7980536185",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/36#issuecomment-7982135076",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/43#issuecomment-7997156627"
       ]
     },
     "eto-bsd": {
@@ -7746,17 +7790,20 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "The readable rewrite has 802 files on the dependency path. The match to the classical Riemann hypothesis is a separate review unit. It is one of three units with two approvals.",
+      "summary": "Ben Niu approved a six-page explanation of the Fourier analysis. The register now holds ten approvals across seven of 803 units. Three have two approvals.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
       "evidence": [
-        "Counted nine approvals on six units. The register includes reviews submitted for other people. Table 5 lists five reviewers. Three of 803 units meet the threshold. The audit continues."
+        "Counted nine approvals on six units. The register includes reviews submitted for other people. Table 5 lists five reviewers. Three of 803 units meet the threshold. The audit continues.",
+        "December 23 morning · Recounted review records 3–12. Niu checked the mathematics of the note with imported facts assumed. His review excludes the Lean source and the correspondence table."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/401bc192d7bebfc79831d718eeb918227648528a/reviews",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/3",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/8"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/8",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/12",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/tree/83034394eebf4b0184cc34032fb7fcf9368d862e/reviews"
       ]
     },
     "factorial-families": {
@@ -8089,13 +8136,14 @@
         "ai-research"
       ],
       "format": "Preprint",
-      "summary": "Glazer’s audit reports that Jaswal’s local connectivity and zero boundary area arguments hold with repairs. Its finite checks passed here. The full analytic argument remains under scrutiny.",
+      "summary": "Jaswal’s revised proof now gives the continuation argument on page 51 of Nearly neutral cycles. The author is preparing the papers for journal submission. Local connectivity and zero boundary area remain under review.",
       "url": "https://hexagonmath.org/2612.06189v1",
       "published": "2026-12-22",
       "dateLabel": "Posted on Hexagon · New York date",
       "evidence": [
         "Checked the three companion references and the route through the introduction. The proof across the series needs independent review. The manuscript credits Claude Fable 5.2 and GPT-6.3 Astra.",
-        "December 22 night · Compared the two uses of Lemma 9.1 on page 156. Replayed the tagged audit with all five original PDFs, including the constants supplement. Both numerical examples and the saved arithmetic matched. The audit used eight AI readers and a coordinating review. No formal certificate or independent specialist assessment found."
+        "December 22 night · Compared the two uses of Lemma 9.1 on page 156. Replayed the tagged audit with all five original PDFs, including the constants supplement. Both numerical examples and the saved arithmetic matched. The audit used eight AI readers and a coordinating review. No formal certificate or independent specialist assessment found.",
+        "December 23 morning · Checked all four version records and read the moved argument. The December 22 replay applies to the older versions. The revised series has not been fully checked here."
       ],
       "related": [
         "https://zenodo.org/records/25506930",
@@ -8103,7 +8151,13 @@
         "https://zenodo.org/records/25506946",
         "https://github.com/elliotglazer/mlc-audit/tree/audit-v1.0.0",
         "https://github.com/elliotglazer/mlc-audit/blob/audit-v1.0.0/FINDINGS.md",
-        "https://github.com/elliotglazer/mlc-audit/blob/audit-v1.0.0/COMPUTATIONS.md"
+        "https://github.com/elliotglazer/mlc-audit/blob/audit-v1.0.0/COMPUTATIONS.md",
+        "https://github.com/elliotglazer/mlc-audit/issues/2",
+        "https://zenodo.org/api/records/25559519/files/jaswal-nearly-neutral-cycles.pdf/content#page=51",
+        "https://zenodo.org/records/25542974",
+        "https://zenodo.org/records/25559520",
+        "https://zenodo.org/records/25559519",
+        "https://zenodo.org/records/25559521"
       ]
     },
     "goldfeld-martin": {
@@ -8240,6 +8294,103 @@
       ],
       "related": [
         "https://hexagonmath.org/pdf/2612.06361v1#page=2"
+      ]
+    },
+    "repdigit-threshold": {
+      "title": "Why 2,219 needs five repdigits",
+      "creator": "Aafi Khan Malek",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Formal proof",
+      "summary": "Every smaller number takes at most four repeated-digit numbers. Malek proves the general formula proposed by Gilbert Komin. Try 1,111 + 999 + 99 + 9 + 1.",
+      "url": "https://hexagonmath.org/2612.06518v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "The manuscript is dated December 17. An independent search through 34 million matched the first nine thresholds. I checked the formal definitions and ran the original proof with Lean 4.36.0. All three printed axiom lists were standard. Malek credits Codex."
+      ],
+      "related": [
+        "https://github.com/Aafimalek/novel-discoveries/blob/c6fe3258488ef8f695ea3420c6d8ba523a141d9d/repdigit-threshold/A336748.lean",
+        "https://oeis.org/A336748",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/repdigits.py"
+      ]
+    },
+    "five-epsilon": {
+      "title": "One interval below five for every planar graph",
+      "creator": "Kim Morrison",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Formal proof",
+      "summary": "The chromatic polynomial stays positive just below five. The surprise is that the same tiny width works however large the graph gets. Most of the interval from four to five remains open.",
+      "url": "https://hexagonmath.org/2612.06522v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Compared the Lean statement with the manuscript. Palomar records verification with a qualification for the Tau Ceti dependency. No local build. Morrison credits Astra and Fable with writing."
+      ],
+      "related": [
+        "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000092&version=1",
+        "https://github.com/kim-em/five-minus-epsilon/blob/d108e3491b8c80697fe630a4c4841b990f3106bc/lean/FiveMinus/Challenge.lean"
+      ]
+    },
+    "single-spin-squeeze": {
+      "title": "Quieter measurements from one nucleus",
+      "creator": "Benjamin Wilhelm and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Experiment",
+      "summary": "One antimony nucleus in silicon shows a 6.6 dB reduction in spin noise variance along one direction. The uncertainty grows along another.",
+      "url": "https://arxiv.org/abs/2612.35974v1",
+      "published": "2026-12-21",
+      "dateLabel": "First arXiv version",
+      "evidence": [
+        "Read the experiment and Figure 3. A reduction of 6.6 dB leaves about 22% of the original variance. The separate signal amplification result is 6.1 dB. No raw-data replay."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.35974v1#page=4"
+      ]
+    },
+    "quantum-grating": {
+      "title": "A grating without a fixed pattern",
+      "creator": "Panagiotis Christodoulou and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Experiment",
+      "summary": "The pattern lies in correlations between fluctuations. The difference in the up and down atom counts is quieter than expected for independent arrivals.",
+      "url": "https://arxiv.org/abs/2612.35646v1",
+      "published": "2026-12-21",
+      "dateLabel": "First arXiv version",
+      "evidence": [
+        "Read Figure 3 and its noise model. The observed reduction is 3.3 dB before and 8.2 dB after technical-noise subtraction. The horizontal comparison stays near shot noise. No raw-data replay."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.35646v1#page=3"
+      ]
+    },
+    "metr-anthropic-dec": {
+      "title": "What the monitors caught at Anthropic",
+      "creator": "METR",
+      "categories": [
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Independent assessments",
+      "summary": "One team looked at actual misbehavior in training and evaluations. Another tested how well monitoring could catch deliberate attempts to cause harm. Today’s museum song draws on both.",
+      "url": "https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/",
+      "published": "2026-12-22",
+      "dateLabel": "Reports released",
+      "evidence": [
+        "Checked the Riemann evaluation, the messages and the distinction between actions flagged and transcripts reviewed. The work concerns internal systems and experiments. The researchers caution about what may go undetected."
+      ],
+      "related": [
+        "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+        "https://metr.org/anthropic-control-assessment-dec-2026.pdf"
       ]
     }
   },
