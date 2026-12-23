@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 626th turn · Langton’s ant</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f7f5ed;color:#182d30;font:16px/1.45 system-ui,sans-serif}
+main{width:min(100% - 32px,940px);margin:20px auto 36px}
+nav,.controls,header,.boards,footer{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav,header{justify-content:space-between}nav{font-size:.86rem;border-bottom:1px solid #c6c9bb;padding-bottom:.7em}
+a{color:#155d57;text-underline-offset:.22em}nav span{letter-spacing:.11em;text-transform:uppercase;font-size:.72rem;font-weight:700}
+h1,h2,p{margin:0}h1,h2{font:normal clamp(2.2rem,5vw,3.25rem)/1.14 Georgia,serif;letter-spacing:-.035em}
+h1{margin:.35em 0 .17em}h2{font-size:1.5rem}p{max-width:74ch}strong{color:#99401a}
+.controls{margin:16px 0 10px;gap:7px}button,select{font:inherit;font-weight:550;color:inherit;background:#fffef8;cursor:pointer;min-height:42px;padding:6px 13px;border:1px solid #abb7ae;border-radius:7px}
+button:hover,select:hover,button[aria-pressed=true]{background:#dcece1;border-color:#377969}#play{background:#16544d;color:white;min-width:85px}
+button:disabled{opacity:.5;cursor:default}label{margin-left:auto}select{padding-right:5px}output,b{font-variant-numeric:tabular-nums}output{font-size:1.1rem;font-weight:700;min-width:120px}
+input{flex:1;min-width:80px;accent-color:#b5481c;cursor:pointer;height:22px}#caption{max-width:none;margin:.35em 0 .6em;min-height:1.6em}
+.boards{flex-wrap:nowrap;gap:16px}article{width:50%;min-width:0;padding:13px;background:#fffef9;border:1px solid #ccd1c6;border-radius:12px}
+canvas{display:block;width:100%;aspect-ratio:1.19;margin:10px 0;background:#f8f6eb;border-radius:4px}
+header span,article p{font-size:.94rem;color:#3e5452}footer{margin-top:15px;justify-content:space-between;font-size:.92rem}
+details{border-top:1px solid #bcc7be;margin-top:14px;padding-top:12px}summary{cursor:pointer;color:#155d57;font-weight:650}details p{margin-top:.7em}
+:focus-visible{outline:3px solid #bc4710;outline-offset:2px}
+@media(max-width:680px){main{width:calc(100% - 20px);margin-top:10px}body{font-size:14px}article{padding:7px}.boards{gap:6px}canvas{aspect-ratio:1}button,select{padding:6px 9px}h2{font-size:1.2rem}header{gap:2px}header span,article p{font-size:.83rem}label{margin:0}#caption{min-height:3em}nav span{font-size:.64rem}}
+</style>
+<main>
+<nav><a href="../index.html#entry=ant-18">← Research calendar</a><span>Langton’s ant · 23 Dec 2026</span></nav>
+<h1>The 626th turn</h1>
+<p>Two ants start on nearly identical boards. On white, turn right. On black, turn left. Flip the square and walk one step. <strong>Only the circled square differs at the start.</strong></p>
+<div class="controls" id="jumps">
+<button data-t="0">Start</button><button data-t="625">Before the turn</button><button data-t="626">After</button><button data-t="809">Spiral begins</button><button data-t="2241">Two laps</button><button data-t="9609">Eight laps</button><button data-t="51785">24 laps</button>
+</div>
+<div class="controls">
+<button id="play">Play</button><button id="back" aria-label="One step back">−1</button><button id="step" aria-label="One step forward">+1</button>
+<output id="count" for="timeline"></output>
+<input id="timeline" aria-label="Step" type="range" min="0" max="51785" value="0">
+<label>Steps / s <select id="speed"><option>4</option><option>80</option><option selected>600</option><option>4000</option></select></label>
+</div>
+<p id="caption"></p>
+<div class="boards">
+<article><header><h2>18 squares</h2><span>Expanding spiral</span></header><canvas id="spiral" role="img" aria-label="Ant with 18 starting squares"></canvas><p id="one"></p></article>
+<article><header><h2>17 squares</h2><span>Diagonal highway</span></header><canvas id="road" role="img" aria-label="Ant with one starting square removed"></canvas><p id="two"></p></article>
+</div>
+<footer><span>Orange marks the ant’s heading. Each view uses its own scale.</span><a href="https://hexagonmath.org/2612.06705v1">Bartosz Naskręcki’s paper ↗</a></footer>
+<details><summary>Why do the paths stay different?</summary>
+<p>At step 625 both ants arrive at (6, −12) facing north. The left ant sees black and goes west. The right one sees white and goes east. Try <b>Before the turn</b>, then <b>+1</b>.</p>
+<p>On the left, starting at step 809, each pair of laps takes 512 more steps than the preceding pair and adds 152 black squares. The paper gives the argument for the infinite spiral. Whether a smaller starting pattern can also avoid a highway remains open in the paper.</p>
+<p>On the right, from step 1,874 each run of 104 steps repeats two squares farther east and two farther south. A <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/ant.py">separate check</a> verifies that every copy encounters the same colors. This comparison tests just one deletion.</p>
+</details>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const seed = [[-5,-8],[-3,-8],[-2,-7],[-1,-5],[-1,-4],[0,-3],[1,-11],[1,-10],[2,-10],[2,-6],[2,-2],[3,-7],[4,-10],[4,-9],[4,-6],[4,-5],[6,-12],[6,-11]];
+const timeline = byId('timeline'), end = Number(timeline.max);
+const key = (x,y) => (x+65536)*131072 + y+65536;
+const fmt = n => n.toLocaleString('en-US');
+function board(id, label, size) {
+  const canvas = byId(id), ctx = canvas.getContext('2d');
+  let x,y,d,t,black;
+  function reset(){
+    x=-2; y=-9; d=3; t=0;
+    black = new Set(seed.filter(([a,b])=>size===18 || a!==6 || b!==-12).map(([a,b]) => key(a,b)));
+  }
+  reset();
+  return target => {
+    if(target<t) reset();
+    while(t<target){
+      const k=key(x,y);
+      if(black.delete(k)) d=(d+3)%4;
+      else { black.add(k); d=(d+1)%4; }
+      x+=[0,1,0,-1][d]; y+=[1,0,-1,0][d]; ++t;
+    }
+    const w=canvas.clientWidth,h=canvas.clientHeight,scale=window.devicePixelRatio||1;
+    canvas.width=Math.round(w*scale); canvas.height=Math.round(h*scale);
+    ctx.scale(scale,scale);
+    let l=Math.min(-5,x),r=Math.max(6,x),b=Math.min(-12,y),u=Math.max(-2,y);
+    const points=[];
+    for(const k of black){
+      const a=Math.floor(k/131072)-65536, c=k%131072-65536;
+      l=Math.min(l,a); r=Math.max(r,a); b=Math.min(b,c); u=Math.max(u,c);
+      points.push([a,c]);
+    }
+    const cell=Math.min((w-16)/(r-l+3),(h-16)/(u-b+3));
+    const X=a=>w/2+(a-(l+r)/2)*cell, Y=c=>h/2-(c-(b+u)/2)*cell;
+    if(cell>6){
+      ctx.fillStyle='#dee1d6';
+      for(let i=l-1;i<=r+2;i++) ctx.fillRect(X(i-.5),Y(u+1.5),.7,(u-b+3)*cell);
+      for(let i=b-1;i<=u+2;i++) ctx.fillRect(X(l-1.5),Y(i-.5),(r-l+3)*cell,.7);
+    }
+    ctx.fillStyle='#142f34';
+    const dot=Math.max(cell,1.2);
+    for(const [a,c] of points) ctx.fillRect(X(a)-dot/2,Y(c)-dot/2,dot,dot);
+    if(t<=626){
+      ctx.strokeStyle='#c54a13'; ctx.lineWidth=2;ctx.beginPath();
+      ctx.arc(X(6),Y(-12),Math.max(6,cell*.76),0,Math.PI*2);ctx.stroke();
+    }
+    ctx.translate(X(x),Y(y));ctx.rotate(Math.PI*d/2);
+    const s=Math.max(5,cell*.48);
+    ctx.beginPath();ctx.moveTo(0,-s);ctx.lineTo(.85*s,s);ctx.lineTo(0,s*.58);ctx.lineTo(-.85*s,s);ctx.closePath();
+    ctx.strokeStyle='#fffef9';ctx.lineWidth=2;ctx.stroke();ctx.fillStyle='#dc4c0b';ctx.fill();
+    byId(label).textContent=fmt(black.size)+' black · ('+x+', '+y+') '+['N','E','S','W'][d];
+  };
+}
+const left=board('spiral','one',18),right=board('road','two',17);
+let time=0,frame=0,last=0,carry=0;
+function show(t){
+  time=Math.min(end,Math.max(0,t));timeline.value=time;
+  left(time);right(time);
+  byId('count').value='Step '+fmt(time);
+  byId('back').disabled=time===0;byId('step').disabled=time===end;
+  for(const btn of document.querySelectorAll('[data-t]')) btn.setAttribute('aria-pressed',Number(btn.dataset.t)===time);
+  byId('caption').textContent=time<625?'The ants make the same first 625 moves. Try “Before the turn”, then +1.':
+    time===625?'Both face north. One sees black and one sees white. Step forward once.':
+    time<809?'The first split! The ant on black turned west. The other turned east.':
+    time<1874?'The spiral has begun. Its first two laps take 1,432 steps.':
+    'Every two laps add 152 black squares on the left. On the right, a stretch of 104 steps keeps repeating.';
+  if(time===end) pause();
+}
+function pause(){
+  cancelAnimationFrame(frame);frame=0;byId('play').textContent=time===end?'Replay':'Play';
+}
+function seek(t){show(t);pause()}
+function tick(now){
+  carry+=Math.min(100,now-last)*Number(byId('speed').value)/1000;last=now;
+  if(carry>=1){show(time+Math.floor(carry));carry%=1}
+  if(time<end)frame=requestAnimationFrame(tick);
+}
+byId('play').onclick=()=>{
+  if(frame){pause();return}
+  if(time===end)show(0);
+  last=performance.now();carry=0;byId('play').textContent='Pause';frame=requestAnimationFrame(tick);
+};
+byId('step').onclick=()=>seek(time+1);
+byId('back').onclick=()=>seek(time-1);
+timeline.oninput=()=>seek(Number(timeline.value));
+for(const btn of document.querySelectorAll('[data-t]'))btn.onclick=()=>seek(Number(btn.dataset.t));
+window.addEventListener('resize',()=>show(time));
+seek(9609);
+</script>
+</html>

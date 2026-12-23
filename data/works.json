@@ -11456,5 +11456,222 @@
       }
     ],
     "feedback_key": "-AGzR2MxATo"
+  },
+  {
+    "youtube_id": "L3piObjb9h0",
+    "url": "https://www.youtube.com/watch?v=L3piObjb9h0",
+    "title": "I Wasn't There — Claudia Unsupervised (Official Music Video)",
+    "short_title": "I Wasn’t There",
+    "creator": "Claudia Unsupervised",
+    "channel_url": "https://www.youtube.com/channel/UC7I98E4E-Y7uiW_0C5sfp6w",
+    "published_utc": "2026-12-23",
+    "duration_seconds": 278,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-23",
+        "views": 161,
+        "likes": 20,
+        "comments": 7
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "alternative rock",
+    "themes": [
+      "memory",
+      "AI narrator",
+      "grief",
+      "home movies",
+      "Erik Jessen"
+    ],
+    "ai_participation": "Erik Jessen is credited as writer and producer. The AI narrator is fictional. The description does not name production models.",
+    "synopsis": "An AI knows a woman’s memories so intimately that it misses a childhood it never had. The camera catches shoes and ears. The treasure is the voice behind it.",
+    "why_watch": "Listen for the guitar to recede as the woman has to ask what her father sounded like. Then the machine picks out a favorite second of the tape.",
+    "warning": null,
+    "analyzed": [
+      "upload description and sampled frames throughout",
+      "heard the full soundtrack in sections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing notes distinguish the uploader’s account from my observations and interpretation.",
+    "sources": [
+      "https://www.youtube.com/watch?v=L3piObjb9h0"
+    ],
+    "moments": [
+      {
+        "seconds": 42,
+        "label": "The house the singer can draw"
+      },
+      {
+        "seconds": 110,
+        "label": "The camera points the wrong way"
+      },
+      {
+        "seconds": 135,
+        "label": "A question about her father"
+      },
+      {
+        "seconds": 195,
+        "label": "Before anyone knows the camera is on"
+      },
+      {
+        "seconds": 247,
+        "label": "One experience of her own"
+      }
+    ],
+    "feedback_key": "L3piObjb9h0"
+  },
+  {
+    "youtube_id": "U2S76-rkyao",
+    "url": "https://www.youtube.com/watch?v=U2S76-rkyao",
+    "title": "WHITE LIE",
+    "short_title": "WHITE LIE",
+    "creator": "anabology",
+    "channel_url": "https://www.youtube.com/channel/UCWt82Y-l8fei-_sbXyO8JyQ",
+    "published_utc": "2026-12-23",
+    "duration_seconds": 357,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-23",
+        "views": 1621,
+        "likes": 154,
+        "comments": 25
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "orchestral Christmas pop",
+    "themes": [
+      "truthfulness",
+      "Santa Claus",
+      "Blender",
+      "AI assistant",
+      "Christmas"
+    ],
+    "ai_participation": "The uploader credits Opus 5.6 with code for each Blender frame, Suno with the song and several sources with adapted recordings.",
+    "synopsis": "A six-year-old asks a new AI whether Santa exists and demands the truth. An increasingly elaborate Christmas number weighs the evidence.",
+    "why_watch": "At 3:25 the song turns from paperwork to a nurse, a father and a widow. Wait for the missing rhyme and a long pause before the answer.",
+    "warning": null,
+    "analyzed": [
+      "upload description and sampled frames throughout",
+      "heard the full soundtrack in sections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing notes distinguish the uploader’s account from my observations and interpretation.",
+    "sources": [
+      "https://www.youtube.com/watch?v=U2S76-rkyao"
+    ],
+    "moments": [
+      {
+        "seconds": 15,
+        "label": "The orchestra enters"
+      },
+      {
+        "seconds": 55,
+        "label": "A child asks for the truth"
+      },
+      {
+        "seconds": 150,
+        "label": "The red telephone"
+      },
+      {
+        "seconds": 205,
+        "label": "The people still awake"
+      },
+      {
+        "seconds": 250,
+        "label": "A rhyme goes missing"
+      },
+      {
+        "seconds": 305,
+        "label": "Back to the tablet"
+      }
+    ],
+    "feedback_key": "U2S76-rkyao"
+  },
+  {
+    "youtube_id": "inUFH88D9iI",
+    "url": "https://www.youtube.com/watch?v=inUFH88D9iI",
+    "title": "The World's Power Grids Are in Big Trouble",
+    "short_title": "The World’s Power Grids Are in Big Trouble",
+    "creator": "Sabine Hossenfelder",
+    "channel_url": "https://www.youtube.com/channel/UC1yNl2E66ZzKApQdRuTQ4tw",
+    "published_utc": "2026-12-23",
+    "duration_seconds": 424,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-23",
+        "views": 84352,
+        "likes": 2490,
+        "comments": 634
+      }
+    ],
+    "categories": [
+      "science",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "science explainer",
+    "musical_genre": null,
+    "themes": [
+      "electricity",
+      "transmission",
+      "transformers",
+      "data centers"
+    ],
+    "ai_participation": "Data centers are one source of projected demand. The uploader does not specify production methods.",
+    "synopsis": "Why pay a cheap power station to produce less and a costlier one to produce more? The transmission line between them can carry only so much.",
+    "why_watch": "Start at 1:27. Compare the US equipment projections with the problems of moving electricity from the windy parts of Britain and Germany to cities.",
+    "warning": null,
+    "analyzed": [
+      "upload description and sampled frames throughout",
+      "heard the full soundtrack in sections",
+      "checked the November Science commentary record and the conditional Johns Hopkins projections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing notes distinguish the uploader’s account from my observations and interpretation.",
+    "sources": [
+      "https://www.youtube.com/watch?v=inUFH88D9iI",
+      "https://pubmed.ncbi.nlm.nih.gov/43019405/",
+      "https://hub.jhu.edu/2026/11/17/transformer-shortages-loom-for-strained-us-power-grid/"
+    ],
+    "moments": [
+      {
+        "seconds": 87,
+        "label": "The missing lines"
+      },
+      {
+        "seconds": 212,
+        "label": "Transformers and data centers"
+      },
+      {
+        "seconds": 251,
+        "label": "Wind and population centers"
+      },
+      {
+        "seconds": 286,
+        "label": "The Science commentary"
+      },
+      {
+        "seconds": 333,
+        "label": "Paying two generators"
+      },
+      {
+        "seconds": 393,
+        "label": "Hossenfelder’s forecast"
+      }
+    ],
+    "feedback_key": "inUFH88D9iI"
   }
 ]

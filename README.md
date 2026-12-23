@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 23 afternoon · The 626th turn and 91 triangles on 33 points](reports/afternoon-2026-12-23.md)** · [Try the two ants](https://rharriszzz.github.io/ai-works/ant/) · [Check the triangles](tools/space_triangles.py) · [Three videos in 17:39](reports/afternoon-2026-12-23.md#three-videos-in-1739)
+
 **[December 23 morning · The missing paragraph, a shorter Fermat proof and 2,219](reports/morning-2026-12-23.md)** · [Three videos in 20:46](reports/morning-2026-12-23.md#three-videos-in-2046) · [Two physics experiments](reports/morning-2026-12-23.md#two-ways-to-quiet-quantum-noise) · [Repdigit check](tools/repdigits.py)
 
 **[December 22 night · A repair to the Mandelbrot argument and a 28% cut in Fermat](reports/night-2026-12-22.md)** · [A cube puzzle](reports/night-2026-12-22.md#a-cube-puzzle) · [Noise from billiard balls](reports/night-2026-12-22.md#noise-from-billiard-balls) · [Two songs in 5:49](reports/night-2026-12-22.md#two-songs-in-549)

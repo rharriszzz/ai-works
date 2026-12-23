@@ -2008,6 +2008,49 @@
         "-AGzR2MxATo",
         "7km9UZsAhCo"
       ]
+    },
+    {
+      "date": "2026-12-23",
+      "title": "The 626th turn and 91 triangles on 33 points",
+      "path": "reports/afternoon-2026-12-23.md",
+      "recommendations": [
+        "L3piObjb9h0",
+        "U2S76-rkyao",
+        "inUFH88D9iI"
+      ],
+      "updates": [
+        "ant-18",
+        "space-triangles",
+        "e-blocks",
+        "maxdet-51",
+        "chromatic-golden",
+        "stellarator-24",
+        "animating-worlds",
+        "flt-speedrun"
+      ],
+      "references": [
+        "mandelbrot-local",
+        "rh-proof-atlas",
+        "bsd-sutherland",
+        "eim1",
+        "smale-thirteen",
+        "spin-retrodiction",
+        "cube-tours",
+        "five-epsilon",
+        "voyager-ada"
+      ],
+      "notes": {
+        "ant-18": "Choose Before the turn, then +1, then Eight laps.",
+        "flt-speedrun": "Since the morning the three scores fell 6.78%, 9.04% and 2.25%, respectively.",
+        "five-epsilon": "Compare the new result proposed below four by Krushkal.",
+        "voyager-ada": "See Animating worlds for a closer look at editing one part of a scene.",
+        "eim1": "The register still shows December 20. No further information about the smaller model surfaced."
+      },
+      "route": [
+        "L3piObjb9h0",
+        "U2S76-rkyao",
+        "inUFH88D9iI"
+      ]
     }
   ],
   "items": {
@@ -7154,7 +7197,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Deicyde’s three separate versions lead with 18,284,246 bytes above Mathlib, 46,533,767 including dependencies and 768,010 source tokens. The second score fell 59.1% since last night.",
+      "summary": "Andrew Sutherland leads at 17,044,362 bytes above Mathlib and 42,329,429 bytes from the axioms. Jonathan Roy leads at 750,725 source tokens. Three separate submissions improved all three scores since the morning.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7165,7 +7208,8 @@
         "December 22 morning · Recomputed the byte totals and checked the recorded passes for entries 28, 26 and 29. No local kernel run. The source token board is new to this digest.",
         "December 22 evening · Recomputed byte totals, checked tokens and read both kernel passes for each directory. The submission credits GPT-6 through Codex. No local kernel replay.",
         "December 22 night · Verified the merge, added the three byte counts and read the Lean and con-ron passes. The entry credits Claude Opus 5.6. No local kernel replay.",
-        "December 23 morning · Checked the merges, the component totals and the judges’ passes on both kernels. The submissions credit GPT-6 via Codex and build on work including Claude-assisted entries. No local kernel runs for Fermat."
+        "December 23 morning · Checked the merges, the component totals and the judges’ passes on both kernels. The submissions credit GPT-6 via Codex and build on work including Claude-assisted entries. No local kernel runs for Fermat.",
+        "December 23 afternoon. Compared merged pull requests 41, 46 and 48 with the score list and both reported kernel passes. Sutherland identifies AVSagents as his account in pull request 49."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7180,7 +7224,11 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/32#issuecomment-7977479575",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/35#issuecomment-7980536185",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/36#issuecomment-7982135076",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/43#issuecomment-7997156627"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/43#issuecomment-7997156627",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/41#issuecomment-7996315346",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/46#issuecomment-8003917093",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/48#issuecomment-8004548756",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/49"
       ]
     },
     "eto-bsd": {
@@ -8391,6 +8439,145 @@
       "related": [
         "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
         "https://metr.org/anthropic-control-assessment-dec-2026.pdf"
+      ]
+    },
+    "ant-18": {
+      "title": "The 626th turn of Langton’s ant",
+      "creator": "Bartosz Naskręcki",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Start with 18 black squares and a spiral expands forever. Delete the last square the ant finds and the same first 625 moves lead to a diagonal highway. Try the two boards side by side.",
+      "url": "https://hexagonmath.org/2612.06705v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Naskręcki credits Codex and reports Lean verification. An independent replay matched 129 checkpoints through step 4,345,641. For the deletion I checked why every 104 moves repeat from step 1,874. The smallest possible spiral seed remains open in the paper."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/ant.py",
+        "https://hexagonmath.org/2612.04270v1",
+        "https://github.com/gtjmpaamgdgtpdj/langton-ant-97/blob/f02fb32c62cf7a0e931552ffb3171c3bc4741d56/Langton97.lean"
+      ]
+    },
+    "space-triangles": {
+      "title": "91 nearly equilateral triangles on 33 points",
+      "creator": "Igor Pak",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "How many filled triangles can share a set of points in space if they may meet only at a common corner? A three-page construction claims at least ⌊(n² + 3)/12⌋ even with all angles arbitrarily close to 60°.",
+      "url": "https://hexagonmath.org/2612.06757v2",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Pak credits ChatGPT-6.3 Astra Pro. I checked all 4,095 pairs in one 33-point instance with exact projections. The proposed disproof of two conjectures needs general review."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/space_triangles.py",
+        "https://hexagonmath.org/pdf/2612.06757v2#page=2"
+      ]
+    },
+    "e-blocks": {
+      "title": "1769 is the last four-digit string to appear in e",
+      "creator": "twinheterodox",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "All 10,000 blocks appear by the 102,127th decimal place. The paper proposes a much stronger general statement about how the number of different blocks grows with their length in every base.",
+      "url": "https://hexagonmath.org/2612.06750v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "The four-digit example was checked by bounding the factorial sum and counting overlapping windows. The Codex-assisted argument for all lengths needs review. The claim falls short of normality."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/e_blocks.py"
+      ]
+    },
+    "maxdet-51": {
+      "title": "A larger determinant with 2,601 signs",
+      "creator": "Ivan Bešević",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The absolute determinant of this 51 by 51 sign matrix is 2⁹⁸ × 3²⁹, 8.67% above the earlier value cited. The true maximum may be larger.",
+      "url": "https://hexagonmath.org/2612.06704v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Independent integer elimination reproduced the exact value from the published matrix. The author reports Lean verification and AI assistance."
+      ],
+      "related": [
+        "https://github.com/ivan-fr/hadamard-maxdet-51-lean4/blob/86ce33a9e33c9cc368a6b374b26c06aec096670a/witnesses/M_51.txt",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/maxdet51.py",
+        "https://arxiv.org/abs/2608.22518v3"
+      ]
+    },
+    "chromatic-golden": {
+      "title": "Zeros arbitrarily close to a number every planar graph misses",
+      "creator": "Vyacheslav Krushkal",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Every loopless planar graph has a positive chromatic polynomial at (5 + √5)/2. The proposed construction puts zeros as close as desired to that point, even with severe restrictions on the graphs.",
+      "url": "https://hexagonmath.org/2612.06741v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "The claim concerns the open interval from three to four and leaves Morrison’s question above four intact. The author cites Astra and Fable. No independent verification here."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.06522v1"
+      ]
+    },
+    "stellarator-24": {
+      "title": "One winding form for all 24 stellarator coils",
+      "creator": "Charles C. Norton",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Computational design",
+      "summary": "Turn 24 copies of one coil to follow the rotation of the plasma. A simulated design could simplify tooling for an experimental fusion machine.",
+      "url": "https://hexagonmath.org/2612.06587v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Section 7 reports that 43% of alpha-particle energy reaches the wall in a reactor-scale calculation at β = 1.2%. The author discloses AI-assisted calculations. No experimental demonstration reported."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06587v1"
+      ]
+    },
+    "animating-worlds": {
+      "title": "Animating worlds",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research",
+        "arts"
+      ],
+      "format": "Interactive preview",
+      "summary": "Switch between a rendered scene and its mesh, inspect the code for a red scarf or isolate a single sound. GPT-Ada is part of OpenAI’s Voyager preview.",
+      "url": "https://openai.com/index/animating-worlds/",
+      "published": "2026-12-23",
+      "dateLabel": "Feed date (UTC)",
+      "evidence": [
+        "The feed time was December 22 at 7 p.m. in New York. OpenAI describes selected partners and gives no new general release date or individual price on this page."
+      ],
+      "related": [
+        "https://openai.com/index/voyager/",
+        "https://www.youtube.com/watch?v=U2S76-rkyao"
       ]
     }
   },
