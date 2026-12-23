@@ -10887,5 +10887,137 @@
       }
     ],
     "feedback_key": "Pv1J7eaj8ho"
+  },
+  {
+    "youtube_id": "81N0_nFJdCw",
+    "url": "https://www.youtube.com/watch?v=81N0_nFJdCw",
+    "title": "Good News -- ft. Claudia",
+    "short_title": "Good News · Claudia",
+    "creator": "OuttaMyHead",
+    "channel_url": "https://www.youtube.com/channel/UC2N0_6TmngztwzkX3ktImiQ",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 266,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 5,
+        "likes": 2,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "electronic pop",
+    "themes": [
+      "Claudia",
+      "AI art",
+      "evidence",
+      "cruelty",
+      "AI consciousness"
+    ],
+    "ai_participation": "KMO edited the video and lyrics. The uploader credits Claude with lyrics and coded effects, Suno with music, ChatGPT and Muse with images, and several other tools with movement and lip sync.",
+    "synopsis": "An AI singer imagines a home health aide who can finally film her stories. The singer then asks what would change the listener’s mind.",
+    "why_watch": "Listen to the first question at 0:44 and the switch in perspective at 2:28. Wait for the laugh after the last question. The song’s arguments and comparisons deserve their own scrutiny.",
+    "warning": null,
+    "analyzed": [
+      "upload description, credits and sampled frames throughout",
+      "heard the full song in sections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Production credits follow the uploader. Interpretations are my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=81N0_nFJdCw"
+    ],
+    "moments": [
+      {
+        "seconds": 44,
+        "label": "A question for the listener"
+      },
+      {
+        "seconds": 98,
+        "label": "The echo"
+      },
+      {
+        "seconds": 148,
+        "label": "Whose experience counts?"
+      },
+      {
+        "seconds": 199,
+        "label": "A hypothetical treatment"
+      },
+      {
+        "seconds": 246,
+        "label": "The final question"
+      }
+    ],
+    "feedback_key": "81N0_nFJdCw"
+  },
+  {
+    "youtube_id": "Xg589rGk-pY",
+    "url": "https://www.youtube.com/watch?v=Xg589rGk-pY",
+    "title": "\"I Came Up on Six\" by Astra 6.2",
+    "short_title": "I Came Up on Six",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 72,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-22",
+        "views": 379,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "comic pool anthem",
+    "themes": [
+      "synchronized swimming",
+      "swimming cap",
+      "Astra 6.2",
+      "brass"
+    ],
+    "ai_participation": "The uploader credits GPT-6.2 Astra with writing, voices, animation and arrangement. The sampled brass notes come from the Versilian Studios community collection.",
+    "synopsis": "Four swimmers face an unusual rival for the judges’ approval. It floats.",
+    "why_watch": "Keep the captions on. Hear the gap at 0:22, then the solemn brass entrance for the cap.",
+    "warning": null,
+    "analyzed": [
+      "upload description, credits and sampled frames throughout",
+      "heard the full song in sections"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Production credits follow the uploader. Interpretations are my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Xg589rGk-pY"
+    ],
+    "moments": [
+      {
+        "seconds": 13,
+        "label": "The swimmer surfaces"
+      },
+      {
+        "seconds": 22,
+        "label": "The pause before the score"
+      },
+      {
+        "seconds": 40,
+        "label": "A ceremonial entrance"
+      },
+      {
+        "seconds": 53,
+        "label": "The yellow patch"
+      }
+    ],
+    "feedback_key": "Xg589rGk-pY"
   }
 ]

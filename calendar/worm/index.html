@@ -44,8 +44,9 @@ small{color:#415f57}
 <h1>One worm, nine sides</h1>
 <p>Can this small green blanket cover every possible shape of a worm one unit long? Turn the worm or flip it over. The page slides it into the best position at each angle.</p>
 <div class="controls" id="shapes" aria-label="Choose a worm">
-<button>Straight</button><button>Elbow</button><button>Bow</button><button>Hairpin</button><button>Zigzag</button><button id="draw">Draw yours</button>
+<button>Straight</button><button>Elbow</button><button>Bow</button><button>Hairpin</button><button>Zigzag</button><button id="mirror">Mirror test</button><button id="draw">Draw yours</button>
 </div>
+<p id="challenge" hidden>Try turning this zigzag without flipping it. Then set it to <strong>11.4°</strong> and press <strong>Flip</strong>. <a href="#why">Why does this work?</a></p>
 <figure>
 <svg xmlns="http://www.w3.org/2000/svg" id="scene" role="img" aria-label="Choi’s nine-sided polygon with a movable orange curve">
 <polygon id="blanket"/><g id="dots" fill="#126453"></g><polyline id="thread"/>
@@ -56,6 +57,10 @@ small{color:#415f57}
 <div class="controls">
 <button id="flip" aria-pressed="false">Flip</button><button id="reset">Reset</button><button id="solve">Find a fit</button>
 </div>
+<details id="why"><summary>Why does a flip matter?</summary>
+<p>The three steps are (5, 12), (44, 0), (5, 12), all divided by 70. Their lengths add up to one. Junhui Choi allows a reflection. David Cutler asks for a blanket that also works when each curve has to stay the same way up.</p>
+<p>In this blanket, the mirror test zigzag sticks out at every angle until you flip it. The <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/worm_flip.py">integer calculation</a> rules out all rotations in 2,048 intervals, allowing extra space in each to cover the gap between sampled angles. It also verifies one exact reflected placement.</p>
+<p><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/evening-2026-12-22.md">Read the comparison of the two papers</a></p></details>
 <details><summary>How does the blanket work?</summary>
 <p>Each green dot marks a corner of Junhui Choi’s nonagon. Its long lower edge looks almost straight. Count the little changes of direction. The area is about 0.243697589 square units.</p>
 <p>Each worm is a series of straight segments scaled to a total length of one. A convex blanket covers a whole segment whenever it covers both ends. At each angle the page finds the shift that maximizes the smallest signed distance from a vertex of the worm to any side of the blanket. A negative distance means part sticks out.</p>
@@ -94,7 +99,8 @@ function normalize(points){
 const shapes=[[[0,0],[1,0]],[[0,0],[1,0],[1,1]],
   Array.from({length:61},(_,i)=>[Math.cos(i*Math.PI/60),Math.sin(i*Math.PI/60)]),
   [[0,0],[5,0],[5.6,.6],[5.6,1.2],[5,1.8],[1.2,1.8]],
-  [[0,0],[1,.8],[2,-.4],[3,.6],[4,-.2]]].map(normalize);
+  [[0,0],[1,.8],[2,-.4],[3,.6],[4,-.2]],
+  [[0,0],[5,12],[49,12],[54,24]]].map(normalize);
 function place(points,degrees,flip){
   const theta=degrees*Math.PI/180,C=Math.cos(theta),S=Math.sin(theta),sign=flip?-1:1;
   const limits=sides.map(([nx,ny,h])=>{
@@ -123,6 +129,7 @@ const $=s=>document.getElementById(s),scene=$('scene'),buttons=[...$('shapes').q
 const screen=ps=>ps.map(([x,y])=>x+','+(-y)).join(' ');
 $('blanket').setAttribute('points',screen(corners));
 $('dots').innerHTML=corners.map(([x,y])=>'<circle cx="'+x+'" cy="'+(-y)+'" r=".007"/>').join('');
+const drawing=buttons.indexOf($('draw')),mirror=buttons.indexOf($('mirror'));
 let points=shapes[0],flipped=false,active=0,stroke=[],pointer=null;
 function enablePlacement(ready){
   for(const id of ['turn','flip','solve'])$(id).disabled=!ready;
@@ -144,10 +151,11 @@ function render(angle){
 function select(i){
   buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
   active=i;pointer=null;flipped=false;
-  scene.classList.toggle('drawing',i===5);
-  if(i<5)points=shapes[i];
-  render(i===0?75:0);
-  if(i===5){
+  scene.classList.toggle('drawing',i===drawing);
+  if(i<shapes.length)points=shapes[i];
+  $('challenge').hidden=i!==mirror;
+  render(i===0?75:i===mirror?11.4:0);
+  if(i===drawing){
     enablePlacement(false);
     $('state').textContent='Draw a continuous curve in the box.';
     $('state').className='';$('gap').textContent='';
@@ -166,21 +174,22 @@ function trace(e){
   $('thread').setAttribute('points',screen(stroke));
 }
 scene.onpointerdown=e=>{
-  if(active!==5||pointer!==null)return;
+  if(active!==drawing||pointer!==null)return;
   enablePlacement(false);pointer=e.pointerId;scene.setPointerCapture(pointer);stroke=[];trace(e);
 };
 scene.onpointermove=e=>{if(e.pointerId===pointer)trace(e)};
 scene.onpointerup=e=>{
   if(e.pointerId!==pointer)return;
   trace(e);pointer=null;
-  if(stroke.length<2){select(5);return}
+  if(stroke.length<2){select(drawing);return}
   const step=Math.ceil(stroke.length/250);
   const selected=stroke.filter((p,i)=>i%step===0||i===stroke.length-1);
-  if(selected.every(p=>p[0]===selected[0][0]&&p[1]===selected[0][1])){select(5);return}
+  if(selected.every(p=>p[0]===selected[0][0]&&p[1]===selected[0][1])){select(drawing);return}
   points=normalize(selected);
   flipped=false;render(0);
 };
-scene.onpointercancel=()=>{if(pointer!==null)select(5)};
-select(0);
+scene.onpointercancel=()=>{if(pointer!==null)select(drawing)};
+$('challenge').querySelector('a').onclick=()=>{$('why').open=true};
+select(location.hash==='#flip'?mirror:0);
 </script>
 </html>

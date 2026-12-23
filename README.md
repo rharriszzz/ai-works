@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 22 evening · A worm that has to flip, three Fermat records and a question from Claudia](reports/evening-2026-12-22.md)** · [Try the mirror test](https://rharriszzz.github.io/ai-works/worm/#flip) · [Exact check](tools/worm_flip.py) · [Two videos in 5:38](reports/evening-2026-12-22.md#two-videos-in-538)
+
 **[December 22 physics · What did the extra 21% buy?](reports/physics-2026-12-22.md)** · [Sabine Hossenfelder in 6:39](https://www.youtube.com/watch?v=Pv1J7eaj8ho) · [The experiment](https://rharriszzz.github.io/ai-works/#entry=spin-retrodiction) · [Science calendar](https://rharriszzz.github.io/ai-works/#subject=science)
 
 **[December 22 afternoon · Smale’s thirteenth problem, a blanket for every worm and a change of launch date](reports/afternoon-2026-12-22.md)** · [Fit a worm](https://rharriszzz.github.io/ai-works/worm/) · [90 million sums](tools/four_binary_squares.py) · [Two songs in 6:50](reports/afternoon-2026-12-22.md#two-songs-in-650)

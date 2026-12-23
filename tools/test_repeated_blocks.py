@@ -30,6 +30,13 @@ class RepeatedBlocks(unittest.TestCase):
             self.assertEqual(sum(witness), n)
             self.assertTrue(set(witness) <= set(triples(n)))
 
+    def test_eight_and_nine_through_first_finite_band(self):
+        limit = 8_594_497
+        rows = reachable(limit, 9)
+        for count, expected in [(8, (26778, 1076424)), (9, (4921, 147615))]:
+            missing = ((1 << (limit + 1)) - 1) ^ rows[count]
+            self.assertEqual((missing.bit_count(), missing.bit_length() - 1), expected)
+
     def test_boundary(self):
         self.assertEqual(list(triples(6)), [])
         self.assertEqual(list(triples(7)), [7])

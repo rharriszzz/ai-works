@@ -1891,6 +1891,45 @@
       "route": [
         "Pv1J7eaj8ho"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "A worm that has to flip, three Fermat records and a question from Claudia",
+      "path": "reports/evening-2026-12-22.md",
+      "recommendations": [
+        "81N0_nFJdCw",
+        "Xg589rGk-pY"
+      ],
+      "updates": [
+        "worm-direct",
+        "flt-speedrun",
+        "binary-cube-exceptions",
+        "square-suffix",
+        "mandelbrot-local",
+        "goldfeld-martin",
+        "atlas-higgs-muons"
+      ],
+      "references": [
+        "moser-nine",
+        "binary-triples",
+        "eim1",
+        "rh-proof-atlas",
+        "bsd-sutherland",
+        "smale-thirteen"
+      ],
+      "notes": {
+        "moser-nine": "Choi allows reflections. Cutler forbids them. The new mirror test shows why the difference matters.",
+        "binary-triples": "The exact last exception for seven is still open in the new paper.",
+        "flt-speedrun": "Entry 30 improved all three records. The biggest saving was 3,739,537 bytes including dependencies.",
+        "eim1": "No further report found as of the evening check.",
+        "rh-proof-atlas": "Review register still unchanged.",
+        "bsd-sutherland": "The Goldfeld distribution claim is separate from MIT’s six challenges.",
+        "smale-thirteen": "No change to the proof repository since this afternoon."
+      },
+      "route": [
+        "81N0_nFJdCw",
+        "Xg589rGk-pY"
+      ]
     }
   ],
   "items": {
@@ -7037,7 +7076,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Three measures, three leaders. Felix Pernegger reaches 25,629,657 bytes above Mathlib. Including dependencies, xuanji holds at 117,608,309. Andrew Sutherland leads on source length with 889,674 tokens.",
+      "summary": "Deicyde’s entry 30 leads all three boards with separate versions. The scores are 25,455,460 bytes above Mathlib, 113,868,772 including dependencies and 887,886 source tokens.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7045,7 +7084,8 @@
         "Checked the score components and reported passes in both lists and the record 20 verdict. A lower byte count need not imply a more readable argument. Scores change.",
         "Compared both record lists and the axioms record 20 release. Recalculated byte totals and checked the reported passes. No kernel rerun.",
         "Evening · Recomputed the byte totals and checked the logged kernel passes. Record 24 on the main board and record 23 on the axioms board were live Monday night Eastern, dated December 22.",
-        "December 22 morning · Recomputed the byte totals and checked the recorded passes for entries 28, 26 and 29. No local kernel run. The source token board is new to this digest."
+        "December 22 morning · Recomputed the byte totals and checked the recorded passes for entries 28, 26 and 29. No local kernel run. The source token board is new to this digest.",
+        "December 22 evening · Recomputed byte totals, checked tokens and read both kernel passes for each directory. The submission credits GPT-6 through Codex. No local kernel replay."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7054,7 +7094,8 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0024",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0023",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0025",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0009"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0009",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/30"
       ]
     },
     "eto-bsd": {
@@ -7794,7 +7835,8 @@
       "related": [
         "https://rharriszzz.github.io/ai-works/worm/",
         "https://zenodo.org/records/25536235",
-        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_worm.py"
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_worm.py",
+        "https://rharriszzz.github.io/ai-works/worm/#flip"
       ]
     },
     "four-binary-squares": {
@@ -7934,6 +7976,128 @@
         "https://www.youtube.com/watch?v=Pv1J7eaj8ho",
         "https://www.nature.com/articles/s41467-020-19495-1",
         "https://journals.aps.org/pra/abstract/10.1103/PhysRevA.104.022204"
+      ]
+    },
+    "worm-direct": {
+      "title": "A zigzag that needs a mirror",
+      "creator": "David Owen Horace Cutler",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Without reflections, Cutler reports that every convex blanket covering all unit worms must have area above 0.244450. Try Flip at 11.4° on a zigzag in Choi’s smaller blanket.",
+      "url": "https://hexagonmath.org/2612.06216v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon · New York date",
+      "evidence": [
+        "I checked a specific three-segment example with integer arithmetic, excluding all rotations in 2,048 intervals and verifying a reflected placement. Cutler credits ChatGPT with computations and Claude with writing and checks. I have not replayed his general lower bound."
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/worm/#flip",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/worm_flip.py",
+        "https://zenodo.org/records/25544530",
+        "https://hexagonmath.org/2612.06126v1"
+      ]
+    },
+    "binary-cube-exceptions": {
+      "title": "The last missing sums of eight and nine binary cubes",
+      "creator": "Baris Ari",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Eight repeated-block summands miss 26,778 positive integers, the largest 1,076,424. Nine miss 4,921, the largest 147,615. The paper gives a proof for the infinite tail.",
+      "url": "https://hexagonmath.org/2612.06206v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon · New York date",
+      "evidence": [
+        "Independently reproduced all four numbers through 8,594,497 with the repeated-block bitset program. Ari directed Codex agents who developed the argument and formalization. No Lean replay."
+      ],
+      "related": [
+        "https://github.com/barislabs/binary-cubes/tree/e21209c028487070f7fc5aecd09d8539588d0920",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_repeated_blocks.py",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/repeated_blocks.py"
+      ]
+    },
+    "square-suffix": {
+      "title": "Can a square end in four identical nonzero digits?",
+      "creator": "Baris Ari",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "38 squared ends in three fours. Which number bases limit the length of a repeated nonzero ending? The proposed list is 2, 4, 6, 10, 12, 20, 28, 42 and 60.",
+      "url": "https://hexagonmath.org/2612.06208v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon · New York date",
+      "evidence": [
+        "The evening report proves the decimal case with remainders modulo 4 and 16. I read the general theorem and its scope. No review of the full classification."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06208v1"
+      ]
+    },
+    "mandelbrot-local": {
+      "title": "Is the Mandelbrot set locally connected?",
+      "creator": "Manvir Jaswal",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Jaswal claims local connectivity and a boundary of area zero. The set itself has interior. The first versions of the series date to December 18–19.",
+      "url": "https://hexagonmath.org/2612.06189v1",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon · New York date",
+      "evidence": [
+        "Checked the three companion references and the route through the introduction. The proof across the series needs independent review. The manuscript credits Claude Fable 5.2 and GPT-6.3 Astra."
+      ],
+      "related": [
+        "https://zenodo.org/records/25506930",
+        "https://zenodo.org/records/25506943",
+        "https://zenodo.org/records/25506946"
+      ]
+    },
+    "goldfeld-martin": {
+      "title": "A proposed 50–50 law for orders of vanishing",
+      "creator": "Jamie Martin",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For twists of a fixed weight-two newform with trivial character, Martin reports that orders zero and one each have density one half and the average tends to one half.",
+      "url": "https://hexagonmath.org/2612.05682v2",
+      "published": "2026-12-22",
+      "dateLabel": "Posted on Hexagon · New York date",
+      "evidence": [
+        "Read Theorem 1.1 and the comparison with prior elliptic curve work. A period comparison is assumed in higher weights. This version has not been independently checked here."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.05682v2"
+      ]
+    },
+    "atlas-higgs-muons": {
+      "title": "ATLAS sees strong evidence of the Higgs decaying to two muons",
+      "creator": "ATLAS Collaboration",
+      "categories": [
+        "science"
+      ],
+      "format": "Experimental physics preprint",
+      "summary": "The combined Run 2 and Run 3 data show an excess of 4.3 standard deviations over background for a Higgs boson turning into a muon and an antimuon. The Standard Model predicts this decay.",
+      "url": "https://arxiv.org/abs/2612.11444v2",
+      "published": "2026-12-21",
+      "dateLabel": "Revision · first announced by ATLAS on December 8",
+      "evidence": [
+        "Compared both preprint abstracts with the ATLAS announcement. The 4.3 figure predates the revision. See the residuals in Figure 3b. No independent data analysis."
+      ],
+      "related": [
+        "https://atlas.cern/updates/briefing/higgs-dimuon-run3/",
+        "https://arxiv.org/pdf/2612.11444v2#page=17",
+        "https://arxiv.org/abs/2612.11444v1"
       ]
     }
   },
