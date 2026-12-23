@@ -1930,6 +1930,45 @@
         "81N0_nFJdCw",
         "Xg589rGk-pY"
       ]
+    },
+    {
+      "date": "2026-12-22",
+      "title": "A repair to the Mandelbrot argument and a 28% cut in Fermat",
+      "path": "reports/night-2026-12-22.md",
+      "recommendations": [
+        "2MDlEZMIBPM",
+        "OTYWw9emfx8"
+      ],
+      "updates": [
+        "mandelbrot-local",
+        "flt-speedrun",
+        "proof-handovers",
+        "cube-tours",
+        "hard-sphere-noise",
+        "infinite-tiling",
+        "sum-free-third"
+      ],
+      "references": [
+        "2e94ZWWDjK8",
+        "81N0_nFJdCw",
+        "eim1",
+        "bsd-sutherland",
+        "rh-proof-atlas",
+        "smale-thirteen",
+        "goldfeld-martin"
+      ],
+      "notes": {
+        "mandelbrot-local": "The tagged audit’s finite checks passed here against all five original PDFs. Read the missing step on page 156.",
+        "flt-speedrun": "Entry 33 cleared both kernels and was merged at 10:01 p.m. Eastern.",
+        "2e94ZWWDjK8": "Today’s excerpt led to the full November song. The route plays only the original.",
+        "81N0_nFJdCw": "An earlier pick. Compare the closing question with the tally at the end of No Harm Done.",
+        "eim1": "December 20 remains the latest listed update.",
+        "goldfeld-martin": "No new independent assessment found."
+      },
+      "route": [
+        "2MDlEZMIBPM",
+        "OTYWw9emfx8"
+      ]
     }
   ],
   "items": {
@@ -7076,7 +7115,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Deicyde’s entry 30 leads all three boards with separate versions. The scores are 25,455,460 bytes above Mathlib, 113,868,772 including dependencies and 887,886 source tokens.",
+      "summary": "xuanji’s entry 33 cut the proof above Mathlib by 28.046% to 18,316,119 bytes. Deicyde’s entry 30 set the other two records at 113,868,772 bytes including dependencies and 887,886 source tokens.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7085,7 +7124,8 @@
         "Compared both record lists and the axioms record 20 release. Recalculated byte totals and checked the reported passes. No kernel rerun.",
         "Evening · Recomputed the byte totals and checked the logged kernel passes. Record 24 on the main board and record 23 on the axioms board were live Monday night Eastern, dated December 22.",
         "December 22 morning · Recomputed the byte totals and checked the recorded passes for entries 28, 26 and 29. No local kernel run. The source token board is new to this digest.",
-        "December 22 evening · Recomputed byte totals, checked tokens and read both kernel passes for each directory. The submission credits GPT-6 through Codex. No local kernel replay."
+        "December 22 evening · Recomputed byte totals, checked tokens and read both kernel passes for each directory. The submission credits GPT-6 through Codex. No local kernel replay.",
+        "December 22 night · Verified the merge, added the three byte counts and read the Lean and con-ron passes. The entry credits Claude Opus 5.6. No local kernel replay."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7095,7 +7135,8 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0023",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0025",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0009",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/30"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/30",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/33#issuecomment-7977180120"
       ]
     },
     "eto-bsd": {
@@ -8048,17 +8089,21 @@
         "ai-research"
       ],
       "format": "Preprint",
-      "summary": "Jaswal claims local connectivity and a boundary of area zero. The set itself has interior. The first versions of the series date to December 18–19.",
+      "summary": "Glazer’s audit reports that Jaswal’s local connectivity and zero boundary area arguments hold with repairs. Its finite checks passed here. The full analytic argument remains under scrutiny.",
       "url": "https://hexagonmath.org/2612.06189v1",
       "published": "2026-12-22",
       "dateLabel": "Posted on Hexagon · New York date",
       "evidence": [
-        "Checked the three companion references and the route through the introduction. The proof across the series needs independent review. The manuscript credits Claude Fable 5.2 and GPT-6.3 Astra."
+        "Checked the three companion references and the route through the introduction. The proof across the series needs independent review. The manuscript credits Claude Fable 5.2 and GPT-6.3 Astra.",
+        "December 22 night · Compared the two uses of Lemma 9.1 on page 156. Replayed the tagged audit with all five original PDFs, including the constants supplement. Both numerical examples and the saved arithmetic matched. The audit used eight AI readers and a coordinating review. No formal certificate or independent specialist assessment found."
       ],
       "related": [
         "https://zenodo.org/records/25506930",
         "https://zenodo.org/records/25506943",
-        "https://zenodo.org/records/25506946"
+        "https://zenodo.org/records/25506946",
+        "https://github.com/elliotglazer/mlc-audit/tree/audit-v1.0.0",
+        "https://github.com/elliotglazer/mlc-audit/blob/audit-v1.0.0/FINDINGS.md",
+        "https://github.com/elliotglazer/mlc-audit/blob/audit-v1.0.0/COMPUTATIONS.md"
       ]
     },
     "goldfeld-martin": {
@@ -8098,6 +8143,103 @@
         "https://atlas.cern/updates/briefing/higgs-dimuon-run3/",
         "https://arxiv.org/pdf/2612.11444v2#page=17",
         "https://arxiv.org/abs/2612.11444v1"
+      ]
+    },
+    "cube-tours": {
+      "title": "Can you visit every vertex with some edges already chosen?",
+      "creator": "Emma Vine",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Vine claims every matching extends to a round trip through all vertices exactly once in sufficiently high dimensions. No usable threshold is given.",
+      "url": "https://hexagonmath.org/2612.06313v1",
+      "published": "2026-12-23",
+      "dateLabel": "Hexagon date (UTC)",
+      "evidence": [
+        "I checked all 41,025 matchings on the four-dimensional cube. Each has at least five tours. This is a known small case. Section 20 reports a Lean proof. I could not verify the formal statement. Claude and Astra are credited."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/cube_tours.py",
+        "https://github.com/emzeay/ruskey-savage-large-dimensions"
+      ]
+    },
+    "proof-handovers": {
+      "title": "Who can take the next question?",
+      "creator": "Lior Isthmus",
+      "categories": [
+        "ai-society",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "The dispute over Alpöge’s Lean releases inspires a model of what happens when someone else must finish a check. A usable explanation can restore the full review rate.",
+      "url": "https://hexagonmath.org/2612.06372v1",
+      "published": "2026-12-23",
+      "dateLabel": "Hexagon date (UTC)",
+      "evidence": [
+        "Read section 6 and checked the three-worker example. This is a model, with AI-assisted drafting and formalization. No empirical productivity estimate or local Lean run."
+      ],
+      "related": [
+        "https://github.com/lioristhmus/protective-withdrawal"
+      ]
+    },
+    "hard-sphere-noise": {
+      "title": "Temperature fluctuations from Newtonian collisions",
+      "creator": "Dave Goel",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Double the wavelength across a temperature gradient and the predicted excess spectral density rises sixteenfold. It vanishes for a wave vector along the gradient.",
+      "url": "https://hexagonmath.org/2612.06257v1",
+      "published": "2026-12-23",
+      "dateLabel": "Hexagon date (UTC)",
+      "evidence": [
+        "Theoretical derivation in successive limits. Checked equation 7.2 and the stated Lean dependencies, including outside theorems. No full proof check. December 20 first version, December 22 revision."
+      ],
+      "related": [
+        "https://zenodo.org/records/25545057",
+        "https://github.com/david44hello/paper_hard-sphere-landau-lifshitz-fluctuations/tree/v3/lean"
+      ]
+    },
+    "infinite-tiling": {
+      "title": "One square of each size and an endless corridor",
+      "creator": "Sinity",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "An endless arm of fixed width rules out a tiling with squares of distinct integer sides. The authors give a converse after scaling for regions bounded by finitely many axis-aligned segments and rays on the integer grid.",
+      "url": "https://hexagonmath.org/2612.06348v1",
+      "published": "2026-12-23",
+      "dateLabel": "Hexagon date (UTC)",
+      "evidence": [
+        "Read Theorem 1 and checked the obstruction. The author reports AI-generated proofs and a Lean formalization. No local build or independent review."
+      ],
+      "related": [
+        "https://github.com/Sinity/more-square-tilings"
+      ]
+    },
+    "sum-free-third": {
+      "title": "How far past one third can a sum-free subset go?",
+      "creator": "Silas Hokanson with Astra, Gemini and Claude",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Pick numbers so that no two add to a chosen number, even with repetition. For large sets the claimed extra allowance beyond one third grows faster than any fixed power of the logarithm.",
+      "url": "https://hexagonmath.org/2612.06361v1",
+      "published": "2026-12-23",
+      "dateLabel": "Hexagon date (UTC)",
+      "evidence": [
+        "Checked the middle-third argument and read Theorem 1.1. The reported Lean proof of the size bound leaves out the single multiplier conclusion. I did not verify the proof."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06361v1#page=2"
       ]
     }
   },

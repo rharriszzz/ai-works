@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 22 night · A repair to the Mandelbrot argument and a 28% cut in Fermat](reports/night-2026-12-22.md)** · [A cube puzzle](reports/night-2026-12-22.md#a-cube-puzzle) · [Noise from billiard balls](reports/night-2026-12-22.md#noise-from-billiard-balls) · [Two songs in 5:49](reports/night-2026-12-22.md#two-songs-in-549)
+
 **[December 22 evening · A worm that has to flip, three Fermat records and a question from Claudia](reports/evening-2026-12-22.md)** · [Try the mirror test](https://rharriszzz.github.io/ai-works/worm/#flip) · [Exact check](tools/worm_flip.py) · [Two videos in 5:38](reports/evening-2026-12-22.md#two-videos-in-538)
 
 **[December 22 physics · What did the extra 21% buy?](reports/physics-2026-12-22.md)** · [Sabine Hossenfelder in 6:39](https://www.youtube.com/watch?v=Pv1J7eaj8ho) · [The experiment](https://rharriszzz.github.io/ai-works/#entry=spin-retrodiction) · [Science calendar](https://rharriszzz.github.io/ai-works/#subject=science)

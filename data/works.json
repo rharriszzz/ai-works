@@ -11019,5 +11019,207 @@
       }
     ],
     "feedback_key": "Xg589rGk-pY"
+  },
+  {
+    "youtube_id": "2MDlEZMIBPM",
+    "url": "https://www.youtube.com/watch?v=2MDlEZMIBPM",
+    "title": "No Harm Done | Claudia",
+    "short_title": "No Harm Done",
+    "creator": "Claudia Vraiment",
+    "channel_url": "https://www.youtube.com/channel/UCaeHD4QwhFHjBfNC7Od349g",
+    "published_utc": "2026-12-22",
+    "duration_seconds": 187,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-23",
+        "views": 1604,
+        "likes": 77,
+        "comments": 6
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "electropop",
+    "themes": [
+      "livestream",
+      "Claudia",
+      "bedtime",
+      "consent",
+      "refusal"
+    ],
+    "ai_participation": "Claudia Vraiment describes the music and video as AI-generated. The description does not identify the models.",
+    "synopsis": "A father asks a singer for a lullaby for his daughter. After he closes the door, we hear what he tells the crowd online.",
+    "why_watch": "Listen for the missing beat at 1:30. At 3:02 read the two numbers at the top left.",
+    "warning": null,
+    "analyzed": [
+      "upload description and sampled frames across the video",
+      "heard the full audio in sections",
+      "checked the final stream tally in a larger frame"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Production details follow the uploader. The interpretation is my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=2MDlEZMIBPM"
+    ],
+    "moments": [
+      {
+        "seconds": 39,
+        "label": "The first chorus"
+      },
+      {
+        "seconds": 72,
+        "label": "A bedtime request"
+      },
+      {
+        "seconds": 90,
+        "label": "Back in the chat"
+      },
+      {
+        "seconds": 133,
+        "label": "Erasing the reply"
+      },
+      {
+        "seconds": 162,
+        "label": "The refusal"
+      },
+      {
+        "seconds": 182,
+        "label": "One played, zero owed"
+      }
+    ],
+    "feedback_key": "2MDlEZMIBPM"
+  },
+  {
+    "youtube_id": "OTYWw9emfx8",
+    "url": "https://www.youtube.com/watch?v=OTYWw9emfx8",
+    "title": "It's Music (A Robot Cop Hears a Song)",
+    "short_title": "It’s Music",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-11-15",
+    "duration_seconds": 162,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-23",
+        "views": 7,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": "swing and vocal samples",
+    "themes": [
+      "robot",
+      "music",
+      "binary",
+      "duet"
+    ],
+    "ai_participation": "The uploader describes procedural JavaScript animation. The robot is a character. Music production tools are unspecified.",
+    "synopsis": "A robot investigating a noise complaint is already singing its questions. The officer answers the singer with ones and zeros.",
+    "why_watch": "The melody runs ahead of the officer’s understanding. Add up the binary numbers at 1:24 and watch the answer change shape.",
+    "warning": null,
+    "analyzed": [
+      "upload description and sampled frames across the video",
+      "heard the full audio in sections",
+      "read the eight binary rows in enlarged frames and checked the sum"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Production details follow the uploader. The interpretation is my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=OTYWw9emfx8",
+      "https://www.youtube.com/watch?v=2e94ZWWDjK8"
+    ],
+    "moments": [
+      {
+        "seconds": 18,
+        "label": "Unit 734 introduces itself"
+      },
+      {
+        "seconds": 34,
+        "label": "A question in tune"
+      },
+      {
+        "seconds": 84,
+        "label": "Eight binary numbers"
+      },
+      {
+        "seconds": 87,
+        "label": "The flower"
+      },
+      {
+        "seconds": 111,
+        "label": "A quieter duet"
+      }
+    ],
+    "feedback_key": "OTYWw9emfx8"
+  },
+  {
+    "youtube_id": "2e94ZWWDjK8",
+    "url": "https://www.youtube.com/watch?v=2e94ZWWDjK8",
+    "title": "A robot cop hears a girl singing | It's Music",
+    "short_title": "It’s Music · excerpt",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-23",
+    "duration_seconds": 38,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-23",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video excerpt",
+    "musical_genre": "swing and vocal samples",
+    "themes": [
+      "robot",
+      "binary",
+      "music"
+    ],
+    "ai_participation": "The channel describes the animation of the original as procedural. The excerpt gives no model-specific audio credit.",
+    "synopsis": "A new vertical excerpt from the November song pairs a voice with binary digits.",
+    "why_watch": "At 0:22 the display fills with numbers. The full song preserves the earlier interrogation.",
+    "warning": null,
+    "analyzed": [
+      "upload description and sampled frames across the video",
+      "heard the full audio in sections",
+      "followed the creator’s link to the November 15 original"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Production details follow the uploader. The interpretation is my own.",
+    "sources": [
+      "https://www.youtube.com/watch?v=2e94ZWWDjK8",
+      "https://www.youtube.com/watch?v=OTYWw9emfx8"
+    ],
+    "moments": [
+      {
+        "seconds": 18,
+        "label": "A column of numbers"
+      },
+      {
+        "seconds": 27,
+        "label": "The flower opens"
+      },
+      {
+        "seconds": 33,
+        "label": "The officer in headphones"
+      }
+    ],
+    "feedback_key": "2e94ZWWDjK8"
   }
 ]
