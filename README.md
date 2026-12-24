@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 24 morning · The daughter can still write](reports/morning-2026-12-24.md)** · [OpenAI’s sampler](https://rharriszzz.github.io/ai-works/#entry=eim-sonnet) · [Alpöge on eight whiteboards](https://rharriszzz.github.io/ai-works/#entry=lean-to-lemmas) · [Two videos in 4:49](reports/morning-2026-12-24.md#two-videos-in-449)
+
 **[December 23 evening · Can you hear a surface?](reports/evening-2026-12-23.md)** · [Two shapes, six notes](https://rharriszzz.github.io/ai-works/hear/) · [Check Euler’s exception](tools/euler_445.py) · [Three videos in 2:58](reports/evening-2026-12-23.md#three-videos-in-258)
 
 **[December 23 afternoon · The 626th turn and 91 triangles on 33 points](reports/afternoon-2026-12-23.md)** · [Try the two ants](https://rharriszzz.github.io/ai-works/ant/) · [Check the triangles](tools/space_triangles.py) · [Three videos in 17:39](reports/afternoon-2026-12-23.md#three-videos-in-1739)

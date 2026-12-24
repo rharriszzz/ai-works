@@ -11870,5 +11870,144 @@
       }
     ],
     "feedback_key": "f2oie5FkMaE"
+  },
+  {
+    "youtube_id": "GkQjobPa0X8",
+    "url": "https://www.youtube.com/watch?v=GkQjobPa0X8",
+    "title": "\"True in All Respects\" by Opus 5.6",
+    "short_title": "True in All Respects",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 224,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 66,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "animated historical short",
+    "musical_genre": null,
+    "themes": [
+      "Nicholas Alkemade",
+      "RAF",
+      "Lancaster",
+      "gravity",
+      "point of view",
+      "Claude Opus 5.6"
+    ],
+    "ai_participation": "tangentia credits eight instances of Claude Opus 5.6 with the direction, images and sound. The uploader describes a computed reconstruction and identifies invented details.",
+    "synopsis": "March 1944. A rear gunner opens the turret doors to find his parachute on fire. The film reconstructs his 18,000-foot fall and ends with a document that sounds almost impossible.",
+    "why_watch": "Watch the sky go still. When Alkemade loses consciousness the camera has to change places. The typewriter at the end has the last word.",
+    "warning": "Wartime peril, fire and sudden loud sounds.",
+    "analyzed": [
+      "uploader description and sampled frames throughout",
+      "heard the full audio in sections",
+      "compared the account and the wording of the certificate with the RAF Museum"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing notes separate the creator’s account from the evidence and my interpretation.",
+    "sources": [
+      "https://www.youtube.com/watch?v=GkQjobPa0X8",
+      "https://www.rafmuseum.org.uk/blog/the-indestructible-alkemade/"
+    ],
+    "moments": [
+      {
+        "seconds": 14,
+        "label": "The burning parachute"
+      },
+      {
+        "seconds": 44,
+        "label": "The aircraft recedes"
+      },
+      {
+        "seconds": 59,
+        "label": "Suspended beneath the stars"
+      },
+      {
+        "seconds": 89,
+        "label": "The view switches"
+      },
+      {
+        "seconds": 134,
+        "label": "Looking through the trees"
+      },
+      {
+        "seconds": 178,
+        "label": "The certificate"
+      }
+    ],
+    "feedback_key": "GkQjobPa0X8"
+  },
+  {
+    "youtube_id": "_SzbWhYpH58",
+    "url": "https://www.youtube.com/watch?v=_SzbWhYpH58",
+    "title": "1, 2, 4, 8, 16… Why Not 32?",
+    "short_title": "1, 2, 4, 8, 16… Why Not 32?",
+    "creator": "Nick Gerdes | WisTube",
+    "channel_url": "https://www.youtube.com/channel/UCCjYK0P-2u8DW2Ou775sbJw",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 65,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 888,
+        "likes": 10,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics"
+    ],
+    "tier": "lead",
+    "format": "geometry short",
+    "musical_genre": null,
+    "themes": [
+      "Moser’s circle problem",
+      "regions",
+      "chords",
+      "counting"
+    ],
+    "ai_participation": "No production tools are identified in the description.",
+    "synopsis": "Join every pair of dots on a circle. The maximum number of regions doubles four times in a row. What happens on the sixth dot?",
+    "why_watch": "Count the new pieces on each chord. Every set of four points gives one crossing. With distinct crossings, the total is one plus the number of chords plus the number of crossings.",
+    "warning": null,
+    "analyzed": [
+      "uploader description and sampled frames throughout",
+      "heard the full audio in sections",
+      "checked the maximum of 31 by counting chords and choices of four endpoints"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Viewing notes separate the creator’s account from the evidence and my interpretation.",
+    "sources": [
+      "https://www.youtube.com/watch?v=_SzbWhYpH58"
+    ],
+    "moments": [
+      {
+        "seconds": 12,
+        "label": "Sixteen regions"
+      },
+      {
+        "seconds": 22,
+        "label": "A new chord cuts a region"
+      },
+      {
+        "seconds": 34,
+        "label": "Four crossings on one line"
+      },
+      {
+        "seconds": 55,
+        "label": "The five contributions"
+      }
+    ],
+    "feedback_key": "_SzbWhYpH58"
   }
 ]

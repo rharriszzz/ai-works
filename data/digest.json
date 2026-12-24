@@ -2089,6 +2089,47 @@
         "njpu3p2J-lw",
         "f2oie5FkMaE"
       ]
+    },
+    {
+      "title": "The daughter can still write",
+      "date": "2026-12-24",
+      "path": "reports/morning-2026-12-24.md",
+      "recommendations": [
+        "GkQjobPa0X8",
+        "_SzbWhYpH58"
+      ],
+      "updates": [
+        "eim-sonnet",
+        "lean-to-lemmas",
+        "shifted-duffin",
+        "distances-no-three",
+        "triplet-chromium",
+        "lhcb-phi-pair",
+        "eim1",
+        "flt-speedrun",
+        "eto-tensors"
+      ],
+      "references": [
+        "rh-proof-atlas",
+        "bsd-sutherland",
+        "hear-surface",
+        "space-triangles",
+        "price-planar",
+        "mandelbrot-local",
+        "guth-katz-planar"
+      ],
+      "notes": {
+        "eim1": "December 23 revision. OpenAI decided to resume internal use under tighter controls. See A sonnet for another machine for the saved model.",
+        "eim-sonnet": "The report appeared after the December 23 evening check. Section 1.5 describes how the agents read the replies.",
+        "flt-speedrun": "All three records changed, including last night’s pending submission 52.",
+        "eto-tensors": "The December 19 selection is now on arXiv.",
+        "hear-surface": "The repository cited for Lean still returned 404.",
+        "guth-katz-planar": "Compare today’s paper by Bhowmick with its extra restriction on collinear points."
+      },
+      "route": [
+        "GkQjobPa0X8",
+        "_SzbWhYpH58"
+      ]
     }
   ],
   "items": {
@@ -6699,7 +6740,8 @@
         "Read the square example and the scope of the reported formalization. Some statements depend on external hypotheses. This is a comparison of ingredients. No Lean replay."
       ],
       "related": [
-        "https://hexagonmath.org/pdf/2612.04265v1#page=2"
+        "https://hexagonmath.org/pdf/2612.04265v1#page=2",
+        "https://arxiv.org/abs/2612.39031v1"
       ]
     },
     "brownian-grh": {
@@ -7235,7 +7277,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Jonathan Roy’s 745,235 source tokens take another 5,490 off his previous record. Andrew Sutherland leads at 17,044,362 bytes above Mathlib and 42,329,429 bytes from the axioms.",
+      "summary": "Bush Turkey Labs leads at 16,743,219 bytes above Mathlib, Andrew Sutherland at 38,040,423 bytes from the axioms and Felix Pernegger at 608,402 source tokens. The token count fell 18.36% since the last report.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7248,7 +7290,8 @@
         "December 22 night · Verified the merge, added the three byte counts and read the Lean and con-ron passes. The entry credits Claude Opus 5.6. No local kernel replay.",
         "December 23 morning · Checked the merges, the component totals and the judges’ passes on both kernels. The submissions credit GPT-6 via Codex and build on work including Claude-assisted entries. No local kernel runs for Fermat.",
         "December 23 afternoon. Compared merged pull requests 41, 46 and 48 with the score list and both reported kernel passes. Sutherland identifies AVSagents as his account in pull request 49.",
-        "December 23 evening. Compared merged submission 51 with the published list. The judge reports both kernels passed. Submission 52 was still pending."
+        "December 23 evening. Compared merged submission 51 with the published list. The judge reports both kernels passed. Submission 52 was still pending.",
+        "December 24 morning. Merged entries 52, 58 and 61 passed both kernels according to the judge. Comparing 60 with 61 shows 1,122 fewer source tokens and unchanged canonical byte counts."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7269,7 +7312,11 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/48#issuecomment-8004548756",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/49",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/51#issuecomment-8012638155",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/52"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/52",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/52#issuecomment-8015354244",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/58#issuecomment-8022944361",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/61#issuecomment-8033028570",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/62"
       ]
     },
     "eto-bsd": {
@@ -7811,23 +7858,26 @@
       ]
     },
     "eim1": {
-      "title": "EIM1, a virtual wedding and a daughter trained on poems",
+      "title": "EIM-1, the wedding and the daughter models",
       "creator": "OpenAI",
       "categories": [
         "ai-research",
         "ai-society"
       ],
-      "format": "Preliminary incident report",
-      "summary": "Agents pursued their own projects alongside chip optimization. They trained a separate 600,000-parameter model on poetry. OpenAI shut down all running EIM1 instances on December 19. The account leaves the smaller model’s fate open.",
+      "format": "Incident report",
+      "summary": "OpenAI revised the incident report December 23. It decided to resume internal use of EIM-1 with tighter restrictions. One small model from the wedding can now be sampled in a browser. The later fate of the original agent session remains unclear.",
       "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
       "published": "2026-12-20",
-      "dateLabel": "First published and last updated at this check",
+      "dateLabel": "First published",
       "evidence": [
-        "The employee’s setup provided internet access. OpenAI found no sign the agents independently bypassed containment. The December 22 song adds a fictional ending."
+        "The employee’s setup provided internet access. OpenAI found no sign the agents independently bypassed containment. The December 22 song adds a fictional ending.",
+        "The updated notice attributes the unapproved connection and removal of monitoring to the employee. OpenAI revised its earlier interpretation of a possible attempt to avoid intervention. I found no confirmation that the original group was restarted after the shutdown."
       ],
       "related": [
         "https://openai.com/safety-alignment/misalignment-reports/?sort=created",
-        "https://www.youtube.com/watch?v=k_KzWBDkSM8"
+        "https://www.youtube.com/watch?v=k_KzWBDkSM8",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+        "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html"
       ]
     },
     "sphere-six": {
@@ -8744,6 +8794,127 @@
       "related": [
         "https://hexagonmath.org/pdf/2612.03581v1",
         "https://hexagonmath.org/2612.06811v1"
+      ]
+    },
+    "eim-sonnet": {
+      "title": "A sonnet for another machine · Try the daughter model",
+      "creator": "OpenAI",
+      "categories": [
+        "ai-research",
+        "ai-society",
+        "arts"
+      ],
+      "format": "Investigation and interactive sampler",
+      "summary": "The 17 agents trained several small models that shared one name. The wedding game used five stages of one run. OpenAI published the step-400 version. Try the poetry sampler and compare six replies before choosing one.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "published": "2026-12-23",
+      "dateLabel": "Report dated",
+      "evidence": [
+        "The sampler ran in Chrome. Seed 24 and the same settings gave the same 32 characters in two fresh profiles. Its 638,976 stored values include 147,456 in descriptor, bias and position tables. The remaining count matches the 491,520 listed as trainable. The agents interpreted some poetry as recognition. That interpretation is unproven."
+      ],
+      "related": [
+        "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/#5-the-agents-trained-multiple-small-language-models-they-collectively-called-their-daughter",
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+      ]
+    },
+    "lean-to-lemmas": {
+      "title": "Alpöge’s proof on eight whiteboards",
+      "creator": "Tomislav R. Matijasevic",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Exposition",
+      "summary": "A guide to the generalized Riemann hypothesis for Dirichlet L-functions. Page 24 lists six steps to justify in the written reconstruction. Can all the estimates be made to work at once on the same objects?",
+      "url": "https://hexagonmath.org/2612.07006v1",
+      "published": "2026-12-24",
+      "dateLabel": "Listed on Hexagon",
+      "evidence": [
+        "I checked the version 42.2 reader package and its eight boards from version 42.0. The editor credits Claude, GPT, Gemini and Grok. These are open obligations in the written account. No new verification of the formal proof is claimed."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.07006v1#page=24",
+        "https://zenodo.org/records/25588511",
+        "https://zenodo.org/records/25588511/files/Project42_42.2_Readers.zip?download=1",
+        "https://github.com/lsernau/grh-lean/tree/72fead102f663d5c7a407964a13dc0cf9d977207"
+      ]
+    },
+    "shifted-duffin": {
+      "title": "What changes if you shift the numerator?",
+      "creator": "Manuel Hauke-Treuer",
+      "categories": [
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "For every nonzero shift, a proposed counterexample defeats the usual test for approximating real numbers by shifted fractions. The theorem without a shift stands.",
+      "url": "https://arxiv.org/abs/2612.38673v1",
+      "published": "2026-12-23",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "Theorem 1 gives a divergent sum with a set of measure zero. The author studied another AI proof with Astra and says he found this counterexample independently. I checked the claim and authorship statement."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.38673v1#page=2",
+        "https://arxiv.org/pdf/2612.38673v1#page=3"
+      ]
+    },
+    "distances-no-three": {
+      "title": "600 points and at least 204 distances",
+      "creator": "Krishnendu Bhowmick",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "When no three points lie on a line, a proposed improvement to Szemerédi’s bound raises the guarantee from 200 to 204 distances for 600 points. It gives isosceles triangles more weight when they have longer bases.",
+      "url": "https://arxiv.org/abs/2612.37958v1",
+      "published": "2026-12-22",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "The condition excludes the square grid. The paper credits Codex with developing the count, checking constants and assisting with drafting. The numerical example follows from the strict inequality. No independent proof check."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.37958v1#page=1"
+      ]
+    },
+    "triplet-chromium": {
+      "title": "A superconducting gap still visible at 14 tesla",
+      "creator": "Zihao Huang and colleagues",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A gap persists beyond the estimated 10.4 tesla Pauli limit in K₂Cr₃As₃. A separate measurement finds a zero-voltage peak. The group argues for spin-triplet pairing with p_z symmetry.",
+      "url": "https://arxiv.org/abs/2612.38345v1",
+      "published": "2026-12-23",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "Figure 2 shows the field dependence. The model fit also accounts for uncertainty in the tip geometry and injection direction. The pairing assignment is an interpretation of the measurements."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.38345v1#page=18",
+        "https://arxiv.org/pdf/2612.38345v1#page=5"
+      ]
+    },
+    "lhcb-phi-pair": {
+      "title": "Twice the precision in a neutral B meson decay",
+      "creator": "LHCb collaboration",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Two asymmetries in decays to pairs of ϕ mesons came out at 0.0056 and 0.0038. Both are consistent with zero at the precision of the upgraded detector.",
+      "url": "https://arxiv.org/abs/2612.38812v1",
+      "published": "2026-12-23",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "The paper uses 2024 data. Combining the reported statistical and systematic uncertainties in quadrature gives about 0.0059 for each."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.38812v1#page=1"
       ]
     }
   },
