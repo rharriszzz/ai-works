@@ -2051,6 +2051,44 @@
         "U2S76-rkyao",
         "inUFH88D9iI"
       ]
+    },
+    {
+      "title": "Can you hear a surface?",
+      "date": "2026-12-23",
+      "path": "reports/evening-2026-12-23.md",
+      "recommendations": [
+        "gZdx57aI2Hs",
+        "njpu3p2J-lw",
+        "f2oie5FkMaE"
+      ],
+      "updates": [
+        "hear-surface",
+        "euler-445",
+        "horizon-arms",
+        "horizon-loops",
+        "guth-katz-planar",
+        "price-planar",
+        "flt-speedrun"
+      ],
+      "references": [
+        "ant-18",
+        "space-triangles",
+        "mandelbrot-local",
+        "rh-proof-atlas",
+        "bsd-sutherland",
+        "eim1"
+      ],
+      "notes": {
+        "hear-surface": "Try 440 Hz on both maps. The patterns differ while the pitch stays the same.",
+        "price-planar": "December 18 paper added after following a citation in Soberón’s new proof.",
+        "flt-speedrun": "Roy improved the source score by 0.731%.",
+        "eim1": "The register still shows December 20. No new account of the smaller model surfaced."
+      },
+      "route": [
+        "gZdx57aI2Hs",
+        "njpu3p2J-lw",
+        "f2oie5FkMaE"
+      ]
     }
   ],
   "items": {
@@ -7197,7 +7235,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Andrew Sutherland leads at 17,044,362 bytes above Mathlib and 42,329,429 bytes from the axioms. Jonathan Roy leads at 750,725 source tokens. Three separate submissions improved all three scores since the morning.",
+      "summary": "Jonathan Roy’s 745,235 source tokens take another 5,490 off his previous record. Andrew Sutherland leads at 17,044,362 bytes above Mathlib and 42,329,429 bytes from the axioms.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7209,7 +7247,8 @@
         "December 22 evening · Recomputed byte totals, checked tokens and read both kernel passes for each directory. The submission credits GPT-6 through Codex. No local kernel replay.",
         "December 22 night · Verified the merge, added the three byte counts and read the Lean and con-ron passes. The entry credits Claude Opus 5.6. No local kernel replay.",
         "December 23 morning · Checked the merges, the component totals and the judges’ passes on both kernels. The submissions credit GPT-6 via Codex and build on work including Claude-assisted entries. No local kernel runs for Fermat.",
-        "December 23 afternoon. Compared merged pull requests 41, 46 and 48 with the score list and both reported kernel passes. Sutherland identifies AVSagents as his account in pull request 49."
+        "December 23 afternoon. Compared merged pull requests 41, 46 and 48 with the score list and both reported kernel passes. Sutherland identifies AVSagents as his account in pull request 49.",
+        "December 23 evening. Compared merged submission 51 with the published list. The judge reports both kernels passed. Submission 52 was still pending."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7228,7 +7267,9 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/41#issuecomment-7996315346",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/46#issuecomment-8003917093",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/48#issuecomment-8004548756",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/49"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/49",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/51#issuecomment-8012638155",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/52"
       ]
     },
     "eto-bsd": {
@@ -8578,6 +8619,131 @@
       "related": [
         "https://openai.com/index/voyager/",
         "https://www.youtube.com/watch?v=U2S76-rkyao"
+      ]
+    },
+    "hear-surface": {
+      "title": "Can you hear a surface?",
+      "creator": "Lauri Oksanen, Mikko Salo and Lauri Ylinen",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For a generic smooth geometry on a closed connected surface, the authors claim that knowing all the frequencies and how often they occur determines the intrinsic distances. Try listening to two flat tori of equal area.",
+      "url": "https://hexagonmath.org/2612.06799v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Page 2 restricts the reported Lean proof to parts 1 and 2 for surface competitors. The linked repository returned 404 at the evening check. The authors credit Astra and Claude. I checked the two example spectra independently."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06799v1#page=2",
+        "https://arxiv.org/abs/math/9207215",
+        "https://github.com/l-oksanen/hear-surface",
+        "https://michaellevitin.net/Book/TSG230529.pdf#page=34"
+      ]
+    },
+    "euler-445": {
+      "title": "The zero Euler left out in 1773",
+      "creator": "Michel Hua",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Three nonzero squares modulo 5 give three signs, +1 or −1. They cannot sum to zero. The weighted statement in Euler’s Theorem VI works for all coefficients prime to p precisely for primes from 7 onward.",
+      "url": "https://hexagonmath.org/2612.06781v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "The four-square theorem is unaffected. I read the Lean statements, checked the project’s successful build and counted the exceptional coefficient triples for all 168 primes through 997. Hua credits Claude."
+      ],
+      "related": [
+        "https://scholarlycommons.pacific.edu/euler-works/445/",
+        "https://github.com/Commutator-IO/EulerArchivesProofs/blob/bebdd1e22a71bbd773d4b13f206de847f88a66ec/Euler/NumberTheory/E445.lean#L179-L214",
+        "https://github.com/Commutator-IO/EulerArchivesProofs/actions/runs/51294192223/job/158452710450",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/euler_445.py"
+      ]
+    },
+    "horizon-arms": {
+      "title": "Can a black hole have three long arms?",
+      "creator": "Ian D’Ambrosio",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Under stability and energy hypotheses in four spacetime dimensions, a proposed bound limits how far a spherical horizon can stretch sideways from a path realizing its diameter. Two long thin arms can occur.",
+      "url": "https://hexagonmath.org/2612.06805v2",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "The mass bound in the paper requires time symmetry. The author credits Beyond with the proofs and discloses that no human specialist had checked them. Theoretical work."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06805v2"
+      ]
+    },
+    "horizon-loops": {
+      "title": "A smooth interior if time can loop",
+      "creator": "Ian D’Ambrosio",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A theoretical construction replaces the singularity of a rotating or charged black hole with smooth matter, allowing paths back to one’s own past behind the inner horizon.",
+      "url": "https://hexagonmath.org/2612.06801v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Beyond produced the arguments. Stability remains open. The construction gives no observational evidence of such interiors."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06801v1"
+      ]
+    },
+    "guth-katz-planar": {
+      "title": "An elementary proof in six pages",
+      "creator": "Pablo Soberón",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "How few distances can a set of points in the plane determine? Soberón counts rigid motions directly to recover the Guth–Katz bound of order n/log n from below.",
+      "url": "https://hexagonmath.org/2612.06811v1",
+      "published": "2026-12-23",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "The author credits Astra 6.3 with finding the argument and says he wrote and checked it. A separate stronger claim by Price remains under review here."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.06811v1",
+        "https://hexagonmath.org/2612.03581v1"
+      ]
+    },
+    "price-planar": {
+      "title": "Does the square grid give the right order of magnitude?",
+      "creator": "Liam Price",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A December 18 preprint claims a lower bound of order n/√(log n) for distinct distances in the plane. The order matches what a square grid achieves.",
+      "url": "https://hexagonmath.org/2612.03581v1",
+      "published": "2026-12-18",
+      "dateLabel": "Posted on Hexagon",
+      "evidence": [
+        "Found through Soberón’s December 23 reference. Price attributes both the result and the manuscript to Astra. The disclosure records no human understanding. I found no independent verification."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.03581v1",
+        "https://hexagonmath.org/2612.06811v1"
       ]
     }
   },

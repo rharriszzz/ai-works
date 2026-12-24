@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two shapes, six notes · Research calendar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f4ec;color:#152e38;font:16px/1.46 system-ui,sans-serif}
+main{width:min(940px,100% - 32px);margin:18px auto 46px}
+nav,.bar,.row,footer,.caption{display:flex;justify-content:space-between;align-items:center;gap:12px}
+nav{font-size:.88rem;padding:6px 0 13px;border-bottom:1px solid #c1c8bd}
+nav span,.number{text-transform:uppercase;font-size:.75rem;letter-spacing:.12em;font-weight:bold}
+a{color:#126365;text-underline-offset:3px}
+h1,h2{font:normal clamp(2.25rem,5vw,3.7rem)/1.12 Georgia,serif;letter-spacing:-.04em;margin:20px 0 8px}
+h2{font-size:1.6rem;margin:0}
+p{max-width:80ch;margin:0 0 12px}
+.bar{justify-content:flex-start;flex-wrap:wrap;margin:15px 0}
+button{font:inherit;font-weight:600;cursor:pointer;background:#fffef9;border:1px solid #a3b5b6;color:inherit;border-radius:7px;padding:9px 14px;min-height:44px}
+button:focus-visible,a:focus-visible{outline:3px solid #c2460e;outline-offset:2px}
+button:hover{border-color:#153847;background:#e5efec}
+#compare,.active{background:#15555a;color:white;border-color:#15555a}
+button:disabled{opacity:.5;cursor:default}
+#status{font-size:.95rem;color:#435d63;font-variant-numeric:tabular-nums}
+section{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article{min-width:0;background:#fffef9;border:1px solid #c9d2c9;border-radius:12px;padding:15px}
+.panel{position:relative;display:grid;place-items:center;margin:13px 0 10px;aspect-ratio:2/1;background:#f4f2e9;border-radius:6px}
+canvas{display:block;width:42%;border:1px solid #183b43}
+#B canvas{width:59.397%}
+.caption{font-variant-numeric:tabular-nums;font-size:.88rem;gap:4px;color:#38525a}
+.keys{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:5px;margin-top:12px}
+.keys button{font-variant-numeric:tabular-nums;padding:7px 0;font-size:1rem}
+.keys small{display:block;font-size:.76rem;font-weight:500}
+.keys button[aria-pressed=true]{border-color:#9c3819;color:#8b3013;background:#ffe1c6}
+article.playing{box-shadow:0 0 0 2px #b44927}
+aside{margin:14px 0 19px;font-size:.95rem}
+details{border-top:1px solid #c1c8bd;padding:12px 0}
+summary{cursor:pointer;font-weight:620;color:#115a60}
+details p{margin:12px 0 0}
+footer{flex-wrap:wrap;font-size:.9rem;margin-top:4px}
+@media(max-width:720px){section{grid-template-columns:1fr;gap:12px}main{width:calc(100% - 22px)}body{font-size:15px}article{padding:10px}nav span{font-size:.63rem}.panel{aspect-ratio:2.85/1;margin:8px 0}canvas{width:31%}#B canvas{width:43.841%}.keys{gap:4px}.keys button{font-size:.92rem}h2{font-size:1.32rem}.bar{gap:8px}.caption{font-size:.82rem}}
+</style>
+<main>
+<nav><a href="../index.html#entry=hear-surface">← Research calendar</a><span>Spectral geometry</span></nav>
+<h1>Two shapes, six notes</h1>
+<p>Imagine walking off the right edge of a map and returning on the left. The top and bottom join too. Each map below makes a flat torus. They have the same area. Can you hear which one is longer?</p>
+<div class="bar"><button id="compare">▶ Play A then B</button><button id="stop" disabled>Stop</button><span role="status" id="status">Choose any note to hear it on its own.</span></div>
+<section>
+<article id="A"><div class="row"><h2>A · Square</h2><button class="play">▶ Play A</button></div>
+<div class="panel"><canvas width="360" height="360" role="img"></canvas></div>
+<div class="caption"></div><div class="keys"></div></article>
+<article id="B"><div class="row"><h2>B · Rectangle 2∶1</h2><button class="play">▶ Play B</button></div>
+<div class="panel"><canvas width="510" height="255" role="img"></canvas></div>
+<div class="caption"></div><div class="keys"></div></article>
+</section>
+<aside>Each key gives a pitch in hertz, rounded to the nearest integer. The number below counts independent vibration patterns at that pitch. Try <b>440 Hz</b> on both maps. One pitch can hide several patterns.</aside>
+<details open><summary>What changed?</summary>
+<p>On the square, a wave circling horizontally fits the same distance as one circling vertically. Stretch the square sideways while keeping its area fixed and the horizontal wave gets longer. Its pitch drops from 220 to about 156 Hz. The colors show peaks and troughs of one possible standing wave at the selected pitch.</p>
+</details>
+<details><summary>How are the sounds made?</summary>
+<p>For sides a and b with ab = 1, each pair of integers (m, n) gives a frequency of 220 √((m/a)² + (n/b)²) Hz. This unit choice makes the first square pitch 220 Hz. The constant mode is silent. We play one synthesized sine tone for each of the first six distinct positive frequencies. We count both signs because the sine and cosine patterns are independent.</p>
+<p>On the maps, the displayed pattern is cos(2π(mu + nv)), where u and v run from zero to one across the map. Equal colors meet across paired edges. The flat torus is an abstract surface with distances inherited from this map.</p>
+</details>
+<details><summary>What does the new paper claim?</summary>
+<p>Oksanen, Salo and Ylinen propose that for a generic smooth geometry on a closed connected surface, the complete list of frequencies with their multiplicities determines its intrinsic geometry. These two easy examples illustrate how a spectrum changes. Six pitches cannot establish the theorem.</p>
+</details>
+<footer><a href="https://hexagonmath.org/pdf/2612.06799v1#page=2">Read Theorem 1.1 ↗</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/evening-2026-12-23.md">Read the evening report ↗</a></footer>
+</main>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+function pitches(r){
+  // For aspect ratio r, squared frequency in units of 220² is (m²+r²n²)/r.
+  // m=1,...,6 with n=0 already gives six distinct values.
+  const groups=new Map();
+  for(let m=-6;m<=6;m++)for(let n=-6;n<=6;n++){
+    const k=m*m+r*r*n*n;
+    if(!k)continue;
+    if(!groups.has(k))groups.set(k,{k,m:-m,n:-n,hz:220*Math.sqrt(k/r),count:0});
+    groups.get(k).count++;
+  }
+  return [...groups.values()].sort((a,b)=>a.k-b.k).slice(0,6);
+}
+const sounds={A:pitches(1),B:pitches(2)};
+function highlight(id,i){
+  const el=byId(id),p=sounds[id][i],c=el.querySelector('canvas'),ctx=c.getContext('2d');
+  const img=ctx.createImageData(c.width,c.height);
+  for(let y=0;y<c.height;y++)for(let x=0;x<c.width;x++){
+    const j=(y*c.width+x)*4;
+    const v=Math.cos(2*Math.PI*(p.m*x/(c.width-1)+p.n*y/(c.height-1)));
+    const a=Math.abs(v);
+    img.data[j]=248-a*(v>0?51:231);img.data[j+1]=240-a*(v>0?159:156);
+    img.data[j+2]=215-a*(v>0?173:117);img.data[j+3]=255;
+  }
+  ctx.putImageData(img,0,0);
+  c.setAttribute('aria-label','A wave with '+p.m+' horizontal and '+p.n+' vertical cycles');
+  el.querySelector('.caption').textContent=p.hz.toFixed(2)+' Hz  ·  '+p.count+' modes  ·  shown (m, n) = ('+p.m+', '+p.n+')';
+  el.querySelectorAll('.keys button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+}
+let audio, timers=[], oscillators=[], serial=0;
+function stop(message='Stopped.'){
+  serial++;
+  timers.forEach(clearTimeout);timers=[];
+  for(const osc of oscillators){osc.stop();osc.disconnect()}
+  oscillators=[];
+  document.querySelectorAll('article').forEach(a=>a.classList.remove('playing'));
+  byId('stop').disabled=true;byId('status').textContent=message;
+}
+async function play(sequence){
+  stop('Starting audio…');
+  const token=serial;
+  byId('stop').disabled=false;
+  try {
+    audio??=new AudioContext();
+    await audio.resume();
+    if(token!==serial)return;
+    let delay=.04;
+    for(const [id,i] of sequence){
+      const p=sounds[id][i],t=audio.currentTime+delay;
+      const osc=audio.createOscillator(),amp=audio.createGain();
+      osc.frequency.value=p.hz;osc.connect(amp).connect(audio.destination);
+      amp.gain.setValueAtTime(0,t);amp.gain.linearRampToValueAtTime(.095,t+.025);
+      amp.gain.exponentialRampToValueAtTime(.0001,t+.58);
+      osc.start(t);osc.stop(t+.6);oscillators.push(osc);
+      timers.push(setTimeout(()=>{
+        highlight(id,i);
+        for(const a of document.querySelectorAll('article'))a.classList.toggle('playing',a.id===id);
+        byId('status').textContent=id+' · '+p.hz.toFixed(2)+' Hz · '+p.count+' independent modes';
+      },delay*1000));
+      delay+=i===5?.95:.64;
+    }
+    timers.push(setTimeout(()=>stop('Listen again or select an individual pitch.'),delay*1000));
+  } catch {stop('Audio unavailable. You can still compare the patterns.')}
+}
+const row=id=>sounds[id].map((_,i)=>[id,i]);
+for(const id of ['A','B']){
+  const el=byId(id);
+  sounds[id].forEach((p,i)=>{
+    const btn=document.createElement('button');
+    btn.innerHTML=Math.round(p.hz)+'<small>×'+p.count+'</small>';
+    btn.setAttribute('aria-label',id+', '+p.hz.toFixed(2)+' hertz, '+p.count+' modes');
+    btn.onclick=()=>{highlight(id,i);play([[id,i]])};
+    el.querySelector('.keys').appendChild(btn);
+  });
+  el.querySelector('.play').onclick=()=>play(row(id));
+  highlight(id,0);
+}
+byId('compare').onclick=()=>play([...row('A'),...row('B')]);
+byId('stop').onclick=()=>stop();
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+</script>
+</html>

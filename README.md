@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 23 evening · Can you hear a surface?](reports/evening-2026-12-23.md)** · [Two shapes, six notes](https://rharriszzz.github.io/ai-works/hear/) · [Check Euler’s exception](tools/euler_445.py) · [Three videos in 2:58](reports/evening-2026-12-23.md#three-videos-in-258)
+
 **[December 23 afternoon · The 626th turn and 91 triangles on 33 points](reports/afternoon-2026-12-23.md)** · [Try the two ants](https://rharriszzz.github.io/ai-works/ant/) · [Check the triangles](tools/space_triangles.py) · [Three videos in 17:39](reports/afternoon-2026-12-23.md#three-videos-in-1739)
 
 **[December 23 morning · The missing paragraph, a shorter Fermat proof and 2,219](reports/morning-2026-12-23.md)** · [Three videos in 20:46](reports/morning-2026-12-23.md#three-videos-in-2046) · [Two physics experiments](reports/morning-2026-12-23.md#two-ways-to-quiet-quantum-noise) · [Repdigit check](tools/repdigits.py)
