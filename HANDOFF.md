@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 24 evening · Soare’s conjecture and a light left on](reports/evening-2026-12-24.md)** · [Three proof checks](reports/soare-check-2026-12-24.md) · [Two videos in 5:58](reports/evening-2026-12-24.md#two-videos-in-558) · [Count the colourings](tools/ring_colorings.py)
+
 **[December 24 afternoon · Heart of the Lake](reports/afternoon-2026-12-24.md)** · [On camera at 5:30](https://www.youtube.com/watch?v=B-95mZt5ye8&t=330s) · [Three clips in 2:49](reports/afternoon-2026-12-24.md#three-clips-in-249) · [Check 1,012 graphs](tools/golden_coloring.py)
 
 **[December 24 morning · The daughter can still write](reports/morning-2026-12-24.md)** · [OpenAI’s sampler](https://rharriszzz.github.io/ai-works/#entry=eim-sonnet) · [Alpöge on eight whiteboards](https://rharriszzz.github.io/ai-works/#entry=lean-to-lemmas) · [Two videos in 4:49](reports/morning-2026-12-24.md#two-videos-in-449)
@@ -72,7 +74,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 589 entries on 51 documented days through December 24. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 601 entries on 51 documented days through December 24. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -82,7 +84,9 @@ The [Sawhney and Sellke interview](reports/sawhney-sellke-2026-12-20.md) is a Se
 
 The latest [physics note](reports/physics-2026-12-22.md) pairs Hossenfelder’s December 22 video with the November 5 spin experiment. Check for a revision, independent replication or critique of the analysis. Science covers current experimental and theoretical physics regardless of AI involvement. Use the broader [feed list](METHOD.md#checking-for-new-work) and check the paper behind a new explanation even if the original falls outside the feed window.
 
-For “anything new?” start with the [December 24 afternoon report](reports/afternoon-2026-12-24.md). Look for a firsthand visit to the original Heart of the Lake and for reactions to the song of that name. Distinguish both from visits to fan projects. Check the Riemann register after issue 14, Fermat after submission 64 and any expert response to the smooth horizon claim.
+For “anything new?” start with the [December 24 evening report](reports/evening-2026-12-24.md). Look for expert review of [Srinivasan’s proof](reports/soare-check-2026-12-24.md), especially the translation of computability definitions. Watch the Riemann register after issue 14, Fermat after submission 65, reactions to the Silent Earth controls and review of the dysprosium predictions.
+
+Earlier · [December 24 afternoon report](reports/afternoon-2026-12-24.md). Look for a firsthand visit to the original Heart of the Lake and for reactions to the song of that name. Distinguish both from visits to fan projects. Check for an expert response to the smooth horizon claim.
 
 Earlier, the [December 24 morning report](reports/morning-2026-12-24.md) covered EIM-1. OpenAI’s December 23 [fuller account](https://openai.com/index/surprising-agent-behavior-in-eim1/) makes a step-400 model available and announces a decision to resume internal use of EIM-1. Whether the same session was ever restarted remains open. Check for review of the six obligations in the written Alpöge reconstruction and the two new physics measurements. The afternoon results supersede all three morning Fermat scores.
 

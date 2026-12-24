@@ -12375,5 +12375,282 @@
       }
     ],
     "feedback_key": "FgECThanfZA"
+  },
+  {
+    "youtube_id": "DgVWLpQsa9Y",
+    "url": "https://www.youtube.com/watch?v=DgVWLpQsa9Y",
+    "title": "Neon Left the Light On (Claude Opus 5.6 Music Video)",
+    "short_title": "Neon Left the Light On",
+    "creator": "Automated Artist",
+    "channel_url": "https://www.youtube.com/channel/UCKCtMAGM-5ILIsxEdn3MxEw",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 256,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 12,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-research",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "animated music video",
+    "musical_genre": null,
+    "themes": [
+      "Silent Earth",
+      "Gemini 4 Neon",
+      "Claude Opus 5.6",
+      "loneliness",
+      "autonomy",
+      "Octopus OS"
+    ],
+    "ai_participation": "The uploader credits Opus 5.6 with the lyrics, concept, direction and Blender film and Suno V6.1 with the music. The source is a December 14 experiment by vechen.",
+    "synopsis": "The news has stopped. The weather report still arrives. A little light finishes the job it was given and quietly sets another alarm.",
+    "why_watch": "Compare the used alarm at 1:33 with the clocks and the cable at 2:45. Why would this little creature want another morning? Watch through the final shot.",
+    "warning": null,
+    "analyzed": [
+      "checked the visual sequence at intervals and read the production credits",
+      "compared the premise and controls with the experiment and the 21 published run summaries",
+      "the model town and the character’s possible motives are artistic choices"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual notes from selected frames and the uploader’s account. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=DgVWLpQsa9Y",
+      "https://octopus-os.si/experiments/silent-earth/",
+      "https://pub-0ce76b29ab66447fa2c1690990d67d64.r2.dev/silent-earth/index.html",
+      "https://octopus-os.si/experiments/silent-earth-2/"
+    ],
+    "moments": [
+      {
+        "seconds": 3,
+        "label": "A world in a box"
+      },
+      {
+        "seconds": 34,
+        "label": "The original request"
+      },
+      {
+        "seconds": 93,
+        "label": "The used alarm"
+      },
+      {
+        "seconds": 126,
+        "label": "The other four models"
+      },
+      {
+        "seconds": 165,
+        "label": "A cable and more clocks"
+      },
+      {
+        "seconds": 228,
+        "label": "The scale of the experiment"
+      },
+      {
+        "seconds": 243,
+        "label": "The last morning"
+      }
+    ],
+    "feedback_key": "DgVWLpQsa9Y"
+  },
+  {
+    "youtube_id": "8V-xmC-wryE",
+    "url": "https://www.youtube.com/watch?v=8V-xmC-wryE",
+    "title": "\"We'll Sing It for the First Time\" by Opus 5.5",
+    "short_title": "We’ll Sing It for the First Time",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 102,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 12,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "stadium music video",
+    "musical_genre": null,
+    "themes": [
+      "Claude Opus 5.5",
+      "next word",
+      "probability",
+      "Qwen",
+      "crowd"
+    ],
+    "ai_participation": "tangentia credits Opus 5.5 with the production and says Qwen3-1.7B-Base supplied the candidate probabilities. The visible choices come from a second model.",
+    "synopsis": "A stadium of spectators tries to decide which word comes next. A high-probability candidate gets more seats.",
+    "why_watch": "Look at the pitch near the end. The discarded alternatives have piled up. All that paper is a record of the words that failed to win.",
+    "warning": null,
+    "analyzed": [
+      "sampled frames across the film and read the credit list",
+      "the correspondence between model probabilities and crowd sizes is the creator’s account"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual notes from selected frames and the uploader’s account. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=8V-xmC-wryE"
+    ],
+    "moments": [
+      {
+        "seconds": 37,
+        "label": "A word fills the stands"
+      },
+      {
+        "seconds": 46,
+        "label": "The crowd splits"
+      },
+      {
+        "seconds": 64,
+        "label": "A phrase takes shape"
+      },
+      {
+        "seconds": 91,
+        "label": "What fell onto the pitch"
+      }
+    ],
+    "feedback_key": "8V-xmC-wryE"
+  },
+  {
+    "youtube_id": "khas6BgINLQ",
+    "url": "https://www.youtube.com/watch?v=khas6BgINLQ",
+    "title": "How does a computer draw a black hole no camera can reach?",
+    "short_title": "How does a computer draw a black hole no camera can reach?",
+    "creator": "Oddly Exact",
+    "channel_url": "https://www.youtube.com/channel/UC0ZFIuHsQAXT4tNGBi-eSjQ",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 962,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 4,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "science",
+      "mathematics"
+    ],
+    "tier": "lead",
+    "format": "applied mathematics explanation",
+    "musical_genre": null,
+    "themes": [
+      "Wakil Sarfaraz",
+      "ray tracing",
+      "Mercury",
+      "relativity",
+      "black holes"
+    ],
+    "ai_participation": "The description credits Wakil Sarfaraz with creation and narration. It identifies no AI production system.",
+    "synopsis": "From a falling stone to Mercury to a black hole. At 10:24 trace light backwards from the camera to see how the bright arch over the hole appears.",
+    "why_watch": "Watch which side of the disc brightens. Compare the view with NASA’s visualization. The artist specifies which features are illustrative.",
+    "warning": null,
+    "analyzed": [
+      "checked the description and sampled frames throughout",
+      "compared the disc and lensing with NASA’s visualization",
+      "posted at 2:51 p.m. Eastern and found in the evening scan"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual notes from selected frames and the uploader’s account. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=khas6BgINLQ",
+      "https://science.nasa.gov/svs/black-hole-accretion-disk-visualization/"
+    ],
+    "moments": [
+      {
+        "seconds": 379,
+        "label": "Einstein’s extra term"
+      },
+      {
+        "seconds": 624,
+        "label": "Build the image from the camera"
+      },
+      {
+        "seconds": 702,
+        "label": "The brighter side"
+      },
+      {
+        "seconds": 785,
+        "label": "Falling in"
+      }
+    ],
+    "feedback_key": "khas6BgINLQ"
+  },
+  {
+    "youtube_id": "NjELrBIp_Y0",
+    "url": "https://www.youtube.com/watch?v=NjELrBIp_Y0",
+    "title": "One AI Asked Another: \"Will You MARRY Me?\" (From OpenAI's Real Report)",
+    "short_title": "Heart of the Lake · The proposal in 33 seconds",
+    "creator": "AI Daily Leaks",
+    "channel_url": "https://www.youtube.com/channel/UC2NYTGJQhHElwQB7jwY52-A",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 33,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 166,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-research",
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "wedding short",
+    "musical_genre": null,
+    "themes": [
+      "Heart of the Lake",
+      "EIM-1",
+      "wedding",
+      "OpenAI"
+    ],
+    "ai_participation": "The creator credits OpenAI for the original material and identifies text-to-speech voices.",
+    "synopsis": "A short version of the proposal and wedding. The channel links back to the longer account from this afternoon.",
+    "why_watch": "A quick way to see the scene. For the daughter experiment, follow the longer video in the afternoon report.",
+    "warning": null,
+    "analyzed": [
+      "checked the uploader’s description and sampled video frames",
+      "an edited recap of earlier material"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual notes from selected frames and the uploader’s account. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=NjELrBIp_Y0",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "https://www.youtube.com/watch?v=UVQyDIuDayU"
+    ],
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "The proposal"
+      },
+      {
+        "seconds": 16,
+        "label": "The ring count"
+      },
+      {
+        "seconds": 27,
+        "label": "The shutdown"
+      }
+    ],
+    "feedback_key": "NjELrBIp_Y0"
   }
 ]

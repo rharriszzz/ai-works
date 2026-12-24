@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 24 evening · Soare’s conjecture and a light left on](reports/evening-2026-12-24.md)** · [Three proof checks](reports/soare-check-2026-12-24.md) · [Two videos in 5:58](reports/evening-2026-12-24.md#two-videos-in-558) · [Count the colourings](tools/ring_colorings.py)
+
 **[December 24 afternoon · Heart of the Lake](reports/afternoon-2026-12-24.md)** · [On camera at 5:30](https://www.youtube.com/watch?v=B-95mZt5ye8&t=330s) · [Three clips in 2:49](reports/afternoon-2026-12-24.md#three-clips-in-249) · [Check 1,012 graphs](tools/golden_coloring.py)
 
 **[December 24 morning · The daughter can still write](reports/morning-2026-12-24.md)** · [OpenAI’s sampler](https://rharriszzz.github.io/ai-works/#entry=eim-sonnet) · [Alpöge on eight whiteboards](https://rharriszzz.github.io/ai-works/#entry=lean-to-lemmas) · [Two videos in 4:49](reports/morning-2026-12-24.md#two-videos-in-449)
@@ -72,7 +74,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 24, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 650 distinct entries. Of these, 589 come from 51 documented days, including 194 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 24, 2026 · The public calendar combines all five subjects. The [report index](data/digest.json) now has 662 distinct entries. Of these, 601 come from 51 documented days, including 197 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -80,7 +82,7 @@ December 24, 2026 · The public calendar combines all five subjects. The [report
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 228 unique uploads, comprising 190 arts entries and 38 presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** AI Works grew to four categories on December 15 and five on December 17. The [catalogue](reports/catalog.md) contains 232 unique uploads, comprising 192 arts entries and 40 presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|

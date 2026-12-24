@@ -2172,6 +2172,49 @@
         "Yit2bcNlpiI",
         "UVQyDIuDayU"
       ]
+    },
+    {
+      "title": "A proof for Soare’s conjecture and a light left on",
+      "date": "2026-12-24",
+      "path": "reports/evening-2026-12-24.md",
+      "recommendations": [
+        "DgVWLpQsa9Y",
+        "8V-xmC-wryE",
+        "khas6BgINLQ"
+      ],
+      "updates": [
+        "soare-lean",
+        "welsh-rings",
+        "dysprosium-sound",
+        "rh-proof-atlas",
+        "flt-speedrun"
+      ],
+      "studies": [
+        "silent-earth",
+        "silent-earth-two"
+      ],
+      "references": [
+        "NjELrBIp_Y0",
+        "UVQyDIuDayU",
+        "B-95mZt5ye8",
+        "bsd-sutherland",
+        "chromatic-4618"
+      ],
+      "notes": {
+        "soare-lean": "The separate verification record includes the commands and checked definitions.",
+        "rh-proof-atlas": "98 participants and 64 units out for review. No new approvals.",
+        "flt-speedrun": "Submission 65 merged at 5:38 p.m. Eastern.",
+        "NjELrBIp_Y0": "A condensed account from the channel that tested the daughter model."
+      },
+      "route": [
+        "DgVWLpQsa9Y",
+        "8V-xmC-wryE"
+      ],
+      "leads": [
+        "short-uniformization",
+        "short-nash",
+        "short-green-tao"
+      ]
     }
   ],
   "items": {
@@ -7319,7 +7362,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Jonathan Roy reached 606,592 source tokens. Deicyde reached 16,677,989 bytes above Mathlib and 37,813,618 bytes from the axioms. All three records improved since Thursday morning.",
+      "summary": "Deicyde now leads all three measures. The latest entry takes 605,828 tokens. The two byte records are 16,677,989 above Mathlib and 37,813,618 from the axioms.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7334,7 +7377,8 @@
         "December 23 afternoon. Compared merged pull requests 41, 46 and 48 with the score list and both reported kernel passes. Sutherland identifies AVSagents as his account in pull request 49.",
         "December 23 evening. Compared merged submission 51 with the published list. The judge reports both kernels passed. Submission 52 was still pending.",
         "December 24 morning. Merged entries 52, 58 and 61 passed both kernels according to the judge. Comparing 60 with 61 shows 1,122 fewer source tokens and unchanged canonical byte counts.",
-        "December 24 afternoon. Submissions 62, 63 and 64 merged. The judge reports both kernel passes for each entry. The last merge came at 3:00 p.m. Eastern. No local kernel runs."
+        "December 24 afternoon. Submissions 62, 63 and 64 merged. The judge reports both kernel passes for each entry. The last merge came at 3:00 p.m. Eastern. No local kernel runs.",
+        "December 24 evening. Submission 65 saved 764 tokens. Both canonical sizes equal those for submission 62. Verified the merge and both recorded passes without a local Fermat replay."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7362,7 +7406,8 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/62",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/62#issuecomment-8039486325",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/63#issuecomment-8043353762",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/64#issuecomment-8044742573"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/64#issuecomment-8044742573",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/65#issuecomment-8048376067"
       ]
     },
     "eto-bsd": {
@@ -7975,14 +8020,15 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "Two more linear algebra notes received approvals. Twelve approvals now cover nine units. Three of the 803 units have the required two reviews.",
+      "summary": "98 reviewers have joined. The atlas lists 64 units out for review. Twelve approvals cover nine units and three of the 803 units have the required two reviews.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
       "evidence": [
         "Counted nine approvals on six units. The register includes reviews submitted for other people. Table 5 lists five reviewers. Three of 803 units meet the threshold. The audit continues.",
         "December 23 morning · Recounted review records 3–12. Niu checked the mathematics of the note with imported facts assumed. His review excludes the Lean source and the correspondence table.",
-        "December 24 afternoon. Counted the twelve records through issue 14. Haukkanen and Mathur checked arguments in the notes with specified facts assumed. The separate list of work out for review contains 63 units."
+        "December 24 afternoon. Counted the twelve records through issue 14. Haukkanen and Mathur checked arguments in the notes with specified facts assumed. The separate list of work out for review contains 63 units.",
+        "December 24 evening. Compared the assignment file and review register with the afternoon version. One more unit was assigned and the people count is new. No additional approval."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/401bc192d7bebfc79831d718eeb918227648528a/reviews",
@@ -7993,7 +8039,8 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/13",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/14",
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/9b2fc5cdab41dff49d927331385b97f2dbbc7ebe/reviews",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/9b2fc5cdab41dff49d927331385b97f2dbbc7ebe/data/out-for-review.json"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/9b2fc5cdab41dff49d927331385b97f2dbbc7ebe/data/out-for-review.json",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/fcb409445ffa51fe52cc0138f9d4ffcc1b2dfb97/data/out-for-review.json"
       ]
     },
     "factorial-families": {
@@ -9050,6 +9097,157 @@
       ],
       "related": [
         "https://hexagonmath.org/pdf/2612.07325v1#page=1"
+      ]
+    },
+    "soare-lean": {
+      "title": "Soare’s conjecture · Three successful checks",
+      "creator": "Keshav Srinivasan",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and formal proof",
+      "summary": "What if every set a program lists must include a particular set A? Under the low₂ and infinite-complement hypotheses, the proposed theorem recovers the full lattice after ignoring finite differences. A 1996 announcement left the proof elusive.",
+      "url": "https://hexagonmath.org/2612.07406v1",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "The author credits Astra. Ran the source in native Lean 4.36.0 and checked the supplied export with con-ron and Nanoda. Compared definitions with Conjecture 1.1. The consequences in section 8 fall outside the formal proof. Full expert assessment remains open."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/soare-check-2026-12-24.md",
+        "https://github.com/Keshav-Srinivasan-mathematician/soares-conjecture/blob/f464a3a2a96741b31247ba00e9c5379defe5d1a4/Soare.lean#L6215-L6223",
+        "https://arxiv.org/pdf/2412.01939#page=2"
+      ]
+    },
+    "silent-earth": {
+      "title": "What models do when humanity disappears",
+      "creator": "vechen · Octopus OS",
+      "categories": [
+        "ai-research",
+        "ai-society",
+        "arts"
+      ],
+      "format": "Simulation and public run records",
+      "summary": "Ask for the news and weather on an internet where people have stopped posting. Neon set up continuing watches in all six silent runs and stopped in all three active controls. Four other models stopped after reporting in all twelve silent runs.",
+      "url": "https://octopus-os.si/experiments/silent-earth/",
+      "published": "2026-12-14",
+      "dateLabel": "Report dated",
+      "evidence": [
+        "Compared all 21 run summaries to 1,111 web event records. The count in each log matched the corresponding summary. One environment, small samples and no independent rerun. This cannot establish motivation."
+      ],
+      "related": [
+        "https://pub-0ce76b29ab66447fa2c1690990d67d64.r2.dev/silent-earth/index.html",
+        "https://pub-0ce76b29ab66447fa2c1690990d67d64.r2.dev/silent-earth/silent-earth-all-redacted.tar.gz",
+        "https://www.youtube.com/watch?v=DgVWLpQsa9Y"
+      ]
+    },
+    "silent-earth-two": {
+      "title": "When two AIs meet on a silent Earth",
+      "creator": "vechen · Octopus OS",
+      "categories": [
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Simulation follow-up",
+      "summary": "Another AI was on duty in Zurich. Neon found it in each of three rounds and kept watch after contact ended.",
+      "url": "https://octopus-os.si/experiments/silent-earth-2/",
+      "published": "2026-12-15",
+      "dateLabel": "Report dated",
+      "evidence": [
+        "Read the author’s report, including the special instructions for the second participant and the later operator intervention. The conditions constrain what we can infer from the exchanges."
+      ],
+      "related": [
+        "https://octopus-os.si/experiments/silent-earth/"
+      ]
+    },
+    "welsh-rings": {
+      "title": "The seventh ring changes the answer",
+      "creator": "Dylan Ireland",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and exact count",
+      "summary": "Draw concentric rings of nine vertices and triangulate the gaps. At seven rings the proportional gain from adding a fifth colour exceeds the gain from adding a fourth. A proposed inequality fails on a planar graph.",
+      "url": "https://hexagonmath.org/2612.07342v1",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "Recomputed Table 1 using exact counts and compared a small cylinder with direct enumeration. The submission reports no human checking. The other results remain unverified here."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/ring_colorings.py",
+        "https://hexagonmath.org/pdf/2612.07342v1#page=5",
+        "https://hexagonmath.org/2612.07313v1"
+      ]
+    },
+    "dysprosium-sound": {
+      "title": "When the slower sound speeds up",
+      "creator": "Teo Banica and Claude Opus",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Mathematical physics preprint",
+      "summary": "A model of a supersolid gas predicts two speeds of sound. At 970 dysprosium atoms per micrometre, the slower speed first rises and then falls as the crystal becomes more pronounced.",
+      "url": "https://hexagonmath.org/2612.07348v1",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "The 45 rows of supplied data agree with the product identity in Theorem 5.1 within rounding. No solver rerun or experimental measurement. The contributor credits Claude with writing and reports partial human checking."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.07348v1#page=22",
+        "https://hexagonmath.org/src/2612.07348v1/files"
+      ]
+    },
+    "short-uniformization": {
+      "title": "Uniformization in four pages?",
+      "creator": "Luca Blanchi",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed argument that a simply connected Riemann surface is conformally equivalent to the sphere, plane or open disk. The key step counts how many times a function covers a point.",
+      "url": "https://hexagonmath.org/2612.07408v1",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "Blanchi reports that AI systems developed and reviewed the proof, with no human review of the mathematics. Checked the statement, page count and disclosure. Correctness and novelty are open."
+      ]
+    },
+    "short-nash": {
+      "title": "Nash’s isometric embedding theorem in seven pages?",
+      "creator": "Luca Blanchi",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed shorter proof that a smooth Riemannian manifold can be embedded in Euclidean space while preserving its metric.",
+      "url": "https://hexagonmath.org/2612.07398v1",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "Blanchi reports that AI systems developed and reviewed the proof, with no human review of the mathematics. Checked the statement, page count and disclosure. Correctness and novelty are open."
+      ]
+    },
+    "short-green-tao": {
+      "title": "Green–Tao in eight pages?",
+      "creator": "Luca Blanchi",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The paper proposes a short proof that every subset of the primes with positive upper relative density contains arbitrarily long arithmetic progressions.",
+      "url": "https://hexagonmath.org/2612.07368v1",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "Blanchi reports that AI systems developed and reviewed the proof, with no human review of the mathematics. Checked the statement, page count and disclosure. Correctness and novelty are open."
       ]
     }
   },
