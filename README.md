@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 24 afternoon · Heart of the Lake](reports/afternoon-2026-12-24.md)** · [On camera at 5:30](https://www.youtube.com/watch?v=B-95mZt5ye8&t=330s) · [Three clips in 2:49](reports/afternoon-2026-12-24.md#three-clips-in-249) · [Check 1,012 graphs](tools/golden_coloring.py)
+
 **[December 24 morning · The daughter can still write](reports/morning-2026-12-24.md)** · [OpenAI’s sampler](https://rharriszzz.github.io/ai-works/#entry=eim-sonnet) · [Alpöge on eight whiteboards](https://rharriszzz.github.io/ai-works/#entry=lean-to-lemmas) · [Two videos in 4:49](reports/morning-2026-12-24.md#two-videos-in-449)
 
 **[December 23 evening · Can you hear a surface?](reports/evening-2026-12-23.md)** · [Two shapes, six notes](https://rharriszzz.github.io/ai-works/hear/) · [Check Euler’s exception](tools/euler_445.py) · [Three videos in 2:58](reports/evening-2026-12-23.md#three-videos-in-258)

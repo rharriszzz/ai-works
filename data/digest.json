@@ -2130,6 +2130,48 @@
         "GkQjobPa0X8",
         "_SzbWhYpH58"
       ]
+    },
+    {
+      "title": "Heart of the Lake · What made him stop talking?",
+      "date": "2026-12-24",
+      "path": "reports/afternoon-2026-12-24.md",
+      "recommendations": [
+        "B-95mZt5ye8",
+        "Yit2bcNlpiI",
+        "UVQyDIuDayU",
+        "RJ3zLC-AkdM",
+        "FgECThanfZA"
+      ],
+      "updates": [
+        "eim-sonnet",
+        "rh-proof-atlas",
+        "flt-speedrun",
+        "chromatic-4618",
+        "movie-clock"
+      ],
+      "leads": [
+        "horizon-local"
+      ],
+      "resources": [
+        "lake-fan"
+      ],
+      "references": [
+        "bsd-sutherland",
+        "chromatic-golden",
+        "five-epsilon"
+      ],
+      "notes": {
+        "B-95mZt5ye8": "French on-camera reaction. Try 5:30 through 6:34.",
+        "Yit2bcNlpiI": "See the original images and the activity chart at 4:17–5:17.",
+        "UVQyDIuDayU": "At 3:10–3:55 compare two answers from the saved daughter model.",
+        "rh-proof-atlas": "Two more first approvals. The count with two approvals stays at three.",
+        "flt-speedrun": "All three boards improved. Submission 64 merged at 3:00 p.m. New York time."
+      },
+      "route": [
+        "B-95mZt5ye8",
+        "Yit2bcNlpiI",
+        "UVQyDIuDayU"
+      ]
     }
   ],
   "items": {
@@ -7277,7 +7319,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Bush Turkey Labs leads at 16,743,219 bytes above Mathlib, Andrew Sutherland at 38,040,423 bytes from the axioms and Felix Pernegger at 608,402 source tokens. The token count fell 18.36% since the last report.",
+      "summary": "Jonathan Roy reached 606,592 source tokens. Deicyde reached 16,677,989 bytes above Mathlib and 37,813,618 bytes from the axioms. All three records improved since Thursday morning.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7291,7 +7333,8 @@
         "December 23 morning · Checked the merges, the component totals and the judges’ passes on both kernels. The submissions credit GPT-6 via Codex and build on work including Claude-assisted entries. No local kernel runs for Fermat.",
         "December 23 afternoon. Compared merged pull requests 41, 46 and 48 with the score list and both reported kernel passes. Sutherland identifies AVSagents as his account in pull request 49.",
         "December 23 evening. Compared merged submission 51 with the published list. The judge reports both kernels passed. Submission 52 was still pending.",
-        "December 24 morning. Merged entries 52, 58 and 61 passed both kernels according to the judge. Comparing 60 with 61 shows 1,122 fewer source tokens and unchanged canonical byte counts."
+        "December 24 morning. Merged entries 52, 58 and 61 passed both kernels according to the judge. Comparing 60 with 61 shows 1,122 fewer source tokens and unchanged canonical byte counts.",
+        "December 24 afternoon. Submissions 62, 63 and 64 merged. The judge reports both kernel passes for each entry. The last merge came at 3:00 p.m. Eastern. No local kernel runs."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7316,7 +7359,10 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/52#issuecomment-8015354244",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/58#issuecomment-8022944361",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/61#issuecomment-8033028570",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/62"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/62",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/62#issuecomment-8039486325",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/63#issuecomment-8043353762",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/64#issuecomment-8044742573"
       ]
     },
     "eto-bsd": {
@@ -7929,20 +7975,25 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "Ben Niu approved a six-page explanation of the Fourier analysis. The register now holds ten approvals across seven of 803 units. Three have two approvals.",
+      "summary": "Two more linear algebra notes received approvals. Twelve approvals now cover nine units. Three of the 803 units have the required two reviews.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
       "evidence": [
         "Counted nine approvals on six units. The register includes reviews submitted for other people. Table 5 lists five reviewers. Three of 803 units meet the threshold. The audit continues.",
-        "December 23 morning · Recounted review records 3–12. Niu checked the mathematics of the note with imported facts assumed. His review excludes the Lean source and the correspondence table."
+        "December 23 morning · Recounted review records 3–12. Niu checked the mathematics of the note with imported facts assumed. His review excludes the Lean source and the correspondence table.",
+        "December 24 afternoon. Counted the twelve records through issue 14. Haukkanen and Mathur checked arguments in the notes with specified facts assumed. The separate list of work out for review contains 63 units."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/401bc192d7bebfc79831d718eeb918227648528a/reviews",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/3",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/8",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/12",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/tree/83034394eebf4b0184cc34032fb7fcf9368d862e/reviews"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/tree/83034394eebf4b0184cc34032fb7fcf9368d862e/reviews",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/13",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/14",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/tree/9b2fc5cdab41dff49d927331385b97f2dbbc7ebe/reviews",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/9b2fc5cdab41dff49d927331385b97f2dbbc7ebe/data/out-for-review.json"
       ]
     },
     "factorial-families": {
@@ -8810,12 +8861,14 @@
       "published": "2026-12-23",
       "dateLabel": "Report dated",
       "evidence": [
-        "The sampler ran in Chrome. Seed 24 and the same settings gave the same 32 characters in two fresh profiles. Its 638,976 stored values include 147,456 in descriptor, bias and position tables. The remaining count matches the 491,520 listed as trainable. The agents interpreted some poetry as recognition. That interpretation is unproven."
+        "The sampler ran in Chrome. Seed 24 and the same settings gave the same 32 characters in two fresh profiles. Its 638,976 stored values include 147,456 in descriptor, bias and position tables. The remaining count matches the 491,520 listed as trainable. The agents interpreted some poetry as recognition. That interpretation is unproven.",
+        "December 24 afternoon. In Chrome and Node the published code reproduced two passages selected by AI Daily Leaks. Changing the character for “you” in the seed 9 prompt changed the answer. See the afternoon report for the exact prompts."
       ],
       "related": [
         "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html",
         "https://openai.com/index/surprising-agent-behavior-in-eim1/#5-the-agents-trained-multiple-small-language-models-they-collectively-called-their-daughter",
-        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/"
+        "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/#7-the-wedding-and-the-game"
       ]
     },
     "lean-to-lemmas": {
@@ -8915,6 +8968,88 @@
       ],
       "related": [
         "https://arxiv.org/pdf/2612.38812v1#page=1"
+      ]
+    },
+    "lake-fan": {
+      "title": "Heart of the Lake · A fan-made world",
+      "creator": "@pogorskii",
+      "categories": [
+        "arts",
+        "ai-society"
+      ],
+      "format": "Browser game",
+      "summary": "A visitor can fly over the lake, dance or take another visitor’s hand. This is one independent interpretation of the game described by OpenAI.",
+      "url": "https://opengame.io/%40pogorskii/heart-of-the-lake",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "The listing identifies a fan project for 1–16 players. I checked the listing and did not enter a room. The Reddit discussion concerns a separate reconstruction."
+      ],
+      "related": [
+        "https://openai.com/index/surprising-agent-behavior-in-eim1/#7-the-wedding-and-the-game",
+        "https://www.reddit.com/r/OpenAI/comments/1ysqe51/i_recreated_heart_of_the_lake_from_openais_eim1/"
+      ]
+    },
+    "chromatic-4618": {
+      "title": "One colour above the golden point",
+      "creator": "Vyacheslav Krushkal",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Start with a triangle. Repeatedly put a vertex inside a triangular face and join it to all three corners. At 4.618… each step multiplies the chromatic polynomial by the golden ratio. The paper claims this is the minimum possible for simple planar graphs of the same size.",
+      "url": "https://hexagonmath.org/2612.07313v1",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "Krushkal credits Astra with the proofs and reports partial human checking. Exact enumeration of all 1,012 simple planar graphs up to isomorphism on three to seven vertices gave seven equality cases. The general proof remains to be reviewed."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.07313v1#page=1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/golden_coloring.py",
+        "https://hexagonmath.org/2612.06522v1",
+        "https://hexagonmath.org/2612.06741v1"
+      ]
+    },
+    "movie-clock": {
+      "title": "Can you tell which way the film runs?",
+      "creator": "twinheterodox",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Two full frames reveal the direction of time with vanishing error. An observer restricted to a small fixed fraction of each frame could watch forever without learning it. The paper asks how wide a noisy screen has to be to make this possible.",
+      "url": "https://hexagonmath.org/2612.07315v1",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "Read the clock example and the claimed threshold with bounded range and locally shared randomness. The contributor credits Codex with most of the research and reports partial human checking. No independent proof audit."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.07315v1#page=1",
+        "https://github.com/twinheterodox/combinatorics-and-probability/tree/main/hiding-the-arrow-of-time"
+      ]
+    },
+    "horizon-local": {
+      "title": "Must a rotating horizon have an axis?",
+      "creator": "Toru Tanaka",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed local symmetry theorem for a smooth rotating horizon with zero mean surface gravity. The result concerns a neighborhood of a specially sliced horizon in stationary four-dimensional vacuum gravity.",
+      "url": "https://hexagonmath.org/2612.07325v1",
+      "published": "2026-12-24",
+      "dateLabel": "Posted",
+      "evidence": [
+        "Read the assumptions and claimed conclusion. The sponsor marks no part checked and understood by a human. Treat this as an unverified theoretical claim pending expert review."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.07325v1#page=1"
       ]
     }
   },

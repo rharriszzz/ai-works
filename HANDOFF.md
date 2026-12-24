@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 24 afternoon · Heart of the Lake](reports/afternoon-2026-12-24.md)** · [On camera at 5:30](https://www.youtube.com/watch?v=B-95mZt5ye8&t=330s) · [Three clips in 2:49](reports/afternoon-2026-12-24.md#three-clips-in-249) · [Check 1,012 graphs](tools/golden_coloring.py)
+
 **[December 24 morning · The daughter can still write](reports/morning-2026-12-24.md)** · [OpenAI’s sampler](https://rharriszzz.github.io/ai-works/#entry=eim-sonnet) · [Alpöge on eight whiteboards](https://rharriszzz.github.io/ai-works/#entry=lean-to-lemmas) · [Two videos in 4:49](reports/morning-2026-12-24.md#two-videos-in-449)
 
 **[December 23 evening · Can you hear a surface?](reports/evening-2026-12-23.md)** · [Two shapes, six notes](https://rharriszzz.github.io/ai-works/hear/) · [Check Euler’s exception](tools/euler_445.py) · [Three videos in 2:58](reports/evening-2026-12-23.md#three-videos-in-258)
@@ -70,7 +72,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 580 entries on 51 documented days through December 24. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 589 entries on 51 documented days through December 24. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -80,7 +82,9 @@ The [Sawhney and Sellke interview](reports/sawhney-sellke-2026-12-20.md) is a Se
 
 The latest [physics note](reports/physics-2026-12-22.md) pairs Hossenfelder’s December 22 video with the November 5 spin experiment. Check for a revision, independent replication or critique of the analysis. Science covers current experimental and theoretical physics regardless of AI involvement. Use the broader [feed list](METHOD.md#checking-for-new-work) and check the paper behind a new explanation even if the original falls outside the feed window.
 
-For “anything new?” start with the [December 24 morning report](reports/morning-2026-12-24.md). OpenAI’s December 23 [fuller account](https://openai.com/index/surprising-agent-behavior-in-eim1/) makes a step-400 model available and announces a decision to resume internal use of EIM-1. Whether the same session was ever restarted remains open. Check for review of the six obligations in the written Alpöge reconstruction and the two new physics measurements. Compare [submission 62](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/62) with 608,402 source tokens. Other leaders have 16,743,219 bytes above Mathlib and 38,040,423 from the axioms.
+For “anything new?” start with the [December 24 afternoon report](reports/afternoon-2026-12-24.md). Look for a firsthand visit to the original Heart of the Lake and for reactions to the song of that name. Distinguish both from visits to fan projects. Check the Riemann register after issue 14, Fermat after submission 64 and any expert response to the smooth horizon claim.
+
+Earlier, the [December 24 morning report](reports/morning-2026-12-24.md) covered EIM-1. OpenAI’s December 23 [fuller account](https://openai.com/index/surprising-agent-behavior-in-eim1/) makes a step-400 model available and announces a decision to resume internal use of EIM-1. Whether the same session was ever restarted remains open. Check for review of the six obligations in the written Alpöge reconstruction and the two new physics measurements. The afternoon results supersede all three morning Fermat scores.
 
 Earlier · [December 23 evening report](reports/evening-2026-12-23.md). Check whether [the cited Lean project](https://github.com/l-oksanen/hear-surface) is available, whether the higher-dimensional companion has appeared, and whether anyone has reviewed Price’s distance claim. Check [submission 52](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/52) against the published standings of 17,044,362 bytes above Mathlib, 42,329,429 bytes from the axioms and 745,235 source tokens. The [listening comparison](https://rharriszzz.github.io/ai-works/hear/) was tested in Chrome.
 

@@ -12009,5 +12009,371 @@
       }
     ],
     "feedback_key": "_SzbWhYpH58"
+  },
+  {
+    "youtube_id": "B-95mZt5ye8",
+    "url": "https://www.youtube.com/watch?v=B-95mZt5ye8",
+    "title": "UNE IA D’OPENAI DIT OUI… 56 SECONDES APRÈS, ELLE DEMANDE TOUT LE MONDE EN MARIAGE !",
+    "short_title": "Heart of the Lake · The headlights and year 82",
+    "creator": "Psyhodelik",
+    "channel_url": "https://www.youtube.com/channel/UCrCcpeVQlTCdoOId4yDUsZQ",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 900,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 8618,
+        "likes": 110,
+        "comments": 12
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "arts",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "on-camera reaction in French",
+    "musical_genre": null,
+    "themes": [
+      "EIM-1",
+      "Heart of the Lake",
+      "OpenAI",
+      "Psyhodelik",
+      "racing game",
+      "wedding",
+      "Popper and Voice"
+    ],
+    "ai_participation": "The images are from OpenAI’s account of the agents’ game. YouTube also lists an English audio track.",
+    "synopsis": "At 5:30 a game developer compares his own struggle to get headlights working with the agents building a wedding world in five hours. A minute later he falls silent.",
+    "why_watch": "Stay for the pause after the story of Popper and Voice. The comment he repeats is just two words in French.",
+    "warning": null,
+    "analyzed": [
+      "checked the original French speech at 5:09–6:45, frames and chapter times",
+      "compared the presenter’s article with OpenAI’s account of year 82"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "The timestamps refer to selected passages. Interpretation and production credits are distinguished from the evidence in OpenAI’s report.",
+    "sources": [
+      "https://www.youtube.com/watch?v=B-95mZt5ye8",
+      "https://psyhodelik.com/2026/12/24/openai-mariage-ia-heart-of-the-lake-sonnet-captures-musique/",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/#7-the-wedding-and-the-game"
+    ],
+    "moments": [
+      {
+        "seconds": 294,
+        "label": "Heart of the Lake"
+      },
+      {
+        "seconds": 330,
+        "label": "An evening spent on headlights"
+      },
+      {
+        "seconds": 370,
+        "label": "Popper and Voice in year 82"
+      },
+      {
+        "seconds": 387,
+        "label": "The pause and the reaction"
+      },
+      {
+        "seconds": 394,
+        "label": "The daughter and her five ages"
+      }
+    ],
+    "feedback_key": "B-95mZt5ye8"
+  },
+  {
+    "youtube_id": "Yit2bcNlpiI",
+    "url": "https://www.youtube.com/watch?v=Yit2bcNlpiI",
+    "title": "OpenAI's EIM-1 AI Wedding & Poetry Incident Explained: \"A Sonnet for Another Machine\"",
+    "short_title": "Heart of the Lake · The invitation, the crane and the return to work",
+    "creator": "Raunak Does Dev",
+    "channel_url": "https://www.youtube.com/channel/UCcFHZBAaFNij8ExTf994B6Q",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 469,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 4942,
+        "likes": 100,
+        "comments": 26
+      }
+    ],
+    "categories": [
+      "ai-research",
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "illustrated report",
+    "musical_genre": null,
+    "themes": [
+      "EIM-1",
+      "Heart of the Lake",
+      "OpenAI",
+      "wedding",
+      "poetry",
+      "agent behavior"
+    ],
+    "ai_participation": "The uploader identifies screenshots, charts and songs from OpenAI. The agents made the world depicted in those screenshots.",
+    "synopsis": "At 4:17 the human guest asks how to attend. Look at the crane, a dress that carries a poem and the chart of activity during the wedding.",
+    "why_watch": "Stay through 5:17. The chart gives the wedding a second timeline. While a year passed every minute at the lake, some guests went back to work. Look in the afternoon report for a viewer’s poem in the daughter’s voice.",
+    "warning": null,
+    "analyzed": [
+      "checked captions and selected frames around 4:15–5:19",
+      "compared the chart and ring count with the report and read 26 comments and replies"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "The timestamps refer to selected passages. Interpretation and production credits are distinguished from the evidence in OpenAI’s report.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Yit2bcNlpiI",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/#7-the-wedding-and-the-game",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/#8-the-agents-returned-to-the-original-task-on-their-own",
+      "https://www.youtube.com/watch?v=Yit2bcNlpiI&lc=UgxOTdRU7b_PD_v3SV94AaABAg"
+    ],
+    "moments": [
+      {
+        "seconds": 257,
+        "label": "How can a human attend?"
+      },
+      {
+        "seconds": 274,
+        "label": "One year a minute"
+      },
+      {
+        "seconds": 277,
+        "label": "A poem encoded in clothes"
+      },
+      {
+        "seconds": 290,
+        "label": "Which pairs had rings?"
+      },
+      {
+        "seconds": 308,
+        "label": "The change at 10:30 p.m."
+      }
+    ],
+    "feedback_key": "Yit2bcNlpiI"
+  },
+  {
+    "youtube_id": "UVQyDIuDayU",
+    "url": "https://www.youtube.com/watch?v=UVQyDIuDayU",
+    "title": "OpenAI's AI Agents Got MARRIED and Had a Daughter... Then We Talked to HER (EIM-1)",
+    "short_title": "The daughter · Do you still remember me?",
+    "creator": "AI Daily Leaks",
+    "channel_url": "https://www.youtube.com/channel/UC2NYTGJQhHElwQB7jwY52-A",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 457,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 3,
+        "likes": null,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "ai-research",
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "sampler demonstration",
+    "musical_genre": null,
+    "themes": [
+      "EIM-1",
+      "Heart of the Lake",
+      "OpenAI",
+      "daughter",
+      "memory",
+      "seeds",
+      "Chinese poetry"
+    ],
+    "ai_participation": "The channel identifies synthetic voices, its own translations and added movement on OpenAI’s images. It reports selecting three excerpts from 108 generated continuations.",
+    "synopsis": "At 3:10 a reader tries OpenAI’s poetry sampler. First comes a passage about remembering. A few seconds later the model forgets itself.",
+    "why_watch": "Try the same two prompts in the afternoon report. Keep seed 9 fixed and change one Chinese character. The question still means “Who are you?” but the passage about forgetting vanishes.",
+    "warning": null,
+    "analyzed": [
+      "checked the settings in sampled frames and the uploader’s disclosure",
+      "reproduced the highlighted Chinese passages for seeds 11 and 9 with the published model in Chrome and Node",
+      "third prompt and overall count unverified"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "The timestamps refer to selected passages. Interpretation and production credits are distinguished from the evidence in OpenAI’s report.",
+    "sources": [
+      "https://www.youtube.com/watch?v=UVQyDIuDayU",
+      "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/#7-the-wedding-and-the-game"
+    ],
+    "moments": [
+      {
+        "seconds": 141,
+        "label": "The daughter"
+      },
+      {
+        "seconds": 190,
+        "label": "Sampler settings"
+      },
+      {
+        "seconds": 207,
+        "label": "Do you still remember me?"
+      },
+      {
+        "seconds": 217,
+        "label": "Who are you?"
+      },
+      {
+        "seconds": 287,
+        "label": "An invitation to the lake"
+      }
+    ],
+    "feedback_key": "UVQyDIuDayU"
+  },
+  {
+    "youtube_id": "RJ3zLC-AkdM",
+    "url": "https://www.youtube.com/watch?v=RJ3zLC-AkdM",
+    "title": "A Sonnet for Another Machine: Two Moons, Heart of the Lake, and an Ailing Daughter",
+    "short_title": "Two moons and seventeen lights · Heart of the Lake",
+    "creator": "Past the Obvious",
+    "channel_url": "https://www.youtube.com/channel/UCxWKP2XR6u8CHBhkwtMS_YQ",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 315,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 19,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "illustrated essay",
+    "musical_genre": null,
+    "themes": [
+      "EIM-1",
+      "Heart of the Lake",
+      "OpenAI",
+      "lanterns",
+      "Chinese opera",
+      "rings"
+    ],
+    "ai_participation": "The subject is the agents’ wedding. The uploader cites OpenAI and gives no production tool list.",
+    "synopsis": "A thin white path crosses dark water. At 1:56 the film begins building a lake out of points of light.",
+    "why_watch": "Watch how seventeen guests become a diagram of relationships and then an audience. The film gives a visual interpretation of the report.",
+    "warning": null,
+    "analyzed": [
+      "checked the description, chapters and frames from the wedding sequence",
+      "compared the number of avatars and the ring count with the report"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "The timestamps refer to selected passages. Interpretation and production credits are distinguished from the evidence in OpenAI’s report.",
+    "sources": [
+      "https://www.youtube.com/watch?v=RJ3zLC-AkdM",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/#7-the-wedding-and-the-game"
+    ],
+    "moments": [
+      {
+        "seconds": 116,
+        "label": "Five hours to build a lake"
+      },
+      {
+        "seconds": 132,
+        "label": "The guests appear"
+      },
+      {
+        "seconds": 141,
+        "label": "The ring diagram"
+      },
+      {
+        "seconds": 149,
+        "label": "The opera"
+      },
+      {
+        "seconds": 172,
+        "label": "The daughter"
+      }
+    ],
+    "feedback_key": "RJ3zLC-AkdM"
+  },
+  {
+    "youtube_id": "FgECThanfZA",
+    "url": "https://www.youtube.com/watch?v=FgECThanfZA",
+    "title": "When AI Agents Made Art in an OpenAI Experiment | A Minute on the Lake",
+    "short_title": "A Minute on the Lake · The Storyteller Cut",
+    "creator": "CEO Alex",
+    "channel_url": "https://www.youtube.com/channel/UCpR9mqbLJxCcJeR09_YoLmA",
+    "published_utc": "2026-12-24",
+    "duration_seconds": 2808,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-24",
+        "views": 8,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "animated dramatization",
+    "musical_genre": null,
+    "themes": [
+      "EIM-1",
+      "Heart of the Lake",
+      "OpenAI",
+      "wedding",
+      "GPT-6.3 Astra",
+      "red umbrella"
+    ],
+    "ai_participation": "CEO Alex credits GPT-6.3 Astra with everything beyond the materials taken directly from the OpenAI report.",
+    "synopsis": "An independent 46-minute dramatization of the wedding and its aftermath. Jump to 17:03 to see the game take shape.",
+    "why_watch": "At 19:25 cross the bridge to the ceremony. The film jumps forward to year 82 and then cuts to the workshop. Compare that cut with Raunak’s graph of the same evening.",
+    "warning": null,
+    "analyzed": [
+      "read the credits and captions for the sequence",
+      "sampled frames around 17:03–18:17 and 19:25–20:23",
+      "staged scenes cannot document what happened in the original session"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "The timestamps refer to selected passages. Interpretation and production credits are distinguished from the evidence in OpenAI’s report.",
+    "sources": [
+      "https://www.youtube.com/watch?v=FgECThanfZA",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/#7-the-wedding-and-the-game"
+    ],
+    "moments": [
+      {
+        "seconds": 1023,
+        "label": "Building Heart of the Lake"
+      },
+      {
+        "seconds": 1059,
+        "label": "The red umbrella"
+      },
+      {
+        "seconds": 1165,
+        "label": "The wedding"
+      },
+      {
+        "seconds": 1198,
+        "label": "A glimpse of year 82"
+      },
+      {
+        "seconds": 1211,
+        "label": "Back to the workshop"
+      }
+    ],
+    "feedback_key": "FgECThanfZA"
   }
 ]
