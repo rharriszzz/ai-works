@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[Christmas afternoon · 65 points, 74 million routes and a painting that changed](reports/afternoon-2026-12-25.md)** · [Explore four pegs](https://rharriszzz.github.io/ai-works/hanoi/) · [Five triangles](tools/heron_five.py) · [Three videos in 9:49](reports/afternoon-2026-12-25.md#three-videos-in-949)
+
 **[Christmas morning · A six-quark candidate, the daughter’s reply and 817 ticks](reports/morning-2026-12-25.md)** · [8,000 samples](reports/daughter-counts-2026-12-25.md) · [Play with the ring](https://rharriszzz.github.io/ai-works/sardines/) · [Three videos in 17:43](reports/morning-2026-12-25.md#three-videos-in-1743)
 
 **[December 24 night · Play the Riemann Hypothesis](reports/night-2026-12-24.md)** · [Two videos in 2:22](reports/night-2026-12-24.md#two-videos-in-222) · [A 376-move solution](reports/night-2026-12-24.md#why-six-bins-are-harder-than-they-look) · [Run the checks](tools/late_checks.py)
@@ -78,7 +80,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 625 entries on 52 documented days through December 25. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 638 entries on 52 documented days through December 25. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -88,7 +90,9 @@ The [Sawhney and Sellke interview](reports/sawhney-sellke-2026-12-20.md) is a Se
 
 The latest [physics note](reports/physics-2026-12-22.md) pairs Hossenfelder’s December 22 video with the November 5 spin experiment. Check for a revision, independent replication or critique of the analysis. Science covers current experimental and theoretical physics regardless of AI involvement. Use the broader [feed list](METHOD.md#checking-for-new-work) and check the paper behind a new explanation even if the original falls outside the feed window.
 
-For “anything new?” start with [Christmas morning](reports/morning-2026-12-25.md). Recheck Fermat submission 72 after the four merges, J-PARC E42 follow-up, the 67-point heptagon argument, and any outside review of the localized Euler claim. The [daughter check](reports/daughter-counts-2026-12-25.md) counts full continuations and first poems separately.
+For “anything new?” start with [Christmas afternoon](reports/afternoon-2026-12-25.md). Check Fermat after 74, Riemann reviews after 16, the 65-point heptagon claim, J-PARC E42 follow-up and outside review of the Euler and Kirchhoff claims. The newest close reading to try is the change of speaker in Pentimento.
+
+Earlier [Christmas morning](reports/morning-2026-12-25.md). The [daughter check](reports/daughter-counts-2026-12-25.md) counts full continuations and first poems separately.
 
 Earlier [December 24 night report](reports/night-2026-12-24.md). Watch the 104-person Atlas assignment list and the 12 approvals on nine units. Watch for independent checks of the grid lower bound and for new players reacting to Heart of the Lake.
 

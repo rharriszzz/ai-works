@@ -2302,6 +2302,53 @@
         "powerful": "Background for the new Proof & Parallax video.",
         "eim-sonnet": "The public step-400 model supplied all 8,000 samples."
       }
+    },
+    {
+      "title": "65 points, 74 million routes and a painting that changed",
+      "date": "2026-12-25",
+      "path": "reports/afternoon-2026-12-25.md",
+      "recommendations": [
+        "pp6O8OLaQrg",
+        "BnmDHJu67Vg",
+        "EyzExNsmbQU"
+      ],
+      "route": [
+        "pp6O8OLaQrg",
+        "BnmDHJu67Vg",
+        "EyzExNsmbQU"
+      ],
+      "updates": [
+        "heptagon-65",
+        "flt-speedrun",
+        "rh-proof-atlas",
+        "hanoi-counts",
+        "heron-five",
+        "octal-losing",
+        "hydrogen-sound"
+      ],
+      "leads": [
+        "heptagon-cap",
+        "kirchhoff-string",
+        "rainbow-triangles",
+        "Z6ML2R5AhHc",
+        "rXeo_t-WxuI"
+      ],
+      "references": [
+        "heptagon-67",
+        "h-dibaryon",
+        "bsd-sutherland",
+        "G7Ym9DmSz-A",
+        "ir-ero2ejYs",
+        "yokouchi-octal-split"
+      ],
+      "notes": {
+        "heptagon-67": "Superseded by proposed bounds of 66 and then 65.",
+        "rh-proof-atlas": "Two more approvals, on separate units. The two-review count remains three.",
+        "flt-speedrun": "Submissions 72, 73 and 74 all passed.",
+        "h-dibaryon": "I found no newer version or independent confirmation.",
+        "bsd-sutherland": "Still 48 passes at MIT.",
+        "ir-ero2ejYs": "The reconstruction remains the best new view I found today."
+      }
     }
   ],
   "items": {
@@ -7449,7 +7496,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Four entries merged overnight. Sutherland and then Deicyde brought the size above Mathlib to 14,606,605 bytes. The other records are 37,790,127 bytes from the axioms and 591,058 source tokens.",
+      "summary": "Sutherland holds the records at 35,111,861 bytes from the axioms and 13,810,345 above Mathlib. Deicyde brought the source down to 590,266 tokens.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7467,7 +7514,8 @@
         "December 24 afternoon. Submissions 62, 63 and 64 merged. The judge reports both kernel passes for each entry. The last merge came at 3:00 p.m. Eastern. No local kernel runs.",
         "December 24 evening. Submission 65 saved 764 tokens. Both canonical sizes equal those for submission 62. Verified the merge and both recorded passes without a local Fermat replay.",
         "December 24 night. Submissions 66 and 67 merged. The judge reports both kernel passes for each. At 10:23 p.m. Eastern the build for 68 had failed and 69 still awaited judgment. No local Fermat replay.",
-        "December 25 morning. Checked the merges and both recorded kernel passes on 69, 70, the revised 68 and 71. Submission 72 is pending. No local Fermat replay."
+        "December 25 morning. Checked the merges and both recorded kernel passes on 69, 70, the revised 68 and 71. Submission 72 is pending. No local Fermat replay.",
+        "December 25 afternoon. Checked merge records and the judge’s Lean and con-ron results on 72, 73 and 74. No local kernel rerun. Entry 73 selected 1,472 shorter proofs and retained two old ones after timing problems."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7503,7 +7551,10 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/69#issuecomment-8053390019",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/70#issuecomment-8056860264",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/71#issuecomment-8067848984",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/72"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/72",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/72#issuecomment-8070573556",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/73#issuecomment-8075663482",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/74#issuecomment-8076021641"
       ]
     },
     "eto-bsd": {
@@ -8116,7 +8167,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "104 people have joined and 69 units are out for review. Twelve approvals cover nine units. Three of 803 units have two approvals.",
+      "summary": "120 participants, 83 units out for review. Fourteen approvals now cover 11 units. Three of the 803 units have two approvals.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8125,7 +8176,8 @@
         "December 23 morning · Recounted review records 3–12. Niu checked the mathematics of the note with imported facts assumed. His review excludes the Lean source and the correspondence table.",
         "December 24 afternoon. Counted the twelve records through issue 14. Haukkanen and Mathur checked arguments in the notes with specified facts assumed. The separate list of work out for review contains 63 units.",
         "December 24 evening. Compared the assignment file and review register with the afternoon version. One more unit was assigned and the people count is new. No additional approval.",
-        "December 24 night. At 6:30 p.m. Eastern the assignment file gained six people and five units. The approval count stayed put."
+        "December 24 night. At 6:30 p.m. Eastern the assignment file gained six people and five units. The approval count stayed put.",
+        "December 25 afternoon. Bellam checked the sieve system against the notes and Lean. Higuchi approved the congruence subgroups unit and examined selected applications. The Atlas now refers unresolved disagreements between two specialists to a third."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/401bc192d7bebfc79831d718eeb918227648528a/reviews",
@@ -8140,7 +8192,11 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/blob/fcb409445ffa51fe52cc0138f9d4ffcc1b2dfb97/data/out-for-review.json",
         "https://github.com/ahmadhassant/riemann-proof-atlas/blob/73a03e55cbd14d0d9e3374bddce77fa5e00dfc20/data/out-for-review.json",
         "https://ahmadhassant.github.io/riemann-proof-atlas/rh-game.html",
-        "https://ahmadhassant.github.io/riemann-proof-atlas/#catch"
+        "https://ahmadhassant.github.io/riemann-proof-atlas/#catch",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/15",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/16",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/commit/f34a17128c4ce07628dfb1d297e86dd26fd4d419",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/74f0c1794a438e10c494442432bb988373b08108/data/out-for-review.json"
       ]
     },
     "factorial-families": {
@@ -9641,6 +9697,160 @@
       "dateLabel": "Source date",
       "evidence": [
         "The author credits Codex. This is a mathematical result within a model with a fixed spectrum. No new measurement is reported."
+      ],
+      "related": []
+    },
+    "hanoi-counts": {
+      "title": "One more disk, 74 million routes",
+      "creator": "Atsuki Sato",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "On four labelled pegs there are 2,178 shortest transfers for ten disks. Eleven disks give 74,056,628 routes of length 65. Explore them move by move.",
+      "url": "https://hexagonmath.org/2612.07907v1",
+      "published": "2026-12-25",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "Checked counts through eleven disks by meeting in the middle. The browser counts outward from the goal. Both agree. Sato credits Codex and reports Lean work on the numerical bounds and discretized limits. The general theorem was outside our check."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/hanoi_counts.py"
+      ]
+    },
+    "heron-five": {
+      "title": "Five different triangles, one area and one perimeter",
+      "creator": "Vamshi Jandhyala",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Five triangles share a 48-digit perimeter and a 93-digit area. Each has integer sides with no common divisor above one. The preprint proposes infinitely many such examples.",
+      "url": "https://hexagonmath.org/2612.07859v1",
+      "published": "2026-12-25",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "I evaluated all five rows in section 4, checked the common divisor, sorted the sides and used exact integer arithmetic in Heron’s formula. The author credits Astra and Claude. I did not verify the infinite family."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/heron_five.py"
+      ]
+    },
+    "heptagon-65": {
+      "title": "The proposed heptagon bound falls to 65",
+      "creator": "Mack Grenfell and eight coauthors",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The team now claims every 65 points in the plane with no three collinear contain a convex heptagon. The conjectured threshold remains 33.",
+      "url": "https://hexagonmath.org/2612.07931v1",
+      "published": "2026-12-25",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "Checked the proof dependencies. The paper uses 168 earlier formulas, 62 for an auxiliary bound and four new ones. The authors report no human check. The Lean work for 66 assumes formula results established separately."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.07818v1",
+        "https://hexagonmath.org/2612.07769v1",
+        "https://github.com/macklpgr/convex-heptagon-lean",
+        "https://github.com/macklpgr/convex-heptagon-65"
+      ]
+    },
+    "heptagon-cap": {
+      "title": "Why the number 34 needs a qualification",
+      "creator": "Mack Grenfell and eight coauthors",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For 34 points in general position with distinct horizontal coordinates, the alternative to a convex heptagon is a five-point cap.",
+      "url": "https://hexagonmath.org/2612.07935v1",
+      "published": "2026-12-25",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The paper reports an AI-generated argument with computer checks. It also relies on an external theorem which the authors say they did not verify."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.07931v1"
+      ]
+    },
+    "octal-losing": {
+      "title": "When the losing positions repeat but the values do not",
+      "creator": "Adam Henriksson",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For one heap the losing pattern eventually repeats. For several heaps the relevant values have a recurring exception at powers of four, ruling out any eventual period.",
+      "url": "https://hexagonmath.org/2612.07850v1",
+      "published": "2026-12-25",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The December 25 revision credits Astra and reports a Lean verification except for an estimate of the number of exceptions. It acknowledges concurrent constructions. No independent replay here."
+      ],
+      "related": [
+        "https://palomar-registry.org/entry?id=PALOMAR-2026-12-25-000160&version=1",
+        "https://hexagonmath.org/2612.03073v1"
+      ]
+    },
+    "hydrogen-sound": {
+      "title": "What does light reveal about sound in cold hydrogen?",
+      "creator": "Teo Banica and Claude",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In an idealized trap, the optical spectrum determines the time a sound pulse takes to cross a hydrogen condensate. Different traps can give the same spectrum.",
+      "url": "https://hexagonmath.org/2612.07929v1",
+      "published": "2026-12-25",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "Read the zero-temperature Thomas–Fermi assumptions and the condition on transverse confinement. The authors propose using the response to an axial force to distinguish traps."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.07803v1"
+      ]
+    },
+    "kirchhoff-string": {
+      "title": "Can a vibrating string get rougher without gaining energy?",
+      "creator": "Jianuo Xu",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For a nonlinear model of a string fixed at both ends, Xu proposes energy transfer to increasingly fine vibrations in finite time with total energy conserved.",
+      "url": "https://hexagonmath.org/2612.07938v1",
+      "published": "2026-12-25",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "Theorem 1 concerns the unforced Kirchhoff equation. The author credits Codex, reports Lean proofs and declares no human understanding. I checked the statement and scope only."
+      ],
+      "related": []
+    },
+    "rainbow-triangles": {
+      "title": "Maximizing triangles with three different edge colours",
+      "creator": "Bo Ning",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Ning proposes extending the Erdős–Sós result to every size. Start with four groups, colour opposite edges of a tetrahedron alike and repeat within each group.",
+      "url": "https://hexagonmath.org/2612.07917v1",
+      "published": "2026-12-25",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The contributor credits GPT-6.3 Astra Pro and reports limited understanding. The general computer-assisted proof awaits review."
       ],
       "related": []
     }

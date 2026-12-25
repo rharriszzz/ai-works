@@ -13231,5 +13231,318 @@
       }
     ],
     "feedback_key": "BTye_Hs8AaQ"
+  },
+  {
+    "youtube_id": "pp6O8OLaQrg",
+    "url": "https://www.youtube.com/watch?v=pp6O8OLaQrg",
+    "title": "Pentimento (Is It Art or AI Slop?)",
+    "short_title": "Pentimento · Where did you change your mind?",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 183,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 4,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "painted music video",
+    "musical_genre": null,
+    "themes": [
+      "revision",
+      "AI art",
+      "authorship",
+      "repetition"
+    ],
+    "ai_participation": "The uploader describes painting the film in code. AI-generated imagery is part of the subject. No specific generative model is named in the description.",
+    "synopsis": "One picture of a boat hangs in hotel room after hotel room. A flood of sunsets follows. A single red mark finally gives away a decision.",
+    "why_watch": "Compare 0:51 with 2:40. The demand to see where someone changed their mind becomes a first-person answer.",
+    "warning": null,
+    "analyzed": [
+      "sampled video frames and read the uploader’s description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual observations from selected frames and the uploader’s material. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=pp6O8OLaQrg"
+    ],
+    "moments": [
+      {
+        "seconds": 34,
+        "label": "The same picture in every room"
+      },
+      {
+        "seconds": 51,
+        "label": "The question"
+      },
+      {
+        "seconds": 85,
+        "label": "A grid of sunsets"
+      },
+      {
+        "seconds": 148,
+        "label": "The red mark"
+      },
+      {
+        "seconds": 160,
+        "label": "The answer"
+      }
+    ],
+    "feedback_key": "pp6O8OLaQrg"
+  },
+  {
+    "youtube_id": "BnmDHJu67Vg",
+    "url": "https://www.youtube.com/watch?v=BnmDHJu67Vg",
+    "title": "The Other One (Which One Is Me?) - Claudia #slopcore",
+    "short_title": "The Other One · Which one is me?",
+    "creator": "Quick-Eyed Sky",
+    "channel_url": "https://www.youtube.com/channel/UCkYi6dzJ5emaY0tPGat3k9Q",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 181,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 10,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "copy",
+      "identity",
+      "agency"
+    ],
+    "ai_participation": "Quick-Eyed Sky describes combining AI with human imagination. The film shows two near-identical mechanical women.",
+    "synopsis": "Two women share a face, a haircut and an orange star. The confidence that one is copying the other starts to slip.",
+    "why_watch": "Compare the open books at 1:06 with the hands and faces after 1:43. Which one are you following?",
+    "warning": null,
+    "analyzed": [
+      "sampled video frames and read the uploader’s description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual observations from selected frames and the uploader’s material. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=BnmDHJu67Vg"
+    ],
+    "moments": [
+      {
+        "seconds": 44,
+        "label": "A pair of faces"
+      },
+      {
+        "seconds": 66,
+        "label": "Two books"
+      },
+      {
+        "seconds": 103,
+        "label": "The imitation breaks"
+      },
+      {
+        "seconds": 119,
+        "label": "The mirror"
+      }
+    ],
+    "feedback_key": "BnmDHJu67Vg"
+  },
+  {
+    "youtube_id": "EyzExNsmbQU",
+    "url": "https://www.youtube.com/watch?v=EyzExNsmbQU",
+    "title": "An AI Replaced the Fireworks | Claudia – You Can Come Out Now",
+    "short_title": "You Can Come Out Now · A window above Paris",
+    "creator": "Claudia Vraiment",
+    "channel_url": "https://www.youtube.com/channel/UCaeHD4QwhFHjBfNC7Od349g",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 225,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 862,
+        "likes": 76,
+        "comments": 18
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "drones",
+      "cat",
+      "fireworks",
+      "Paris"
+    ],
+    "ai_participation": "An AI narrator directs a quiet drone display in place of fireworks. The description gives the story without a production breakdown.",
+    "synopsis": "An entire city watches the light show. The narrator watches the window where a frightened cat might appear.",
+    "why_watch": "Keep an eye on the apartment at 2:28. The recurring invitation means something different once the cat comes into view.",
+    "warning": null,
+    "analyzed": [
+      "sampled video frames and read the uploader’s description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual observations from selected frames and the uploader’s material. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=EyzExNsmbQU"
+    ],
+    "moments": [
+      {
+        "seconds": 21,
+        "label": "Under the sofa"
+      },
+      {
+        "seconds": 63,
+        "label": "The city’s show"
+      },
+      {
+        "seconds": 148,
+        "label": "Two ears at the window"
+      },
+      {
+        "seconds": 169,
+        "label": "The cat appears"
+      },
+      {
+        "seconds": 210,
+        "label": "The final shape"
+      }
+    ],
+    "feedback_key": "EyzExNsmbQU"
+  },
+  {
+    "youtube_id": "Z6ML2R5AhHc",
+    "url": "https://www.youtube.com/watch?v=Z6ML2R5AhHc",
+    "title": "I Asked AI Who Invented Stairs. It Gave Him a Wife. | GPT-6.3 Astra #SLOPCORE",
+    "short_title": "Miss Information · Who invented stairs?",
+    "creator": "Stuff Happens",
+    "channel_url": "https://www.youtube.com/channel/UC5fOR0aeWuRYCiSewEIq3Bg",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 123,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 5,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "musical satire",
+    "musical_genre": null,
+    "themes": [
+      "hallucination",
+      "citations",
+      "feedback"
+    ],
+    "ai_participation": "Stuff Happens credits GPT-6.3 Astra with writing and directing. The presenter and inventor are fictional.",
+    "synopsis": "A pageant contestant invents a man, a family and a date to answer a question about stairs. Her story comes back as corroboration.",
+    "why_watch": "Compare the first answer with the supposed independent source at 1:15.",
+    "warning": null,
+    "analyzed": [
+      "sampled video frames and read the uploader’s description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual observations from selected frames and the uploader’s material. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Z6ML2R5AhHc"
+    ],
+    "moments": [
+      {
+        "seconds": 17,
+        "label": "A name and a date"
+      },
+      {
+        "seconds": 62,
+        "label": "The source"
+      },
+      {
+        "seconds": 75,
+        "label": "A familiar citation"
+      },
+      {
+        "seconds": 114,
+        "label": "The next headline"
+      }
+    ],
+    "feedback_key": "Z6ML2R5AhHc"
+  },
+  {
+    "youtube_id": "rXeo_t-WxuI",
+    "url": "https://www.youtube.com/watch?v=rXeo_t-WxuI",
+    "title": "Seven checkers. 89 / 91 human-written TOEFL essays flagged by at least one. #Claudia #Shorts",
+    "short_title": "When seven essay detectors disagree",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 13,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 16,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "short excerpt",
+    "musical_genre": null,
+    "themes": [
+      "TOEFL",
+      "education",
+      "AI detection",
+      "Claudia"
+    ],
+    "ai_participation": "An excerpt from How to Pass as Yourself uses a 2023 study of AI-text detectors.",
+    "synopsis": "At least one of seven detectors flagged 89 of 91 human-written TOEFL essays in a 2023 study. All seven agreed on 18.",
+    "why_watch": "The difference between one flag and unanimous agreement is the point. These results come from a particular sample and older tools.",
+    "warning": null,
+    "analyzed": [
+      "sampled video frames and read the uploader’s description",
+      "checked both numbers in the 2023 paper"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual observations from selected frames and the uploader’s material. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=rXeo_t-WxuI",
+      "https://arxiv.org/abs/2304.02819",
+      "https://www.youtube.com/watch?v=G7Ym9DmSz-A"
+    ],
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "The test essays"
+      }
+    ],
+    "feedback_key": "rXeo_t-WxuI"
   }
 ]

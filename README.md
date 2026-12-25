@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[Christmas afternoon · 65 points, 74 million routes and a painting that changed](reports/afternoon-2026-12-25.md)** · [Explore four pegs](https://rharriszzz.github.io/ai-works/hanoi/) · [Five triangles](tools/heron_five.py) · [Three videos in 9:49](reports/afternoon-2026-12-25.md#three-videos-in-949)
+
 **[Christmas morning · A six-quark candidate, the daughter’s reply and 817 ticks](reports/morning-2026-12-25.md)** · [8,000 samples](reports/daughter-counts-2026-12-25.md) · [Play with the ring](https://rharriszzz.github.io/ai-works/sardines/) · [Three videos in 17:43](reports/morning-2026-12-25.md#three-videos-in-1743)
 
 **[December 24 night · Play the Riemann Hypothesis](reports/night-2026-12-24.md)** · [Two videos in 2:22](reports/night-2026-12-24.md#two-videos-in-222) · [A 376-move solution](reports/night-2026-12-24.md#why-six-bins-are-harder-than-they-look) · [Run the checks](tools/late_checks.py)

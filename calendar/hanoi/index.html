@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Four pegs · Counting the shortest routes</title>
+<style>
+*{box-sizing:border-box}body{font:16px/1.5 system-ui,sans-serif;color:#1c3340;background:#faf6ec;margin:0}
+main{max-width:914px;width:92%;margin:21px auto 40px}
+nav,footer,.row,.pairs{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+nav,footer{font-size:.89rem;justify-content:space-between;border-bottom:1px solid #c4c9bf;padding-bottom:12px}
+footer{border-bottom:0;border-top:1px solid #c4c9bf;padding-top:14px}
+a{color:#066561;text-underline-offset:3px}h1,h2{font:normal clamp(2.4rem,6vw,3.8rem)/1.07 Georgia,serif;letter-spacing:-.03em;margin:22px 0 8px}
+h2{font-size:1.85rem}p{margin:6px 0 17px}
+.board{background:#142f3e;border-radius:19px;padding:16px 20px 12px;color:#f8f5ed}
+svg{width:100%;display:block;max-height:320px;font-weight:600;letter-spacing:.04em;text-anchor:middle}
+.pairs{justify-content:space-between;gap:5px}.pairs b{font:normal clamp(1.55rem,4vw,2rem) Georgia,serif;color:#ffce7b}
+.pairs span{font-size:.93rem}.row{margin:12px 0}
+button,input,select{font:inherit;color:inherit;border:1px solid #819793;background:#fffcf6;border-radius:9px;padding:8px 13px;font-weight:580;min-width:0}
+button,select,input[type=range]{cursor:pointer}button:hover{background:#e6e8de}button:disabled{opacity:.5;cursor:auto}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #dd7a20;outline-offset:3px}
+label{font-size:.92rem}#route{width:116px;font-variant-numeric:tabular-nums}#play,#another{background:#11665d;color:white;border-color:#11665d}
+#seek{flex:1;min-width:130px;accent-color:#057365;padding:0;border:0;margin:0}
+#step{font-size:.95rem;min-width:112px}
+#explain{min-height:3em;font-size:.96rem;margin:1px 0 8px}
+#instruction{color:#e7eee9;text-align:center;font-size:.95rem;margin:2px auto}
+#choices{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 19px}
+#choices button{font-size:.92rem}#choices button.active{background:#f8d498;border-color:#b37e28}
+#comparison{border-left:4px solid #dfa34f;padding-left:14px;margin:18px 0}
+@media(max-width:600px){.board{padding:12px 8px}.pairs{padding:0 5px}.pairs span{display:block;font-size:.78rem}.row{gap:6px}button,select,input{padding:8px}#seek{flex-basis:100%;order:-1;height:23px}
+#instruction{font-size:.89rem}#route{width:99px}.row label{font-size:.82rem}#another{font-size:.83rem}footer{justify-content:flex-start;gap:12px}}
+</style>
+<main>
+<nav><a href="../#entry=hanoi-counts">← Research calendar</a><span>25 December 2026</span></nav>
+<h1>One more disk, 74 million routes</h1>
+<p>Move a stack from A to D, one disk at a time. Only the top disk can move. A larger disk can never rest on a smaller one. How many ways take the fewest moves?</p>
+<div class="row">
+<label>Disks <select id="disks"></select></label>
+<label>Route <input type="number" id="route" value="1" min="1" step="1"></label>
+<button id="another">Random route</button>
+</div>
+<div class="board">
+<div class="pairs"><div><b id="moves"></b> <span>moves</span></div><div><b id="total"></b> <span>shortest routes</span></div></div>
+<svg viewBox="0 0 800 318" role="img" aria-labelledby="boardTitle"><title id="boardTitle">Four pegs</title><g id="pegs"></g><g id="stack"></g></svg>
+<p id="instruction" aria-live="polite"></p>
+</div>
+<div class="row"><button id="play">Play</button><button id="prev" aria-label="Previous move">←</button><button id="next" aria-label="Next move">→</button><button id="home">Reset</button>
+<input type="range" min="0" value="0" id="seek" aria-label="Move number"><span id="step"></span></div>
+<h2>Choose the next move</h2>
+<p id="explain"></p><div id="choices"></div>
+<p id="comparison">With ten disks there are only <strong>2,178</strong> shortest routes. With eleven, two different ways of dividing up the stack become optimal. The extra freedom also lets moves from different stages interleave.</p>
+<details><summary>How the count works</summary><p>Assign each disk to a peg. The order on each peg is fixed by size. With eleven disks that gives 4,194,304 positions. Starting at the finished stack, the browser visits positions one move away, two moves away, and so on. For each position it adds up the counts at all neighbours one move closer to the goal. The first position has one route of length zero.</p>
+<p>Each choice below the diagram shows how many shortest routes begin with that move, given the moves you’ve already made. The highlighted choice continues your current route. Choose a different one to jump to the first route that takes it. The diagrams are snapshots after each move.</p></details>
+<footer><a href="https://hexagonmath.org/2612.07907v1">Atsuki Sato’s paper</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/hanoi_counts.py">Independent count</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/afternoon-2026-12-25.md">Afternoon report</a></footer>
+</main>
+<script>
+'use strict';
+// The low set bit of a peg mask locates its smallest disk. Between any two
+// pegs the only legal move is to transfer the smaller exposed disk.
+function graph(n){
+  const size=4**n, goal=size-1, mask=goal/3;
+  const dist=new Int16Array(size).fill(-1), ways=new Float64Array(size);
+  const queue=new Uint32Array(size), tops=new Int32Array(4);
+  const nearby=new Uint32Array(6);
+  function neighbours(x){
+    const y=x>>>1;
+    tops[0]=~x & ~y & mask; tops[1]=x & ~y & mask;
+    tops[2]=~x & y & mask; tops[3]=x & y & mask;
+    let k=0;
+    for(let i=0;i<3;i++)for(let j=i+1;j<4;j++){
+      const pair=tops[i]|tops[j];
+      if(pair)nearby[k++]=x^((pair&-pair)*(i^j));
+    }
+    return k;
+  }
+  let head=0,tail=1;
+  queue[0]=goal;dist[goal]=0;ways[goal]=1;
+  while(head<tail){
+    const x=queue[head++];if(x===0)break;
+    const k=neighbours(x),d=dist[x]+1;
+    for(let j=0;j<k;j++){
+      const y=nearby[j];
+      if(dist[y]===-1){dist[y]=d;queue[tail++]=y}
+      if(dist[y]===d)ways[y]+=ways[x];
+    }
+  }
+  function choices(x){
+    const result=[],k=neighbours(x);
+    for(let j=0;j<k;j++){
+      const y=nearby[j];if(dist[y]+1!==dist[x])continue;
+      const shift=(31-Math.clz32(x^y))&~1;
+      result.push({state:y,disk:1+shift/2,from:(x>>>shift)&3,to:(y>>>shift)&3,count:ways[y]});
+    }
+    return result;
+  }
+  function route(number){
+    let first=1,x=0;
+    const steps=[];
+    for(;;){
+      const branches=choices(x);
+      let start=first;
+      for(const b of branches){b.first=start;start+=b.count}
+      const next=branches.find(b=>number>=b.first&&number<b.first+b.count);
+      steps.push({x,branches,next,count:ways[x]});
+      if(x===goal)break;
+      first=next.first;x=next.state;
+    }
+    return steps;
+  }
+  return {route,total:ways[0],moves:dist[0]};
+}
+const $=id=>document.getElementById(id), fmt=k=>k.toLocaleString('en-US'),peg='ABCD';
+let model,steps,n,timer,t,selected;
+$('pegs').innerHTML=Array.from(peg,(c,i)=>'<rect x="'+(95+i*200)+'" y="24" width="10" height="245" rx="5" fill="#719194"/><rect x="'+(9+i*200)+'" y="269" width="182" height="8" rx="4" fill="#92acaa"/><text x="'+(100+i*200)+'" y="306" fill="#eee9dc" font-size="23">'+c+'</text>').join('');
+function pause(){clearInterval(timer);timer=null;$('play').textContent='Play'}
+function draw(index){
+  t=index;
+  const s=steps[t],prev=t?steps[t-1].next:null,heights=[0,0,0,0],layout=[[],[],[],[]];
+  let plates='';
+  for(let i=n;i>0;i--){
+    const p=(s.x>>>(2*(i-1)))&3, w=41+136*i/n, y=248-21*heights[p]++, x=100+200*p;
+    layout[p].push(i);
+    plates+='<rect x="'+(x-w/2)+'" y="'+y+'" width="'+w+'" height="19" rx="6" fill="'+(prev?.disk===i?'#ffc269':'hsl(173 42% '+(83-26*i/n)+'%)')+'"/><text x="'+x+'" y="'+(y+15)+'" font-size="15" fill="#153845">'+i+'</text>';
+  }
+  $('stack').innerHTML=plates;
+  $('boardTitle').textContent=layout.map((a,i)=>'Peg '+peg[i]+' from bottom '+(a.join(', ')||'empty')).join('. ');
+  $('instruction').textContent=prev?'Disk '+prev.disk+' moved from '+peg[prev.from]+' to '+peg[prev.to]+'.':'Route '+fmt(selected)+' starts with all disks on A.';
+  $('seek').value=t;$('step').textContent='Move '+t+' of '+model.moves;
+  $('prev').disabled=t===0;$('next').disabled=!s.next;
+  $('explain').textContent=!s.next?'All disks reached D in the fewest possible moves.':s.count===1?'There is only one shortest way to finish now.':fmt(s.count)+' shortest routes still fit your moves so far.';
+  $('choices').replaceChildren();
+  for(const b of s.branches){
+    const btn=document.createElement('button');
+    btn.className=s.next===b?'active':'';
+    btn.textContent=peg[b.from]+' → '+peg[b.to]+' · '+fmt(b.count)+(b.count===1?' route':' routes');
+    btn.onclick=()=>pick(b.first,t+1);
+    $('choices').append(btn);
+  }
+  if(!s.next)pause();
+}
+function pick(number,index=0){
+  pause();selected=Math.max(1,Math.min(model.total,Math.round(number)||1));
+  $('route').value=selected;steps=model.route(selected);draw(index);
+}
+function configure(){
+  pause();n=Number($('disks').value);model=graph(n);
+  $('total').textContent=fmt(model.total);$('moves').textContent=model.moves;
+  $('route').max=model.total;$('seek').max=model.moves;
+  $('another').disabled=model.total===1;pick(1);
+}
+for(let i=3;i<=11;i++)$('disks').add(new Option(i,i,false,i===10));
+$('disks').onchange=configure;
+$('route').onchange=()=>pick(Number($('route').value));
+$('another').onclick=()=>pick(1+(selected+Math.floor(Math.random()*(model.total-1)))%model.total);
+$('seek').oninput=e=>{pause();draw(Number(e.target.value))};
+$('home').onclick=()=>{pause();draw(0)};
+$('prev').onclick=()=>{pause();draw(t-1)};
+$('next').onclick=()=>{pause();draw(t+1)};
+$('play').onclick=()=>{
+  if(timer){pause();return}
+  if(t===model.moves)draw(0);
+  $('play').textContent='Pause'; timer=setInterval(()=>draw(t+1),660);
+};
+configure();
+</script>
+</html>
