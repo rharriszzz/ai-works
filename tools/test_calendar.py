@@ -37,6 +37,17 @@ class CalendarTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'Invalid video timestamp'):
             calendar.assemble(self.ledger)
 
+    def test_music_research_and_cross_subject_evaluations(self):
+        video = self.items['A5dqJqYgR70']
+        self.assertEqual(video['categories'], ['ai-music', 'ai-research', 'ai-society'])
+        self.assertEqual(video['duration'], 1031)
+        self.assertEqual(video['published'], '2026-12-25')
+        self.assertEqual(video['events'][0]['calendarDate'], '2026-12-25')
+        self.assertIn(751, [moment['seconds'] for moment in video['moments']])
+        self.assertIn('ai-music', self.items['lyria']['categories'])
+        for key in ('A5dqJqYgR70', 'beyond-meter'):
+            self.assertIn('Researcher evaluations', self.items[key]['tags'])
+
     def test_december_15_report(self):
         idx, report = next((n, r) for n, r in enumerate(self.data['reports'])
                            if r['url'].endswith('/digest-2026-12-15.md'))

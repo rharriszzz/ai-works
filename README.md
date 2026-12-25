@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 25 · Sihun Lee tests GPT-6.3 Astra on music](reports/sihun-lee-2026-12-25.md)** · [AI for music](https://rharriszzz.github.io/ai-works/#subject=ai-music) · [Researcher evaluations](https://rharriszzz.github.io/ai-works/#search=Researcher+evaluations) · [The work log at 12:31](https://www.youtube.com/watch?v=A5dqJqYgR70&t=751s)
+
 **[Christmas afternoon · 65 points, 74 million routes and a painting that changed](reports/afternoon-2026-12-25.md)** · [Explore four pegs](https://rharriszzz.github.io/ai-works/hanoi/) · [Five triangles](tools/heron_five.py) · [Three videos in 9:49](reports/afternoon-2026-12-25.md#three-videos-in-949)
 
 **[Christmas morning · A six-quark candidate, the daughter’s reply and 817 ticks](reports/morning-2026-12-25.md)** · [8,000 samples](reports/daughter-counts-2026-12-25.md) · [Play with the ring](https://rharriszzz.github.io/ai-works/sardines/) · [Three videos in 17:43](reports/morning-2026-12-25.md#three-videos-in-1743)
@@ -78,11 +80,11 @@
 
 **[Open the research calendar](https://rharriszzz.github.io/ai-works/)** · [Coverage and maintenance](calendar/README.md) · [Dated index](data/digest.json)
 
-Browse all five subjects in one calendar starting [August 1, 2026](https://rharriszzz.github.io/ai-works/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
+Browse all six subjects in one calendar starting [August 1, 2026](https://rharriszzz.github.io/ai-works/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
 
 **[Earlier YouTube roundup](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md) · [Resume here](HANDOFF.md) · [Charter](OBJECTIVES.md) · [Progress](PROGRESS.md)**
 
-AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, creative works about AI, and [AI and society](reports/catalog.md#ai-and-society). The repository keeps its original name and GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
+AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, creative works about AI, [AI and society](reports/catalog.md#ai-and-society) and [AI for music](reports/catalog.md#ai-for-music). The repository keeps its original name and GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
 
 ## YouTube · 15 December 2026
 
@@ -106,7 +108,7 @@ For a broader selection try the [18-work viewing guide](reports/viewing-2026-12-
 
 - [What should I watch next?](prompts/what-to-watch-next.md) is a reusable prompt for ChatGPT. If GitHub access is available, ask ChatGPT to read that file in `rharriszzz/ai-works` and follow it.
 - [Sixteen more works](reports/studies.md) have individual readings, credits and audience evidence.
-- [The catalogue](reports/catalog.md) links 182 uploads across five subjects with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
+- [The catalogue](reports/catalog.md) lists the videos by subject with runtimes and dated engagement. Some have flashing imagery. Warnings are incomplete.
 - [Method and handoff](METHOD.md) explains the strength and limits of each kind of evidence.
 - [Structured records](data/works.json) and [discovery trails](data/trails.json) are the research data. The catalogue and studies are generated. Dated essays, viewing guides and handoffs are hand-written.
 

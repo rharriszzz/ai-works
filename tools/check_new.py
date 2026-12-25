@@ -18,10 +18,13 @@ SNAPSHOT = ROOT / "data" / "last-scan.tsv"
 SUBJECTS = (
     "math.NT math.CO math.HO math.AP cs.CC quant-ph astro-ph.EP physics.flu-dyn "
     "cs.AI cs.CY cs.HC cs.CL gr-qc astro-ph.CO hep-ex hep-ph physics.atom-ph "
-    "physics.optics cond-mat.quant-gas cond-mat.str-el"
+    "physics.optics cond-mat.quant-gas cond-mat.str-el cs.SD eess.AS"
 )
-# Keep science coverage independent of which channels were catalogued last.
-PINNED_CHANNELS = {"UC1yNl2E66ZzKApQdRuTQ4tw": "Sabine Hossenfelder"}
+# These channels stay in video scans even after the recent-channel list turns over.
+PINNED_CHANNELS = {
+    "UC1yNl2E66ZzKApQdRuTQ4tw": "Sabine Hossenfelder",
+    "UCxZd3YThMQKZZ49kqjOkyJg": "Sihun Lee",
+}
 HEXAGON_SUBJECTS = ("math.CO", "math.NT", "math-ph")
 
 

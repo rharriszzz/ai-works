@@ -7,6 +7,7 @@ const subjects = {
   science: ['Science','#007462','#def3ee'],
   'ai-research': ['AI research','#7244a6','#f1eafb'],
   'ai-society': ['AI and society','#993462','#fbe7f1'],
+  'ai-music': ['AI for music','#006783','#dff4fc'],
   arts: ['Creative works','#ad482c','#fcebe3']
 };
 const roles = {recommendations:'Recommendation', updates:'Research update', readings:'Reading', references:'Reference', studies:'Study', leads:'Lead', resources:'Resource', corrections:'Correction', retrospective:'Retrospective'};
@@ -43,6 +44,9 @@ $('orbit').innerHTML='<g fill="none" stroke-width=".85">'+
 function tile(k){
   let shape;
   if(k==='science')shape=symbols(3,i=>ellipse(34,34,25,10,60*i+28))+circle(34,34,3,'currentColor')+circle(48,19,2.5,'currentColor');
+  if(k==='ai-music')shape=symbols(5,i=>'<path opacity=".5" d="M10 '+(23+i*6)+'h48"/>')+
+    '<path d="M26 43V19L49 13V37M26 23L49 17" stroke-width="2"/>'+
+    '<g fill="currentColor"><ellipse cx="21" cy="44" rx="5" ry="3.5"/><ellipse cx="44" cy="38" rx="5" ry="3.5"/></g>';
   if(k==='mathematics')shape=symbols(15,i=>'<rect x="16" y="16" width="36" height="36" transform="rotate('+i*6+' 34 34) scale('+(1-i*.044)+') translate('+(34/(1-i*.044)-34)+' '+(34/(1-i*.044)-34)+')"/>');
   if(k==='arts')shape=symbols(14,i=>'<path d="M'+(9+3.7*i)+' 34 v-'+(3+17*Math.sin(i/2)**2)+' v'+(6+34*Math.sin(i/2)**2)+'"/>');
   if(k==='ai-research')shape=symbols(8,i=>ellipse(34+10*Math.cos(i*Math.PI/4),34+10*Math.sin(i*Math.PI/4),13,9,45*i));
@@ -68,18 +72,20 @@ function resetDates(){
   state.day='';state.month=max.slice(0,7);
 }
 function reset(clearHash=true){
-  if(clearHash&&/^#(month|published|recorded|subject)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
+  if(clearHash&&/^#(month|published|recorded|subject|search)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
   Object.assign(state,{saved:false,subject:'',report:null,route:false});
   $('kind').value=$('format').value=$('query').value='';
   resetDates();render();
 }
 function dateOf(e){return reports[e.report].date}
 function matching(){
-  const terms=norm($('query').value).split(/\s+/);
+  const query=norm($('query').value);
+  const terms=query.split(/\s+/);
   const from=$('start').value, to=$('end').value;
   const kind=$('kind').value, format=$('format').value;
   const days=new Map(),matches=[],counts={'':0};
   for(const item of items){
+    if(query==='researcher evaluations'&&!item.tags?.includes('Researcher evaluations'))continue;
     if((state.saved&&!bookmarks.has(item.id))||(format&&item.format!==format)||!terms.every(t=>item.search.includes(t)))continue;
     const valid=item.events.filter(e=>(!kind||kind===e.role)&&(state.report==null||state.report===e.report)&&
       (!state.route||reports[e.report].route?.includes(item.id)));
@@ -100,7 +106,7 @@ function matching(){
     const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
-  const priority=['heptagon-65','hanoi-counts',...(featured.route||[]),'heron-five','hydrogen-sound','octal-losing','kirchhoff-string','rainbow-triangles','heptagon-cap','h-dibaryon','daughter-counts','sardines','heptagon-67','cue-series','helium-sounds','local-euler','goldbach-input','rh-stairs','rh-catch','bin-pairs','diffusion-pairs','gonality-grid','vo-operator','f7pSjHisPMc','sFDsdaEQS3Y','soare-lean','welsh-rings','silent-earth','silent-earth-two','dysprosium-sound','khas6BgINLQ','NjELrBIp_Y0','B-95mZt5ye8','Yit2bcNlpiI','UVQyDIuDayU','lake-fan','eim-sonnet','RJ3zLC-AkdM','FgECThanfZA','rh-proof-atlas','flt-speedrun','chromatic-4618','movie-clock','horizon-local','lean-to-lemmas','triplet-chromium','shifted-duffin','distances-no-three','lhcb-phi-pair','eim1','eto-tensors','hear-surface','euler-445','horizon-arms','guth-katz-planar','price-planar','horizon-loops','ant-18','space-triangles','e-blocks','stellarator-24','maxdet-51','animating-worlds','chromatic-golden','mandelbrot-local','repdigit-threshold','single-spin-squeeze','quantum-grating','five-epsilon','metr-anthropic-dec','proof-handovers','cube-tours','hard-sphere-noise','infinite-tiling','sum-free-third','worm-direct','binary-cube-exceptions','square-suffix','goldfeld-martin','atlas-higgs-muons','Pv1J7eaj8ho','spin-retrodiction','metop-sgb1','smale-thirteen','moser-nine','four-binary-squares','three-binary-squares','ordinal-shares','safety-cases-dec','financial-services-astra','hottest-black-hole','sphere-six','binary-triples','ywGzxi8t8Fw','factorial-families','milne-abelian','design-intent','neptune-desert','k_KzWBDkSM8','pacioli','three-row-pawns','claude-56','00kk7jS36nY','bloch-4528','lens-lines','odd-perfect-abc','q6UwmNPJ2cM','tetris-three','same-edge-counts','octagon-turan','books-28','quanta-bsd','squares-disjoint','cover-16-7-3','hadfield-unique','eto-bsd','squared-697','voyager-ada','ada-cosmos','totally-real-bsd','alpoge-17','sun-seventeen','khawwam','tournament-64','ramsey-cycle-short','iaIAOjUN9uU','packing-strict','refuto','bsd-sutherland','ErM6EZNoC64','baykur-sphere','palindrome-36','elliptic-coefficient','1JvyLGd2Sfs','bsd-rank','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
+  const priority=[...(singleVideo?[singleVideo.id]:[]),'heptagon-65','hanoi-counts',...(featured.route||[]),'heron-five','hydrogen-sound','octal-losing','kirchhoff-string','rainbow-triangles','heptagon-cap','h-dibaryon','daughter-counts','sardines','heptagon-67','cue-series','helium-sounds','local-euler','goldbach-input','rh-stairs','rh-catch','bin-pairs','diffusion-pairs','gonality-grid','vo-operator','f7pSjHisPMc','sFDsdaEQS3Y','soare-lean','welsh-rings','silent-earth','silent-earth-two','dysprosium-sound','khas6BgINLQ','NjELrBIp_Y0','B-95mZt5ye8','Yit2bcNlpiI','UVQyDIuDayU','lake-fan','eim-sonnet','RJ3zLC-AkdM','FgECThanfZA','rh-proof-atlas','flt-speedrun','chromatic-4618','movie-clock','horizon-local','lean-to-lemmas','triplet-chromium','shifted-duffin','distances-no-three','lhcb-phi-pair','eim1','eto-tensors','hear-surface','euler-445','horizon-arms','guth-katz-planar','price-planar','horizon-loops','ant-18','space-triangles','e-blocks','stellarator-24','maxdet-51','animating-worlds','chromatic-golden','mandelbrot-local','repdigit-threshold','single-spin-squeeze','quantum-grating','five-epsilon','metr-anthropic-dec','proof-handovers','cube-tours','hard-sphere-noise','infinite-tiling','sum-free-third','worm-direct','binary-cube-exceptions','square-suffix','goldfeld-martin','atlas-higgs-muons','Pv1J7eaj8ho','spin-retrodiction','metop-sgb1','smale-thirteen','moser-nine','four-binary-squares','three-binary-squares','ordinal-shares','safety-cases-dec','financial-services-astra','hottest-black-hole','sphere-six','binary-triples','ywGzxi8t8Fw','factorial-families','milne-abelian','design-intent','neptune-desert','k_KzWBDkSM8','pacioli','three-row-pawns','claude-56','00kk7jS36nY','bloch-4528','lens-lines','odd-perfect-abc','q6UwmNPJ2cM','tetris-three','same-edge-counts','octagon-turan','books-28','quanta-bsd','squares-disjoint','cover-16-7-3','hadfield-unique','eto-bsd','squared-697','voyager-ada','ada-cosmos','totally-real-bsd','alpoge-17','sun-seventeen','khawwam','tournament-64','ramsey-cycle-short','iaIAOjUN9uU','packing-strict','refuto','bsd-sutherland','ErM6EZNoC64','baykur-sphere','palindrome-36','elliptic-coefficient','1JvyLGd2Sfs','bsd-rank','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
     const route=state.report!=null && reports[state.report].route;
     if(state.route&&route)return route.indexOf(item.id);
@@ -151,7 +157,7 @@ const newest=reports.findLastIndex(r=>r.date===latest);
 const featured=reports[newest];
 const newestItems=items.filter(i=>i.events.some(e=>e.report===newest));
 const singleVideo=newestItems.length===1&&newestItems[0].format==='Video'?newestItems[0]:null;
-const talk=singleVideo?.medium==='public lecture'?'lecture':singleVideo?.medium==='podcast interview'?'interview':null;
+const talk=singleVideo?.medium==='public lecture'?'lecture':singleVideo?.medium==='podcast interview'?'interview':singleVideo?.medium==='researcher evaluation'?'evaluation':null;
 if(talk){
   $('latest').innerHTML=link(featured.url,'Read '+talk+' notes')+link(singleVideo.url,'Watch '+talk+' · '+runtime(singleVideo.duration));
 }else{
@@ -209,6 +215,7 @@ function details(i){
     '<div class="actions">'+link(i.url||reports[events[0].report].url,i.url?label:'Read checkpoint','primary')+(i.essay?link(i.essay,'Read the essay'):'')+(i.id==='eim-sonnet'?link(i.related[0],'Try the Daughter sampler'):'')+(i.id==='hanoi-counts'?link('hanoi/index.html','Explore four pegs'):'')+(i.id==='sardines'?link('sardines/index.html','Play with the ring'):'')+(i.id==='daughter-counts'?link(i.related[0],'Try the sampler'):'')+(i.id==='hear-surface'?link('hear/index.html','Listen to two surfaces'):'')+(i.id==='ant-18'?link('ant/index.html','Try the two ants'):'')+(i.id==='worm-direct'?link('worm/index.html#flip','Try the mirror test'):'')+(i.id==='moser-nine'?link('worm/index.html','Try fitting a worm'):'')+(i.id==='three-row-pawns'?link('pawns/index.html','Play Three rows'):'')+saveControl(i)+'</div>'+
     (i.warning?'<p class="warning">'+escapeHTML(i.warning)+'</p>':'')+
     lines([i.summary,...(i.notes||[])])+
+    (i.tags?.includes('Researcher evaluations')?'<p><a href="#search=Researcher+evaluations">Researcher evaluations across subjects</a></p>':'')+
     (i.moments?.length?'<h3>Jump to a moment</h3><ul>'+i.moments.map(m=>
       '<li>'+link(i.url+'&t='+m.seconds+'s',runtime(m.seconds)+' · '+m.label)+'</li>').join('')+'</ul>':'')+
     (i.ai?'<h3>AI contribution</h3>'+lines([i.ai]):'')+
@@ -227,7 +234,7 @@ async function copyText(value,b){
   }
 }
 function resume(){
-  const prompt='Continue my on-demand digest from the latest main branch of https://github.com/rharriszzz/ai-works. Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the most recent dated checkpoint, including corrections. Use reports/history/README.md and data/digest.json for what was already covered and check the linked reports. Include mathematics, science, AI research and releases, creative works about AI, and AI and society. Look for firsthand accounts of how AI changes work, education and research. Tell me the strongest changes since the last report, using New York dates and original sources. Distinguish earlier finds, announcements, new checks and corrections. Never infer that I watched or liked a recommendation.';
+  const prompt='Continue my on-demand digest from the latest main branch of https://github.com/rharriszzz/ai-works. Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the most recent dated checkpoint, including corrections. Use reports/history/README.md and data/digest.json for what was already covered and check the linked reports. Include mathematics, science, AI research and releases, creative works about AI, AI and society, and AI for music. Look for expert evaluations of AI tools across fields, especially first-hand tests that show methods, errors and practical limits. Look for firsthand accounts of how AI changes work, education and research. Tell me the strongest changes since the last report, using New York dates and original sources. Distinguish earlier finds, announcements, new checks and corrections. Never infer that I watched or liked a recommendation.';
   pop('<h2 id="dialog-title">Resume in ChatGPT</h2><p>Paste this into a new conversation with access to GitHub. The repository holds the latest research.</p><textarea id="prompt" aria-label="Continuity prompt" readonly>'+escapeHTML(prompt)+'</textarea><div class="actions"><button class="primary" id="copyPrompt">Copy prompt</button>'+link('https://chatgpt.com/','Open ChatGPT')+'</div>'+link(repo+'HANDOFF.md','Read the current handoff'));
   $('copyPrompt').onclick=()=>copyText(prompt,$('copyPrompt'));
 }
@@ -246,6 +253,11 @@ function reportList(){
 function hash(){
   const params=new URLSearchParams(location.hash.slice(1));
   const id=params.get('entry');
+  const search=params.get('search');
+  if(search){
+    if(dialog.open)dialog.close();
+    reset(false);$('query').value=search;render();return;
+  }
   const subject=params.get('subject');
   if(subject&&Object.hasOwn(subjects,subject)){
     if(dialog.open)dialog.close();
@@ -295,7 +307,10 @@ for(const f of ['start','end'])$(f).onchange=()=>{
   state.day='';state.month=$(f).value.slice(0,7);render();
 };
 $('reset').onclick=reset;
-$('query').oninput=render;
+$('query').oninput=()=>{
+  if(location.hash.startsWith('#search='))history.replaceState(null,'',location.href.split('#')[0]);
+  render();
+};
 $('format').onchange=render;
 $('kind').onchange=render;
 $('saved').onclick=()=>{state.saved=!state.saved;render()};

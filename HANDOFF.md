@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 25 · Sihun Lee tests GPT-6.3 Astra on music](reports/sihun-lee-2026-12-25.md)** · [AI for music](https://rharriszzz.github.io/ai-works/#subject=ai-music) · [Researcher evaluations](https://rharriszzz.github.io/ai-works/#search=Researcher+evaluations) · [The work log at 12:31](https://www.youtube.com/watch?v=A5dqJqYgR70&t=751s)
+
 **[Christmas afternoon · 65 points, 74 million routes and a painting that changed](reports/afternoon-2026-12-25.md)** · [Explore four pegs](https://rharriszzz.github.io/ai-works/hanoi/) · [Five triangles](tools/heron_five.py) · [Three videos in 9:49](reports/afternoon-2026-12-25.md#three-videos-in-949)
 
 **[Christmas morning · A six-quark candidate, the daughter’s reply and 817 ticks](reports/morning-2026-12-25.md)** · [8,000 samples](reports/daughter-counts-2026-12-25.md) · [Play with the ring](https://rharriszzz.github.io/ai-works/sardines/) · [Three videos in 17:43](reports/morning-2026-12-25.md#three-videos-in-1743)
@@ -80,7 +82,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 638 entries on 52 documented days through December 25. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 639 entries on 52 documented days through December 25. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -90,7 +92,7 @@ The [Sawhney and Sellke interview](reports/sawhney-sellke-2026-12-20.md) is a Se
 
 The latest [physics note](reports/physics-2026-12-22.md) pairs Hossenfelder’s December 22 video with the November 5 spin experiment. Check for a revision, independent replication or critique of the analysis. Science covers current experimental and theoretical physics regardless of AI involvement. Use the broader [feed list](METHOD.md#checking-for-new-work) and check the paper behind a new explanation even if the original falls outside the feed window.
 
-For “anything new?” start with [Christmas afternoon](reports/afternoon-2026-12-25.md). Check Fermat after 74, Riemann reviews after 16, the 65-point heptagon claim, J-PARC E42 follow-up and outside review of the Euler and Kirchhoff claims. The newest close reading to try is the change of speaker in Pentimento.
+For “anything new?” include [AI for music](reports/sihun-lee-2026-12-25.md) and look for hands-on evaluations by researchers across all fields. Check Sihun Lee and the audio feeds for independent timing, accuracy and usability tests. Use the [Christmas afternoon report](reports/afternoon-2026-12-25.md) as the last general scan. Check Fermat after 74, Riemann reviews after 16, the 65-point heptagon claim, J-PARC E42 follow-up and outside review of the Euler and Kirchhoff claims. The newest close reading to try is the change of speaker in Pentimento.
 
 Earlier [Christmas morning](reports/morning-2026-12-25.md). The [daughter check](reports/daughter-counts-2026-12-25.md) counts full continuations and first poems separately.
 
@@ -144,7 +146,7 @@ GitHub Pages rebuilds from main. The repository, including the curated history, 
 
 **15 December 2026 · [Earlier YouTube digest](reports/digest-2026-12-15.md) · [Copyable ChatGPT prompt](prompts/update-chatgpt.md)**
 
-Read [OBJECTIVES.md](OBJECTIVES.md) and [PROGRESS.md](PROGRESS.md), then the [15 recommendations and five-video route](reports/digest-2026-12-15.md). The charter expanded on December 15 and 17. Use this repository for all five subjects in the charter. This replaces the earlier arts-only instructions in dated reports. The digest remains on demand.
+Read [OBJECTIVES.md](OBJECTIVES.md) and [PROGRESS.md](PROGRESS.md), then the [15 recommendations and five-video route](reports/digest-2026-12-15.md). The charter expanded on December 15, 17 and 25. Use this repository for all six subjects in the charter. This replaces the earlier arts-only instructions in dated reports. The digest remains on demand.
 
 The December 16 afternoon check covered the 158 prime-gap preprint, classical simulation of scrambling, hybrid atom optics and TrussTutor v2. Only the finite residue test and subtraction were checked for the prime claim. Look for independent proof review. MIT now reports all checkers finished for the edited readable edition. Track which estimate drives the rational abc tower. For Clean Cup, compare the accents of the two commands when Cassandra takes over. The local Steiner run used the supplied finite checker only. Check for a full independent replay and for a response to the HydroGym critique. The December 15 selection includes four mathematics talks, five science presentations and six creative works. The AI proof verification discussion overlaps with mathematics. No separate model release survey took place. The [creative companion](reports/2026-12-15.md) covers the two songs about home and a candidate iambic passage. Codex sampled still images and text for these 15. No direct listening or continuous viewing took place in this pass.
 

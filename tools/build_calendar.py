@@ -6,7 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = {'arts', 'ai-research', 'ai-society', 'science', 'mathematics'}
+GROUPS = {'arts', 'ai-research', 'ai-society', 'science', 'mathematics', 'ai-music'}
 ROLES = ('recommendations', 'updates', 'readings', 'references', 'studies', 'leads',
          'resources', 'corrections', 'retrospective')
 REPO = 'https://github.com/rharriszzz/ai-works/blob/main/'

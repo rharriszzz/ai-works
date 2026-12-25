@@ -13544,5 +13544,127 @@
       }
     ],
     "feedback_key": "rXeo_t-WxuI"
+  },
+  {
+    "youtube_id": "A5dqJqYgR70",
+    "url": "https://www.youtube.com/watch?v=A5dqJqYgR70",
+    "title": "Did GPT-6.3 Astra just make music AI research obsolete?",
+    "short_title": "Did GPT-6.3 Astra just make music AI research obsolete?",
+    "creator": "Sihun Lee",
+    "channel_url": "https://www.youtube.com/channel/UCxZd3YThMQKZZ49kqjOkyJg",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 1031,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 7656,
+        "likes": 460,
+        "comments": 77
+      }
+    ],
+    "categories": [
+      "ai-music",
+      "ai-research",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "researcher evaluation",
+    "musical_genre": null,
+    "themes": [
+      "Researcher evaluations",
+      "AI tools",
+      "music information retrieval",
+      "MIR",
+      "automatic music transcription",
+      "jazz",
+      "Korean traditional music",
+      "lead sheets",
+      "symbolic music generation",
+      "performance modelling",
+      "GPT-6.3 Astra",
+      "research careers"
+    ],
+    "ai_participation": "Lee reports that Astra combined specialist tools with repeated comparisons between a rendered score and the original recording. He shows the work log and discusses errors that survived revision.",
+    "synopsis": "Sihun Lee, a music researcher and musician, tests Astra across four styles of transcription, lead sheets, composition and performance. He asks which problems are now worth spending a doctorate on.",
+    "why_watch": "Watch the jazz example at 5:10, then pause on the work log at 12:31. A beat detector has counted at half speed. Lee explains how the system checks its first attempt, how long that takes and where it still slips up.",
+    "warning": null,
+    "analyzed": [
+      "sampled frames across the video and checked the demonstration screens and work log",
+      "reviewed a local automatic transcript of the spoken introduction and closing research discussion",
+      "checked the researcher’s profile and JSIR project",
+      "no listening assessment of the music or independent accuracy test"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "A first-person account of selected experiments. No independent accuracy benchmark or musical audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=A5dqJqYgR70",
+      "https://issyun.net/",
+      "https://arxiv.org/abs/2610.15356",
+      "https://github.com/MALerLab/JSIR"
+    ],
+    "moments": [
+      {
+        "seconds": 92,
+        "label": "What music information retrieval studies"
+      },
+      {
+        "seconds": 240,
+        "label": "Classical transcription"
+      },
+      {
+        "seconds": 278,
+        "label": "Electronic music"
+      },
+      {
+        "seconds": 310,
+        "label": "Five parts in a jazz recording"
+      },
+      {
+        "seconds": 362,
+        "label": "Korean traditional music and pitch traces"
+      },
+      {
+        "seconds": 410,
+        "label": "From a recording to a lead sheet"
+      },
+      {
+        "seconds": 469,
+        "label": "Symbolic music generation"
+      },
+      {
+        "seconds": 556,
+        "label": "Performance modelling"
+      },
+      {
+        "seconds": 636,
+        "label": "What changes for researchers?"
+      },
+      {
+        "seconds": 715,
+        "label": "How the model checks a transcription"
+      },
+      {
+        "seconds": 751,
+        "label": "The work log · half-speed beats and misassigned attacks"
+      },
+      {
+        "seconds": 756,
+        "label": "Time, cost and errors that remain"
+      },
+      {
+        "seconds": 821,
+        "label": "A parallel with mathematics"
+      },
+      {
+        "seconds": 868,
+        "label": "Benchmarks, artistic control and real-time use"
+      },
+      {
+        "seconds": 943,
+        "label": "Tools Lee wants to use as a musician"
+      }
+    ],
+    "feedback_key": "A5dqJqYgR70"
   }
 ]

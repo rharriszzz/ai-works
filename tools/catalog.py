@@ -11,7 +11,7 @@ DATA = ROOT / 'data'
 NOTES = DATA / 'reactions.jsonl'
 CATEGORIES = {'mathematics': 'Mathematics', 'science': 'Science',
               'ai-research': 'AI research and releases', 'ai-society': 'AI and society',
-              'arts': 'Creative works about AI'}
+              'ai-music': 'AI for music', 'arts': 'Creative works about AI'}
 
 
 def categories(w):

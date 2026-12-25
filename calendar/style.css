@@ -33,7 +33,7 @@ aside,.panel,#results{min-width:0}
 #days button.busy{color:#055f55;background:#e2f3ed;font-weight:700}
 #days button.busy:hover{background:#c6e7de}
 #days button.active,.subject[aria-pressed=true],#saved[aria-pressed=true],button.primary, .primary{color:#fff;background:#10685f}
-#days .dots{display:flex;gap:2px;position:absolute;bottom:4px}
+#days .dots{display:flex;gap:1px;position:absolute;bottom:4px}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--color);display:inline-block;flex-shrink:0}
 .dots .dot{width:4px;height:4px}.active .dot,.subject[aria-pressed=true] .dot{background:white}
 #daycontrols{margin:13px -7px 10px;color:var(--teal)}

@@ -2349,6 +2349,17 @@
         "bsd-sutherland": "Still 48 passes at MIT.",
         "ir-ero2ejYs": "The reconstruction remains the best new view I found today."
       }
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Sihun Lee tests GPT-6.3 Astra on music",
+      "path": "reports/sihun-lee-2026-12-25.md",
+      "recommendations": [
+        "A5dqJqYgR70"
+      ],
+      "notes": {
+        "A5dqJqYgR70": "Lee reports roughly 30–40 minutes per transcription in these trials. See the discussion from 10:36 for the limitations and the comparison with mathematics."
+      }
     }
   ],
   "items": {
@@ -2513,7 +2524,8 @@
       "title": "Lyria 4",
       "creator": "Google DeepMind",
       "categories": [
-        "ai-research"
+        "ai-research",
+        "ai-music"
       ],
       "format": "Mention",
       "summary": "The recap named Lyria 4. The publisher’s announcement describes music generation as co-production. Ask which choices remain with a musician.",
@@ -5701,6 +5713,9 @@
       "related": [
         "https://github.com/MelikaNobakhtian/persian-poetry-llm",
         "https://arxiv.org/pdf/2612.26638"
+      ],
+      "tags": [
+        "Researcher evaluations"
       ]
     },
     "mei-research": {

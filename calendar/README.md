@@ -2,11 +2,13 @@
 
 [Open GitHub Pages](https://rharriszzz.github.io/ai-works/) · [Combined goals](../OBJECTIVES.md) · [Resume a conversation](../HANDOFF.md) · [Dated index](../data/digest.json)
 
-Browse all five subjects together from August 1, 2026. Choose a day, select a month or set both date fields. On a phone, tap the date range to expand it. **All dates** shows the full interval. **Reset** also clears the filters.
+Browse all six subjects together from August 1, 2026. Choose a day, select a month or set both date fields. On a phone, tap the date range to expand it. **All dates** shows the full interval. **Reset** also clears the filters.
 
 Search titles, topics, creators, credits, notes and source URLs. A slash focuses search. Choose **Recommendations** to see explicit selections. **Reports** opens the original notes, collections and the December 15 five-video route. Click an entry for its evidence, dates, sources and a link to that entry. A saved bookmark belongs to this browser. It conveys no reaction and never enters the Git repository. **Resume in ChatGPT** provides text to paste in a new chat with access to GitHub.
 
 ## Coverage through December 25, 2026
+
+[December 25 · AI for music](../reports/sihun-lee-2026-12-25.md) · [Sihun Lee’s video](https://rharriszzz.github.io/ai-works/#entry=A5dqJqYgR70) · [Researcher evaluations](https://rharriszzz.github.io/ai-works/#search=Researcher+evaluations)
 
 [December 25 afternoon](../reports/afternoon-2026-12-25.md) · [Explore four pegs](https://rharriszzz.github.io/ai-works/hanoi/) · [Three videos in 9:49](../reports/afternoon-2026-12-25.md#three-videos-in-949) · [Five triangles](../tools/heron_five.py)
 
@@ -86,7 +88,7 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 699 entries include 638 from the documented history, of which 205 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 700 entries include 639 from the documented history, of which 206 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 

@@ -71,6 +71,12 @@ Each title opens the upload. Dates are UTC. Views, likes and comments are snapsh
 | [Would you open the file?](https://www.youtube.com/watch?v=D7uu11vtQfo) · [Nick Gerdes &#124; WisTube](https://www.youtube.com/channel/UCCjYK0P-2u8DW2Ou775sbJw) · 9:55 | 2026-12-25 | 17 | — | — | 2026-12-25 | A proof of the problem you have worked on for twenty years appears on your screen. Do you open it? The missing line under an inequality leads to the question of who checks that two statements agree. Then the film asks who gets to explain the proof. |
 | [When seven essay detectors disagree](https://www.youtube.com/watch?v=rXeo_t-WxuI) · [Martin# & C](https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg) · 0:13 | 2026-12-25 | 16 | — | — | 2026-12-25 | At least one of seven detectors flagged 89 of 91 human-written TOEFL essays in a 2023 study. All seven agreed on 18. The difference between one flag and unanimous agreement is the point. These results come from a particular sample and older tools. |
 
+## AI for music
+
+| Video and channel | Date | Views | Likes | Comments | As of | Why try it |
+|---|---|---:|---:|---:|---|---|
+| [Did GPT-6.3 Astra just make music AI research obsolete?](https://www.youtube.com/watch?v=A5dqJqYgR70) · [Sihun Lee](https://www.youtube.com/channel/UCxZd3YThMQKZZ49kqjOkyJg) · 17:11 | 2026-12-25 | 7,656 | 460 | 77 | 2026-12-25 | Sihun Lee, a music researcher and musician, tests Astra across four styles of transcription, lead sheets, composition and performance. He asks which problems are now worth spending a doctorate on. Watch the jazz example at 5:10, then pause on the work log at 12:31. A beat detector has counted at half speed. Lee explains how the system checks its first attempt, how long that takes and where it still slips up. |
+
 ## References
 
 | Video and channel | Date | Views | Likes | Comments | As of | Why try it |
