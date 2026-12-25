@@ -1,4 +1,4 @@
-# Recommendation history · August 1 through December 24, 2026
+# Recommendation history · August 1 through December 25, 2026
 
 [Research calendar](https://rharriszzz.github.io/ai-works/) · [Index](../../data/digest.json) · [How to update it](../../calendar/README.md) · [Continue in ChatGPT](../../HANDOFF.md)
 

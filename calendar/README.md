@@ -6,7 +6,7 @@ Browse all five subjects together from August 1, 2026. Choose a day, select a mo
 
 Search titles, topics, creators, credits, notes and source URLs. A slash focuses search. Choose **Recommendations** to see explicit selections. **Reports** opens the original notes, collections and the December 15 five-video route. Click an entry for its evidence, dates, sources and a link to that entry. A saved bookmark belongs to this browser. It conveys no reaction and never enters the Git repository. **Resume in ChatGPT** provides text to paste in a new chat with access to GitHub.
 
-## Coverage through December 24, 2026
+## Coverage through December 25, 2026
 
 [December 25 morning](../reports/morning-2026-12-25.md) · [The long way home](https://rharriszzz.github.io/ai-works/sardines/) · [Three videos in 17:43](../reports/morning-2026-12-25.md#three-videos-in-1743) · [8,000 samples](../reports/daughter-counts-2026-12-25.md)
 
