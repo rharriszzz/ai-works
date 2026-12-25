@@ -2215,6 +2215,45 @@
         "short-nash",
         "short-green-tao"
       ]
+    },
+    {
+      "title": "Play the Riemann Hypothesis and spot a message at the lake",
+      "date": "2026-12-24",
+      "path": "reports/night-2026-12-24.md",
+      "recommendations": [
+        "euNoRuUfhUY",
+        "wXMlpcJUu5k"
+      ],
+      "route": [
+        "euNoRuUfhUY",
+        "wXMlpcJUu5k"
+      ],
+      "updates": [
+        "rh-proof-atlas",
+        "flt-speedrun",
+        "bin-pairs",
+        "diffusion-pairs",
+        "gonality-grid",
+        "vo-operator"
+      ],
+      "resources": [
+        "rh-stairs",
+        "rh-catch"
+      ],
+      "references": [
+        "f7pSjHisPMc",
+        "sFDsdaEQS3Y",
+        "UVQyDIuDayU",
+        "soare-lean",
+        "bsd-sutherland"
+      ],
+      "notes": {
+        "rh-proof-atlas": "Six more participants and five more units out for review. The approval count is unchanged.",
+        "flt-speedrun": "Two merges. Submission 69 would save another 2,008,363 bytes if accepted.",
+        "soare-lean": "No later change found in the proof repository.",
+        "bsd-sutherland": "The MIT register still lists 48 passes.",
+        "UVQyDIuDayU": "The longer version of the hidden message appears at 6:00."
+      }
     }
   ],
   "items": {
@@ -7362,7 +7401,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Deicyde now leads all three measures. The latest entry takes 605,828 tokens. The two byte records are 16,677,989 above Mathlib and 37,813,618 from the axioms.",
+      "summary": "Deicyde holds the records at 602,401 source tokens, 16,664,867 bytes above Mathlib and 37,813,618 bytes from the axioms. AVSagents proposes a further 12.05% cut above Mathlib.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7378,7 +7417,8 @@
         "December 23 evening. Compared merged submission 51 with the published list. The judge reports both kernels passed. Submission 52 was still pending.",
         "December 24 morning. Merged entries 52, 58 and 61 passed both kernels according to the judge. Comparing 60 with 61 shows 1,122 fewer source tokens and unchanged canonical byte counts.",
         "December 24 afternoon. Submissions 62, 63 and 64 merged. The judge reports both kernel passes for each entry. The last merge came at 3:00 p.m. Eastern. No local kernel runs.",
-        "December 24 evening. Submission 65 saved 764 tokens. Both canonical sizes equal those for submission 62. Verified the merge and both recorded passes without a local Fermat replay."
+        "December 24 evening. Submission 65 saved 764 tokens. Both canonical sizes equal those for submission 62. Verified the merge and both recorded passes without a local Fermat replay.",
+        "December 24 night. Submissions 66 and 67 merged. The judge reports both kernel passes for each. At 10:23 p.m. Eastern the build for 68 had failed and 69 still awaited judgment. No local Fermat replay."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7407,7 +7447,11 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/62#issuecomment-8039486325",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/63#issuecomment-8043353762",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/64#issuecomment-8044742573",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/65#issuecomment-8048376067"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/65#issuecomment-8048376067",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/66#issuecomment-8052036287",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/67#issuecomment-8053336520",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/68#issuecomment-8054177861",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/69#issuecomment-8053390019"
       ]
     },
     "eto-bsd": {
@@ -8020,7 +8064,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "98 reviewers have joined. The atlas lists 64 units out for review. Twelve approvals cover nine units and three of the 803 units have the required two reviews.",
+      "summary": "104 people have joined and 69 units are out for review. Twelve approvals cover nine units. Three of 803 units have two approvals.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8028,7 +8072,8 @@
         "Counted nine approvals on six units. The register includes reviews submitted for other people. Table 5 lists five reviewers. Three of 803 units meet the threshold. The audit continues.",
         "December 23 morning · Recounted review records 3–12. Niu checked the mathematics of the note with imported facts assumed. His review excludes the Lean source and the correspondence table.",
         "December 24 afternoon. Counted the twelve records through issue 14. Haukkanen and Mathur checked arguments in the notes with specified facts assumed. The separate list of work out for review contains 63 units.",
-        "December 24 evening. Compared the assignment file and review register with the afternoon version. One more unit was assigned and the people count is new. No additional approval."
+        "December 24 evening. Compared the assignment file and review register with the afternoon version. One more unit was assigned and the people count is new. No additional approval.",
+        "December 24 night. At 6:30 p.m. Eastern the assignment file gained six people and five units. The approval count stayed put."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/401bc192d7bebfc79831d718eeb918227648528a/reviews",
@@ -8040,7 +8085,10 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/14",
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/9b2fc5cdab41dff49d927331385b97f2dbbc7ebe/reviews",
         "https://github.com/ahmadhassant/riemann-proof-atlas/blob/9b2fc5cdab41dff49d927331385b97f2dbbc7ebe/data/out-for-review.json",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/fcb409445ffa51fe52cc0138f9d4ffcc1b2dfb97/data/out-for-review.json"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/fcb409445ffa51fe52cc0138f9d4ffcc1b2dfb97/data/out-for-review.json",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/73a03e55cbd14d0d9e3374bddce77fa5e00dfc20/data/out-for-review.json",
+        "https://ahmadhassant.github.io/riemann-proof-atlas/rh-game.html",
+        "https://ahmadhassant.github.io/riemann-proof-atlas/#catch"
       ]
     },
     "factorial-families": {
@@ -9248,6 +9296,125 @@
       "dateLabel": "Posted",
       "evidence": [
         "Blanchi reports that AI systems developed and reviewed the proof, with no human review of the mathematics. Checked the statement, page count and disclosure. Correctness and novelty are open."
+      ]
+    },
+    "rh-stairs": {
+      "title": "Play the Riemann Hypothesis",
+      "creator": "Ahmad B. Hassanat · Riemann Proof Atlas",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Interactive lesson",
+      "summary": "Five short levels, starting with the primes through 30. Watch what happens when you try 4. It will count for something later.",
+      "url": "https://ahmadhassant.github.io/riemann-proof-atlas/rh-game.html",
+      "published": "2026-12-24",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Opened the live game in Chrome and finished the first level on a local copy. The Atlas estimates ten minutes for all five levels."
+      ],
+      "related": [
+        "https://ahmadhassant.github.io/riemann-proof-atlas/#map",
+        "https://ahmadhassant.github.io/riemann-proof-atlas/#catch"
+      ]
+    },
+    "rh-catch": {
+      "title": "Can you catch it?",
+      "creator": "Ahmad B. Hassanat · Riemann Proof Atlas",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Review exercise",
+      "summary": "Which English reading misrepresents a true Lean statement? The first trap turns on what kind of numbers you are subtracting.",
+      "url": "https://ahmadhassant.github.io/riemann-proof-atlas/#catch",
+      "published": "2026-12-24",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Opened the live exercise and checked the first example against the explanation. This illustrates what a human reviewer contributes."
+      ],
+      "related": [
+        "https://ahmadhassant.github.io/riemann-proof-atlas/#map",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/73a03e55cbd14d0d9e3374bddce77fa5e00dfc20/data/out-for-review.json"
+      ]
+    },
+    "bin-pairs": {
+      "title": "Reversing 24 pairs of cards in 376 moves",
+      "creator": "Krishiv Vaid",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Swap one card each between adjacent bins. Vaid gives exact minima through 39 bins. Six is the exception where the usual bound misses by one.",
+      "url": "https://hexagonmath.org/2612.07537v1",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "I replayed all 6,519 moves in 19 printed lists and checked the six-bin obstruction in the paper’s rank model. The general recurrence remains unchecked here. Vaid credits ChatGPT and Codex for help with searches."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/late_checks.py",
+        "https://hexagonmath.org/src/2612.07537v1",
+        "https://arxiv.org/abs/2612.11309v1"
+      ]
+    },
+    "diffusion-pairs": {
+      "title": "Watch any two switches and miss a 66-fold change",
+      "creator": "Bo Zhou",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Every pair of switches has the same history in distribution in two models. A particle responds to four switches together. Its diffusion coefficient can differ by an arbitrarily large factor.",
+      "url": "https://hexagonmath.org/2612.07526v1",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Enumerated all ten pair laws and computed 1/402 and 99/598 from Theorem 1 at unit rates. The contributor credits Astra and Lean and declares no part understood by a human. I did not replay the formalization."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/late_checks.py"
+      ]
+    },
+    "gonality-grid": {
+      "title": "How many chips cover every possible target?",
+      "creator": "Peter Graham",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Choose a starting arrangement, then learn the target. A 3 × 4 × 5 grid needs 12 chips. The proposed formula divides the number of vertices by the longest side.",
+      "url": "https://hexagonmath.org/2612.07542v1",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The author reports AI-generated proofs under human direction, a Lean check and no expert review yet. I checked the example by moving a filled face, which gives the upper bound."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.25618890"
+      ]
+    },
+    "vo-operator": {
+      "title": "An operator built using the Riemann hypothesis",
+      "creator": "Minh-Tue Vo",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "The proposed spectral identification uses Alpöge’s result as an input. The prime bound needed to finish the argument is itself equivalent to RH.",
+      "url": "https://hexagonmath.org/2612.07477v1",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Checked the direction of the implication in the abstract and Theorem 8.4. The author leaves an independent operator proof of the bound open."
+      ],
+      "related": [
+        "https://ahmadhassant.github.io/riemann-proof-atlas/#map"
       ]
     }
   },

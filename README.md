@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 24 night · Play the Riemann Hypothesis](reports/night-2026-12-24.md)** · [Two videos in 2:22](reports/night-2026-12-24.md#two-videos-in-222) · [A 376-move solution](reports/night-2026-12-24.md#why-six-bins-are-harder-than-they-look) · [Run the checks](tools/late_checks.py)
+
 **[December 24 evening · Soare’s conjecture and a light left on](reports/evening-2026-12-24.md)** · [Three proof checks](reports/soare-check-2026-12-24.md) · [Two videos in 5:58](reports/evening-2026-12-24.md#two-videos-in-558) · [Count the colourings](tools/ring_colorings.py)
 
 **[December 24 afternoon · Heart of the Lake](reports/afternoon-2026-12-24.md)** · [On camera at 5:30](https://www.youtube.com/watch?v=B-95mZt5ye8&t=330s) · [Three clips in 2:49](reports/afternoon-2026-12-24.md#three-clips-in-249) · [Check 1,012 graphs](tools/golden_coloring.py)
