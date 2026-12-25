@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The long way home · 19 sardines</title>
+<style>
+*{box-sizing:border-box}
+body{background:#f8f5ed;color:#183c40;font:17px/1.48 system-ui,sans-serif;margin:0}
+main{width:min(980px,92%);margin:22px auto 40px}
+a{color:#14645f;text-underline-offset:3px}
+nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:.65em 1.6em;font-size:.86rem}
+nav{justify-content:space-between;border-bottom:1px solid #b4c3bc;padding-bottom:15px}
+nav span,.caps{font-size:.75rem;text-transform:uppercase;letter-spacing:.13em;font-weight:750}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.035em;line-height:1.06}
+h1{font-size:clamp(2.5rem,6vw,4.6rem);margin:24px 0 8px} h2{font-size:1.9rem;margin:0 0 12px}
+p{margin:8px 0 17px}
+.grid{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(22px,5vw,56px);align-items:center;margin:22px 0}
+.chart{border-radius:22px;background:#0a383f;color:#fff;overflow:hidden;padding-bottom:17px;text-align:center}
+svg{display:block;width:100%;height:auto;font-family:system-ui,sans-serif}
+#time{font:normal 58px Georgia,serif;fill:#fff5dc;font-variant-numeric:tabular-nums}
+svg text{fill:#b6dfd9;font-size:13px;text-anchor:middle}
+#message{fill:#ffcc76;font-size:14px;font-weight:600}
+.legend{font-size:.85rem;color:#e9f5ee;display:flex;justify-content:center;gap:18px}
+#report{min-height:4.45em}
+button{cursor:pointer;background:transparent;color:inherit;padding:11px 15px;border:1px solid #83a19a;border-radius:10px;font:inherit;font-weight:600;font-size:.94rem}
+button:hover{background:#e5e8dc}button:focus-visible,input:focus-visible{outline:3px solid #bc672e;outline-offset:3px}
+button:disabled{opacity:.45;cursor:default}
+#run{background:#115650;color:#fff;border-color:#115650;min-width:76px}
+#run:hover{background:#08706a}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:9px 0}
+input{width:100%;accent-color:#0c665d;margin:0;height:27px}
+#start,#now{font:normal 1rem monospace;letter-spacing:.11em;white-space:nowrap}
+.line{display:flex;gap:12px;align-items:center;justify-content:space-between;font-size:.88rem}
+.compare{padding:14px 0;border-block:1px solid #b4c3bc;margin:18px 0 12px}
+.small{font-size:.88rem;color:#345d5d}
+footer{margin-top:22px;padding-top:13px;border-top:1px solid #b4c3bc}
+@media(max-width:740px){.grid{grid-template-columns:1fr;gap:22px}main{max-width:490px}.chart{margin:auto;width:min(100%,395px)}#report{min-height:0}nav span{display:none}h1{margin-top:16px}}
+@media(max-width:390px){body{font-size:16px}button{padding:10px 12px}#start,#now{letter-spacing:.04em}}
+</style>
+<main>
+<nav><a href="../#entry=sardines">← Research calendar</a><span>Cellular automata · 25 December 2026</span></nav>
+<h1>The long way home</h1>
+<p>Watch 19 places around a ring. When the same pattern comes back, will it be in the same place?</p>
+<div class="grid">
+<section class="chart" aria-label="Ring diagram">
+<svg viewBox="0 0 430 426" role="img" aria-label="Gold fish mark occupied places. White dots on the inner ring show the initial pattern.">
+<defs><g id="fish"><path d="M-11 -4 Q1 -17 14 -4 Q2 9 -11 -4 L-18 3 -18 -11Z" fill="#ffca6c" transform="translate(2 4)"/><circle cx="9" cy="-1" r="1.8" fill="#103b3b"/></g></defs>
+<g transform="translate(215 213)">
+<circle r="174" stroke="#427376" fill="none" stroke-width="1.3"/>
+<circle r="133" stroke="#518587" fill="none" stroke-dasharray="2 6"/>
+<g id="places"></g>
+<text y="-54" style="letter-spacing:3px">TICK</text>
+<text id="time" y="4"></text>
+<text id="message" y="36"></text>
+<text id="count" y="59"></text>
+</g>
+</svg>
+<div class="legend"><span>● &nbsp;Start</span><span style="color:#ffca6c">◆ &nbsp;Now</span><span>○ &nbsp;Empty</span></div>
+</section>
+<section>
+<h2 id="headline"></h2>
+<p id="report"></p>
+<div class="row"><button id="run">Play</button><button id="step">+1</button><button id="reset">Reset</button></div>
+<input id="range" type="range" min="0" value="0" aria-label="Tick number">
+<div class="row"><button id="rotation">Tick 43</button><button id="end">Tick 817</button></div>
+<div class="compare"><div class="line">Start <span id="start"></span></div><div class="line">Now <span id="now"></span></div></div>
+<div class="row"><button id="shuffle">Random start</button><button id="example">Original example</button></div>
+<div class="small" id="stats" aria-live="polite"></div>
+</section>
+</div>
+<h2>What happens in one tick?</h2>
+<p>Each place looks at its two neighbours. If both are empty, a fish appears. A fish with one occupied neighbour sends a signal left, towards the previous number. With two, it sends one right. Signals make fish at their destinations. Two arrivals count as one. Everything happens at once.</p>
+<p>Read clockwise from 1. A 1 in the strip means occupied. The dots keep a record of where the fish started. The rules can merge signals, so you’re following a pattern, not individual fish.</p>
+<h2>Try a random start</h2>
+<p>Only 817 of the 524,288 possible patterns belong to the long cycle, yet <strong>477,679</strong> eventually join it. I checked every starting pattern. On 18 places the longest cycle takes 102 ticks. On 20 it takes just 50.</p>
+<footer><a href="https://hexagonmath.org/2612.07782v1">Enyan Li’s paper</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/sardines.py">Reproduce the count</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2026-12-25.md">Christmas morning report</a></footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), original='1110011100110011000', n=19;
+let frames,entry,cycle,firstTurn,shift,t,timer;
+function tick(word){
+  const next=Array(n).fill(0);
+  for(let i=0;i<n;i++){
+    const l=(i+n-1)%n,r=(i+1)%n,k=Number(word[l])+Number(word[r]);
+    if(!k)next[i]=1;
+    else if(word[i]==='1')next[k===1?l:r]=1;
+  }
+  return next.join('');
+}
+function pause(){clearInterval(timer);timer=null;$('run').textContent='Play'}
+function setWord(s){
+  pause();
+  frames=[];const seen=new Map();
+  while(!seen.has(s)){seen.set(s,frames.length);frames.push(s);s=tick(s)}
+  entry=seen.get(s);cycle=frames.length-entry;frames.push(s);
+  const base=frames[entry],double=base+base;
+  firstTurn=frames.findIndex((x,i)=>i>entry&&double.includes(x));
+  shift=double.indexOf(frames[firstTurn]);
+  $('range').max=frames.length-1;
+  $('rotation').textContent=entry?'Join at '+entry:'Tick '+firstTurn;
+  $('rotation').disabled=!entry&&firstTurn===cycle;
+  $('end').textContent='Tick '+(frames.length-1);
+  $('start').textContent=frames[0];
+  $('stats').textContent='Ticks before the cycle begins: '+entry+' · Cycle length: '+cycle;
+  draw(0);
+}
+function draw(i){
+  t=i;const s=frames[t],last=t===frames.length-1;
+  $('step').disabled=last;$('range').value=t;$('time').textContent=t;$('now').textContent=s;
+  $('count').textContent=s.split('1').length-1+' occupied';
+  const offset=(frames[0]+frames[0]).indexOf(s);
+  let label=offset===0?(t?'Exact return':'Starting pattern'):offset>0?'Shifted left by '+offset:last?'Cycle repeats':t<entry?'Approaching cycle':'On the cycle';
+  $('message').textContent=label;
+  $('places').innerHTML=Array.from(s,(b,k)=>{
+    const a=k*360/n;
+    return '<g transform="rotate('+a+')"><text transform="translate(0 -198) rotate('+(-a)+')" y="4">'+(k+1)+'</text>'+
+     (b==='1'?'<use href="#fish" y="-174"/>':'<circle cy="-174" r="7" fill="#0a383f" stroke="#7faba6" stroke-width="1.5"/>')+
+     (frames[0][k]==='1'?'<circle cy="-133" r="4.6" fill="#f6f4e7"/>':'')+'</g>';
+  }).join('');
+  let title,body;
+  if(entry){
+    title=last?'Back to tick '+entry:'A detour of '+entry+' ticks';
+    body='This starting pattern never returns. Tick '+entry+' is the first point on a cycle of length '+cycle+'. Compare it with tick '+(entry+cycle)+'.';
+  }else if(last){
+    title='An exact match';
+    body=shift?'Every '+firstTurn+' ticks the pattern shifts left by '+shift+' places. It takes '+cycle/firstTurn+' such shifts to line up with the start.':'The first repeat already lines up exactly.';
+  }else if(offset>0){
+    title='Same shape, different places';
+    body='The fish now match the starting dots after a shift of '+offset+' places to the left. Jump to tick '+cycle+' to see the original alignment.';
+  }else{
+    title=shift?'Watch the inner dots':'A return in '+cycle+' ticks';
+    body=shift?'Jump to tick '+firstTurn+'. Start reading at place '+(n-shift+1)+' instead of place 1 and compare the pattern with the starting dots.':'Play or step forward to see when the original arrangement returns.';
+  }
+  $('headline').textContent=title;$('report').textContent=body;
+  if(last)pause();
+}
+function jump(i){pause();draw(i)}
+$('range').oninput=e=>jump(Number(e.target.value));
+$('step').onclick=()=>jump(t+1);$('reset').onclick=()=>jump(0);
+$('rotation').onclick=()=>jump(entry||firstTurn);$('end').onclick=()=>jump(frames.length-1);
+$('example').onclick=()=>setWord(original);
+$('shuffle').onclick=()=>setWord(Math.floor(Math.random()*2**n).toString(2).padStart(n,'0'));
+$('run').onclick=()=>{
+  if(timer){pause();return}
+  if(t===frames.length-1)draw(0);
+  $('run').textContent='Pause';
+  timer=setInterval(()=>{draw(t+1);if(t===(entry||firstTurn))pause()},135);
+};
+setWord(original);
+</script>
+</html>

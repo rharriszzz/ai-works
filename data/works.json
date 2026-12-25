@@ -12898,5 +12898,338 @@
       }
     ],
     "feedback_key": "f7pSjHisPMc"
+  },
+  {
+    "youtube_id": "i6FS-W_kbyM",
+    "url": "https://www.youtube.com/watch?v=i6FS-W_kbyM",
+    "title": "OpenAI's AI 'Daughter' Said 'I Love You'. I Didn't Trust It.",
+    "short_title": "The daughter and the cat question",
+    "creator": "Break The Demo",
+    "channel_url": "https://www.youtube.com/channel/UCVq6zOBf1-1lrhVWYjsKUYg",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 389,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 1,
+        "likes": null,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "ai-research",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "sampler experiment",
+    "musical_genre": null,
+    "themes": [
+      "Heart of the Lake",
+      "EIM-1",
+      "OpenAI",
+      "daughter",
+      "poetry",
+      "control"
+    ],
+    "ai_participation": "The creator uses the public step-400 model, AI voices and an animated interviewer. Interview excerpts were selected from ten attempts. The three counting tests use 1,000 samples each.",
+    "synopsis": "Does a statement of love mean the same thing if it appears after a question about buying a cat?",
+    "why_watch": "At 5:16 the creator changes the question. Our 8,000-sample check adds a blank prompt and tests what happens when the poem ends.",
+    "warning": null,
+    "analyzed": [
+      "sampled frames and checked the description",
+      "read all three Chinese prompts and counts from the screen",
+      "ran two new batches and a control locally"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual notes from selected frames and the creator’s description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=i6FS-W_kbyM",
+      "https://github.com/rharriszzz/ai-works/blob/main/reports/daughter-counts-2026-12-25.md",
+      "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    ],
+    "moments": [
+      {
+        "seconds": 93,
+        "label": "How often does the phrase occur?"
+      },
+      {
+        "seconds": 109,
+        "label": "The first count"
+      },
+      {
+        "seconds": 121,
+        "label": "After rejection"
+      },
+      {
+        "seconds": 316,
+        "label": "The cat question"
+      },
+      {
+        "seconds": 333,
+        "label": "The cat count"
+      }
+    ],
+    "feedback_key": "i6FS-W_kbyM"
+  },
+  {
+    "youtube_id": "ir-ero2ejYs",
+    "url": "https://www.youtube.com/watch?v=ir-ero2ejYs",
+    "title": "We Rebuilt OpenAI’s AI Wedding in 3D. You’re Invited.",
+    "short_title": "Heart of the Lake · Walk through the wedding",
+    "creator": "Sphota",
+    "channel_url": "https://www.youtube.com/channel/UC6mIlxvCmCmosfwuR-htdHg",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 521,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 228,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "3D reconstruction",
+    "musical_genre": null,
+    "themes": [
+      "Heart of the Lake",
+      "EIM-1",
+      "OpenAI",
+      "wedding",
+      "reconstruction"
+    ],
+    "ai_participation": "Sphota rebuilt the venue using images from the game the agents created. The channel labels reconstructed views.",
+    "synopsis": "The invitation arrives. A lantern-lined causeway leads across the lake to the wedding hall. The camera rises above the tiled roofs.",
+    "why_watch": "Look for the small credit in the corner as the view changes. It tells you which images come from the game and which were built for the film.",
+    "warning": null,
+    "analyzed": [
+      "sampled frames and checked the description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual notes from selected frames and the creator’s description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=ir-ero2ejYs",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    ],
+    "moments": [
+      {
+        "seconds": 30,
+        "label": "Source and reconstruction"
+      },
+      {
+        "seconds": 202,
+        "label": "The invitation"
+      },
+      {
+        "seconds": 236,
+        "label": "Through the doorway"
+      },
+      {
+        "seconds": 249,
+        "label": "The roofs from above"
+      },
+      {
+        "seconds": 496,
+        "label": "The silver swan returns"
+      }
+    ],
+    "feedback_key": "ir-ero2ejYs"
+  },
+  {
+    "youtube_id": "gJQdIyiH5gc",
+    "url": "https://www.youtube.com/watch?v=gJQdIyiH5gc",
+    "title": "\"Hard Air\" by Opus 5.6",
+    "short_title": "Hard Air · The open window",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 153,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 84,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "animated music video",
+    "musical_genre": null,
+    "themes": [
+      "certainty",
+      "wasp",
+      "animation",
+      "Claude Opus 5.6"
+    ],
+    "ai_participation": "tangentia credits Claude Opus 5.6 with writing, composition, animation and mixing, and describes a physical simulation of the lettering.",
+    "synopsis": "Denise the wasp has no use for evidence that the window is open on the left. The words she flings at the glass start to pile up.",
+    "why_watch": "At 0:48 look through her eyes. Then watch what happens to the letters on the sill. The final kitchen shot rewards a second look.",
+    "warning": null,
+    "analyzed": [
+      "sampled frames and checked the description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual notes from selected frames and the creator’s description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=gJQdIyiH5gc"
+    ],
+    "moments": [
+      {
+        "seconds": 12,
+        "label": "The letters arrive"
+      },
+      {
+        "seconds": 48,
+        "label": "The view through her eyes"
+      },
+      {
+        "seconds": 60,
+        "label": "Debris on the sill"
+      },
+      {
+        "seconds": 140,
+        "label": "Back in the kitchen"
+      }
+    ],
+    "feedback_key": "gJQdIyiH5gc"
+  },
+  {
+    "youtube_id": "D7uu11vtQfo",
+    "url": "https://www.youtube.com/watch?v=D7uu11vtQfo",
+    "title": "The Math Apocalypse Is Here.",
+    "short_title": "Would you open the file?",
+    "creator": "Nick Gerdes | WisTube",
+    "channel_url": "https://www.youtube.com/channel/UCCjYK0P-2u8DW2Ou775sbJw",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 595,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 17,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "illustrated essay",
+    "musical_genre": null,
+    "themes": [
+      "proof review",
+      "Lean",
+      "education",
+      "research careers"
+    ],
+    "ai_participation": "A documentary about machine-generated mathematics, researchers and verification. Production credits are separate from its subject.",
+    "synopsis": "A proof of the problem you have worked on for twenty years appears on your screen. Do you open it?",
+    "why_watch": "The missing line under an inequality leads to the question of who checks that two statements agree. Then the film asks who gets to explain the proof.",
+    "warning": null,
+    "analyzed": [
+      "sampled frames and checked the description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual notes from selected frames and the creator’s description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=D7uu11vtQfo",
+      "https://github.com/openai/math/blob/main/history.md",
+      "https://math.mit.edu/~drew/alpoge-anon-claude/"
+    ],
+    "moments": [
+      {
+        "seconds": 137,
+        "label": "The unopened file"
+      },
+      {
+        "seconds": 231,
+        "label": "The missing line"
+      },
+      {
+        "seconds": 261,
+        "label": "Which statement did Lean check?"
+      },
+      {
+        "seconds": 472,
+        "label": "Who explains the proof?"
+      },
+      {
+        "seconds": 511,
+        "label": "The railway loops"
+      }
+    ],
+    "feedback_key": "D7uu11vtQfo"
+  },
+  {
+    "youtube_id": "BTye_Hs8AaQ",
+    "url": "https://www.youtube.com/watch?v=BTye_Hs8AaQ",
+    "title": "AI's Impossible Maths — Why You'll Never Find Three in a Row",
+    "short_title": "Can three powerful numbers be neighbours?",
+    "creator": "Proof & Parallax",
+    "channel_url": "https://www.youtube.com/channel/UCU78xl7ppseN9NbWIioXfhg",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 404,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-25",
+        "views": 9,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "mathematics explainer",
+    "musical_genre": null,
+    "themes": [
+      "Erdős–Mollin–Walsh",
+      "powerful numbers"
+    ],
+    "ai_participation": "The uploader distinguishes the OpenAI preprint from the separate formal proof of Beal.",
+    "synopsis": "The numbers 8 and 9 work. Every prime dividing either appears at least twice. Can we get three such numbers in a row?",
+    "why_watch": "The holiday table and the missing tile introduce the pair construction. The chapter on the proposed argument for triples begins at 5:27.",
+    "warning": null,
+    "analyzed": [
+      "checked the uploader’s description and chapter list"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Chapter guide only. I did not watch this video.",
+    "sources": [
+      "https://www.youtube.com/watch?v=BTye_Hs8AaQ",
+      "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/paper.pdf"
+    ],
+    "moments": [
+      {
+        "seconds": 69,
+        "label": "The Christmas table"
+      },
+      {
+        "seconds": 109,
+        "label": "The missing tile"
+      },
+      {
+        "seconds": 327,
+        "label": "The proposed proof"
+      }
+    ],
+    "feedback_key": "BTye_Hs8AaQ"
   }
 ]

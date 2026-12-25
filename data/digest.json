@@ -2254,6 +2254,54 @@
         "bsd-sutherland": "The MIT register still lists 48 passes.",
         "UVQyDIuDayU": "The longer version of the hidden message appears at 6:00."
       }
+    },
+    {
+      "title": "A six-quark candidate, the daughter’s reply and 817 ticks",
+      "date": "2026-12-25",
+      "path": "reports/morning-2026-12-25.md",
+      "recommendations": [
+        "i6FS-W_kbyM",
+        "ir-ero2ejYs",
+        "gJQdIyiH5gc"
+      ],
+      "route": [
+        "i6FS-W_kbyM",
+        "ir-ero2ejYs",
+        "gJQdIyiH5gc"
+      ],
+      "updates": [
+        "h-dibaryon",
+        "flt-speedrun",
+        "sardines",
+        "heptagon-67",
+        "cue-series",
+        "helium-sounds"
+      ],
+      "studies": [
+        "daughter-counts"
+      ],
+      "leads": [
+        "local-euler",
+        "goldbach-input",
+        "D7uu11vtQfo",
+        "BTye_Hs8AaQ"
+      ],
+      "references": [
+        "alpoge-fluid",
+        "eim-sonnet",
+        "powerful",
+        "rh-proof-atlas",
+        "bsd-sutherland",
+        "soare-lean"
+      ],
+      "notes": {
+        "rh-proof-atlas": "104 people, 69 units assigned, 12 approvals and three units with two approvals.",
+        "bsd-sutherland": "MIT still shows 48 passes.",
+        "soare-lean": "No new commit in the proof repository.",
+        "flt-speedrun": "Submission 69 passed. Deicyde then saved another 49,899 bytes.",
+        "powerful": "Background for the new Proof & Parallax video.",
+        "eim-sonnet": "The public step-400 model supplied all 8,000 samples."
+      }
     }
   ],
   "items": {
@@ -7401,7 +7449,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Deicyde holds the records at 602,401 source tokens, 16,664,867 bytes above Mathlib and 37,813,618 bytes from the axioms. AVSagents proposes a further 12.05% cut above Mathlib.",
+      "summary": "Four entries merged overnight. Sutherland and then Deicyde brought the size above Mathlib to 14,606,605 bytes. The other records are 37,790,127 bytes from the axioms and 591,058 source tokens.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7418,7 +7466,8 @@
         "December 24 morning. Merged entries 52, 58 and 61 passed both kernels according to the judge. Comparing 60 with 61 shows 1,122 fewer source tokens and unchanged canonical byte counts.",
         "December 24 afternoon. Submissions 62, 63 and 64 merged. The judge reports both kernel passes for each entry. The last merge came at 3:00 p.m. Eastern. No local kernel runs.",
         "December 24 evening. Submission 65 saved 764 tokens. Both canonical sizes equal those for submission 62. Verified the merge and both recorded passes without a local Fermat replay.",
-        "December 24 night. Submissions 66 and 67 merged. The judge reports both kernel passes for each. At 10:23 p.m. Eastern the build for 68 had failed and 69 still awaited judgment. No local Fermat replay."
+        "December 24 night. Submissions 66 and 67 merged. The judge reports both kernel passes for each. At 10:23 p.m. Eastern the build for 68 had failed and 69 still awaited judgment. No local Fermat replay.",
+        "December 25 morning. Checked the merges and both recorded kernel passes on 69, 70, the revised 68 and 71. Submission 72 is pending. No local Fermat replay."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7451,7 +7500,10 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/66#issuecomment-8052036287",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/67#issuecomment-8053336520",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/68#issuecomment-8054177861",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/69#issuecomment-8053390019"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/69#issuecomment-8053390019",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/70#issuecomment-8056860264",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/71#issuecomment-8067848984",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/72"
       ]
     },
     "eto-bsd": {
@@ -9416,6 +9468,181 @@
       "related": [
         "https://ahmadhassant.github.io/riemann-proof-atlas/#map"
       ]
+    },
+    "daughter-counts": {
+      "title": "When does the daughter say “I love you”?",
+      "creator": "AI Works · independent check",
+      "categories": [
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Reproduction and controls",
+      "summary": "In 8,000 new samples, changing the prompt mattered. So did stopping at the next poem. With no question, 716 of 2,000 full continuations contained an affectionate phrase.",
+      "url": "https://github.com/rharriszzz/ai-works/blob/main/reports/daughter-counts-2026-12-25.md",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Repeated three prompts and added an empty control. Two batches, each with 1,000 seeds per prompt. The detailed report gives exact counts and limitations."
+      ],
+      "related": [
+        "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/daughter_counts.js",
+        "https://www.youtube.com/watch?v=i6FS-W_kbyM&t=316s"
+      ]
+    },
+    "h-dibaryon": {
+      "title": "A six-quark candidate after almost fifty years",
+      "creator": "J-PARC E42 Collaboration",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Experimental preprint",
+      "summary": "A narrow peak in pairs of Lambda particles sits at 2,250.6 MeV/c². The collaboration estimates 5.6σ globally and interprets the peak as evidence for the H-dibaryon.",
+      "url": "https://arxiv.org/abs/2612.40369v1",
+      "published": "2026-12-24",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Read the mass fits, statistical methods and AI declaration. One million background simulations and a fitted tail underpin the estimate. Codex assisted with writing and code. No independent confirmation checked."
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.40369v1"
+      ]
+    },
+    "sardines": {
+      "title": "The long way home · 19 places, 817 ticks",
+      "creator": "Enyan Li",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The pattern returns seven places to the left after 43 ticks. It takes 19 such shifts to line up. Of 524,288 starting patterns, 477,679 eventually join this cycle.",
+      "url": "https://hexagonmath.org/2612.07782v1",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "I enumerated the full state spaces for 18, 19 and 20 places and checked all six rows in the 19-place table. Li credits GPT-6.3 Astra. The general bounds remain unchecked here."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/sardines.py",
+        "https://github.com/williamarendt/sardines-on-a-lattice"
+      ]
+    },
+    "cue-series": {
+      "title": "Which parts of the q-series paper did Lean check?",
+      "creator": "Chris Jennings-Shaffer and Ali K. Uncu",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "The authors credit Claude Opus 5.5 with producing proofs and code. Their README distinguishes general identities, checks over finite ranges and unformalized statements.",
+      "url": "https://arxiv.org/abs/2612.40125v1",
+      "published": "2026-12-24",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Compared section 9 with the authors’ coverage table. The Mathlib project covers 101 identities using three published results as axioms. I did not rebuild it."
+      ],
+      "related": [
+        "https://github.com/chrisjenningsshaffer/cue_series/blob/7778d46f9fe6ff4425a3804b8a96dee701499e76/Formalization/README.md"
+      ]
+    },
+    "heptagon-67": {
+      "title": "Do 67 points force a convex heptagon?",
+      "creator": "Mack Grenfell and seven coauthors",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Assume no three points lie on a line. Two papers cut the proposed upper bound from 69 to 68 to 67. The conjectured minimum is 33.",
+      "url": "https://hexagonmath.org/2612.07769v1",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The authors report replaying SAT certificates. A separate preprint supplies the bound of 44. The team reports no human check of the new proof. I checked the dependence and arithmetic."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.07752v2",
+        "https://doi.org/10.5281/zenodo.25603488",
+        "https://github.com/macklpgr/convex-heptagon-67"
+      ]
+    },
+    "alpoge-fluid": {
+      "title": "Alpöge, Buckmaster and Coiculescu on ideal fluids",
+      "creator": "Levent Alpöge, Tristan Buckmaster and Matei P. Coiculescu",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "The authors construct a periodic flow in three dimensions with bounded speed and vorticity diverging at the origin in finite time.",
+      "url": "https://arxiv.org/abs/2611.26772",
+      "published": "2026-11-19",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The November 19 preprint is background for a new proposal on Euclidean space. I checked its abstract and version history."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.07813v1"
+      ]
+    },
+    "local-euler": {
+      "title": "Can ideal-fluid blowup start in a bounded region?",
+      "creator": "fu",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposal for unforced Euler flow in ordinary three-dimensional space starts with velocity zero outside a bounded region. It cites the older periodic result.",
+      "url": "https://hexagonmath.org/2612.07813v1",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Read Theorem 1.1 and the comparison with earlier work. The contributor reports ChatGPT involvement throughout, no human understanding of the proof and no independent review or formal verification."
+      ],
+      "related": [
+        "https://arxiv.org/abs/2611.26772"
+      ]
+    },
+    "goldbach-input": {
+      "title": "What the new Goldbach paper assumes",
+      "creator": "Yueer Yang",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The proposed asymptotic for prime sums needs a uniform upper bound on pairs of increasing linear forms. The estimate remains an assumption.",
+      "url": "https://hexagonmath.org/2612.07812v1",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Checked the uniformity requirement in the introduction. This is a conditional result."
+      ],
+      "related": []
+    },
+    "helium-sounds": {
+      "title": "Can you hear the spectrum of superfluid helium?",
+      "creator": "Teo Banica",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In a model of helium-4, different excitation curves can agree on both speeds of sound, heat capacity and normal density. A further transport measurement could distinguish them.",
+      "url": "https://hexagonmath.org/2612.07803v1",
+      "published": "2026-12-25",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The author credits Codex. This is a mathematical result within a model with a fixed spectrum. No new measurement is reported."
+      ],
+      "related": []
     }
   },
   "undated": [
