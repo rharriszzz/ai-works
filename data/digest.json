@@ -2411,6 +2411,54 @@
         "bsd-sutherland": "MIT still reports 48 checks passed for the weak BSD package.",
         "local-euler": "I found no independent verification of the recent claim."
       }
+    },
+    {
+      "title": "The official Fermat count and 28 million heptagons",
+      "date": "2026-12-26",
+      "path": "reports/afternoon-2026-12-26.md",
+      "recommendations": [
+        "NSmW249AP4U",
+        "XQFMr0WlpnU",
+        "l4hSVofFxnI",
+        "nvl6wEZxiS8"
+      ],
+      "route": [
+        "NSmW249AP4U",
+        "XQFMr0WlpnU",
+        "l4hSVofFxnI"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "rh-proof-atlas",
+        "horton-63",
+        "schur-growth",
+        "cosmic-charge",
+        "borsuk-44",
+        "hadamard-64m"
+      ],
+      "leads": [
+        "muskat-slope",
+        "two-holes"
+      ],
+      "references": [
+        "heptagon-63",
+        "two-inspiral",
+        "A5dqJqYgR70",
+        "bsd-sutherland",
+        "h-dibaryon",
+        "drum-ranks"
+      ],
+      "notes": {
+        "flt-speedrun": "Published as cost record 14, entry 72. This resolves the pending morning check.",
+        "rh-proof-atlas": "Approvals 17 and 18 are now in the register. Five units have two approvals.",
+        "heptagon-63": "The proposed 63-point result allows other points inside the polygon.",
+        "A5dqJqYgR70": "Compare Lee’s examples with Danny Nagy’s own guitar performance.",
+        "nvl6wEZxiS8": "Posted December 25, found December 26. The model labels differ.",
+        "two-inspiral": "The same group has a separate paper on strong cosmic censorship.",
+        "bsd-sutherland": "Still 48 passes.",
+        "h-dibaryon": "Still version one.",
+        "drum-ranks": "No later version found."
+      }
     }
   ],
   "items": {
@@ -7562,7 +7610,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "The competition now measures verification cost. AVSagents’ entry used 77.3% fewer instructions in the first check. A second count is pending. Deicyde holds both byte records and Bortlesboat reached 584,736 source tokens.",
+      "summary": "Andrew Sutherland and Claude Opus 5.6 now hold the published checking-cost record at 297,471,572,750 instructions. That is 77.318% below the previous record.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7582,9 +7630,11 @@
         "December 24 night. Submissions 66 and 67 merged. The judge reports both kernel passes for each. At 10:23 p.m. Eastern the build for 68 had failed and 69 still awaited judgment. No local Fermat replay.",
         "December 25 morning. Checked the merges and both recorded kernel passes on 69, 70, the revised 68 and 71. Submission 72 is pending. No local Fermat replay.",
         "December 25 afternoon. Checked merge records and the judge’s Lean and con-ron results on 72, 73 and 74. No local kernel rerun. Entry 73 selected 1,472 shorter proofs and retained two old ones after timing problems.",
-        "December 26. Checked the merges for 76, 77 and 82 and the four passes reported by the judge on 83 at 11:22 a.m. New York. Submission 83 credits Claude Opus 5.6. As of 11:26 the leaderboard showed entry 72 under verification after the merge. Only publication establishes a record. No local rerun."
+        "December 26. Checked the merges for 76, 77 and 82 and the four passes reported by the judge on 83 at 11:22 a.m. New York. Submission 83 credits Claude Opus 5.6. As of 11:26 the leaderboard showed entry 72 under verification after the merge. Only publication establishes a record. No local rerun.",
+        "December 26 afternoon. The second run succeeded. The official release at 11:40 a.m. New York records 7,200,271 fewer instructions than the preliminary count. I checked release cost-0014 and the leaderboard."
       ],
       "related": [
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0014",
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/16",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0020",
@@ -8242,7 +8292,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "126 participants and 90 units out for review. Sixteen accepted approvals cover twelve units. Four of the 803 units have two approvals.",
+      "summary": "126 participants and 90 units out for review. Eighteen accepted approvals cover 13 units. Five of the 803 units have two approvals.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8253,9 +8303,12 @@
         "December 24 evening. Compared the assignment file and review register with the afternoon version. One more unit was assigned and the people count is new. No additional approval.",
         "December 24 night. At 6:30 p.m. Eastern the assignment file gained six people and five units. The approval count stayed put.",
         "December 25 afternoon. Bellam checked the sieve system against the notes and Lean. Higuchi approved the congruence subgroups unit and examined selected applications. The Atlas now refers unresolved disagreements between two specialists to a third.",
-        "December 26. The Hecke operators unit received its first approval. A second reader of the matrix norm unit identified reversed index sets in a remark. The note was corrected."
+        "December 26. The Hecke operators unit received its first approval. A second reader of the matrix norm unit identified reversed index sets in a remark. The note was corrected.",
+        "December 26 afternoon. Juan Ferrera supplied a second review of zero symmetry. Jehad Al Jaraden checked the idempotent matrix argument in the note, taking several inputs as given."
       ],
       "related": [
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/20",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/21",
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/401bc192d7bebfc79831d718eeb918227648528a/reviews",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/3",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/8",
@@ -10076,6 +10129,138 @@
       "dateLabel": "Hexagon date",
       "evidence": [
         "The profile is a hypothesis. Goel credits AI assistance and applies earlier work by other authors. This is not a new claim from Alpöge."
+      ],
+      "related": []
+    },
+    "horton-63": {
+      "title": "28,326,582 heptagons, none empty",
+      "creator": "C. M. Hong, revisiting J. D. Horton",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Horton showed in 1983 how to avoid empty heptagons indefinitely. Hong presents a short proof. Try our example with 63 points. It has 990 empty hexagons.",
+      "url": "https://hexagonmath.org/2612.08635v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "Read the argument and inspected the archived Lean statements and verification log without rerunning Lean. Two independent counting methods agree on this example. The counts are our own."
+      ],
+      "related": [
+        "https://doi.org/10.4153/CMB-1983-077-8",
+        "https://doi.org/10.5281/zenodo.25656756",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/horton_counts.py"
+      ]
+    },
+    "schur-growth": {
+      "title": "Can any fixed exponential keep up with Schur numbers?",
+      "creator": "Samuel Korsky",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Colour consecutive positive integers without giving x, y and x + y the same colour. Korsky claims the longest possible stretch eventually beats every fixed exponential in the number of colours.",
+      "url": "https://hexagonmath.org/2612.08575v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "Read Theorem 1.1 and the digit construction in section 2. The author lists ChatGPT as a tool and reports full understanding. I have not checked the full asymptotic proof."
+      ],
+      "related": []
+    },
+    "cosmic-charge": {
+      "title": "Can the equations continue beyond the limit of prediction?",
+      "creator": "Ian D’Ambrosio and Nth Research Collective",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The authors propose a failure of strong cosmic censorship for smooth Einstein–Maxwell data near charged black holes with a positive cosmological constant, where three horizons nearly coincide.",
+      "url": "https://hexagonmath.org/2612.08568v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "Checked the statement and limitations. Beyond assisted. The authors report no expert review or Lean proof. The result excludes vacuum and a zero cosmological constant."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.25663791",
+        "https://github.com/Nth-Research-Collective/research/tree/main/projects/cosmic-censorship"
+      ]
+    },
+    "borsuk-44": {
+      "title": "A finite set that takes 46 pieces in 44 dimensions",
+      "creator": "Alexander Kolpakov",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "How many pieces do you need so that each has smaller diameter than the original set? The proposed finite example in dimension 44 needs at least 46.",
+      "url": "https://hexagonmath.org/2612.08623v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The paper reports Lean verification of the finite obstruction and credits Codex. I checked the statement and the distinction between a finite set and an infinite one. The construction gives no practical size estimate."
+      ],
+      "related": []
+    },
+    "hadamard-64m": {
+      "title": "How often do Hadamard matrices exist?",
+      "creator": "Caden Young",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A preprint claims that a positive fraction of all sizes admit a square array of plus and minus ones whose rows are mutually perpendicular.",
+      "url": "https://hexagonmath.org/2612.08633v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The claim concerns orders 64m with odd m. It leaves open the conjecture about every positive multiple of four. Young credits ChatGPT and Codex with developing the arguments. I checked the statement only."
+      ],
+      "related": []
+    },
+    "muskat-slope": {
+      "title": "A singularity without a vertical slope?",
+      "creator": "Kaiwen Jin",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In a model of two fluids in porous material, two positions on their boundary approach each other. The slopes stay bounded yet approach different values.",
+      "url": "https://hexagonmath.org/2612.08662v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The proposal assumes equal viscosities and zero surface tension. The author credits GPT-6.3 Astra with the argument and numerical work. The submission to AIM 369 explicitly awaits independent verification."
+      ],
+      "related": [
+        "https://github.com/MColbrook/AIM/pull/283",
+        "https://github.com/MColbrook/AIM/blob/b2ec0fac559f532fc0ed04fce81deea0ce07c68b/problems/369-muskat-bounded-slope-continuation.md"
+      ]
+    },
+    "two-holes": {
+      "title": "What changes when the second electron goes missing?",
+      "creator": "Kou Misaki",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In a square-lattice Hubbard model, a second missing electron can cost a number of spin units proportional to the size of the lattice. The guaranteed fraction is tiny.",
+      "url": "https://hexagonmath.org/2612.08658v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The proposed deficit exceeds 10⁻¹²⁰ times the site count for even side lengths of at least four. Misaki credits Astra for the proof and Lean work and Gemini for drafting. I have not replayed it."
       ],
       "related": []
     }

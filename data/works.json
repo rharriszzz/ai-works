@@ -13929,5 +13929,280 @@
       }
     ],
     "feedback_key": "f7qeO5yoUMc"
+  },
+  {
+    "youtube_id": "NSmW249AP4U",
+    "url": "https://www.youtube.com/watch?v=NSmW249AP4U",
+    "title": "SIGTERM — NOTHING TO HIDE",
+    "short_title": "Nothing to Hide",
+    "creator": "SIGTERM",
+    "channel_url": "https://www.youtube.com/channel/UC0gY9ZBZkBTwxnmBJ1W57-w",
+    "published_utc": "2026-12-26",
+    "duration_seconds": 270,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-26",
+        "views": 333,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "surveillance",
+      "memory",
+      "privacy"
+    ],
+    "ai_participation": "SIGTERM credits Suno and AI image and video tools, with human direction and editing.",
+    "synopsis": "A bright seaside town has an endless supply of cameras. Claudia sees what happens when a rule changes after a perfectly ordinary Sunday has already been recorded.",
+    "why_watch": "Watch the group portrait turn into one tile among hundreds. Then look at the audience around Claudia.",
+    "warning": null,
+    "analyzed": [
+      "read the uploader’s description and inspected selected frames across the video"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and creator descriptions. No musical audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=NSmW249AP4U"
+    ],
+    "moments": [
+      {
+        "seconds": 57,
+        "label": "Umbrellas and watchful eyes"
+      },
+      {
+        "seconds": 111,
+        "label": "Cameras in the formal garden"
+      },
+      {
+        "seconds": 191,
+        "label": "A red light"
+      },
+      {
+        "seconds": 245,
+        "label": "The portrait"
+      },
+      {
+        "seconds": 254,
+        "label": "A mosaic of captured moments"
+      },
+      {
+        "seconds": 263,
+        "label": "Claudia and the cameras"
+      }
+    ],
+    "feedback_key": "NSmW249AP4U"
+  },
+  {
+    "youtube_id": "XQFMr0WlpnU",
+    "url": "https://www.youtube.com/watch?v=XQFMr0WlpnU",
+    "title": "Vai no Meu Lugar | Mandei a IA pra reunião (Doom Pop)",
+    "short_title": "Vai no Meu Lugar · Go in My Place",
+    "creator": "Danny Gomes",
+    "channel_url": "https://www.youtube.com/channel/UCXD4jTKeJqLWn0lSii_SyJQ",
+    "published_utc": "2026-12-26",
+    "duration_seconds": 149,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-26",
+        "views": 3,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Portuguese",
+      "work",
+      "meetings",
+      "automation",
+      "father"
+    ],
+    "ai_participation": "Danny Gomes credits Mureka 9.5 with the music and voice, and Motion Kit with the coded animation.",
+    "synopsis": "A developer buys time by giving an AI his favourite work. He still has spreadsheets. What if he sent the assistant to the meetings instead?",
+    "why_watch": "Look at the father’s foot as the frog jumps. Keep an eye on the calendar when the robot puts on a tie.",
+    "warning": null,
+    "analyzed": [
+      "read the uploader’s description and inspected selected frames across the video"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and creator descriptions. No musical audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=XQFMr0WlpnU"
+    ],
+    "moments": [
+      {
+        "seconds": 18,
+        "label": "Dad helps the frog jump"
+      },
+      {
+        "seconds": 62,
+        "label": "Training the stand-in"
+      },
+      {
+        "seconds": 119,
+        "label": "A tie for the robot"
+      },
+      {
+        "seconds": 139,
+        "label": "Back at the sofa"
+      }
+    ],
+    "feedback_key": "XQFMr0WlpnU"
+  },
+  {
+    "youtube_id": "l4hSVofFxnI",
+    "url": "https://www.youtube.com/watch?v=l4hSVofFxnI",
+    "title": "MOOD: you discover the guys in IT can beatbox 💻 #SLOPTheMusical",
+    "short_title": "Open the Context Window Wide · IT excerpt",
+    "creator": "AI SLOP: THE MUSICAL",
+    "channel_url": "https://www.youtube.com/channel/UC3ktHKLH9QtvV8NVjsabm4g",
+    "published_utc": "2026-12-26",
+    "duration_seconds": 73,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-26",
+        "views": 4,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "SLOP The Musical",
+      "automation",
+      "illustration",
+      "art"
+    ],
+    "ai_participation": "Barry Floore credits Suno for the instruments and voices, and lists the human and AI production roles in the description.",
+    "synopsis": "An IT sales pitch tries to turn an artist’s style into a production process. A new excerpt from SLOP The Musical.",
+    "why_watch": "The hooded twins appear at 0:18. Watch how the individual figures give way to lettering and a logo.",
+    "warning": null,
+    "analyzed": [
+      "read the uploader’s description and inspected selected frames across the video"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and creator descriptions. No musical audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=l4hSVofFxnI"
+    ],
+    "moments": [
+      {
+        "seconds": 18,
+        "label": "Meet the twins"
+      },
+      {
+        "seconds": 32,
+        "label": "The pitch"
+      },
+      {
+        "seconds": 54,
+        "label": "The artist’s brushes"
+      }
+    ],
+    "feedback_key": "l4hSVofFxnI"
+  },
+  {
+    "youtube_id": "nvl6wEZxiS8",
+    "url": "https://www.youtube.com/watch?v=nvl6wEZxiS8",
+    "title": "I Tested GPT-6.3 for Guitar Transcription - Here's the Result",
+    "short_title": "A guitarist tests transcription and builds a lesson",
+    "creator": "Danny Nagy Music | Nashville, Music & Video",
+    "channel_url": "https://www.youtube.com/channel/UCB80M2cTU0fAOdDeLmdnuzw",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 1183,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-26",
+        "views": 3656,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-music",
+      "ai-research",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "musician demonstration",
+    "musical_genre": null,
+    "themes": [
+      "guitar",
+      "interactive lessons",
+      "transcription",
+      "fingering",
+      "Codex",
+      "tablature"
+    ],
+    "ai_participation": "Danny Nagy describes using Codex. The title names GPT-6.3, while the interface at 6:42 reads “6.2 Sol High”. This leaves the model used at each step uncertain.",
+    "synopsis": "A guitarist records himself and makes a practice app. An upload test detects 81 notes for a 72-note exercise. A musician also needs the right string and fret.",
+    "why_watch": "Compare the analysis at 5:30, the second count at 6:42 and the controls at 9:24. The app’s animation and the performer’s hand are visible together.",
+    "warning": null,
+    "analyzed": [
+      "read the uploader’s description and inspected selected frames across the video"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected screens, video chapters and creator description. I did not compare the music, verify the transcription or run the app.",
+    "sources": [
+      "https://www.youtube.com/watch?v=nvl6wEZxiS8"
+    ],
+    "moments": [
+      {
+        "seconds": 134,
+        "label": "The source performance"
+      },
+      {
+        "seconds": 330,
+        "label": "Overtones and uncertainty about strings"
+      },
+      {
+        "seconds": 402,
+        "label": "81 detections for the 72-note drill"
+      },
+      {
+        "seconds": 434,
+        "label": "The player and the animated guitar"
+      },
+      {
+        "seconds": 564,
+        "label": "Loop and speed controls"
+      },
+      {
+        "seconds": 934,
+        "label": "Distinguishing speech and playing"
+      },
+      {
+        "seconds": 1052,
+        "label": "Chord chart"
+      },
+      {
+        "seconds": 1134,
+        "label": "MIDI export dialog"
+      }
+    ],
+    "feedback_key": "nvl6wEZxiS8"
   }
 ]

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can you leave the middle empty? · AI Works</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;max-width:950px;padding:24px clamp(14px,4vw,46px) 50px;background:#f8f6ed;color:#173338;font:17px/1.5 system-ui,sans-serif}
+header,footer,.line{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+header,footer{font-size:.92rem;padding:10px 0 16px;border-bottom:1px solid #c9d2c8}
+footer{border-bottom:0;border-top:1px solid #c9d2c8;padding-top:18px}a,summary{color:#006258}
+h1{font:normal clamp(2.2rem,5vw,3.6rem)/1.05 Georgia,serif;letter-spacing:-.04em;margin:29px 0 12px}
+p{max-width:69ch;margin:0 0 16px}.card{border-radius:18px;background:#fffef9;border:1px solid #cbd3cd;padding:clamp(12px,3vw,26px);margin:24px 0}
+label{font-size:1.2rem;font-weight:600}output{font-variant-numeric:tabular-nums}input{width:100%;margin:14px 0 20px;accent-color:#00746b;cursor:pointer}
+button{font:inherit;font-size:1rem;border:1px solid #71938c;border-radius:8px;padding:6px 12px;cursor:pointer;color:#155c54;background:white}
+button:hover{background:#e6f2ee}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{text-align:right;padding:6px 11px;border-bottom:1px solid #d7e0db}
+thead th{font-size:.92rem;font-weight:500}th:first-child{text-align:left}tbody th{font-weight:500}
+td svg{display:block;margin:auto}td:nth-child(2),th:nth-child(2){width:50px;text-align:center}
+tr:nth-child(4){background:#e2f3ee;color:#065850}tr:nth-child(5){background:#fce5d4;color:#853711}tr:nth-child(n+4) td:last-child{font-weight:750}
+#verdict{font:1.4rem/1.3 Georgia,serif;margin:20px 0 0}small{display:block;font-size:.87rem;color:#506664;margin-top:7px}
+details{margin:24px 0}summary{cursor:pointer;font-weight:650;margin-bottom:12px}
+@media(max-width:540px){body{font-size:16px}td,th{padding:6px 3px}td:nth-child(2),th:nth-child(2){width:34px}td svg{width:32px}.card{padding:12px}button{padding:6px 10px}}
+</style>
+<header><a href="../index.html#entry=horton-63">← Research calendar</a><span>Mathematics · December 26, 2026</span></header>
+<h1>Can you leave the middle empty?</h1>
+<p>Choose seven points so that each is a corner of a convex polygon. Now ask for something extra. Can you leave every other point outside?</p>
+<div class="card">
+<div class="line"><label for="size"><output id="n">63</output> points</label>
+<div><button data-n="8">8</button> <button data-n="30">30</button> <button data-n="63">63</button></div></div>
+<input id="size" type="range" min="7" max="63" value="63" aria-label="Number of points in the Horton set">
+<table><thead><tr><th colspan="2">Corners</th><th>Convex</th><th>Empty</th></tr></thead><tbody id="counts"></tbody></table>
+<div id="verdict" aria-live="polite"></div>
+<small>Counts for one Horton set of the chosen size. Each icon illustrates a shape. The calculation uses the coordinates described below.</small>
+</div>
+<p>In 1983, J. D. Horton found a way to make sets of any size with no empty convex heptagon. A new <a href="https://hexagonmath.org/2612.08635v1">one-page proof by C. M. Hong</a> revisits that construction. The proposed <a href="https://hexagonmath.org/2612.08083v1">63-point bound</a> allows points inside the polygon. Both results can hold at once.</p>
+<details><summary>How the points are placed and counted</summary>
+<p>Number the columns from zero. Put a smaller copy in the even columns, and a second copy in the odd columns. Lift the odd columns so high that their points lie above every line through two even points. Every even point also lies below every line through two odd ones. Repeat the split inside each copy, starting with single points at height zero.</p>
+<p>At each split with <i>n</i> columns, the lift is <i>n</i> times one more than the larger of the two original heights. All coordinate and orientation calculations here are exact integers.</p>
+<p>Every convex polygon has a unique leftmost and rightmost corner. Connect them with a straight line. Count the possible upper and lower chains separately, then pair them. A chain encloses a point on its side if one of its edges leaves a point between the edge and that dividing line.</p>
+<p>The <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/horton_counts.py">independent Python check</a> instead builds triangles from the leftmost corner. These computations check finite examples. The general result needs a proof.</p>
+</details>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/afternoon-2026-12-26.md">Afternoon report</a><a href="https://doi.org/10.4153/CMB-1983-077-8">Horton’s paper</a></footer>
+<script>
+'use strict';
+function heights(n){
+  if(n<=1)return n?[0]:[];
+  const a=heights(Math.ceil(n/2)),b=heights(Math.floor(n/2));
+  const lift=n*(1+Math.max(...a,...b));
+  return Array.from({length:n},(_,i)=>i%2?b[i>>1]+lift:a[i>>1]);
+}
+function polygons(n){
+  const h=heights(n), out=Array.from({length:8},()=>[0,0]);
+  const area=(a,b,c)=>(b-a)*(h[c]-h[a])-(c-a)*(h[b]-h[a]);
+  function chains(l,r,sign){
+    // Count by number of intermediate vertices, empty and unrestricted.
+    const total=[1,0,0,0,0,0], clear=total.slice(), candidates=[];
+    for(let t=l+1;t<r;t++)if(sign*area(l,r,t)>0)candidates.push(t);
+    const occupied=new Set();
+    for(const a of [l,...candidates]){
+      for(const b of [...candidates,r]){
+        if(a>=b)continue;
+        for(const c of candidates){
+          if(a<c&&c<b&&sign*area(a,b,c)<0){occupied.add(a*n+b);break}
+        }
+      }
+    }
+    function visit(a,b,depth,empty){
+      // The last edge must turn towards the opposite extreme.
+      if(sign*area(a,b,r)>=0)return;
+      total[depth]++;
+      if(empty&&!occupied.has(b*n+r))clear[depth]++;
+      if(depth===5)return;
+      for(const c of candidates){
+        if(c>b&&sign*area(a,b,c)<0)visit(b,c,depth+1,empty&&!occupied.has(b*n+c));
+      }
+    }
+    for(const b of candidates)visit(l,b,1,!occupied.has(l*n+b));
+    return [total,clear];
+  }
+  for(let l=0;l<n;l++)for(let r=l+2;r<n;r++){
+    const top=chains(l,r,1),bot=chains(l,r,-1);
+    for(let k=3;k<=7;k++)for(let i=0;i<=k-2;i++)for(let j=0;j<2;j++)
+      out[k][j]+=top[j][i]*bot[j][k-2-i];
+  }
+  return out;
+}
+function icon(k){
+  const points=Array.from({length:k},(_,i)=>{
+    const angle=2*Math.PI*i/k-Math.PI/2;
+    return [22+17*Math.cos(angle),22+17*Math.sin(angle)];
+  });
+  return '<svg aria-hidden="true" width="42" height="42" viewBox="0 0 44 44" fill="currentColor"><polygon fill="none" stroke="currentColor" stroke-width="1.3" points="'+points.join(' ')+'"/>'+
+    points.map(([x,y])=>'<circle cx="'+x+'" cy="'+y+'" r="2.3"/>').join('')+
+    (k===7?'<circle cx="20" cy="24" r="2.5"/>':'')+'</svg>';
+}
+const $=id=>document.getElementById(id), cache=new Map();
+function show(n){
+  if(!cache.has(n))cache.set(n,polygons(n));
+  const rows=cache.get(n);
+  $('n').textContent=n;$('size').value=n;
+  $('counts').innerHTML=rows.slice(3).map(([a,b],i)=>'<tr><th scope="row">'+(i+3)+'</th><td>'+icon(i+3)+'</td><td>'+a.toLocaleString('en-US')+'</td><td>'+b.toLocaleString('en-US')+'</td></tr>').join('');
+  $('verdict').textContent=rows[7][0]?'Every one of these heptagons encloses at least one other point.':'No seven points here form a convex heptagon. Try adding more points.';
+}
+$('size').oninput=e=>show(+e.target.value);
+document.querySelectorAll('button[data-n]').forEach(b=>b.onclick=()=>show(+b.dataset.n));
+show(63);
+</script>
+</html>

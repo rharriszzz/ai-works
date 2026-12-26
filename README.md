@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 26 afternoon · The official Fermat count and 28 million heptagons](reports/afternoon-2026-12-26.md)** · [Count the polygons](https://rharriszzz.github.io/ai-works/empty/) · [Three videos in 8:12](reports/afternoon-2026-12-26.md#three-videos-in-812) · [A guitarist checks his own playing](reports/afternoon-2026-12-26.md#a-guitarist-checks-his-own-playing)
+
 **[December 26 · Fourth or fortieth? A rhythm test, 63 points and two weddings](reports/morning-2026-12-26.md)** · [Compare 40 rhythms](https://rharriszzz.github.io/ai-works/drums/) · [Three videos in 12:59](reports/morning-2026-12-26.md#three-videos-in-1259) · [Two checks](tools/test_morning_26.py)
 
 **[December 25 · Sihun Lee tests GPT-6.3 Astra on music](reports/sihun-lee-2026-12-25.md)** · [AI for music](https://rharriszzz.github.io/ai-works/#subject=ai-music) · [Researcher evaluations](https://rharriszzz.github.io/ai-works/#search=Researcher+evaluations) · [The work log at 12:31](https://www.youtube.com/watch?v=A5dqJqYgR70&t=751s)
