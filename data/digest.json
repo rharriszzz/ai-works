@@ -2401,7 +2401,7 @@
         "local-euler"
       ],
       "notes": {
-        "flt-speedrun": "76, 77 and 82 merged. At 11:22 a.m. the judge confirmed a 77.318% reduction in checking cost on 83. The maintainer merged it at 11:23 a.m.",
+        "flt-speedrun": "76, 77 and 82 merged. Submission 83 passed with 77.318% fewer instructions at 11:22 a.m. The merge at 11:23 triggered a second check. The official count is pending.",
         "rh-proof-atlas": "126 people and 90 units out for review. Sixteen accepted approvals on twelve units, with four units reviewed twice.",
         "kirchhoff-string": "Version 2 now includes smooth bounded domains. Two follow-ups are from the same author.",
         "heptagon-65": "A later preprint proposes 63.",
@@ -7562,7 +7562,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "The competition now measures verification cost. AVSagents’ entry passed at 297 billion instructions, down 77.3%. Deicyde holds both byte records and Bortlesboat reached 584,736 source tokens.",
+      "summary": "The competition now measures verification cost. AVSagents’ entry used 77.3% fewer instructions in the first check. A second count is pending. Deicyde holds both byte records and Bortlesboat reached 584,736 source tokens.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7582,7 +7582,7 @@
         "December 24 night. Submissions 66 and 67 merged. The judge reports both kernel passes for each. At 10:23 p.m. Eastern the build for 68 had failed and 69 still awaited judgment. No local Fermat replay.",
         "December 25 morning. Checked the merges and both recorded kernel passes on 69, 70, the revised 68 and 71. Submission 72 is pending. No local Fermat replay.",
         "December 25 afternoon. Checked merge records and the judge’s Lean and con-ron results on 72, 73 and 74. No local kernel rerun. Entry 73 selected 1,472 shorter proofs and retained two old ones after timing problems.",
-        "December 26. Checked the merges for 76, 77 and 82 and the four passes reported by the judge on 83 at 11:22 a.m. New York. Entry 83 merged at 11:23 and credits Claude Opus 5.6. No local rerun."
+        "December 26. Checked the merges for 76, 77 and 82 and the four passes reported by the judge on 83 at 11:22 a.m. New York. Submission 83 credits Claude Opus 5.6. As of 11:26 the leaderboard showed entry 72 under verification after the merge. Only publication establishes a record. No local rerun."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7627,7 +7627,9 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/81",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/82",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/83",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/83#issuecomment-8097663113"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/83#issuecomment-8097663113",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/blob/fff41ca3c8279f35e2716212bc6c3c0872aa1bd9/RULES.md#L554-L563",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/51974847113"
       ]
     },
     "eto-bsd": {
