@@ -2360,6 +2360,57 @@
       "notes": {
         "A5dqJqYgR70": "Lee reports roughly 30–40 minutes per transcription in these trials. See the discussion from 10:36 for the limitations and the comparison with mathematics."
       }
+    },
+    {
+      "title": "Fourth or fortieth? A rhythm test, 63 points and two weddings",
+      "date": "2026-12-26",
+      "path": "reports/morning-2026-12-26.md",
+      "recommendations": [
+        "UHDPdKyMsoU",
+        "RVl9LNceSa0",
+        "nuW5sDIi-CE"
+      ],
+      "route": [
+        "UHDPdKyMsoU",
+        "RVl9LNceSa0",
+        "nuW5sDIi-CE"
+      ],
+      "updates": [
+        "heptagon-63",
+        "drum-ranks",
+        "two-inspiral",
+        "magic-finite",
+        "triple-ranks",
+        "flt-speedrun",
+        "rh-proof-atlas",
+        "kirchhoff-string"
+      ],
+      "leads": [
+        "prescribed-flow",
+        "f7qeO5yoUMc"
+      ],
+      "readings": [
+        "survey-247"
+      ],
+      "references": [
+        "heptagon-65",
+        "A5dqJqYgR70",
+        "eim-sonnet",
+        "h-dibaryon",
+        "bsd-sutherland",
+        "local-euler"
+      ],
+      "notes": {
+        "flt-speedrun": "76, 77 and 82 merged. At 11:22 a.m. the judge confirmed a 77.318% reduction in checking cost on 83. The maintainer merged it at 11:23 a.m.",
+        "rh-proof-atlas": "126 people and 90 units out for review. Sixteen accepted approvals on twelve units, with four units reviewed twice.",
+        "kirchhoff-string": "Version 2 now includes smooth bounded domains. Two follow-ups are from the same author.",
+        "heptagon-65": "A later preprint proposes 63.",
+        "A5dqJqYgR70": "Compare transcription with the new evaluation of perceived rhythmic complexity.",
+        "eim-sonnet": "Two musical interpretations of the wedding. No newer account of the daughter models found.",
+        "h-dibaryon": "Still version one. I found no independent confirmation.",
+        "bsd-sutherland": "MIT still reports 48 checks passed for the weak BSD package.",
+        "local-euler": "I found no independent verification of the recent claim."
+      }
     }
   ],
   "items": {
@@ -7511,7 +7562,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Sutherland holds the records at 35,111,861 bytes from the axioms and 13,810,345 above Mathlib. Deicyde brought the source down to 590,266 tokens.",
+      "summary": "The competition now measures verification cost. AVSagents’ entry passed at 297 billion instructions, down 77.3%. Deicyde holds both byte records and Bortlesboat reached 584,736 source tokens.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7530,7 +7581,8 @@
         "December 24 evening. Submission 65 saved 764 tokens. Both canonical sizes equal those for submission 62. Verified the merge and both recorded passes without a local Fermat replay.",
         "December 24 night. Submissions 66 and 67 merged. The judge reports both kernel passes for each. At 10:23 p.m. Eastern the build for 68 had failed and 69 still awaited judgment. No local Fermat replay.",
         "December 25 morning. Checked the merges and both recorded kernel passes on 69, 70, the revised 68 and 71. Submission 72 is pending. No local Fermat replay.",
-        "December 25 afternoon. Checked merge records and the judge’s Lean and con-ron results on 72, 73 and 74. No local kernel rerun. Entry 73 selected 1,472 shorter proofs and retained two old ones after timing problems."
+        "December 25 afternoon. Checked merge records and the judge’s Lean and con-ron results on 72, 73 and 74. No local kernel rerun. Entry 73 selected 1,472 shorter proofs and retained two old ones after timing problems.",
+        "December 26. Checked the merges for 76, 77 and 82 and the four passes reported by the judge on 83 at 11:22 a.m. New York. Entry 83 merged at 11:23 and credits Claude Opus 5.6. No local rerun."
       ],
       "related": [
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
@@ -7569,7 +7621,13 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/72",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/72#issuecomment-8070573556",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/73#issuecomment-8075663482",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/74#issuecomment-8076021641"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/74#issuecomment-8076021641",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/76",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/77",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/81",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/82",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/83",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/83#issuecomment-8097663113"
       ]
     },
     "eto-bsd": {
@@ -8182,7 +8240,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "120 participants, 83 units out for review. Fourteen approvals now cover 11 units. Three of the 803 units have two approvals.",
+      "summary": "126 participants and 90 units out for review. Sixteen accepted approvals cover twelve units. Four of the 803 units have two approvals.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8192,7 +8250,8 @@
         "December 24 afternoon. Counted the twelve records through issue 14. Haukkanen and Mathur checked arguments in the notes with specified facts assumed. The separate list of work out for review contains 63 units.",
         "December 24 evening. Compared the assignment file and review register with the afternoon version. One more unit was assigned and the people count is new. No additional approval.",
         "December 24 night. At 6:30 p.m. Eastern the assignment file gained six people and five units. The approval count stayed put.",
-        "December 25 afternoon. Bellam checked the sieve system against the notes and Lean. Higuchi approved the congruence subgroups unit and examined selected applications. The Atlas now refers unresolved disagreements between two specialists to a third."
+        "December 25 afternoon. Bellam checked the sieve system against the notes and Lean. Higuchi approved the congruence subgroups unit and examined selected applications. The Atlas now refers unresolved disagreements between two specialists to a third.",
+        "December 26. The Hecke operators unit received its first approval. A second reader of the matrix norm unit identified reversed index sets in a remark. The note was corrected."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/401bc192d7bebfc79831d718eeb918227648528a/reviews",
@@ -8211,7 +8270,11 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/15",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/16",
         "https://github.com/ahmadhassant/riemann-proof-atlas/commit/f34a17128c4ce07628dfb1d297e86dd26fd4d419",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/74f0c1794a438e10c494442432bb988373b08108/data/out-for-review.json"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/74f0c1794a438e10c494442432bb988373b08108/data/out-for-review.json",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/17",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/18",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/commit/9debb8880ef43f97e5c3be314a9ff8a01cc32a12",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/1264e6ed98f82c322172629a9aaeb663f665b39c/data/out-for-review.json"
       ]
     },
     "factorial-families": {
@@ -9848,9 +9911,14 @@
       "published": "2026-12-25",
       "dateLabel": "Hexagon date",
       "evidence": [
-        "Theorem 1 concerns the unforced Kirchhoff equation. The author credits Codex, reports Lean proofs and declares no human understanding. I checked the statement and scope only."
+        "Theorem 1 concerns the unforced Kirchhoff equation. The author credits Codex, reports Lean proofs and declares no human understanding. I checked the statement and scope only.",
+        "The December 25 revision extends the claimed result to smooth bounded domains. Xu reports formal checks. The later string papers are by the same author."
       ],
-      "related": []
+      "related": [
+        "https://hexagonmath.org/2612.07938v2",
+        "https://hexagonmath.org/2612.08138v1",
+        "https://hexagonmath.org/2612.08280v1"
+      ]
     },
     "rainbow-triangles": {
       "title": "Maximizing triangles with three different edge colours",
@@ -9866,6 +9934,146 @@
       "dateLabel": "Hexagon date",
       "evidence": [
         "The contributor credits GPT-6.3 Astra Pro and reports limited understanding. The general computer-assisted proof awaits review."
+      ],
+      "related": []
+    },
+    "heptagon-63": {
+      "title": "Every 63 points? A new heptagon bound",
+      "creator": "Mack Grenfell and eight coauthors",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The team proposes lowering the guarantee from 65 to 63 points in the plane, no three in a line. Three views of the same points have to agree.",
+      "url": "https://hexagonmath.org/2612.08083v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The authors report 98 new unsatisfiable formulas in addition to 230 earlier ones. I checked the dependencies and the team’s account of its checks. No human check of the argument is reported."
+      ],
+      "related": [
+        "https://github.com/macklpgr/convex-heptagon-63",
+        "https://hexagonmath.org/2612.07931v1"
+      ]
+    },
+    "drum-ranks": {
+      "title": "The drum pattern ranked fourth and fortieth",
+      "creator": "Jakub F. Juranek",
+      "categories": [
+        "ai-music",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "How complex does a rhythm sound? Audiobox gave its highest production complexity score to a pattern listeners placed fourth from the simple end. Explore all 40.",
+      "url": "https://arxiv.org/abs/2612.41032",
+      "published": "2026-12-24",
+      "dateLabel": "Submitted",
+      "evidence": [
+        "I recomputed both rankings and their Spearman correlation of 0.287 from the displayed notebook scores. These compare different tasks. The reported confidence interval includes zero. No audio or inference run was needed."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.24479972",
+        "https://github.com/J4K8B/ldp-audiobox-aesthetics/tree/v1.0.0"
+      ],
+      "tags": [
+        "Researcher evaluations",
+        "Audiobox",
+        "syncopation",
+        "drums"
+      ]
+    },
+    "two-inspiral": {
+      "title": "Two bodies spiral inward in an exact solution",
+      "creator": "Nth Research Collective and Ian D’Ambrosio",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed solution to Einstein’s equations follows two widely separated bodies while gravitational waves carry energy away. A thin cloud of matter around each body makes the construction possible.",
+      "url": "https://hexagonmath.org/2612.08236v1",
+      "published": "2026-12-25",
+      "dateLabel": "Manuscript date",
+      "evidence": [
+        "The paper allows prescribed finite shrinkage from sufficiently wide initial orbits. The matter has no specified evolution law. Pure vacuum and merger remain outside the result. The authors credit Beyond. I checked the statement and caveats."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.25647406",
+        "https://nthresearch.org/papers/"
+      ]
+    },
+    "magic-finite": {
+      "title": "Nine different squares in a magic square",
+      "creator": "Antoine Lavault",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed Lean proof leaves only finitely many essentially different 3 × 3 magic squares of distinct rational squares. There could still be none.",
+      "url": "https://hexagonmath.org/2612.08411v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The author connects earlier work to a fixed revision of abc-lean. The replay table separates the newly checked modules from dependencies compiled from source. I did not rerun Lean or audit those dependencies."
+      ],
+      "related": []
+    },
+    "triple-ranks": {
+      "title": "Eighteen rankings, ten objects and 720 tests",
+      "creator": "Xianran Ba",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Each pair splits nine ways each. How nearly can every ordering of every triple appear exactly three times? This construction hits 696 targets.",
+      "url": "https://hexagonmath.org/2612.08492v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "Independently counted all pairs and triples in the published example. The sum of squared errors is 24. I did not rerun the search for a smaller value. The author credits Codex and DeepSeek."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_morning_26.py"
+      ]
+    },
+    "survey-247": {
+      "title": "Who gets a vote for consciousness?",
+      "creator": "Claudia Passos-Ferreira and David J. Chalmers",
+      "categories": [
+        "ai-society",
+        "science"
+      ],
+      "format": "Survey",
+      "summary": "Fourteen of 247 respondents selected present AI systems and 97 selected future AI systems. A new Claudia video uses this 2025 survey as a telephone call.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13225253/",
+      "published": "2026-06-01",
+      "dateLabel": "Published online",
+      "evidence": [
+        "Checked Table 10 against the video description. Respondents could select multiple groups. The votes express views held at two conferences in 2025."
+      ],
+      "related": [
+        "https://doi.org/10.1093/nc/niag014"
+      ]
+    },
+    "prescribed-flow": {
+      "title": "Where a fluid might become singular",
+      "creator": "Dave Goel",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "If the required Alpöge–Buckmaster profile exists, Goel proposes picking in advance any finite nonempty set of interior points where a flow first breaks down, even with stationary walls.",
+      "url": "https://hexagonmath.org/2612.08302v1",
+      "published": "2026-12-26",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The profile is a hypothesis. Goel credits AI assistance and applies earlier work by other authors. This is not a new claim from Alpöge."
       ],
       "related": []
     }

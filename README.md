@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 26 · Fourth or fortieth? A rhythm test, 63 points and two weddings](reports/morning-2026-12-26.md)** · [Compare 40 rhythms](https://rharriszzz.github.io/ai-works/drums/) · [Three videos in 12:59](reports/morning-2026-12-26.md#three-videos-in-1259) · [Two checks](tools/test_morning_26.py)
+
 **[December 25 · Sihun Lee tests GPT-6.3 Astra on music](reports/sihun-lee-2026-12-25.md)** · [AI for music](https://rharriszzz.github.io/ai-works/#subject=ai-music) · [Researcher evaluations](https://rharriszzz.github.io/ai-works/#search=Researcher+evaluations) · [The work log at 12:31](https://www.youtube.com/watch?v=A5dqJqYgR70&t=751s)
 
 **[Christmas afternoon · 65 points, 74 million routes and a painting that changed](reports/afternoon-2026-12-25.md)** · [Explore four pegs](https://rharriszzz.github.io/ai-works/hanoi/) · [Five triangles](tools/heron_five.py) · [Three videos in 9:49](reports/afternoon-2026-12-25.md#three-videos-in-949)

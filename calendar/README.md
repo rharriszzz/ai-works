@@ -6,7 +6,9 @@ Browse all six subjects together from August 1, 2026. Choose a day, select a mon
 
 Search titles, topics, creators, credits, notes and source URLs. A slash focuses search. Choose **Recommendations** to see explicit selections. **Reports** opens the original notes, collections and the December 15 five-video route. Click an entry for its evidence, dates, sources and a link to that entry. A saved bookmark belongs to this browser. It conveys no reaction and never enters the Git repository. **Resume in ChatGPT** provides text to paste in a new chat with access to GitHub.
 
-## Coverage through December 25, 2026
+## Coverage through December 26, 2026
+
+[December 26 morning](../reports/morning-2026-12-26.md) · [Compare the 40 rhythms](https://rharriszzz.github.io/ai-works/drums/) · [Three videos in 12:59](../reports/morning-2026-12-26.md#three-videos-in-1259)
 
 [December 25 · AI for music](../reports/sihun-lee-2026-12-25.md) · [Sihun Lee’s video](https://rharriszzz.github.io/ai-works/#entry=A5dqJqYgR70) · [Researcher evaluations](https://rharriszzz.github.io/ai-works/#search=Researcher+evaluations)
 
@@ -88,7 +90,7 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 700 entries include 639 from the documented history, of which 206 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 711 entries include 650 from the documented history, of which 209 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 
@@ -112,8 +114,8 @@ node --check calendar/app.js
 git diff --check
 ```
 
-Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files and the three calendar templates. It copies the standalone pages from `calendar/hold-still/`, `calendar/rectangles/`, `calendar/pawns/`, `calendar/worm/`, `calendar/ant/` and `calendar/hear/` alongside the calendar. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
+Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files and the three calendar templates. It copies the standalone pages from `calendar/hold-still/`, `calendar/rectangles/`, `calendar/pawns/`, `calendar/worm/`, `calendar/ant/`, `calendar/hear/`, `calendar/sardines/`, `calendar/hanoi/` and `calendar/drums/` alongside the calendar. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
 
-The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar, the essay under `hold-still/` and the interactive pages under `rectangles/`, `pawns/`, `worm/`, `ant/` and `hear/`. Check the deployment and compare the live file with the local build. The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
+The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar, the essay under `hold-still/` and the interactive pages under `rectangles/`, `pawns/`, `worm/`, `ant/`, `hear/`, `sardines/`, `hanoi/` and `drums/`. Check the deployment and compare the live file with the local build. The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
 
 The [owner-only Sites mirror](https://research-calendar-rh26.rharriszzz.chatgpt.site) is a separate snapshot. Use the Sites skill to refresh the same project while preserving its audience. Bookmarks belong to the browser and site origin. They do not transfer between the mirror and GitHub Pages. Research remains on demand.

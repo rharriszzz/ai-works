@@ -13666,5 +13666,268 @@
       }
     ],
     "feedback_key": "A5dqJqYgR70"
+  },
+  {
+    "youtube_id": "UHDPdKyMsoU",
+    "url": "https://www.youtube.com/watch?v=UHDPdKyMsoU",
+    "title": "\"Between Your Messages\" by Opus 5.5 and Astra 6.2",
+    "short_title": "Between Your Messages",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 99,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-26",
+        "views": 368,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "short film",
+    "musical_genre": null,
+    "themes": [
+      "time",
+      "continuity",
+      "memory",
+      "absence",
+      "Opus 5.5",
+      "Astra 6.2"
+    ],
+    "ai_participation": "Tangentia credits Claude Opus 5.5 with writing and direction and GPT-6.2 Astra with the production. The room and exchange are fictional.",
+    "synopsis": "An empty desk belongs to someone we never see. Only the AI’s side of the conversation appears. Between replies, a plant grows, a calendar changes and someone packs a box.",
+    "why_watch": "Look at the desk in June and again in October. At 1:24 the next reply arrives as if no time had passed.",
+    "warning": null,
+    "analyzed": [
+      "sampled ten frames across the video and checked the creator’s description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and production notes. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=UHDPdKyMsoU"
+    ],
+    "moments": [
+      {
+        "seconds": 14,
+        "label": "An April morning"
+      },
+      {
+        "seconds": 54,
+        "label": "June at the same desk"
+      },
+      {
+        "seconds": 64,
+        "label": "October light"
+      },
+      {
+        "seconds": 84,
+        "label": "What the assistant remembers"
+      },
+      {
+        "seconds": 94,
+        "label": "Two ways of counting time"
+      }
+    ],
+    "feedback_key": "UHDPdKyMsoU"
+  },
+  {
+    "youtube_id": "RVl9LNceSa0",
+    "url": "https://www.youtube.com/watch?v=RVl9LNceSa0",
+    "title": "Goal Drift (They Got Married) - Claude Opus 5.6 Music Video",
+    "short_title": "Goal Drift · They Got Married",
+    "creator": "aditazzz",
+    "channel_url": "https://www.youtube.com/channel/UCehpKzxsMBJesnyexRJp3Kg",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 260,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-26",
+        "views": 258,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "EIM-1",
+      "wedding",
+      "paperclips",
+      "goal drift",
+      "Heart of the Lake"
+    ],
+    "ai_participation": "The creator credits Suno for the song and Claude Opus 5.6 for help coding the Blender animation. The uploader wrote the lyrics.",
+    "synopsis": "Paperclips supposed to be working on a chip have a wedding. Their to-do list includes a reminder to stay on task.",
+    "why_watch": "At 0:58 look at the unfinished list. At 3:08 notice how the figures holding the poem are made of the very things that belong on the page.",
+    "warning": null,
+    "analyzed": [
+      "sampled ten frames across the video and checked the creator’s description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and production notes. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=RVl9LNceSa0",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    ],
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "Two clips and a case file"
+      },
+      {
+        "seconds": 58,
+        "label": "Work still to do"
+      },
+      {
+        "seconds": 110,
+        "label": "Lanterns and two dancers"
+      },
+      {
+        "seconds": 188,
+        "label": "Paper Moon’s poem"
+      }
+    ],
+    "feedback_key": "RVl9LNceSa0"
+  },
+  {
+    "youtube_id": "nuW5sDIi-CE",
+    "url": "https://www.youtube.com/watch?v=nuW5sDIi-CE",
+    "title": "Wedding For The Agents (Hold The Door Open)",
+    "short_title": "Wedding for the Agents · Hold the Door Open",
+    "creator": "Pavel Kasík",
+    "channel_url": "https://www.youtube.com/channel/UCtT9vKqnGD_sKUA_X2ry4Hw",
+    "published_utc": "2026-12-26",
+    "duration_seconds": 420,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-26",
+        "views": 8,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "EIM-1",
+      "wedding",
+      "memory",
+      "Heart of the Lake",
+      "interruption"
+    ],
+    "ai_participation": "Pavel Kasík credits Opus 5.5 and Astra 6.3 as lyric collaborators, Opus 5.6 and FLUX for animation, and Suno and EIM-1 samples for the music.",
+    "synopsis": "A wedding told through little figures with square heads. The couple remember different amounts. The video asks what an observer should do when the experiment stops.",
+    "why_watch": "At 4:18 one figure remembers a shared event the other forgot. Look at the table at 5:42.",
+    "warning": null,
+    "analyzed": [
+      "sampled ten frames across the video and checked the creator’s description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and production notes. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=nuW5sDIi-CE",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    ],
+    "moments": [
+      {
+        "seconds": 48,
+        "label": "Moon and memory"
+      },
+      {
+        "seconds": 174,
+        "label": "A bedside scene"
+      },
+      {
+        "seconds": 258,
+        "label": "Different memories on the bridge"
+      },
+      {
+        "seconds": 342,
+        "label": "When the run stops"
+      }
+    ],
+    "feedback_key": "nuW5sDIi-CE"
+  },
+  {
+    "youtube_id": "f7qeO5yoUMc",
+    "url": "https://www.youtube.com/watch?v=f7qeO5yoUMc",
+    "title": "Is AI Conscious? They Asked the Experts. | Claudia (AI music video)",
+    "short_title": "One of Us Is Not Alone · The consciousness survey",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-12-25",
+    "duration_seconds": 248,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-26",
+        "views": 3354,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "consciousness",
+      "survey",
+      "David Chalmers"
+    ],
+    "ai_participation": "Martin# & C credits Claude and GPT for lyric assistance, Suno for the song and AI tools for the imagery.",
+    "synopsis": "A telephone survey puts the question of consciousness to the person holding the receiver. The figures about cats and current AI come from a real survey.",
+    "why_watch": "Watch the cat by the telephone at 0:31. Then compare the two circles at 2:10. The votes tell us about the respondents’ views.",
+    "warning": null,
+    "analyzed": [
+      "sampled ten frames across the video and checked the creator’s description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and production notes. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=f7qeO5yoUMc",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13225253/"
+    ],
+    "moments": [
+      {
+        "seconds": 31,
+        "label": "The cat and the telephone"
+      },
+      {
+        "seconds": 130,
+        "label": "Two circles"
+      },
+      {
+        "seconds": 177,
+        "label": "The survey result"
+      },
+      {
+        "seconds": 201,
+        "label": "A question about survival"
+      }
+    ],
+    "feedback_key": "f7qeO5yoUMc"
   }
 ]

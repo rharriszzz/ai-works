@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 26 · Fourth or fortieth? A rhythm test, 63 points and two weddings](reports/morning-2026-12-26.md)** · [Compare 40 rhythms](https://rharriszzz.github.io/ai-works/drums/) · [Three videos in 12:59](reports/morning-2026-12-26.md#three-videos-in-1259) · [Two checks](tools/test_morning_26.py)
+
 **[December 25 · Sihun Lee tests GPT-6.3 Astra on music](reports/sihun-lee-2026-12-25.md)** · [AI for music](https://rharriszzz.github.io/ai-works/#subject=ai-music) · [Researcher evaluations](https://rharriszzz.github.io/ai-works/#search=Researcher+evaluations) · [The work log at 12:31](https://www.youtube.com/watch?v=A5dqJqYgR70&t=751s)
 
 **[Christmas afternoon · 65 points, 74 million routes and a painting that changed](reports/afternoon-2026-12-25.md)** · [Explore four pegs](https://rharriszzz.github.io/ai-works/hanoi/) · [Five triangles](tools/heron_five.py) · [Three videos in 9:49](reports/afternoon-2026-12-25.md#three-videos-in-949)
@@ -82,7 +84,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 639 entries on 52 documented days through December 25. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 650 entries on 53 documented days through December 26. Treat the 61 retrospective selections as new December research. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -92,7 +94,7 @@ The [Sawhney and Sellke interview](reports/sawhney-sellke-2026-12-20.md) is a Se
 
 The latest [physics note](reports/physics-2026-12-22.md) pairs Hossenfelder’s December 22 video with the November 5 spin experiment. Check for a revision, independent replication or critique of the analysis. Science covers current experimental and theoretical physics regardless of AI involvement. Use the broader [feed list](METHOD.md#checking-for-new-work) and check the paper behind a new explanation even if the original falls outside the feed window.
 
-For “anything new?” include [AI for music](reports/sihun-lee-2026-12-25.md) and look for hands-on evaluations by researchers across all fields. Check Sihun Lee and the audio feeds for independent timing, accuracy and usability tests. Use the [Christmas afternoon report](reports/afternoon-2026-12-25.md) as the last general scan. Check Fermat after 74, Riemann reviews after 16, the 65-point heptagon claim, J-PARC E42 follow-up and outside review of the Euler and Kirchhoff claims. The newest close reading to try is the change of speaker in Pentimento.
+For “anything new?” include [AI for music](reports/sihun-lee-2026-12-25.md) and look for hands-on evaluations by researchers across all fields. Check Sihun Lee and the audio feeds for independent timing, accuracy and usability tests. Start with the [December 26 morning report](reports/morning-2026-12-26.md). Check Fermat after the merge of 83, Riemann reviews after 18, the proposed heptagon bound of 63, J-PARC E42 and outside reviews of the inspiral, Euler and Kirchhoff results. Compare memory in Between Your Messages and Wedding for the Agents. For music, look for a model deliberately trained to predict perceived rhythmic complexity.
 
 Earlier [Christmas morning](reports/morning-2026-12-25.md). The [daughter check](reports/daughter-counts-2026-12-25.md) counts full continuations and first poems separately.
 

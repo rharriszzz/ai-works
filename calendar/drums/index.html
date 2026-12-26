@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What makes a rhythm complex? · AI Works</title>
+<style>
+*{box-sizing:border-box}body{margin:0 auto;padding:22px 5% 48px;max-width:1180px;background:#faf8f2;color:#152e34;font:17px/1.5 system-ui,sans-serif}
+a{color:#006783;text-underline-offset:3px}header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.9rem}
+header{border-bottom:1px solid #c5d1cb;padding-bottom:12px}h1,h2{font:normal clamp(2rem,5.1vw,3.6rem)/1.1 Georgia,serif;margin:26px 0 10px;letter-spacing:-.03em}
+h2{font-size:2rem;margin-top:10px}p{margin:0 0 16px;max-width:76ch}
+main{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:clamp(20px,4vw,54px);margin:22px 0}
+figure{margin:0;background:white;border-radius:18px;border:1px solid #d5dfda;padding:12px}svg{width:100%;display:block;touch-action:manipulation;cursor:crosshair}
+figcaption,small,footer{font-size:.9rem;color:#40575b}figcaption{text-align:center}
+.tag{letter-spacing:.11em;font-weight:700;font-size:.8rem;color:#855012}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:space-between}output{font-size:1.45rem;font-weight:650;font-variant-numeric:tabular-nums}
+progress{display:block;width:100%;height:13px;margin:4px 0 13px;accent-color:#00746c}#machine{accent-color:#b9501d}
+button,select{color:#075958;font:inherit;font-size:.95rem;background:white;padding:9px;border:1px solid #8ba9a6;border-radius:9px;cursor:pointer}
+button:hover{background:#e1f2ee}select{max-width:100%}button:focus-visible,select:focus-visible{outline:3px solid #a45814}
+.controls{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin:17px 0}#gap{font-size:1.12rem;margin:20px 0}
+footer{margin-top:24px;border-top:1px solid #c5d1cb;padding-top:16px}summary{cursor:pointer;font-weight:600;color:#006783}details p{margin-top:12px}
+@media(max-width:760px){body{padding:14px 4%}main{grid-template-columns:1fr;gap:16px}figure{padding:6px 6px 12px}svg{max-height:50vh}h2{font-size:1.7rem}#gap{margin:10px 0}.controls{margin:12px 0}}
+</style>
+<header><a href="../index.html#entry=drum-ranks">← Research calendar</a><span>AI for music · December 26, 2026</span></header>
+<h1>What makes a rhythm complex?</h1>
+<p>Listeners ranked 40 drum patterns. Meta’s Audiobox scored the same recordings for production complexity. Each dot is one pattern. The dashed line shows where the two rankings would agree.</p>
+<main>
+<figure>
+<svg viewBox="0 0 460 430" id="plot" role="img" aria-label="Listeners’ ranks run from left to right and Audiobox ranks from bottom to top. Choose any pattern using the menu for exact values."></svg>
+<figcaption>Choose a dot or a pattern. Higher means more complex.</figcaption>
+</figure>
+<section>
+<div class="tag">LUCERNE DRUM PATTERNS</div>
+<div class="controls"><select id="pick" aria-label="Drum pattern in order of listener rank"></select><button id="prev" aria-label="Previous pattern">←</button><button id="next" aria-label="Next pattern">→</button></div>
+<div aria-live="polite">
+<div class="row">Listeners <output id="humanRank"></output></div><progress id="human" max="40" aria-label="Listener rank"></progress>
+<div class="row">Audiobox <output id="modelRank"></output></div><progress id="machine" max="40" aria-label="Model rank"></progress>
+<p id="gap"></p>
+</div>
+<div class="controls"><button id="largest">Biggest gap</button><button id="reverse">Biggest gap the other way</button></div>
+<h2>Two kinds of complexity</h2>
+<p>The listeners’ ratings tracked syncopation closely. The model’s scores went up with the number of sounds starting. A rhythm can put a few beats in unexpected places.</p>
+<small>Across all 40 patterns, the rank correlation is <b id="rho"></b>. The study found too little evidence to conclude how strongly these measures agree.</small>
+</section>
+</main>
+<details><summary>How to read the comparison</summary>
+<p>The human scores come from 220 participants in an earlier study. The model scores use the WAV recordings. The chart ranks each set separately from 1 to 40, using the published values rounded to three decimals. No ranks are tied. The two tasks differ, so a gap needn’t mean that either rating is wrong.</p>
+<p>Jakub F. Juranek reports a 95% confidence interval of −0.03 to +0.55 for Spearman’s correlation. The results concern these drum patterns and this model. The chart uses numerical scores only.</p></details>
+<footer><a href="https://arxiv.org/abs/2612.41032">Juranek’s preprint</a><a href="https://doi.org/10.5281/zenodo.24479972">Published notebook, v1.0.0</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2026-12-26.md">Morning report</a></footer>
+<script type="application/json" id="scores">[["32_JohR_3",3.342,3.078],["07_FreJ_3",1.21,2.743],["23_ModJ_5",2.752,3.186],["28_GroD_5",3.13,2.895],["17_PhiS_5",2.189,2.934],["36_WilB_3",3.564,3.19],["31_GarD_5",3.314,3.0],["04_JohR_2",0.573,3.941],["24_ChaD_5",3.051,2.94],["03_GroD_3",0.476,2.744],["38_FreJ_4",3.902,2.881],["14_BroG_5",1.951,3.54],["02_JacA_2",0.408,2.633],["33_SteB_1",3.36,3.254],["29_JorS_3",3.263,3.159],["26_ModJ_3",3.08,3.242],["27_PeaN_2",3.12,2.948],["01_TayR_2",0.4,3.317],["40_MarB_4",4.701,3.553],["25_SteB_4",3.052,3.364],["12_McKD_3",1.859,3.424],["18_CopS_1",2.216,2.912],["30_RobJ_1",3.3,3.798],["08_RobJ_3",1.23,2.933],["37_StuC_4",3.763,2.771],["15_FreJ_5",2.091,3.352],["13_PeaN_4",1.902,3.445],["20_GadJ_1",2.511,3.384],["22_HakO_2",2.586,3.088],["21_BroG_4",2.53,3.378],["16_StaJ_4",2.151,3.045],["35_DeiA_3",3.464,3.688],["39_PurB_5",4.394,3.524],["11_NelP_5",1.632,2.894],["05_JorS_2",0.784,2.973],["10_McKD_2",1.415,3.366],["06_BonJ_5",1.182,2.661],["09_HakO_3",1.263,2.674],["34_ErrG_1",3.447,3.663],["19_YouE_5",2.413,3.126]]</script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const rows=JSON.parse($('scores').textContent).sort((a,b)=>a[1]-b[1]);
+const ranks=rows.map(([id,h,m],i)=>({id,x:i+1,y:1+rows.filter(r=>r[2]<m).length}));
+const gap=d=>d.y-d.x;
+const n=ranks.length;
+$('rho').textContent=(1-6*ranks.reduce((s,d)=>s+gap(d)**2,0)/(n*(n*n-1))).toFixed(3);
+const x=a=>62+(a-1)*9.4, y=a=>385-(a-1)*9.4;
+const plot=$('plot'), menu=$('pick');
+let base='<g font-size="15" fill="#26414a" text-anchor="middle">';
+for(const t of [1,10,20,30,40]){
+  base+='<path stroke="#dde6e4" d="M62 '+y(t)+'H429 M'+x(t)+' 19V385"/>'+
+    '<text x="'+x(t)+'" y="404">'+t+'</text><text x="44" y="'+(y(t)+5)+'">'+t+'</text>';
+}
+base+='<text x="244" y="426">Listener rank →</text><text transform="translate(17 202) rotate(-90)">Audiobox rank →</text></g>'+
+  '<path stroke="#7a918e" stroke-width="1.8" stroke-dasharray="5 5" d="M62 385L429 19"/>';
+for(const d of ranks){
+  menu.add(new Option(d.id,d.id));
+  base+='<circle cx="'+x(d.x)+'" cy="'+y(d.y)+'" r="5.6" fill="#006f74" stroke="white"><title>'+d.id+' · '+d.x+' vs '+d.y+'</title></circle>';
+}
+function show(d){
+  menu.value=d.id;
+  $('human').value=d.x;$('humanRank').textContent=d.x+' / '+n;
+  $('machine').value=d.y;$('modelRank').textContent=d.y+' / '+n;
+  const diff=Math.abs(gap(d));
+  $('gap').textContent=diff?'Audiobox ranks this pattern '+diff+(diff===1?' place':' places')+(gap(d)>0?' higher.':' lower.'):'The ranks agree.';
+  plot.innerHTML=base+'<path fill="none" stroke="#b9501d" stroke-dasharray="3 3" d="M62 '+y(d.y)+'H'+x(d.x)+'V385"/>'+
+    '<circle cx="'+x(d.x)+'" cy="'+y(d.y)+'" r="8" fill="#bc4414" stroke="white" stroke-width="2"/>';
+}
+plot.onclick=e=>{
+  const p=new DOMPoint(e.clientX,e.clientY).matrixTransform(plot.getScreenCTM().inverse());
+  const dist=d=>Math.hypot(p.x-x(d.x),p.y-y(d.y));
+  show(ranks.reduce((a,b)=>dist(a)<dist(b)?a:b));
+};
+menu.onchange=()=>show(ranks[menu.selectedIndex]);
+$('prev').onclick=()=>show(ranks[(menu.selectedIndex+n-1)%n]);
+$('next').onclick=()=>show(ranks[(menu.selectedIndex+1)%n]);
+$('largest').onclick=()=>show(ranks.reduce((a,b)=>gap(a)>gap(b)?a:b));
+$('reverse').onclick=()=>show(ranks.reduce((a,b)=>gap(a)<=gap(b)?a:b));
+$('largest').click();
+</script></html>
