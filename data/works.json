@@ -14744,5 +14744,98 @@
       }
     ],
     "feedback_key": "3M4Hnus-lgU"
+  },
+  {
+    "youtube_id": "aD52v6hl9Ro",
+    "url": "https://www.youtube.com/watch?v=aD52v6hl9Ro",
+    "title": "The Most Extraordinary Year in Mathematical History",
+    "short_title": "2026 in mathematics · A year in review",
+    "creator": "Ellie Sleightholm",
+    "channel_url": "https://www.youtube.com/channel/UCylqgu2ojsCxojFpQogowOA",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 2694,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 21804,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "year in review",
+    "musical_genre": null,
+    "themes": [
+      "Year in review",
+      "2026 in math",
+      "Erdős",
+      "unit distance",
+      "sum-product conjecture",
+      "Fermat",
+      "Navier–Stokes",
+      "Levent Alpöge",
+      "Riemann hypothesis",
+      "Lean",
+      "proof verification",
+      "credit"
+    ],
+    "ai_participation": "Sleightholm examines AI-assisted mathematics and who deserves credit. She wrote, filmed and directed the review. Matilda Andrews animated and edited it.",
+    "synopsis": "Ellie Sleightholm opens a maths calendar looking for Riemann’s birthday. Month by month she follows what mathematicians could read, check and reuse as the results came in.",
+    "why_watch": "Pair 10:15 with 37:16. In May a new idea about distances helps four mathematicians tackle sums and products. By November, readers are working backwards from a Lean proof to explain the reasoning.",
+    "warning": null,
+    "analyzed": [
+      "sampled silent frames and checked English captions, chapter markers, the creator’s update and two papers"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and English captions. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=aD52v6hl9Ro",
+      "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+      "https://arxiv.org/abs/2605.28781",
+      "https://arxiv.org/abs/2610.08144",
+      "https://alpo.ge/remark.pdf",
+      "https://github.com/ahmadhassant/riemann-proof-atlas"
+    ],
+    "moments": [
+      {
+        "seconds": 468,
+        "label": "Counting pairs one unit apart"
+      },
+      {
+        "seconds": 615,
+        "label": "From distances to sums and products"
+      },
+      {
+        "seconds": 691,
+        "label": "Who gets credit?"
+      },
+      {
+        "seconds": 1413,
+        "label": "What the Fermat project leaves for others"
+      },
+      {
+        "seconds": 1448,
+        "label": "Does the written proof match the code?"
+      },
+      {
+        "seconds": 1942,
+        "label": "Navier–Stokes in two languages"
+      },
+      {
+        "seconds": 2130,
+        "label": "Levent Alpöge and the Riemann hypothesis"
+      },
+      {
+        "seconds": 2236,
+        "label": "Working backwards from Lean"
+      }
+    ],
+    "feedback_key": "aD52v6hl9Ro"
   }
 ]

@@ -157,7 +157,12 @@ const newest=reports.findLastIndex(r=>r.date===latest);
 const featured=reports[newest];
 const newestItems=items.filter(i=>i.events.some(e=>e.report===newest));
 const singleVideo=newestItems.length===1&&newestItems[0].format==='Video'?newestItems[0]:null;
-const talk=singleVideo?.medium==='public lecture'?'lecture':singleVideo?.medium==='podcast interview'?'interview':singleVideo?.medium==='researcher evaluation'?'evaluation':null;
+const talk={
+  'public lecture':'lecture',
+  'podcast interview':'interview',
+  'researcher evaluation':'evaluation',
+  'year in review':'review'
+}[singleVideo?.medium];
 if(talk){
   $('latest').innerHTML=link(featured.url,'Read '+talk+' notes')+link(singleVideo.url,'Watch '+talk+' · '+runtime(singleVideo.duration));
 }else{

@@ -8,6 +8,8 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 ## Coverage through December 27, 2026
 
+[December 27 · Year in mathematics](../reports/math-year-2026-12-27.md) · [Eight points in the video](https://rharriszzz.github.io/ai-works/#entry=aD52v6hl9Ro)
+
 [December 27 afternoon](../reports/afternoon-2026-12-27.md) · [Try the two pairs](https://rharriszzz.github.io/ai-works/bsd/) · [Three videos in 9:58](../reports/afternoon-2026-12-27.md#three-videos-in-958)
 
 [December 27 midnight](../reports/midnight-2026-12-27.md) · [Compare 35 maps](https://rharriszzz.github.io/ai-works/districts/) · [Three videos in 14:22](../reports/midnight-2026-12-27.md#three-videos-in-1422)
@@ -96,7 +98,7 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 742 entries include 681 from the documented history, of which 221 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 743 entries include 682 from the documented history, of which 222 are explicit selections, and 61 [retrospective selections](../reports/history/retrospective-2026-12-15.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 

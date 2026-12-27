@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 27 · Ellie Sleightholm reviews 2026 in mathematics](reports/math-year-2026-12-27.md)** · [Watch from 10:15](https://www.youtube.com/watch?v=aD52v6hl9Ro&t=615s) · [Calendar entry](https://rharriszzz.github.io/ai-works/#entry=aD52v6hl9Ro)
+
 **[December 27 afternoon · OpenAI claims full BSD and a factor of nine turns up](reports/afternoon-2026-12-27.md)** · [Try the two pairs](https://rharriszzz.github.io/ai-works/bsd/) · [Sutherland’s register](https://math.mit.edu/~drew/full-bsd/) · [Three videos in 9:58](reports/afternoon-2026-12-27.md#three-videos-in-958)
 
 **[December 27 midnight · Alpöge on the dance floor and a new case for 60 points](reports/midnight-2026-12-27.md)** · [Compare 35 maps](https://rharriszzz.github.io/ai-works/districts/) · [Three videos in 14:22](reports/midnight-2026-12-27.md#three-videos-in-1422) · [Four checks](tools/test_midnight_27.py)
@@ -90,7 +92,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 27, 2026 · The public calendar combines all six subjects. The [report index](data/digest.json) now has 742 distinct entries. Of these, 681 come from 54 documented days, including 221 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 27, 2026 · The public calendar combines all six subjects. The [report index](data/digest.json) now has 743 distinct entries. Of these, 682 come from 54 documented days, including 222 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -98,13 +100,13 @@ December 27, 2026 · The public calendar combines all six subjects. The [report 
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** AI Works grew to four categories on December 15, five on December 17 and six on December 25. The [catalogue](reports/catalog.md) contains 263 unique uploads, comprising 211 arts entries and 52 presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** AI Works grew to four categories on December 15, five on December 17 and six on December 25. The [catalogue](reports/catalog.md) contains 264 unique uploads, comprising 211 arts entries and 53 presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
 | [Mathematics](reports/digest-2026-12-15.md#mathematics) | Four talks on verification, prime gaps, topology and geometry | Which steps in the sieved random model would still hold for actual primes? |
 | [Science](reports/digest-2026-12-15.md#science) | Five presentations from acoustics to quantum materials | Which measurements would distinguish competing explanations of the spin behaviour? |
-| [AI research](reports/digest-2026-12-15.md#ai-research-and-verification) | A cross-reference to the proof verification talk and two independent accounts | Can a human reuse a step of the argument in another problem? See the [latest release checks](reports/afternoon-2026-12-17.md#ai-research-and-releases). |
+| [AI research](reports/digest-2026-12-15.md#ai-research-and-verification) | [Sleightholm on the idea that travelled from unit distances to sums and products](reports/math-year-2026-12-27.md) | Which idea from the Riemann proof will someone use to solve a different problem? |
 | [AI and society](reports/goriely-2026-12-17.md) | Goriely on the experience of reading an AI-assisted paper that claims to solve a problem he worked on | When a student is given a construction, how much can they still discover in proving it optimal? |
 | [AI for music](reports/sihun-lee-2026-12-25.md) | Sihun Lee’s jazz transcription and work log | Which mistakes survive the last pass and how much editing would a musician need? |
 | [Creative works about AI](reports/2026-12-15.md) | Six recent leads, including two treatments of home | Does the performance of *Come Closer* sustain the proposed iambic pattern? |

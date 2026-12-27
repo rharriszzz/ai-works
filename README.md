@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 27 · Ellie Sleightholm reviews 2026 in mathematics](reports/math-year-2026-12-27.md)** · [Watch from 10:15](https://www.youtube.com/watch?v=aD52v6hl9Ro&t=615s) · [Calendar entry](https://rharriszzz.github.io/ai-works/#entry=aD52v6hl9Ro)
+
 **[December 27 afternoon · OpenAI claims full BSD and a factor of nine turns up](reports/afternoon-2026-12-27.md)** · [Try the two pairs](https://rharriszzz.github.io/ai-works/bsd/) · [Sutherland’s register](https://math.mit.edu/~drew/full-bsd/) · [Three videos in 9:58](reports/afternoon-2026-12-27.md#three-videos-in-958)
 
 **[December 27 midnight · Alpöge on the dance floor and a new case for 60 points](reports/midnight-2026-12-27.md)** · [Compare 35 maps](https://rharriszzz.github.io/ai-works/districts/) · [Three videos in 14:22](reports/midnight-2026-12-27.md#three-videos-in-1422) · [Four checks](tools/test_midnight_27.py)
