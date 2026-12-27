@@ -1,4 +1,5 @@
 """Offline checks of the research calendar."""
+from base64 import b64decode
 import json
 import re
 import unittest
@@ -127,11 +128,21 @@ class CalendarTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             calendar.assemble(self.ledger)
 
+    def test_offline_tab_icon(self):
+        expected = (calendar.ROOT / 'calendar/favicon.svg').read_bytes()
+        for page in [calendar.build(), *(
+                calendar.with_favicon(path.read_text())
+                for path in (calendar.ROOT / 'calendar').glob('*/index.html')
+                if path.parent.name != 'dist')]:
+            icons = re.findall(r'<link rel="icon" [^>]*href="data:image/svg\+xml;base64,([^"]+)"', page)
+            self.assertEqual(len(icons), 1)
+            self.assertEqual(b64decode(icons[0], validate=True), expected)
+
     def test_only_explicit_inputs_and_safe_embedding(self):
         allowed = {calendar.ROOT / 'data' / (name + '.json')
                    for name in ('works', 'drama', 'poems', 'digest')}
         allowed.update(calendar.ROOT / 'calendar' / name
-                       for name in ('index.html', 'style.css', 'app.js'))
+                       for name in ('index.html', 'style.css', 'app.js', 'favicon.svg'))
         original = calendar.Path.read_text
 
         def read(path, *args, **kwargs):

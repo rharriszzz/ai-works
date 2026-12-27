@@ -1,5 +1,6 @@
 """Build the standalone digest from explicitly listed research files."""
 import argparse
+from base64 import b64encode
 from datetime import date
 import json
 from pathlib import Path
@@ -136,11 +137,19 @@ def assemble(ledger):
                 items=list(records.values()), undated=undated)
 
 
+def with_favicon(html):
+    """Keep the main calendar and each individual article portable offline."""
+    icon = (ROOT / 'calendar' / 'favicon.svg').read_text(encoding='utf-8').encode('utf-8')
+    uri = 'data:image/svg+xml;base64,' + b64encode(icon).decode('ascii')
+    tag = f'<link rel="icon" type="image/svg+xml" sizes="any" href="{uri}">'
+    return html.replace('<title>', tag + '\n<title>', 1)
+
+
 def build():
     archive = assemble(load('digest'))
     payload = json.dumps(archive, ensure_ascii=False, separators=(',', ':')).replace('<', r'\u003c')
     template = (ROOT / 'calendar' / 'index.html').read_text(encoding='utf-8')
-    return (template.replace('/*STYLE*/', (ROOT / 'calendar/style.css').read_text())
+    return (with_favicon(template).replace('/*STYLE*/', (ROOT / 'calendar/style.css').read_text())
             .replace('/*SCRIPT*/', (ROOT / 'calendar/app.js').read_text())
             .replace('/*ARCHIVE*/', payload))
 
@@ -155,5 +164,6 @@ if __name__ == '__main__':
     for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd'):
         target = dest.parent / page / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
-        target.write_bytes((ROOT / 'calendar' / page / 'index.html').read_bytes())
+        source = (ROOT / 'calendar' / page / 'index.html').read_text(encoding='utf-8')
+        target.write_text(with_favicon(source), encoding='utf-8')
     print(f'Wrote {dest} ({dest.stat().st_size:,} bytes)')

@@ -120,7 +120,7 @@ node --check calendar/app.js
 git diff --check
 ```
 
-Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files and the three calendar templates. It copies the standalone pages from `calendar/hold-still/`, `calendar/rectangles/`, `calendar/pawns/`, `calendar/worm/`, `calendar/ant/`, `calendar/hear/`, `calendar/sardines/`, `calendar/hanoi/`, `calendar/drums/` and `calendar/empty/` alongside the calendar. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
+Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files, the SVG tab icon and the three calendar templates. It copies the standalone pages from `calendar/hold-still/`, `calendar/rectangles/`, `calendar/pawns/`, `calendar/worm/`, `calendar/ant/`, `calendar/hear/`, `calendar/sardines/`, `calendar/hanoi/`, `calendar/drums/` and `calendar/empty/` alongside the calendar. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
 
 The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar, the essay under `hold-still/` and the interactive pages under `rectangles/`, `pawns/`, `worm/`, `ant/`, `hear/`, `sardines/`, `hanoi/`, `drums/`, `empty/`, `districts/` and `bsd/`. Check the deployment and compare the live file with the local build. The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
 
