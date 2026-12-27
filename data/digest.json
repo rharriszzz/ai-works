@@ -2459,6 +2459,49 @@
         "h-dibaryon": "Still version one.",
         "drum-ranks": "No later version found."
       }
+    },
+    {
+      "title": "Alpöge on the dance floor and a new case for 60 points",
+      "date": "2026-12-27",
+      "path": "reports/midnight-2026-12-27.md",
+      "recommendations": [
+        "lXsGIpeMKMg",
+        "1vd59JKbpfA",
+        "YnTUpMg0Lo0"
+      ],
+      "route": [
+        "lXsGIpeMKMg",
+        "1vd59JKbpfA",
+        "YnTUpMg0Lo0"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "heptagon-60",
+        "halving-fails",
+        "li-tiny",
+        "worm-fifteen",
+        "paired-votes",
+        "atom-convex",
+        "spin-nematic"
+      ],
+      "corrections": [
+        "li-fixed-residue"
+      ],
+      "references": [
+        "heptagon-63",
+        "moser-nine",
+        "rh-proof-atlas",
+        "bsd-sutherland"
+      ],
+      "notes": {
+        "flt-speedrun": "All four tables changed after the afternoon report. Entries 73, 75 and 76 now lead.",
+        "li-fixed-residue": "Correction to December 21. The author withdrew this claim.",
+        "heptagon-63": "The same team now proposes 60.",
+        "moser-nine": "The new construction cuts six more corners off this one.",
+        "rh-proof-atlas": "Still 18 approvals on 13 units, five with two approvals.",
+        "bsd-sutherland": "The MIT register still shows 48 passes.",
+        "1vd59JKbpfA": "Start at 1:12 for the connection with Alpöge’s note."
+      }
     }
   ],
   "items": {
@@ -7610,7 +7653,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Andrew Sutherland and Claude Opus 5.6 now hold the published checking-cost record at 297,471,572,750 instructions. That is 77.318% below the previous record.",
+      "summary": "Deicyde with GPT-6 Codex now leads all four Fermat tables across three entries. The official checking cost fell another 3.35% to 287,519,253,102 instructions.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7631,9 +7674,14 @@
         "December 25 morning. Checked the merges and both recorded kernel passes on 69, 70, the revised 68 and 71. Submission 72 is pending. No local Fermat replay.",
         "December 25 afternoon. Checked merge records and the judge’s Lean and con-ron results on 72, 73 and 74. No local kernel rerun. Entry 73 selected 1,472 shorter proofs and retained two old ones after timing problems.",
         "December 26. Checked the merges for 76, 77 and 82 and the four passes reported by the judge on 83 at 11:22 a.m. New York. Submission 83 credits Claude Opus 5.6. As of 11:26 the leaderboard showed entry 72 under verification after the merge. Only publication establishes a record. No local rerun.",
-        "December 26 afternoon. The second run succeeded. The official release at 11:40 a.m. New York records 7,200,271 fewer instructions than the preliminary count. I checked release cost-0014 and the leaderboard."
+        "December 26 afternoon. The second run succeeded. The official release at 11:40 a.m. New York records 7,200,271 fewer instructions than the preliminary count. I checked release cost-0014 and the leaderboard.",
+        "December 27 midnight · Compared published releases 15 for cost, 34 for tokens, 37 above Mathlib and 34 from the axioms. The official cost differs slightly from the pull request title. I did not rerun the proof."
       ],
       "related": [
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0015",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0034",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0037",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0034",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0014",
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/16",
@@ -7856,23 +7904,23 @@
       ]
     },
     "li-fixed-residue": {
-      "title": "An exponent of 0.50025 for a fixed residue",
+      "title": "Withdrawn · The exponent 0.50025 for a fixed residue",
       "creator": "Runbo Li",
       "categories": [
         "mathematics",
         "ai-research"
       ],
-      "format": "Preprint",
-      "summary": "A proposed step past the square root in the distribution of primes. The nonzero residue must stay fixed as the modulus varies.",
+      "format": "Withdrawn preprint",
+      "summary": "Runbo Li withdrew the 0.50025 claim because Pouly’s result did not apply. A separate December 27 paper proposes a far smaller improvement.",
       "url": "https://hexagonmath.org/2612.05578v1",
       "published": "2026-12-21",
       "dateLabel": "Listed on Hexagon · New York",
       "evidence": [
-        "Proposition 2.4 cites a Claude-generated estimate. The Hexagon source listing supplies the manuscript and bibliography. I could not verify the separate input."
+        "The withdrawal is dated December 21. I found it during the December 27 check. The new paper discusses a counting step in a different argument."
       ],
       "related": [
-        "https://hexagonmath.org/pdf/2612.05578v1",
-        "https://hexagonmath.org/api/v1/works/2612.05578v1/source"
+        "https://hexagonmath.org/2612.09014v1",
+        "https://hexagonmath.org/2612.08760v1"
       ]
     },
     "voyager-ada": {
@@ -10261,6 +10309,146 @@
       "dateLabel": "Hexagon date",
       "evidence": [
         "The proposed deficit exceeds 10⁻¹²⁰ times the site count for even side lengths of at least four. Misaki credits Astra for the proof and Lean work and Gemini for drafting. I have not replayed it."
+      ],
+      "related": []
+    },
+    "heptagon-60": {
+      "title": "Seven corners from 60 points?",
+      "creator": "Mack Grenfell and eight coauthors",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The proposed guarantee drops from 63 to 60 points in the plane, no three on a line. Other points may lie inside the heptagon. The conjectured answer is 33.",
+      "url": "https://hexagonmath.org/2612.08767v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The team reports refuting 5,046 Boolean formulas. Lean checks one implication conditional on the corresponding refutations. The authors report no human check of the full proof."
+      ],
+      "related": [
+        "https://github.com/macklpgr/convex-heptagon-60",
+        "https://hexagonmath.org/2612.08083v1",
+        "https://hexagonmath.org/2612.08913v1"
+      ]
+    },
+    "halving-fails": {
+      "title": "No heptagon, but you cannot hide the hexagons",
+      "creator": "Mack Grenfell, Wilhelm Klopp, Dave Askey, James Robert Brisbourne and Josh McStay",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Colour 32 points red and blue. These coordinates contain no convex heptagon, yet some six points of one colour always form a convex hexagon. This blocks one way to prove the 33-point conjecture.",
+      "url": "https://hexagonmath.org/2612.08913v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "I counted 21,833 convex hexagons and zero convex heptagons in Table 2. PicoSAT found no two-colouring that splits every hexagon. This checks the finite example only."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_midnight_27.py",
+        "https://hexagonmath.org/2612.08767v1"
+      ]
+    },
+    "li-tiny": {
+      "title": "Just how little past the square root?",
+      "creator": "Runbo Li",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For a fixed nonzero residue, Li proposes a prime distribution exponent of ½ + 2^(−2^319). He addresses a counting step in a new argument by Brice Pouly. The older 0.50025 claim was withdrawn.",
+      "url": "https://hexagonmath.org/2612.09014v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "I checked the withdrawal, Pouly’s statement and Li’s account in §1.3. The proposed gain is positive but extraordinarily small. Both new arguments need review. Li credits Claude Opus 5.5."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.08760v1",
+        "https://hexagonmath.org/2612.05578v1"
+      ]
+    },
+    "worm-fifteen": {
+      "title": "Six cuts to make a smaller blanket for a worm",
+      "creator": "wearewell124578",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Trim a nine-sided polygon into a 15-sided one of area below 0.24367650920848837. The author proposes it can still contain every curve of length one if reflection is allowed.",
+      "url": "https://hexagonmath.org/2612.09032v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "I reconstructed the 15 corners with rational arithmetic and confirmed the area to 35 decimal places. The coverage claim depends on additional computations that I have not verified. The author credits ChatGPT."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_midnight_27.py",
+        "https://hexagonmath.org/2612.06126v1"
+      ]
+    },
+    "paired-votes": {
+      "title": "The same voters can win six seats or none",
+      "creator": "Chris Ozols",
+      "categories": [
+        "mathematics",
+        "ai-society",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Two identical rows of ten districts. Pair neighbours to elect two members per pair. Holding the mix of horizontal and vertical pairs fixed, a party with 30% of the vote can win anywhere from zero to six seats.",
+      "url": "https://hexagonmath.org/2612.09017v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "I enumerated all 89 pairings. Of the 35 with six horizontal pairs, exactly one gives the party zero seats and one gives it six. The general bound is a separate claim. The paper credits Claude Opus 5.6 and GPT-6.3 Astra."
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_midnight_27.py",
+        "https://doi.org/10.5281/zenodo.25674924"
+      ]
+    },
+    "atom-convex": {
+      "title": "Would two identical atoms prefer unequal numbers of electrons?",
+      "creator": "Anonymous",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed counterexample to Barry Simon’s problem 10A. For infinitely many integer choices of electron count and nuclear charge in the model, moving an electron between two distant identical atoms would lower their combined energy.",
+      "url": "https://hexagonmath.org/2612.08788v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "An anonymous, entirely AI-generated preprint about a single-nucleus model. The depositor reports partial Lean formalization and no human verification. No experimental claim."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.25634171"
+      ]
+    },
+    "spin-nematic": {
+      "title": "Can spin flow when the magnets do not line up?",
+      "creator": "Kou Misaki",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A square lattice of quantum spins at zero temperature could support ballistic spin transport even while ordinary magnetic correlations fade with distance. Pairs of spins can retain a common axis.",
+      "url": "https://hexagonmath.org/2612.09025v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The preprint gives bounds on the spin response for a range of couplings. I checked the stated interval and the distinction between dipole and quadrupole order. This is a mathematical model. Proof unreviewed here."
       ],
       "related": []
     }

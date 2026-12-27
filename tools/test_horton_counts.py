@@ -38,7 +38,7 @@ class HortonTest(unittest.TestCase):
     def test_opposite_chains(self):
         path = Path(__file__).resolve().parents[1] / 'calendar/empty/index.html'
         source = path.read_text().split('<script>')[1].split('function icon')[0]
-        sizes = [7, 8, 12, 16, 30, 48, 63]
+        sizes = [7, 8, 12, 16, 30, 48, 60, 63]
         code = source + f'console.log(JSON.stringify({sizes}.map(polygons)))'
         rows = json.loads(subprocess.check_output(['node', '-e', code]))
         for n, results in zip(sizes, rows, strict=True):

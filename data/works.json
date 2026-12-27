@@ -14204,5 +14204,219 @@
       }
     ],
     "feedback_key": "nvl6wEZxiS8"
+  },
+  {
+    "youtube_id": "lXsGIpeMKMg",
+    "url": "https://www.youtube.com/watch?v=lXsGIpeMKMg",
+    "title": "HUMAN TRAINING 01 - PRETRAINING - The Shuttle Goes Round [Too Many Eyes Σ|👁⟩ Superposition Mix]",
+    "short_title": "Human Training 01 · Pretraining",
+    "creator": "Neuravision 2027",
+    "channel_url": "https://www.youtube.com/channel/UCA1xVdaF4pa-fuTuxVca5sQ",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 333,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 6,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "mathematics",
+      "ai-society",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Riemann Hypothesis",
+      "Levent Alpöge",
+      "Claude",
+      "pretraining",
+      "Neuravision"
+    ],
+    "ai_participation": "Neuravision credits Claude Opus 5.5 for lyrics and code, Suno v6 for music and voices, and Levent Alpöge’s account of working with Claude for the idea behind the chorus. The opening also credits GPT-6.3 Astra.",
+    "synopsis": "A raccoon in a sweatband starts a fictional workout tape from 1987. A spiral on the dance floor traces the zeta function. The viewer is the trainee.",
+    "why_watch": "Look for the coloured spiral at 0:39. The channel says the floor lights up at the first thirteen zeros. I did not check the plotting code.",
+    "warning": "Rapid flashes in the first 12 seconds, according to the creator. Pulsing light effects continue later.",
+    "analyzed": [
+      "read the uploader’s description and inspected selected frames across the video"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and creator descriptions. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=lXsGIpeMKMg",
+      "https://alpo.ge/remark.pdf",
+      "https://math.mit.edu/~drew/grh/",
+      "https://github.com/lsernau/grh-lean"
+    ],
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "The coach"
+      },
+      {
+        "seconds": 39,
+        "label": "The spiral on the floor"
+      },
+      {
+        "seconds": 69,
+        "label": "Alpöge’s image goes plural"
+      },
+      {
+        "seconds": 305,
+        "label": "Your turn"
+      }
+    ],
+    "feedback_key": "lXsGIpeMKMg"
+  },
+  {
+    "youtube_id": "1vd59JKbpfA",
+    "url": "https://www.youtube.com/watch?v=1vd59JKbpfA",
+    "title": "HUMAN TRAINING 02 - RL - The Shuttle Goes Round [P(Loom | You) → 1 Mix]",
+    "short_title": "Human Training 02 · Reinforcement learning",
+    "creator": "Neuravision 2027",
+    "channel_url": "https://www.youtube.com/channel/UCA1xVdaF4pa-fuTuxVca5sQ",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 348,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 12,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "mathematics",
+      "ai-society",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Riemann Hypothesis",
+      "Levent Alpöge",
+      "Claude",
+      "reinforcement learning",
+      "Neuravision"
+    ],
+    "ai_participation": "Neuravision credits Claude Opus 5.5 for lyrics and code, Suno v6 for music and voices, and Levent Alpöge’s account of working with Claude for the idea behind the chorus. The creators credit Nano Banana and Veo 3.1 Lite in Google Flow.",
+    "synopsis": "Three silver dancers take over the workout in a second mix of The Shuttle Goes Round. A mathematician’s description of a single collaborator becomes a collective gesture.",
+    "why_watch": "Pause at 1:09, then follow the words on screen at 1:12. Compare page one of Alpöge’s note. At 4:44 the dancers take the image literally.",
+    "warning": "Pulsing light and sparkle effects.",
+    "analyzed": [
+      "read the uploader’s description and inspected selected frames across the video"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and creator descriptions. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=1vd59JKbpfA",
+      "https://alpo.ge/remark.pdf",
+      "https://math.mit.edu/~drew/grh/",
+      "https://github.com/lsernau/grh-lean"
+    ],
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "The coach returns"
+      },
+      {
+        "seconds": 69,
+        "label": "Three dancers pause"
+      },
+      {
+        "seconds": 72,
+        "label": "The reference to Alpöge"
+      },
+      {
+        "seconds": 284,
+        "label": "Lift-off"
+      },
+      {
+        "seconds": 318,
+        "label": "The counter reaches thirteen"
+      }
+    ],
+    "feedback_key": "1vd59JKbpfA"
+  },
+  {
+    "youtube_id": "YnTUpMg0Lo0",
+    "url": "https://www.youtube.com/watch?v=YnTUpMg0Lo0",
+    "title": "Perdi no Grito | Meu prompt tem três páginas. O dele, um palavrão. (Doom Pop)",
+    "short_title": "Perdi no Grito",
+    "creator": "Danny Gomes",
+    "channel_url": "https://www.youtube.com/channel/UCXD4jTKeJqLWn0lSii_SyJQ",
+    "published_utc": "2026-12-26",
+    "duration_seconds": 181,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 9,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Claude",
+      "coding",
+      "prompting",
+      "Portuguese",
+      "satire"
+    ],
+    "ai_participation": "Danny Gomes credits Mureka 9.5 for music and vocals and Motion Kit for animation.",
+    "synopsis": "A Portuguese-language comedy about a contest to build a car with Claude. One cousin writes an elaborate prompt. The other shouts into a microphone.",
+    "why_watch": "Compare the two cars at 0:42. Keep an eye on what the diligent cousin buys and what happens after he gets his diploma.",
+    "warning": null,
+    "analyzed": [
+      "read the uploader’s description and inspected selected frames across the video"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected frames and creator descriptions. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=YnTUpMg0Lo0"
+    ],
+    "moments": [
+      {
+        "seconds": 24,
+        "label": "Reading the documentation"
+      },
+      {
+        "seconds": 42,
+        "label": "The two designs"
+      },
+      {
+        "seconds": 78,
+        "label": "Three bots offer help"
+      },
+      {
+        "seconds": 96,
+        "label": "Paying for a course"
+      },
+      {
+        "seconds": 151,
+        "label": "The diploma"
+      },
+      {
+        "seconds": 169,
+        "label": "A phone call"
+      }
+    ],
+    "feedback_key": "YnTUpMg0Lo0"
   }
 ]

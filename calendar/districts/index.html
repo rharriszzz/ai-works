@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Six seats or none? · AI Works</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:1100px;margin:auto;padding:22px clamp(12px,4vw,44px) 52px;background:#f8f6ed;color:#173338;font:17px/1.5 system-ui,sans-serif}
+a{color:#056659}header,footer,.row{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+header,footer{font-size:.9rem;padding:10px 0 16px;border-bottom:1px solid #c9d2c8}footer{border-bottom:none;border-top:1px solid #c9d2c8;padding-top:18px}
+h1,h2{font:normal clamp(2.3rem,6vw,4rem)/1.05 Georgia,serif;letter-spacing:-.035em;margin:30px 0 12px}
+h2{font-size:1.6rem;margin:0}p{max-width:74ch;margin:12px 0 18px}
+#maps{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+article,section{background:#fffef9;border-radius:16px;border:1px solid #c4d3ce;padding:clamp(10px,1.8vw,20px)}
+section{margin:12px 0 22px}small{font-weight:600;color:#526961;font-size:.88rem}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin:16px 0 10px;aspect-ratio:4.4}
+.pair{display:grid;background:#e4e9df;border:1px solid #b2c2b5;border-radius:6px;font-variant-numeric:tabular-nums}
+.pair span{display:grid;place-items:center;font-size:clamp(.8rem,1.7vw,1.12rem)}
+.won{background:#00685d;color:white;border-color:#00685d;font-weight:700}
+.h{grid-template-columns:1fr 1fr}.h span+span{border-left:1px dashed #97ada3}.v span+span{border-top:1px dashed #97ada3}
+button{border:1px solid #7d9f92;border-radius:7px;padding:7px 12px;font:inherit;color:#155c54;background:white;cursor:pointer}
+button:hover{background:#d7eee6}button:focus-visible{outline:3px solid #94462c;outline-offset:2px}
+button[aria-pressed=true]{background:#173338;color:white}#options{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 6px}
+#options button{min-width:38px;font-size:1rem;padding:6px}#options button:first-child{border-style:dashed}
+article p{font-size:.94rem;margin:4px 0}strong{color:#00685d}
+@media(max-width:760px){#maps{grid-template-columns:1fr}.grid{max-width:470px;margin:10px auto}.pair span{font-size:clamp(.79rem,3.6vw,1.1rem)}}
+</style>
+<header><a href="../index.html#entry=paired-votes">← Research calendar</a><span>Mathematics · December 27, 2026</span></header>
+<main>
+<h1>Six seats or none?</h1>
+<p>Each square shows how many of its 100 voters support party A. A wins six of the 20 squares. Now join neighbours in pairs. Each pair elects two representatives. Can you see what happens when a 55 changes partners?</p>
+<div id="maps">
+<article id="fixed"></article>
+<article id="chosen" aria-live="polite"></article>
+</div>
+<section>
+<div class="row"><h2>Try another map</h2><button id="reset">Show six seats</button></div>
+<p>Choose a map for the second board. All 35 maps have six horizontal pairs and four vertical ones. A <strong>dark pair</strong> gives A one seat. Light pairs give both to B.</p>
+<div id="options" role="group" aria-label="Maps ordered by seats for A"></div>
+<small id="tally"></small>
+</section>
+<h2>Why the partner matters</h2>
+<p>Voters rank their local party candidate first, then the other candidate of that party. The quota for single transferable vote is 67 of 200. In these particular pairs A wins one seat if its two totals reach 67 together.</p>
+<p><b>55 + 5 = 60.</b> B starts with 95 and 45. The first candidate keeps 67 and transfers 28, leaving the second with 73. B wins both seats.</p>
+<p><b>55 + 30 = 85.</b> B starts with 70 and 45. Three surplus votes bring 45 to 48. The remaining candidates have 55, 30 and 48. The 30 is eliminated and transfers to the 55, giving A the second seat.</p>
+<p>There are 89 ways to pair the squares. Work from the left. You can fill one column with a vertical pair, or two columns with stacked horizontal pairs. Keeping just the 35 maps with the specified mix lets us compare them on equal terms.</p>
+</main>
+<footer><a href="https://hexagonmath.org/2612.09017v1">Chris Ozols · Example on page 1 · CC BY 4.0</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/test_midnight_27.py">Check the count in Python</a></footer>
+<script>
+const votes=[5,55,30,5,55,30,5,55,30,30], maps=[];
+function fill(x,pairs,horizontal){
+  if(x===10){
+    if(horizontal===6)maps.push({pairs,seats:pairs.filter(p=>p.a+p.b>=67).length});
+    return;
+  }
+  fill(x+1,[...pairs,{x,y:0,a:votes[x],b:votes[x],h:false}],horizontal);
+  if(x<9&&horizontal<6){
+    const stacked=[0,1].map(y=>({x,y,a:votes[x],b:votes[x+1],h:true}));
+    fill(x+2,[...pairs,...stacked],horizontal+2);
+  }
+}
+fill(0,[],0);
+maps.sort((a,b)=>a.seats-b.seats);
+const $=id=>document.getElementById(id);
+function draw(id,n){
+  const {pairs,seats}=maps[n];
+  const cells=pairs.map(({x,y,a,b,h})=>{
+    const value=a+b>=67?1:0;
+    const place='grid-column:'+(x+1)+' / span '+(h?2:1)+';grid-row:'+(y+1)+' / span '+(h?1:2);
+    return '<div class="pair '+(h?'h':'v')+(value?' won':'')+'" style="'+place+'" role="img" aria-label="'+a+' plus '+b+' gives A '+value+' seat'+(value?'':'s')+'"><span>'+a+'</span><span>'+b+'</span></div>';
+  }).join('');
+  const description=seats===0?'All six 55s are paired with 5s.':seats===6?'All six 55s are paired with 30s.':'A wins '+(seats*5)+'% of the seats with 30% of the vote.';
+  $(id).innerHTML='<div class="row"><h2>A wins '+seats+' seat'+(seats===1?'':'s')+'</h2><small>Map '+(n+1)+'</small></div><div class="grid">'+cells+'</div><p>'+description+'</p>';
+}
+function select(n){
+  draw('chosen',n);
+  Array.from($('options').children).forEach((button,i)=>button.setAttribute('aria-pressed',i===n));
+  const s=maps[n].seats, k=maps.filter(m=>m.seats===s).length;
+  $('tally').textContent=k+' of the 35 maps '+(k===1?'gives':'give')+' A '+s+' seat'+(s===1?'':'s')+'.';
+}
+maps.forEach(({seats},i)=>{
+  const b=document.createElement('button');
+  b.textContent=i+1;
+  b.setAttribute('aria-label','Map '+(i+1)+', '+seats+' seats for A');
+  b.onclick=()=>select(i);
+  $('options').append(b);
+});
+$('reset').onclick=()=>select(maps.length-1);
+draw('fixed',0);
+select(maps.length-1);
+</script>
+</html>

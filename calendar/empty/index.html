@@ -26,13 +26,13 @@ details{margin:24px 0}summary{cursor:pointer;font-weight:650;margin-bottom:12px}
 <p>Choose seven points so that each is a corner of a convex polygon. Now ask for something extra. Can you leave every other point outside?</p>
 <div class="card">
 <div class="line"><label for="size"><output id="n">63</output> points</label>
-<div><button data-n="8">8</button> <button data-n="30">30</button> <button data-n="63">63</button></div></div>
+<div><button data-n="8">8</button> <button data-n="30">30</button> <button data-n="60">60</button> <button data-n="63">63</button></div></div>
 <input id="size" type="range" min="7" max="63" value="63" aria-label="Number of points in the Horton set">
 <table><thead><tr><th colspan="2">Corners</th><th>Convex</th><th>Empty</th></tr></thead><tbody id="counts"></tbody></table>
 <div id="verdict" aria-live="polite"></div>
 <small>Counts for one Horton set of the chosen size. Each icon illustrates a shape. The calculation uses the coordinates described below.</small>
 </div>
-<p>In 1983, J. D. Horton found a way to make sets of any size with no empty convex heptagon. A new <a href="https://hexagonmath.org/2612.08635v1">one-page proof by C. M. Hong</a> revisits that construction. The proposed <a href="https://hexagonmath.org/2612.08083v1">63-point bound</a> allows points inside the polygon. Both results can hold at once.</p>
+<p>In 1983, J. D. Horton found a way to make sets of any size with no empty convex heptagon. A new <a href="https://hexagonmath.org/2612.08635v1">one-page proof by C. M. Hong</a> revisits that construction. Both the proposed <a href="https://hexagonmath.org/2612.08083v1">63-point bound</a> and the subsequent <a href="https://hexagonmath.org/2612.08767v1">60-point bound</a> allow points inside the polygon.</p>
 <details><summary>How the points are placed and counted</summary>
 <p>Number the columns from zero. Put a smaller copy in the even columns, and a second copy in the odd columns. Lift the odd columns so high that their points lie above every line through two even points. Every even point also lies below every line through two odd ones. Repeat the split inside each copy, starting with single points at height zero.</p>
 <p>At each split with <i>n</i> columns, the lift is <i>n</i> times one more than the larger of the two original heights. All coordinate and orientation calculations here are exact integers.</p>
