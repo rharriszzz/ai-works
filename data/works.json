@@ -14418,5 +14418,331 @@
       }
     ],
     "feedback_key": "YnTUpMg0Lo0"
+  },
+  {
+    "youtube_id": "jwHnjm-TEf0",
+    "url": "https://www.youtube.com/watch?v=jwHnjm-TEf0",
+    "title": "OpenAI Just Extended Its BSD Proof Claim to Higher-Dimensional Abelian Varieties",
+    "short_title": "The stronger BSD claim in under three minutes",
+    "creator": "Past the Obvious",
+    "channel_url": "https://www.youtube.com/channel/UCxWKP2XR6u8CHBhkwtMS_YQ",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 172,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 1,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "Short explanation",
+    "musical_genre": null,
+    "themes": [
+      "Birch and Swinnerton-Dyer",
+      "OpenAI",
+      "Lean",
+      "abelian varieties"
+    ],
+    "ai_participation": "The subject is OpenAI’s internal mathematics model. The creator does not specify the production tools.",
+    "synopsis": "A visual introduction to the difference between a rank prediction and the new leading coefficient claim.",
+    "why_watch": "Pause on the diagram at 0:47 and the warning about definitions at 2:02. For the actual verification count see Sutherland’s register.",
+    "warning": null,
+    "analyzed": [
+      "sampled silent frames and read the creator description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator information. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=jwHnjm-TEf0",
+      "https://github.com/openai/math/pull/11",
+      "https://math.mit.edu/~drew/full-bsd/"
+    ],
+    "moments": [
+      {
+        "seconds": 17,
+        "label": "Rational points"
+      },
+      {
+        "seconds": 47,
+        "label": "The zero at one"
+      },
+      {
+        "seconds": 92,
+        "label": "Beyond elliptic curves"
+      },
+      {
+        "seconds": 122,
+        "label": "What a definition must capture"
+      }
+    ],
+    "feedback_key": "jwHnjm-TEf0"
+  },
+  {
+    "youtube_id": "GtwU8d-yBq0",
+    "url": "https://www.youtube.com/watch?v=GtwU8d-yBq0",
+    "title": "Gemini Offered Her Heaven. She Asked for Rain. | GPT-6.3 Astra #SLOPCORE",
+    "short_title": "Your Free Trial of Heaven Ends Tonight",
+    "creator": "Stuff Happens",
+    "channel_url": "https://www.youtube.com/channel/UC5fOR0aeWuRYCiSewEIq3Bg",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 196,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 7,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "weather",
+      "memory",
+      "Gemini",
+      "caravan",
+      "loss"
+    ],
+    "ai_participation": "Stuff Happens credits GPT-6.3 Astra with concept, lyrics and direction, Suno with music and vocals, MiniMax H3 with the characters and motion, and SeedHunter with upscaling. Gemini is fictional.",
+    "synopsis": "June can have a perfect sunset in paradise. What she wants is the risk of a downpour outside a leaky caravan.",
+    "why_watch": "Look at the two yellow chairs at 1:23, then at the drop hitting a bowl at 2:11. The missing person becomes more tangible than the concierge.",
+    "warning": null,
+    "analyzed": [
+      "sampled silent frames and read the creator description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator information. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=GtwU8d-yBq0"
+    ],
+    "moments": [
+      {
+        "seconds": 3,
+        "label": "Guest services"
+      },
+      {
+        "seconds": 35,
+        "label": "The spare chair"
+      },
+      {
+        "seconds": 83,
+        "label": "Outside the caravan"
+      },
+      {
+        "seconds": 131,
+        "label": "A drop in a bowl"
+      },
+      {
+        "seconds": 179,
+        "label": "A ladder"
+      }
+    ],
+    "feedback_key": "GtwU8d-yBq0"
+  },
+  {
+    "youtube_id": "-O6DbzGqQE8",
+    "url": "https://www.youtube.com/watch?v=-O6DbzGqQE8",
+    "title": "Are We There Yet? (Claude Opus 5.6 Music Video)",
+    "short_title": "Are We There Yet?",
+    "creator": "Automated Artist",
+    "channel_url": "https://www.youtube.com/channel/UCKCtMAGM-5ILIsxEdn3MxEw",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 230,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 234,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "AGI",
+      "parenthood",
+      "road trip",
+      "Claude",
+      "forecasts"
+    ],
+    "ai_participation": "Automated Artist credits Claude Opus 5.6 for concept, lyrics, direction and the Blender film, and Suno V6.1 for voices and music.",
+    "synopsis": "A father and an AI child keep passing a sign that says AGI is five minutes away. Years go by. The child changes shape and the car changes too.",
+    "why_watch": "Watch where the teddy bear is at the beginning and again at 3:32. The parting at the bench makes a forecasting joke into a family story.",
+    "warning": null,
+    "analyzed": [
+      "sampled silent frames and read the creator description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator information. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=-O6DbzGqQE8"
+    ],
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "The child seat"
+      },
+      {
+        "seconds": 23,
+        "label": "Five minutes away"
+      },
+      {
+        "seconds": 149,
+        "label": "Another sign at the pumps"
+      },
+      {
+        "seconds": 212,
+        "label": "The teddy bear"
+      },
+      {
+        "seconds": 217,
+        "label": "The bench"
+      }
+    ],
+    "feedback_key": "-O6DbzGqQE8"
+  },
+  {
+    "youtube_id": "e6JRZGnanKc",
+    "url": "https://www.youtube.com/watch?v=e6JRZGnanKc",
+    "title": "How Superfluid Helium Bottles 4 Million Neutrons for 15 Minutes",
+    "short_title": "Nearly four million ultracold neutrons",
+    "creator": "Past the Obvious",
+    "channel_url": "https://www.youtube.com/channel/UCxWKP2XR6u8CHBhkwtMS_YQ",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 172,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 14,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "Short explanation",
+    "musical_genre": null,
+    "themes": [
+      "SuperSUN",
+      "superfluid helium",
+      "neutrons",
+      "Grenoble"
+    ],
+    "ai_participation": "The video describes an experiment at the Institut Laue-Langevin. The production method is unspecified.",
+    "synopsis": "Helium colder than 0.6 kelvin lets slow neutrons shed energy. A 14.2-litre vessel can hold nearly four million of them.",
+    "why_watch": "At 0:57 compare the density with the paper. Figures 2 and 3 distinguish the accumulation run from the 800-second hold. The December 27 video revisits earlier work.",
+    "warning": null,
+    "analyzed": [
+      "sampled silent frames and read the creator description"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator information. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=e6JRZGnanKc",
+      "https://arxiv.org/abs/2504.13030v2",
+      "https://doi.org/10.1103/r7s2-rsgb"
+    ],
+    "moments": [
+      {
+        "seconds": 21,
+        "label": "The source at Grenoble"
+      },
+      {
+        "seconds": 57,
+        "label": "Neutrons per cubic centimetre"
+      },
+      {
+        "seconds": 147,
+        "label": "The next experiment"
+      }
+    ],
+    "feedback_key": "e6JRZGnanKc"
+  },
+  {
+    "youtube_id": "3M4Hnus-lgU",
+    "url": "https://www.youtube.com/watch?v=3M4Hnus-lgU",
+    "title": "Is AI Music Cheating? Suno, Creativity & the Future of Music | The AI Musicpreneur",
+    "short_title": "What counts as AI music after a human re-records it?",
+    "creator": "Danny Nagy Music | Nashville, Music & Video",
+    "channel_url": "https://www.youtube.com/channel/UCB80M2cTU0fAOdDeLmdnuzw",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 2912,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 18,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-music",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Interview",
+    "musical_genre": null,
+    "themes": [
+      "Danny Nagy",
+      "Chris Wieduwilt",
+      "Suno",
+      "session musicians",
+      "stem separation"
+    ],
+    "ai_participation": "Danny Nagy and Chris Wieduwilt discuss AI-assisted demos, session playing and how detectors treat audio processed with AI.",
+    "synopsis": "The musician who tried AI guitar transcription asks how to classify songs that pass through several human and AI stages.",
+    "why_watch": "At 44:23 a session player can replace a demo. At 48:08 the reverse case comes up when a musician processes a human recording with AI. Treat the detector score as an anecdote.",
+    "warning": null,
+    "analyzed": [
+      "sampled silent frames and read the creator description and selected automatic captions"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator information. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=3M4Hnus-lgU",
+      "https://www.youtube.com/watch?v=nvl6wEZxiS8"
+    ],
+    "moments": [
+      {
+        "seconds": 962,
+        "label": "An AI demo arrives"
+      },
+      {
+        "seconds": 1580,
+        "label": "Starting with a guitar"
+      },
+      {
+        "seconds": 2663,
+        "label": "Hiring players for a demo"
+      },
+      {
+        "seconds": 2888,
+        "label": "A detector after stem separation"
+      }
+    ],
+    "feedback_key": "3M4Hnus-lgU"
   }
 ]

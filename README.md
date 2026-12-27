@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 27 afternoon · OpenAI claims full BSD and a factor of nine turns up](reports/afternoon-2026-12-27.md)** · [Try the two pairs](https://rharriszzz.github.io/ai-works/bsd/) · [Sutherland’s register](https://math.mit.edu/~drew/full-bsd/) · [Three videos in 9:58](reports/afternoon-2026-12-27.md#three-videos-in-958)
+
 **[December 27 midnight · Alpöge on the dance floor and a new case for 60 points](reports/midnight-2026-12-27.md)** · [Compare 35 maps](https://rharriszzz.github.io/ai-works/districts/) · [Three videos in 14:22](reports/midnight-2026-12-27.md#three-videos-in-1422) · [Four checks](tools/test_midnight_27.py)
 
 **[December 26 afternoon · The official Fermat count and 28 million heptagons](reports/afternoon-2026-12-26.md)** · [Count the polygons](https://rharriszzz.github.io/ai-works/empty/) · [Three videos in 8:12](reports/afternoon-2026-12-26.md#three-videos-in-812) · [A guitarist checks his own playing](reports/afternoon-2026-12-26.md#a-guitarist-checks-his-own-playing)

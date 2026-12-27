@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A factor of nine · AI Works</title>
+<style>
+*{box-sizing:border-box}body{background:#f8f6ed;color:#173338;font:17px/1.5 system-ui,sans-serif;margin:0 auto;padding:20px clamp(12px,4vw,42px) 52px;max-width:1000px}a{color:#006258}
+header,footer{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;font-size:.91rem;border-bottom:1px solid #cdd5cf;padding:9px 0 16px}footer{border-top:1px solid #cdd5cf;border-bottom:0;padding-top:18px}
+h1,h2{font:normal clamp(2.2rem,5vw,3.7rem)/1.1 Georgia,serif;letter-spacing:-.035em;margin:30px 0 12px}h2{font-size:1.6rem;margin:0}
+p{max-width:74ch;margin:12px 0 16px}.card{padding:clamp(12px,3vw,22px);background:#fffef9;border:1px solid #cbd3cd;border-radius:18px;margin:20px 0}
+.grid{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:18px}svg{display:block;width:100%;max-width:430px;margin:auto}
+text{font:600 14px system-ui;paint-order:stroke;stroke:#fffef9;stroke-width:4px;fill:#153639}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}button{cursor:pointer;padding:10px 14px;border:1px solid #588377;background:white;color:#155c54;border-radius:9px;font:600 .94rem system-ui}
+button[aria-pressed=true]{color:white;background:#12635b}button:focus-visible{outline:3px solid #ba4f19;outline-offset:2px}small{display:block;color:#536562;font-size:.88rem}
+dl{display:grid;grid-template-columns:auto auto;gap:9px;font-size:1rem;font-variant-numeric:tabular-nums}dd{text-align:right;margin:0;font-weight:620}
+#result{padding:12px 14px;border-radius:8px;color:#823308;background:#ffebd8;margin:10px 0}
+#result.ok{background:#e3f1e8;color:#075749}details{margin:24px 0}summary{cursor:pointer;color:#006258;font-weight:600}
+@media(max-width:700px){.grid{grid-template-columns:1fr;gap:6px}nav{justify-content:center}button{padding:9px 10px}svg{max-width:310px}}
+</style>
+<header><a href="../index.html#entry=bsd-full">← Research calendar</a><span>Mathematics · December 27, 2026</span></header>
+<main>
+<h1>Where did the nine come from?</h1>
+<p>Take the elliptic curve <b>y² + y = x³ + x² − 2x</b>. Its rank is two. The first nonzero term in the expansion of its L-function near 1 is about <b>0.7593165 × (s − 1)²</b>. The stronger Birch and Swinnerton-Dyer conjecture predicts the number in front. Try computing it with two different pairs of points.</p>
+<section class="card">
+<nav aria-label="Choose two points"><button id="sub" aria-pressed="true">Two independent points</button><button id="basis" aria-pressed="false">Full basis</button></nav>
+<div class="grid">
+<div><svg viewBox="0 0 360 336" role="img" aria-label="Multiples of two points on the curve. Solid dots are reachable, open circles are missed."></svg>
+<small>Each position is a point mP + nQ. The grid shows integer coefficients relative to P and Q. The diamond is the group identity.</small></div>
+<div aria-live="polite">
+<h2 id="names"></h2><p id="pair"></p>
+<dl><dt>Reachable points</dt><dd id="share"></dd><dt>Regulator</dt><dd id="reg"></dd><dt>Prediction</dt><dd id="pred"></dd><dt>Computed L″(1)/2</dt><dd>0.7593165003</dd></dl>
+<div id="result"></div><small id="reason"></small>
+</div></div></section>
+<h2>Why rank two is only the beginning</h2>
+<p>On the curve, P = (0, 0) and Q = (1, 0) generate every rational point. The other pair has U = −P − Q and V = −2P + Q. You can reach −3P by adding U and V, but you can never reach P. The coefficients of P and Q in each reachable point differ by a multiple of three.</p>
+<p>The shaded parallelogram has area three with U and V and area one with P and Q. The regulator is a determinant of pairwise heights. Changing the two points changes both the rows and the columns of that matrix. Triple the area and the regulator grows by <b>3 × 3 = 9</b>.</p>
+<details><summary>How I checked the coefficient</summary>
+<p>I used PARI/GP to compute the second derivative of the L-function and, separately, the period and the determinant of the height matrix. Using the basis and the trivial Tate–Shafarevich group in Proposition 22.1 of Paper V, the arithmetic side reduces to the real period 4.9804251217 times the regulator 0.1524601779. The two calculations agree to over 30 decimal places.</p>
+<p>The large value illustrates what goes wrong if we treat independent points as generators. The paper uses the full basis. This numerical check concerns one curve.</p></details>
+</main>
+<footer><a href="https://www.lmfdb.org/EllipticCurve/Q/389/a/1">Curve 389.a1</a><a href="https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf">Paper V · §§20–22</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/bsd_389.gp">Reproduce the calculation</a></footer>
+<script>
+const $=id=>document.getElementById(id);
+function render(basis){
+  const [a,b,c,d]=basis?[1,0,0,1]:[-1,-1,-2,1];
+  const index=Math.abs(a*d-b*c), reg=.15246017794314375*index*index;
+  const x=m=>180+36*m,y=n=>168-36*n,point=(m,n)=>x(m)+','+y(n);
+  let drawing='<path stroke="#afc4bd" d="M18 168H342 M180 8V328"/>';
+  drawing+='<polygon points="'+[point(0,0),point(a,b),point(a+c,b+d),point(c,d)].join(' ')+'" fill="#f7cd8f" fill-opacity=".75" stroke="#ac561e" stroke-width="2"/>';
+  for(let m=-4;m<=4;m++)for(let n=-4;n<=4;n++){
+    const hit=(d*m-c*n)%index===0&&(a*n-b*m)%index===0;
+    drawing+='<circle cx="'+x(m)+'" cy="'+y(n)+'" r="'+(hit?4.8:3.8)+'" fill="'+(hit?'#07655e':'#fffef9')+'" stroke="'+(hit?'#07655e':'#99aaa6')+'" stroke-width="1.5"/>';
+  }
+  drawing+='<path fill="#182c39" d="M180 160l8 8-8 8-8-8Z"/>';
+  for(const [m,n,label] of [[1,0,'P'],[0,1,'Q'],[-1,-1,'U'],[-2,1,'V']]){
+    drawing+='<text x="'+(x(m)+7)+'" y="'+(y(n)-7)+'">'+label+'</text>';
+  }
+  document.querySelector('svg').innerHTML=drawing;
+  $('sub').setAttribute('aria-pressed',!basis);
+  $('basis').setAttribute('aria-pressed',basis);
+  $('names').textContent=basis?'P and Q':'U and V';
+  $('pair').textContent=basis?'(0, 0) and (1, 0) on the curve':'(−2, 0) and (4, 8) on the curve';
+  $('share').textContent=basis?'All':'One third';
+  $('reg').textContent=reg.toFixed(10);
+  $('pred').textContent=(reg*4.98042512171011).toFixed(10);
+  $('result').className=basis?'ok':'';
+  $('result').textContent=basis?'The two calculations agree.':'Nine times too large.';
+  $('reason').textContent=basis?'One fundamental cell covers one grid square.':'The open circles are missing. Try the full basis to recover them.';
+}
+$('sub').onclick=()=>render(false);
+$('basis').onclick=()=>render(true);
+render(false);
+</script>
+</html>

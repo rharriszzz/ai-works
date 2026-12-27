@@ -2502,6 +2502,46 @@
         "bsd-sutherland": "The MIT register still shows 48 passes.",
         "1vd59JKbpfA": "Start at 1:12 for the connection with Alpöge’s note."
       }
+    },
+    {
+      "title": "OpenAI claims full BSD and a factor of nine turns up",
+      "date": "2026-12-27",
+      "path": "reports/afternoon-2026-12-27.md",
+      "recommendations": [
+        "jwHnjm-TEf0",
+        "GtwU8d-yBq0",
+        "-O6DbzGqQE8",
+        "e6JRZGnanKc",
+        "3M4Hnus-lgU"
+      ],
+      "route": [
+        "jwHnjm-TEf0",
+        "GtwU8d-yBq0",
+        "-O6DbzGqQE8"
+      ],
+      "updates": [
+        "bsd-full",
+        "bsd-full-checks",
+        "seam-graph",
+        "heptagon-56",
+        "pouly-52",
+        "rh-proof-atlas",
+        "flt-speedrun"
+      ],
+      "references": [
+        "bsd-rank",
+        "bsd-sutherland",
+        "heptagon-60",
+        "li-tiny",
+        "nvl6wEZxiS8"
+      ],
+      "notes": {
+        "bsd-rank": "The earlier rank claim is the starting point for the stronger formula.",
+        "bsd-sutherland": "The 48 earlier checks are separate from the new 88.",
+        "heptagon-60": "Two further preprints propose 58 and then 56.",
+        "li-tiny": "Pouly now credits Li’s correction and proposes a larger exponent.",
+        "nvl6wEZxiS8": "The guitarist has a new interview about AI in real recording sessions."
+      }
     }
   ],
   "items": {
@@ -7206,14 +7246,17 @@
         "ai-research"
       ],
       "format": "Preprint and Lean proof",
-      "summary": "Very likely yes for the rank conjecture over the rationals, the question Wiles identifies as the Millennium Prize Problem. The stronger prediction for the leading coefficient remains open in general.",
+      "summary": "The December 19 release claimed the rank equality for elliptic curves over the rationals. The challenge passed all eight checks. A separate release on December 27 claims the stronger coefficient formula over number fields.",
       "url": "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf",
       "published": "2026-12-19",
       "dateLabel": "OpenAI release",
       "evidence": [
-        "Compared page 1 of the 896-page paper with Wiles’s page 2, the Lean challenge and Sutherland’s verification. Clay continues to list BSD as unsolved. No local Lean replay or full manuscript review."
+        "Compared page 1 of the 896-page paper with Wiles’s page 2, the Lean challenge and Sutherland’s verification. Clay continues to list BSD as unsolved. No local Lean replay or full manuscript review.",
+        "December 27 afternoon · The new release includes a correction to Proposition 18.3 in the earlier finiteness manuscript. Its theorem statement is unchanged."
       ],
       "related": [
+        "https://github.com/openai/math/pull/11",
+        "https://math.mit.edu/~drew/full-bsd/",
         "https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf#page=2",
         "https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/lean/docs/386.md",
         "https://math.mit.edu/~drew/openai-bsd/",
@@ -7653,7 +7696,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Deicyde with GPT-6 Codex now leads all four Fermat tables across three entries. The official checking cost fell another 3.35% to 287,519,253,102 instructions.",
+      "summary": "Checking cost fell another 4.26% to 275,275,001,055 instructions. Moiseis Cecconello with Claude Opus 5.6 leads on source length at 575,328 tokens. Both byte records held.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7675,9 +7718,14 @@
         "December 25 afternoon. Checked merge records and the judge’s Lean and con-ron results on 72, 73 and 74. No local kernel rerun. Entry 73 selected 1,472 shorter proofs and retained two old ones after timing problems.",
         "December 26. Checked the merges for 76, 77 and 82 and the four passes reported by the judge on 83 at 11:22 a.m. New York. Submission 83 credits Claude Opus 5.6. As of 11:26 the leaderboard showed entry 72 under verification after the merge. Only publication establishes a record. No local rerun.",
         "December 26 afternoon. The second run succeeded. The official release at 11:40 a.m. New York records 7,200,271 fewer instructions than the preliminary count. I checked release cost-0014 and the leaderboard.",
-        "December 27 midnight · Compared published releases 15 for cost, 34 for tokens, 37 above Mathlib and 34 from the axioms. The official cost differs slightly from the pull request title. I did not rerun the proof."
+        "December 27 midnight · Compared published releases 15 for cost, 34 for tokens, 37 above Mathlib and 34 from the axioms. The official cost differs slightly from the pull request title. I did not rerun the proof.",
+        "December 27 afternoon · Checked the official releases. Entry 77 by imyesung credits GPT-6.3 Astra and Claude Fable 5.2. The 574,228-token submission was still awaiting a published verdict at 2:18 p.m. Eastern."
       ],
       "related": [
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0036",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0035",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/92",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0015",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0034",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0037",
@@ -8340,7 +8388,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "126 participants and 90 units out for review. Eighteen accepted approvals cover 13 units. Five of the 803 units have two approvals.",
+      "summary": "Twenty approvals cover 15 units. Five units have two approvals. The assignment list now counts 151 people across 93 units.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8352,9 +8400,12 @@
         "December 24 night. At 6:30 p.m. Eastern the assignment file gained six people and five units. The approval count stayed put.",
         "December 25 afternoon. Bellam checked the sieve system against the notes and Lean. Higuchi approved the congruence subgroups unit and examined selected applications. The Atlas now refers unresolved disagreements between two specialists to a third.",
         "December 26. The Hecke operators unit received its first approval. A second reader of the matrix norm unit identified reversed index sets in a remark. The note was corrected.",
-        "December 26 afternoon. Juan Ferrera supplied a second review of zero symmetry. Jehad Al Jaraden checked the idempotent matrix argument in the note, taking several inputs as given."
+        "December 26 afternoon. Juan Ferrera supplied a second review of zero symmetry. Jehad Al Jaraden checked the idempotent matrix argument in the note, taking several inputs as given.",
+        "December 27 afternoon · Weida Liu supplied the two new reviews. I counted the accepted records and checked the assignment file. These are reviews of individual arguments in the shorter proof."
       ],
       "related": [
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/23",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/20",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/21",
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/401bc192d7bebfc79831d718eeb918227648528a/reviews",
@@ -10451,6 +10502,115 @@
         "The preprint gives bounds on the spin response for a range of couplings. I checked the stated interval and the distinction between dipole and quadrupole order. This is a mathematical model. Proof unreviewed here."
       ],
       "related": []
+    },
+    "bsd-full": {
+      "title": "OpenAI claims the full Birch and Swinnerton-Dyer formula",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Eight manuscripts and Lean proofs",
+      "summary": "The older result predicts the order of a zero. The new claim gives the first nonzero coefficient too, and extends to abelian varieties over number fields. Try the rank-two example from Paper V.",
+      "url": "https://github.com/openai/math/pull/11",
+      "published": "2026-12-27",
+      "dateLabel": "Released at 2:10 a.m. New York · papers dated December 25",
+      "evidence": [
+        "I counted 2,478 PDF pages. Both main Lean theorem headers match the corresponding proof declarations after whitespace normalization. On curve 389.a1 the arithmetic and analytic values agree to over 30 decimal places using the stated basis and trivial Sha. These checks cover a single example and two statements. Independent verification continues."
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md",
+        "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-Birch-and-Swinnerton-Dyer-conjecture-for-abelian-varieties-over-number-fields-December-25-2026/paper.pdf",
+        "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026/paper.pdf",
+        "https://math.mit.edu/~drew/full-bsd/",
+        "https://www.lmfdb.org/EllipticCurve/Q/389/a/1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/bsd_389.gp",
+        "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/README.md#correction-december-25-2026"
+      ]
+    },
+    "bsd-full-checks": {
+      "title": "Full BSD · Sutherland’s eleven independent challenges",
+      "creator": "Andrew V. Sutherland",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Verification register",
+      "summary": "70 of 88 checks passed at 17:27 UTC. Six of eight passed on each main BSD statement. All eight passed on elliptic curve RH and on independence of monodromy. The earlier 48 passes belong to a separate release.",
+      "url": "https://math.mit.edu/~drew/full-bsd/",
+      "published": "2026-12-27",
+      "dateLabel": "Register snapshot · 12:27 p.m. New York",
+      "evidence": [
+        "I recounted the table. The two outstanding checks on nine statements are comparator and the Lean paranoid kernel. Earlier runs stopped by memory limits or unsupported syntax gave no verdict. These checks address formal statements. Their mathematical interpretation still needs review."
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/check_full_bsd.py",
+        "https://math.mit.edu/~drew/openai-bsd/"
+      ]
+    },
+    "seam-graph": {
+      "title": "A triangle tests OpenAI’s new arithmetic theory",
+      "creator": "Chunqing Liu and Chuyu Liu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The authors extend a formula for graphs without cycles in OpenAI’s synthetic arithmetic cohomology. Closing three links into a triangle can change a sign even with the same individual energies.",
+      "url": "https://hexagonmath.org/2612.09483v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "The authors describe work with ChatGPT and Codex, and say their formal port and independent checks are in progress. This is an application of the framework, separate from verification of BSD."
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/preprints/Synthetic-arithmetic-cohomology-I-Construction-and-Riemann-Roch-December-25-2026/paper.pdf",
+        "https://github.com/openai/math/pull/11"
+      ]
+    },
+    "heptagon-56": {
+      "title": "First 58, then 56 points to guarantee seven corners?",
+      "creator": "Mack Grenfell and eight coauthors",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The team lowers its proposed guarantee from 60 to 58 and then 56, still above the conjectured 33. The points lie in the plane with no three on a line. Others may lie inside the polygon.",
+      "url": "https://hexagonmath.org/2612.09518v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon date",
+      "evidence": [
+        "I summed seven primary ledgers and found 49,626 rows and 47,531,475,220 recorded steps. The other 166 rows use an alternative encoding. I did not replay the certificates. The team reports partial Lean coverage and no human proof check."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.09275v1",
+        "https://github.com/macklpgr/convex-heptagon-56",
+        "https://hexagonmath.org/2612.08767v1"
+      ]
+    },
+    "pouly-52": {
+      "title": "Pouly adopts Li’s correction and gives an explicit exponent",
+      "creator": "Brice Pouly",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Revised preprint",
+      "summary": "Version three proposes ½ + 2^(−2^52) for the distribution of primes with a fixed nonzero residue. This is a larger gain than Li’s 2^(−2^319), though still remarkably small.",
+      "url": "https://hexagonmath.org/2612.08760v3",
+      "published": "2026-12-27",
+      "dateLabel": "Version 3 · first posted December 26",
+      "evidence": [
+        "I compared the statement with the version history. Version two credits Li’s counting correction. Version three incorporates the graph argument. This claim awaits review. Li’s older 0.50025 claim remains withdrawn."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.09014v1",
+        "https://hexagonmath.org/2612.09195v1",
+        "https://hexagonmath.org/2612.08760v2",
+        "https://doi.org/10.5281/zenodo.25683559"
+      ]
     }
   },
   "undated": [
