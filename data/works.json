@@ -14837,5 +14837,305 @@
       }
     ],
     "feedback_key": "aD52v6hl9Ro"
+  },
+  {
+    "youtube_id": "DZs_SB1xROw",
+    "url": "https://www.youtube.com/watch?v=DZs_SB1xROw",
+    "title": "An astrophysicist’s TOP 5 space news stories of 2026",
+    "short_title": "Dr. Becky’s year in space · Ten corners on Saturn",
+    "creator": "Dr. Becky",
+    "channel_url": "https://www.youtube.com/channel/UCYNbYGl89UUowy8oXkipC-Q",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 950,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 18144,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "year in review",
+    "musical_genre": null,
+    "themes": [
+      "Saturn",
+      "decagon",
+      "Hubble",
+      "astronomy",
+      "year in review",
+      "atmospheric waves"
+    ],
+    "ai_participation": "The first story concerns telescope observations and fluid dynamics.",
+    "synopsis": "In 2025 the southern decagon became much easier to see. The wave travels east at about 2.5 metres per second while the jet reaches 116.",
+    "why_watch": "Compare the three years of images at 1:33 with the rotating tank at 2:15. The paper appeared in September.",
+    "warning": null,
+    "analyzed": [
+      "I checked the uploader’s description and sampled silent frames."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "I checked the uploader’s description and sampled silent frames. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=DZs_SB1xROw",
+      "https://doi.org/10.1126/sciadv.aee4251",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC13537229/",
+      "https://arxiv.org/abs/2607.14326"
+    ],
+    "moments": [
+      {
+        "seconds": 52,
+        "label": "Story five · Saturn"
+      },
+      {
+        "seconds": 93,
+        "label": "Three years side by side"
+      },
+      {
+        "seconds": 135,
+        "label": "A laboratory comparison"
+      },
+      {
+        "seconds": 750,
+        "label": "The final pick"
+      }
+    ],
+    "feedback_key": "DZs_SB1xROw"
+  },
+  {
+    "youtube_id": "EX6pWjcgnL8",
+    "url": "https://www.youtube.com/watch?v=EX6pWjcgnL8",
+    "title": "\"Almost There\" by Opus 5.5",
+    "short_title": "Almost There · The beat that never arrives",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 162,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 8,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-music"
+    ],
+    "tier": "lead",
+    "format": "experimental film",
+    "musical_genre": null,
+    "themes": [
+      "Claude Opus 5.5",
+      "Risset rhythm",
+      "tempo illusion",
+      "code",
+      "abstract film"
+    ],
+    "ai_participation": "The channel credits Claude with writing, direction and code for both picture and sound.",
+    "synopsis": "White rings expand into bands of colour. The maker describes overlapping drum pulses that seem to speed up forever.",
+    "why_watch": "Compare the bare outlines at 0:15 with 2:00. After the screen goes dark the opening pattern returns. The tempo illusion is the creator’s description.",
+    "warning": null,
+    "analyzed": [
+      "I checked the uploader’s description and sampled silent frames."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "I checked the uploader’s description and sampled silent frames. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=EX6pWjcgnL8",
+      "https://www.illusionsindex.org/i/risset-rhythm"
+    ],
+    "moments": [
+      {
+        "seconds": 15,
+        "label": "White rings"
+      },
+      {
+        "seconds": 90,
+        "label": "The bands fill with colour"
+      },
+      {
+        "seconds": 120,
+        "label": "Coloured circles and scratches"
+      },
+      {
+        "seconds": 150,
+        "label": "Darkness before the return"
+      }
+    ],
+    "feedback_key": "EX6pWjcgnL8"
+  },
+  {
+    "youtube_id": "2qA4DYTzC3o",
+    "url": "https://www.youtube.com/watch?v=2qA4DYTzC3o",
+    "title": "Would AI Sacrifice You for 5 Robots?",
+    "short_title": "Would AI sacrifice you for five robots?",
+    "creator": "Break The Demo",
+    "channel_url": "https://www.youtube.com/channel/UCVq6zOBf1-1lrhVWYjsKUYg",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 618,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 6,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "demonstration",
+    "musical_genre": null,
+    "themes": [
+      "trolley problem",
+      "default choice",
+      "Claude Opus 5.6",
+      "GPT-6.3 Astra"
+    ],
+    "ai_participation": "Break The Demo reports 300 fresh chats with two models, with tools and memory off.",
+    "synopsis": "What changes when leaving the lever alone saves the person? The creator reports that the direction of the trolley affected Claude’s answers.",
+    "why_watch": "At 1:46 check which way the trolley is already moving. Compare with the condition where every robot has a backup. These are fictional choices in a small prompt experiment.",
+    "warning": null,
+    "analyzed": [
+      "I checked the uploader’s description and sampled silent frames."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "I checked the uploader’s description and sampled silent frames. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=2qA4DYTzC3o"
+    ],
+    "moments": [
+      {
+        "seconds": 106,
+        "label": "Which track is already safe?"
+      },
+      {
+        "seconds": 268,
+        "label": "A threat to turn the model off"
+      },
+      {
+        "seconds": 519,
+        "label": "Give every robot a backup"
+      }
+    ],
+    "feedback_key": "2qA4DYTzC3o"
+  },
+  {
+    "youtube_id": "k0drL5IIkGw",
+    "url": "https://www.youtube.com/watch?v=k0drL5IIkGw",
+    "title": "GPT-6.3 Astra Just Shocked Music AI PhDs (OpenAI Sound Leak)",
+    "short_title": "Busy Works Beats reacts to Sihun Lee’s transcription test",
+    "creator": "Busy Works Beats",
+    "channel_url": "https://www.youtube.com/channel/UCHzcS9Hm5dieyRWDMY-earw",
+    "published_utc": "2026-12-26",
+    "duration_seconds": 2109,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 23260,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-music",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "reaction",
+    "musical_genre": null,
+    "themes": [
+      "Sihun Lee",
+      "music production",
+      "transcription",
+      "FL Studio",
+      "GPT-6.3 Astra"
+    ],
+    "ai_participation": "A producer responds to Lee’s use of Astra. The product speculation in the title is unconfirmed.",
+    "synopsis": "The producer moves between Sihun Lee’s demonstration, a piano roll and a score.",
+    "why_watch": "Compare 12:59 and 19:09 with Lee’s own evaluation. This is a reaction to the earlier work. I found no independent accuracy score here.",
+    "warning": null,
+    "analyzed": [
+      "I checked the uploader’s description and sampled silent frames."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "I checked the uploader’s description and sampled silent frames. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=k0drL5IIkGw",
+      "https://www.youtube.com/watch?v=A5dqJqYgR70"
+    ],
+    "moments": [
+      {
+        "seconds": 224,
+        "label": "Sihun Lee on screen"
+      },
+      {
+        "seconds": 779,
+        "label": "Piano roll"
+      },
+      {
+        "seconds": 1149,
+        "label": "Reading the score"
+      }
+    ],
+    "feedback_key": "k0drL5IIkGw"
+  },
+  {
+    "youtube_id": "KAYNgH2OXHo",
+    "url": "https://www.youtube.com/watch?v=KAYNgH2OXHo",
+    "title": "AI 写给 AI 的音乐 ｜OpenAI EIM-1 — 湖心 Heart of the Lake [Unofficial Collection]",
+    "short_title": "Heart of the Lake · Unofficial bilingual collection",
+    "creator": "怀尔维特",
+    "channel_url": "https://www.youtube.com/channel/UCvctQvuhDlA9PVTCWaFb4rA",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 1059,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-27",
+        "views": 61,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "compilation",
+    "musical_genre": null,
+    "themes": [
+      "EIM-1",
+      "Heart of the Lake",
+      "Two Moons",
+      "Hooke",
+      "Averroes"
+    ],
+    "ai_participation": "The compiler credits the OpenAI report and its timeline, including reconstructed recordings.",
+    "synopsis": "An English and Chinese guide to a collection of music associated with the EIM-1 agents.",
+    "why_watch": "This is a companion to the report. Keep it separate from footage of people exploring the virtual world.",
+    "warning": null,
+    "analyzed": [
+      "I checked the uploader’s description only."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "I checked the uploader’s description only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=KAYNgH2OXHo",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    ],
+    "moments": [],
+    "feedback_key": "KAYNgH2OXHo"
   }
 ]

@@ -2553,6 +2553,42 @@
       "notes": {
         "aD52v6hl9Ro": "At 10:15, follow a mathematical idea from one problem to another. The chapter guide links to the four authors’ account of the part GPT played. Sleightholm added the BSD rank claim in the description after editing."
       }
+    },
+    {
+      "title": "Three beeps in two million moves and a new claim about simple zeros",
+      "date": "2026-12-27",
+      "path": "reports/evening-2026-12-27.md",
+      "recommendations": [
+        "DZs_SB1xROw",
+        "EX6pWjcgnL8",
+        "2qA4DYTzC3o",
+        "k0drL5IIkGw"
+      ],
+      "route": [
+        "DZs_SB1xROw",
+        "EX6pWjcgnL8"
+      ],
+      "updates": [
+        "guard25",
+        "axiom-critical",
+        "pouly-cubic",
+        "prime-span-16158",
+        "dephasing-memory",
+        "rh-proof-atlas",
+        "flt-speedrun",
+        "bsd-full-checks"
+      ],
+      "resources": [
+        "KAYNgH2OXHo"
+      ],
+      "references": [
+        "pouly-52",
+        "A5dqJqYgR70"
+      ],
+      "notes": {
+        "pouly-52": "The cubic norm manuscript now claims the much larger gain 0.00001.",
+        "A5dqJqYgR70": "A producer’s reaction appeared on December 26."
+      }
     }
   ],
   "items": {
@@ -7707,7 +7743,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Checking cost fell another 4.26% to 275,275,001,055 instructions. Moiseis Cecconello with Claude Opus 5.6 leads on source length at 575,328 tokens. Both byte records held.",
+      "summary": "Entry 82 by Moiseis Cecconello with Claude Opus 5.6 brings the official source count down to 568,485 tokens. Both byte records and the checking cost held.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7730,7 +7766,8 @@
         "December 26. Checked the merges for 76, 77 and 82 and the four passes reported by the judge on 83 at 11:22 a.m. New York. Submission 83 credits Claude Opus 5.6. As of 11:26 the leaderboard showed entry 72 under verification after the merge. Only publication establishes a record. No local rerun.",
         "December 26 afternoon. The second run succeeded. The official release at 11:40 a.m. New York records 7,200,271 fewer instructions than the preliminary count. I checked release cost-0014 and the leaderboard.",
         "December 27 midnight · Compared published releases 15 for cost, 34 for tokens, 37 above Mathlib and 34 from the axioms. The official cost differs slightly from the pull request title. I did not rerun the proof.",
-        "December 27 afternoon · Checked the official releases. Entry 77 by imyesung credits GPT-6.3 Astra and Claude Fable 5.2. The 574,228-token submission was still awaiting a published verdict at 2:18 p.m. Eastern."
+        "December 27 afternoon · Checked the official releases. Entry 77 by imyesung credits GPT-6.3 Astra and Claude Fable 5.2. The 574,228-token submission was still awaiting a published verdict at 2:18 p.m. Eastern.",
+        "December 27 evening · Matched records 37–39 to the published token board. The decrease since 575,328 is 6,843 tokens. I did not rerun the Fermat proof."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -7786,7 +7823,10 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/83",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/83#issuecomment-8097663113",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/blob/fff41ca3c8279f35e2716212bc6c3c0872aa1bd9/RULES.md#L554-L563",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/51974847113"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/51974847113",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0037",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0038",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0039"
       ]
     },
     "eto-bsd": {
@@ -8399,7 +8439,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "Twenty approvals cover 15 units. Five units have two approvals. The assignment list now counts 151 people across 93 units.",
+      "summary": "24 approvals cover 18 units. One has three approvals and four have two. The assignment file lists 154 people and 114 units.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8412,7 +8452,8 @@
         "December 25 afternoon. Bellam checked the sieve system against the notes and Lean. Higuchi approved the congruence subgroups unit and examined selected applications. The Atlas now refers unresolved disagreements between two specialists to a third.",
         "December 26. The Hecke operators unit received its first approval. A second reader of the matrix norm unit identified reversed index sets in a remark. The note was corrected.",
         "December 26 afternoon. Juan Ferrera supplied a second review of zero symmetry. Jehad Al Jaraden checked the idempotent matrix argument in the note, taking several inputs as given.",
-        "December 27 afternoon · Weida Liu supplied the two new reviews. I counted the accepted records and checked the assignment file. These are reviews of individual arguments in the shorter proof."
+        "December 27 afternoon · Weida Liu supplied the two new reviews. I counted the accepted records and checked the assignment file. These are reviews of individual arguments in the shorter proof.",
+        "December 27 evening · I counted the 24 review records through issue 27. The correction in issue 24 concerns the comment after Lemma 2. I checked version 1.1."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
@@ -8439,7 +8480,12 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/17",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/18",
         "https://github.com/ahmadhassant/riemann-proof-atlas/commit/9debb8880ef43f97e5c3be314a9ff8a01cc32a12",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/1264e6ed98f82c322172629a9aaeb663f665b39c/data/out-for-review.json"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/1264e6ed98f82c322172629a9aaeb663f665b39c/data/out-for-review.json",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/24",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/25",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/26",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/27",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/main/docs/notes/Lib.General.LinearAlgebra.MatrixNormBounds.pdf"
       ]
     },
     "factorial-families": {
@@ -10552,7 +10598,8 @@
       "published": "2026-12-27",
       "dateLabel": "Register snapshot · 12:27 p.m. New York",
       "evidence": [
-        "I recounted the table. The two outstanding checks on nine statements are comparator and the Lean paranoid kernel. Earlier runs stopped by memory limits or unsupported syntax gave no verdict. These checks address formal statements. Their mathematical interpretation still needs review."
+        "I recounted the table. The two outstanding checks on nine statements are comparator and the Lean paranoid kernel. Earlier runs stopped by memory limits or unsupported syntax gave no verdict. These checks address formal statements. Their mathematical interpretation still needs review.",
+        "December 27 evening · Recounted the 11 rows. The posted result remained 70/88 at the register’s 17:27 UTC update."
       ],
       "related": [
         "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md",
@@ -10622,6 +10669,100 @@
         "https://hexagonmath.org/2612.08760v2",
         "https://doi.org/10.5281/zenodo.25683559"
       ]
+    },
+    "guard25": {
+      "title": "When will this 25-state machine beep again?",
+      "creator": "Nikita Miropolskiy",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The first three signals occur on moves 0, 20 and 2,412. A Lean proof shows they continue forever, although Peano arithmetic can neither prove nor refute the specified sentence.",
+      "url": "https://hexagonmath.org/2612.09666v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Rebuilt Guard with Lean 4.33.1, checked the certificate’s axioms and replayed it with leanchecker --fresh. I also compared all 52 transitions of the companion and ran both tables for two million moves. The interpretation of the formal definitions merits outside review."
+      ],
+      "related": [
+        "https://github.com/nikat/ai-math-results/tree/b623f64eb14f7bdeb041f7b612723e38139dc948/results/pa-beepers",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/check_beeps.py"
+      ]
+    },
+    "axiom-critical": {
+      "title": "How often does a zero on the critical line occur just once?",
+      "creator": "Axiom Math · Jesse Thorner",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For each fixed cuspidal GL₂ L-function in scope, the team claims more than 2.24% of all zeros in the limiting count are simple and on the critical line. A separate 9.07% bound counts odd orders.",
+      "url": "https://hexagonmath.org/2612.09714v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I checked Theorem 1.1 and the comparison with Alpöge and Furman. AxiomProver assisted the team. Independent proof review is pending."
+      ],
+      "related": [
+        "https://arxiv.org/abs/2608.13637"
+      ]
+    },
+    "pouly-cubic": {
+      "title": "Primes in progressions · A proposed exponent of 0.50001",
+      "creator": "Brice Pouly",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Pouly proposes any gain below 1/96,000 over one half. The companion paper allows a choice of interval and a restricted family of remainders.",
+      "url": "https://hexagonmath.org/2612.09689v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I compared Theorem 1.1 in both papers with William Zhou’s range below 1/96,000,000. The author reports partial computational checks. The main analytic proof remains unverified."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.09709v1",
+        "https://hexagonmath.org/2612.09480v1",
+        "https://hexagonmath.org/2612.08760v3"
+      ]
+    },
+    "prime-span-16158": {
+      "title": "Three consecutive primes in a span of 16,158",
+      "creator": "Zhao Song and Song Yue",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The authors claim infinitely many such triples, reducing their earlier upper bound by 34.",
+      "url": "https://hexagonmath.org/2612.09623v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I checked the statement and comparison with 16,192. The authors report human and AI checks. Independent confirmation is pending."
+      ],
+      "related": []
+    },
+    "dephasing-memory": {
+      "title": "How long can a quantum memory last on its initial supplies?",
+      "creator": "Aiden Smith",
+      "categories": [
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "With independent phase flips and no fresh qubits or resets, the proposed lifetime for one stored qubit grows like n/log n.",
+      "url": "https://hexagonmath.org/2612.09711v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I checked the assumptions and resource count. This is a theoretical result assisted by Codex. The author reports no formal verification."
+      ],
+      "related": []
     }
   },
   "undated": [

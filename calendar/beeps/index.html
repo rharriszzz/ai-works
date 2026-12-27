@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When will it beep again? · AI Works</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f5ec;color:#183933;margin:0;font:17px/1.5 system-ui,sans-serif}
+main{max-width:820px;margin:auto;padding:24px clamp(14px,4vw,38px) 50px}
+a{color:#00655f;text-underline-offset:3px}nav,header,.row,.tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+nav,header,footer{font-size:.88rem}h1,h2{font-family:Georgia,serif;line-height:1.08;font-weight:normal}
+h1{font-size:clamp(2.3rem,6vw,3.7rem);margin:27px 0 10px;letter-spacing:-.035em}
+h2{font-size:1.64rem;margin:27px 0 4px}p{margin:10px 0 18px}
+section{background:#103c39;color:#eaf6e7;border-radius:19px;padding:clamp(13px,3vw,25px);margin-top:20px}
+header{font-family:ui-monospace,monospace;font-size:1rem}#status{border-radius:7px;padding:4px 12px;background:#355553}
+#status.on,.cell.head{background:#ffcc6c;color:#243a33}
+#tape{display:grid;grid-template-columns:repeat(11,1fr);gap:3px;margin:19px 0 8px}
+.cell{font:clamp(1.18rem,4vw,2rem)/1.25 ui-monospace,monospace;display:grid;text-align:center;background:#215550;border-radius:5px;padding:8px 0}
+.cell small{font-size:clamp(.61rem,2.3vw,.82rem);opacity:.78;margin-top:4px}
+#action{display:block;text-align:center;color:#ffde9e;min-height:1.5em;font-size:.98rem}
+.tools{justify-content:center;gap:7px}button{background:#ecf6ed;color:#143e38;border:1px solid #b1c9be;min-height:42px;padding:7px 14px;border-radius:22px;cursor:pointer;font:600 .93rem system-ui}
+button:disabled{opacity:.48;cursor:default}button:hover:enabled,button[aria-pressed=true]{background:#ffda92;border-color:#f4bc52}
+:focus-visible{outline:3px solid #fc8539;outline-offset:3px}
+label{display:block;font-size:.88rem;margin:14px 0 4px;color:#c9ded4}input{width:100%;accent-color:#ffcc6c;margin:0 0 15px;cursor:pointer}
+.row{justify-content:flex-start;margin:16px 0 6px;font-size:.92rem}#jump{display:flex;gap:6px;flex-wrap:wrap}
+#caption{font-size:.96rem;min-height:3em}footer{border-top:1px solid #becdc2;padding-top:14px}
+@media(max-width:440px){button{padding:6px 11px}#tape{gap:2px}.cell small{font-size:.57rem}#action{min-height:2.9em}header{font-size:.86rem}}
+</style>
+<main>
+<nav><a href="../index.html#entry=guard25">← Research calendar</a><span>Mathematics · 27 December 2026</span></nav>
+<h1>When will it beep again?</h1>
+<p>Start with an endless tape of zeros. A machine can read a bit, write a bit and move one square. Whenever it reads <b>0 in state 22</b>, it signals. Can it keep doing that forever?</p>
+<section aria-label="Guard25 simulator">
+<header><b id="counter"></b><span id="state"></span><strong id="status"></strong></header>
+<div id="tape" aria-label="Tape before this move"></div>
+<output id="action"></output>
+<label for="slider">Explore moves 0 through 2,450. The numbers below the bits are tape positions.</label>
+<input type="range" id="slider" min="0" max="2450" value="0">
+<div class="tools"><button id="prev">← Back</button><button id="step">Step →</button><button id="next">Next beep</button></div>
+</section>
+<div class="row"><b>Jump to a signal</b><div id="jump"></div></div>
+<p id="caption" aria-live="polite"></p>
+<h2>Two ways to hear the same beep</h2>
+<p>The gold square marks the head. Look at a signal and step forward once. The 25-state machine enters state 23. A second machine reserves an extra state, 25, for that move alone. Its next instruction works exactly like state 23. Both machines mark the same moves.</p>
+<h2>What if we wait much longer?</h2>
+<p>In two million moves I saw just these three signals. Any finite run leaves open the possibility that the last beep was the final one.</p>
+<p>Miropolskiy’s proof says that after any cutoff there is a later beep. The remarkable part is that Peano arithmetic can neither prove nor disprove the sentence expressing that fact. The proof uses a stronger system to reason about what Peano arithmetic can do.</p>
+<footer>Simulation adapted from Table 1 in <a href="https://hexagonmath.org/2612.09666v1">Nikita Miropolskiy’s preprint</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). The beep is shown visually. <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/evening-2026-12-27.md">What I checked</a></footer>
+</main>
+<script>
+'use strict';
+// Table 1. Each pair is indexed by the bit under the head. Moves start at zero.
+const rules = [
+  '0L1 1L2','1L0 1L15','1L19 0L8','0R4 1R4','1L5 1R3',
+  '0L19 1L2','0L23 1L23','0R23 1R11','0L9 1L21','1L8 1L8',
+  '1R11 1R22','1R3 0R12','0R11 1L16','0R13 0R14','0L14 1L1',
+  '0L16 1R20','1R17 1L15','0R18 1R13','0R17 1R17','1R22 0L6',
+  '0R15 1R20','0L7 1L8','1R23 0R10','0R24 1L6','1R4 0L21'
+].map(row=>row.split(' '));
+const $=id=>document.getElementById(id);
+const frames=[], signals=[], ones=new Set();
+let pos=0, state=22;
+for(let t=0;t<=Number($('slider').max);t++){
+  const bit=Number(ones.has(pos)), op=rules[state][bit];
+  const bits=Array.from({length:11},(_,i)=>Number(ones.has(pos+i-5)));
+  frames.push({pos,state,bits,op});
+  if(state===22 && !bit)signals.push(t);
+  if(op[0]==='1')ones.add(pos);else ones.delete(pos);
+  pos+=op[1]==='R'?1:-1;
+  state=Number(op.slice(2));
+}
+let move=0;
+const number=n=>n.toLocaleString('en-US');
+const comments=[
+  'The first move already qualifies. State 22 reads a blank square. Follow the head for 20 moves to catch the second signal.',
+  'Only 20 moves since the first signal. This time the wait until the next one is 2,392 moves.',
+  'The third signal comes on move 2,412. The machine keeps moving. There was no fourth signal in the first two million moves.'
+];
+function show(t){
+  move=t;
+  const {pos,state,bits,op}=frames[t];
+  const index=signals.indexOf(t);
+  $('slider').value=t;
+  $('counter').textContent='Move '+number(t);
+  $('state').textContent='State '+state;
+  $('status').textContent=index<0?'Quiet':'Beep '+(index+1);
+  $('status').className=index<0?'':'on';
+  $('tape').innerHTML=bits.map((b,i)=>'<span class="cell'+(i===5?' head':'')+'">'+b+'<small>'+(pos+i-5)+'</small></span>').join('');
+  $('action').textContent='Write '+op[0]+' · Move '+(op[1]==='R'?'right':'left')+' · Enter state '+op.slice(2);
+  $('prev').disabled=t===0;
+  $('step').disabled=t===frames.length-1;
+  $('next').disabled=t>=signals.at(-1);
+  for(const [i,btn] of Array.from($('jump').children).entries())btn.setAttribute('aria-pressed',String(i===index));
+  const next=signals.find(s=>s>t);
+  $('caption').textContent=comments[index] || (next===undefined?'Beyond the third beep. The slider stops at 2,450 but the machine keeps going.':'Next signal on move '+number(next)+'. Try to spot when the head returns to state 22 over a zero.');
+}
+for(const t of signals){
+  const btn=document.createElement('button');
+  btn.textContent=number(t);btn.onclick=()=>show(t);$('jump').append(btn);
+}
+$('slider').oninput=e=>show(Number(e.target.value));
+$('prev').onclick=()=>show(move-1);
+$('step').onclick=()=>show(move+1);
+$('next').onclick=()=>show(signals.find(s=>s>move));
+show(0);
+</script>
+</html>

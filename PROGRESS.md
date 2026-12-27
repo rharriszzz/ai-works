@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 27 evening · Three beeps in two million moves and a new claim about simple zeros](reports/evening-2026-12-27.md)** · [Step through the machine](https://rharriszzz.github.io/ai-works/beeps/) · [Two videos in 18:32](reports/evening-2026-12-27.md#two-videos-in-1832)
+
 **[December 27 · Ellie Sleightholm reviews 2026 in mathematics](reports/math-year-2026-12-27.md)** · [Watch from 10:15](https://www.youtube.com/watch?v=aD52v6hl9Ro&t=615s) · [Calendar entry](https://rharriszzz.github.io/ai-works/#entry=aD52v6hl9Ro)
 
 **[December 27 afternoon · OpenAI claims full BSD and a factor of nine turns up](reports/afternoon-2026-12-27.md)** · [Try the two pairs](https://rharriszzz.github.io/ai-works/bsd/) · [Sutherland’s register](https://math.mit.edu/~drew/full-bsd/) · [Three videos in 9:58](reports/afternoon-2026-12-27.md#three-videos-in-958)
@@ -92,7 +94,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 27, 2026 · The public calendar combines all six subjects. The [report index](data/digest.json) now has 743 distinct entries. Of these, 682 come from 54 documented days, including 222 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 27, 2026 · The public calendar combines all six subjects. The [report index](data/digest.json) now has 753 distinct entries. Of these, 692 come from 54 documented days, including 226 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -100,7 +102,7 @@ December 27, 2026 · The public calendar combines all six subjects. The [report 
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** AI Works grew to four categories on December 15, five on December 17 and six on December 25. The [catalogue](reports/catalog.md) contains 264 unique uploads, comprising 211 arts entries and 53 presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** AI Works grew to four categories on December 15, five on December 17 and six on December 25. The [catalogue](reports/catalog.md) contains 269 unique uploads, comprising 213 arts entries and 56 presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
