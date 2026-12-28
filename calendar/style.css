@@ -33,9 +33,9 @@ aside,.panel,#results{min-width:0}
 #days button.busy{color:#055f55;background:#e2f3ed;font-weight:700}
 #days button.busy:hover{background:#c6e7de}
 #days button.active,.subject[aria-pressed=true],#saved[aria-pressed=true],button.primary, .primary{color:#fff;background:#10685f}
-#days .dots{display:flex;gap:1px;position:absolute;bottom:4px}
+#days .dots{display:flex;flex-wrap:wrap;max-width:25px;justify-content:center;gap:1px;position:absolute;bottom:4px}
 .dot{width:9px;height:9px;border-radius:50%;background:var(--color);display:inline-block;flex-shrink:0}
-.dots .dot{width:4px;height:4px}.active .dot,.subject[aria-pressed=true] .dot{background:white}
+.dots .dot{width:3px;height:4px}.active .dot,.subject[aria-pressed=true] .dot{background:white}
 #daycontrols{margin:13px -7px 10px;color:var(--teal)}
 #daycontrols button,#reset{font-size:.875rem}
 .range{align-items:start;gap:8px;border-top:1px solid var(--line);padding-top:13px}
@@ -130,3 +130,10 @@ aside,#results{width:100%}aside{display:flex;flex-direction:column}nav{height:58
 #latest button{border:1px solid #90b5b3;color:white;padding:5px 10px}
 #latest button:hover{background:#ffffff19}
 @media(max-width:500px){#latest,#latest button{font-size:.82rem}#latest{gap:8px}}
+
+#hardware:not([hidden]){display:flex;align-items:center;flex-wrap:wrap;gap:8px 20px;margin:15px 0;padding:12px 16px;background:#e6f1ee;border-radius:12px}
+#hardware label{display:inline-flex;align-items:center;gap:8px;font-size:.92rem;font-weight:600}
+#hardware small{flex-basis:100%;color:#42585b;line-height:1.45}
+#beyond{accent-color:#10685f;width:17px;height:17px;margin:0}
+.meta .stage{background:#e2f1ec;color:#145448;padding:1px 6px;border-radius:5px}
+.meta .stage:before{display:none}

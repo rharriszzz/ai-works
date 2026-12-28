@@ -5,11 +5,17 @@ const {reports, items} = archive;
 const subjects = {
   mathematics: ['Mathematics','#265db4','#e8effd'],
   science: ['Science','#007462','#def3ee'],
+  physics: ['Physics','#3659a1','#e9f0fe'],
+  'condensed-matter': ['Condensed matter','#80421c','#fff0d9'],
+  electronics: ['Electronics','#006560','#daf3ed'],
+  semiconductors: ['Semiconductors','#75408b','#f4eafa'],
   'ai-research': ['AI research','#7244a6','#f1eafb'],
   'ai-society': ['AI and society','#993462','#fbe7f1'],
   'ai-music': ['AI for music','#006783','#dff4fc'],
   arts: ['Creative works','#ad482c','#fcebe3']
 };
+const stageLabels={product:'Available product',samples:'Limited samples',prototype:'Prototype',research:'Research'};
+const isHardware=()=>['electronics','semiconductors'].includes(state.subject);
 const roles = {recommendations:'Recommendation', updates:'Research update', readings:'Reading', references:'Reference', studies:'Study', leads:'Lead', resources:'Resource', corrections:'Correction', retrospective:'Retrospective'};
 const repo = 'https://github.com/rharriszzz/ai-works/blob/main/';
 const escapeHTML = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -44,6 +50,12 @@ $('orbit').innerHTML='<g fill="none" stroke-width=".85">'+
 function tile(k){
   let shape;
   if(k==='science')shape=symbols(3,i=>ellipse(34,34,25,10,60*i+28))+circle(34,34,3,'currentColor')+circle(48,19,2.5,'currentColor');
+  if(k==='physics')shape=symbols(5,i=>'<path d="M7 34Q20 '+(3+6*i)+' 34 34T61 34" transform="rotate('+i*12+' 34 34)"/>');
+  if(k==='condensed-matter')shape=symbols(4,i=>'<path d="M13 '+(13+14*i)+'h42M'+(13+14*i)+' 13v42"/>')+
+    symbols(16,i=>circle(13+14*(i%4),13+14*Math.floor(i/4),2.7,'currentColor'));
+  if(k==='electronics')shape='<path stroke-width="2" d="M6 25H22L25 18L30 32L35 18L40 32L45 25H60V47H37M31 47H8V25M31 38V56M37 38V56"/>';
+  if(k==='semiconductors')shape='<rect x="18" y="18" width="32" height="32" rx="4"/><rect x="25" y="25" width="18" height="18"/>'+
+    symbols(4,i=>'<path transform="rotate('+i*90+' 34 34)" stroke-width="2" d="M22 18V10M30 18V10M38 18V10M46 18V10"/>');
   if(k==='ai-music')shape=symbols(5,i=>'<path opacity=".5" d="M10 '+(23+i*6)+'h48"/>')+
     '<path d="M26 43V19L49 13V37M26 23L49 17" stroke-width="2"/>'+
     '<g fill="currentColor"><ellipse cx="21" cy="44" rx="5" ry="3.5"/><ellipse cx="44" cy="38" rx="5" ry="3.5"/></g>';
@@ -56,7 +68,7 @@ function tile(k){
 }
 const tiles = Object.fromEntries(Object.keys(subjects).map(k=>[k,tile(k)]));
 for(const i of items){
-  i.search=norm([i.id,i.original,i.title,i.creator,i.format,i.medium,i.summary,i.ai,...i.categories.map(names),...(i.tags||[]),...(i.notes||[]),...(i.evidence||[]),...(i.moments||[]).map(m=>m.label),i.url,...(i.related||[]),...i.events.flatMap(e=>[reports[e.report].title,e.note])].join(' '));
+  i.search=norm([i.id,i.original,i.title,i.creator,i.stage&&stageLabels[i.stage],i.beyondSilicon?'Beyond silicon':'',i.categories.includes('condensed-matter')?'solid state':'',i.format,i.medium,i.summary,i.ai,...i.categories.map(names),...(i.tags||[]),...(i.notes||[]),...(i.evidence||[]),...(i.moments||[]).map(m=>m.label),i.url,...(i.related||[]),...i.events.flatMap(e=>[reports[e.report].title,e.note])].join(' '));
 }
 $('sub').textContent=Object.keys(subjects).length+' subjects  ·  '+countText(items.length)+'  ·  Since '+fmt(archive.start);
 for(const f of [...new Set(items.map(i=>i.format))].sort())$('format').add(new Option(f,f));
@@ -74,7 +86,8 @@ function resetDates(){
 function reset(clearHash=true){
   if(clearHash&&/^#(month|published|recorded|subject|search)=/.test(location.hash))history.replaceState(null,'',location.href.split('#')[0]);
   Object.assign(state,{saved:false,subject:'',report:null,route:false});
-  $('kind').value=$('format').value=$('query').value='';
+  $('beyond').checked=false;
+  $('stage').value=$('kind').value=$('format').value=$('query').value='';
   resetDates();render();
 }
 function dateOf(e){return reports[e.report].date}
@@ -90,7 +103,9 @@ function matching(){
     const valid=item.events.filter(e=>(!kind||kind===e.role)&&(state.report==null||state.report===e.report)&&
       (!state.route||reports[e.report].route?.includes(item.id)));
     if(!valid.length)continue;
-    const subjectMatch=!state.subject||item.categories.includes(state.subject);
+    const hardwareMatch=!isHardware()||((!$('stage').value||item.stage===$('stage').value)&&
+      (!$('beyond').checked||item.beyondSilicon));
+    const subjectMatch=hardwareMatch&&(!state.subject||item.categories.includes(state.subject));
     const dates=new Set(valid.map(e=>e.calendarDate));
     if(subjectMatch)for(const d of dates){
       if(!days.has(d))days.set(d,[]);
@@ -99,14 +114,16 @@ function matching(){
     const date=maxDate([...dates].filter(d=>d>=from&&d<=to&&(!state.day||state.day===d)));
     if(!date)continue;
     counts['']++;
-    for(const k of item.categories)counts[k]=(counts[k]||0)+1;
+    for(const k of item.categories){
+      if(hardwareMatch||!['semiconductors','electronics'].includes(k))counts[k]=(counts[k]||0)+1;
+    }
     if(!subjectMatch)continue;
     const events=valid.filter(e=>e.calendarDate===date);
     const role=Object.keys(roles).find(r=>events.some(e=>e.role===r));
     const note=events.find(e=>e.note)?.note;
     matches.push({item,date,role,note});
   }
-  const priority=[...(singleVideo?[singleVideo.id]:[]),'rh-proof-atlas',...(featured.route||[]),'cycle-formula','primitive-word','kpz-chain','gvOTlAFORvo','axiom-families','VlRx5INrRS8','erdos-1045','mazur-tower','flt-speedrun','axiom-higher','adjoint-twist','du-complement','hear-stability','spin-boundary','pouly-factor','lq7cnQjgPxk','guard25','axiom-critical','pouly-cubic','prime-span-16158','dephasing-memory','2qA4DYTzC3o','k0drL5IIkGw','bsd-full','bsd-full-checks','heptagon-56','pouly-52','seam-graph','3M4Hnus-lgU','e6JRZGnanKc','heptagon-60','halving-fails','paired-votes','li-tiny','li-fixed-residue','worm-fifteen','atom-convex','spin-nematic','horton-63','schur-growth','cosmic-charge','borsuk-44','hadamard-64m','heptagon-63','drum-ranks','two-inspiral','magic-finite','triple-ranks','heptagon-65','hanoi-counts','heron-five','hydrogen-sound','octal-losing','kirchhoff-string','rainbow-triangles','heptagon-cap','h-dibaryon','daughter-counts','sardines','heptagon-67','cue-series','helium-sounds','local-euler','goldbach-input','rh-stairs','rh-catch','bin-pairs','diffusion-pairs','gonality-grid','vo-operator','f7pSjHisPMc','sFDsdaEQS3Y','soare-lean','welsh-rings','silent-earth','silent-earth-two','dysprosium-sound','khas6BgINLQ','NjELrBIp_Y0','B-95mZt5ye8','Yit2bcNlpiI','UVQyDIuDayU','lake-fan','eim-sonnet','RJ3zLC-AkdM','FgECThanfZA','chromatic-4618','movie-clock','horizon-local','lean-to-lemmas','triplet-chromium','shifted-duffin','distances-no-three','lhcb-phi-pair','eim1','eto-tensors','hear-surface','euler-445','horizon-arms','guth-katz-planar','price-planar','horizon-loops','ant-18','space-triangles','e-blocks','stellarator-24','maxdet-51','animating-worlds','chromatic-golden','mandelbrot-local','repdigit-threshold','single-spin-squeeze','quantum-grating','five-epsilon','metr-anthropic-dec','proof-handovers','cube-tours','hard-sphere-noise','infinite-tiling','sum-free-third','worm-direct','binary-cube-exceptions','square-suffix','goldfeld-martin','atlas-higgs-muons','Pv1J7eaj8ho','spin-retrodiction','metop-sgb1','smale-thirteen','moser-nine','four-binary-squares','three-binary-squares','ordinal-shares','safety-cases-dec','financial-services-astra','hottest-black-hole','sphere-six','binary-triples','ywGzxi8t8Fw','factorial-families','milne-abelian','design-intent','neptune-desert','k_KzWBDkSM8','pacioli','three-row-pawns','claude-56','00kk7jS36nY','bloch-4528','lens-lines','odd-perfect-abc','q6UwmNPJ2cM','tetris-three','same-edge-counts','octagon-turan','books-28','quanta-bsd','squares-disjoint','cover-16-7-3','hadfield-unique','eto-bsd','squared-697','voyager-ada','ada-cosmos','totally-real-bsd','alpoge-17','sun-seventeen','khawwam','tournament-64','ramsey-cycle-short','iaIAOjUN9uU','packing-strict','refuto','bsd-sutherland','ErM6EZNoC64','baykur-sphere','palindrome-36','elliptic-coefficient','1JvyLGd2Sfs','bsd-rank','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
+  const priority=[...(singleVideo?[singleVideo.id]:[]),'spin-spectrometer','graphite-heat','rh-proof-atlas',...(featured.route||[]),'cycle-formula','primitive-word','kpz-chain','gvOTlAFORvo','axiom-families','VlRx5INrRS8','erdos-1045','mazur-tower','flt-speedrun','axiom-higher','adjoint-twist','du-complement','hear-stability','spin-boundary','pouly-factor','lq7cnQjgPxk','guard25','axiom-critical','pouly-cubic','prime-span-16158','dephasing-memory','2qA4DYTzC3o','k0drL5IIkGw','bsd-full','bsd-full-checks','heptagon-56','pouly-52','seam-graph','3M4Hnus-lgU','e6JRZGnanKc','heptagon-60','halving-fails','paired-votes','li-tiny','li-fixed-residue','worm-fifteen','atom-convex','spin-nematic','horton-63','schur-growth','cosmic-charge','borsuk-44','hadamard-64m','heptagon-63','drum-ranks','two-inspiral','magic-finite','triple-ranks','heptagon-65','hanoi-counts','heron-five','hydrogen-sound','octal-losing','kirchhoff-string','rainbow-triangles','heptagon-cap','h-dibaryon','daughter-counts','sardines','heptagon-67','cue-series','helium-sounds','local-euler','goldbach-input','rh-stairs','rh-catch','bin-pairs','diffusion-pairs','gonality-grid','vo-operator','f7pSjHisPMc','sFDsdaEQS3Y','soare-lean','welsh-rings','silent-earth','silent-earth-two','dysprosium-sound','khas6BgINLQ','NjELrBIp_Y0','B-95mZt5ye8','Yit2bcNlpiI','UVQyDIuDayU','lake-fan','eim-sonnet','RJ3zLC-AkdM','FgECThanfZA','chromatic-4618','movie-clock','horizon-local','lean-to-lemmas','triplet-chromium','shifted-duffin','distances-no-three','lhcb-phi-pair','eim1','eto-tensors','hear-surface','euler-445','horizon-arms','guth-katz-planar','price-planar','horizon-loops','ant-18','space-triangles','e-blocks','stellarator-24','maxdet-51','animating-worlds','chromatic-golden','mandelbrot-local','repdigit-threshold','single-spin-squeeze','quantum-grating','five-epsilon','metr-anthropic-dec','proof-handovers','cube-tours','hard-sphere-noise','infinite-tiling','sum-free-third','worm-direct','binary-cube-exceptions','square-suffix','goldfeld-martin','atlas-higgs-muons','Pv1J7eaj8ho','spin-retrodiction','metop-sgb1','smale-thirteen','moser-nine','four-binary-squares','three-binary-squares','ordinal-shares','safety-cases-dec','financial-services-astra','hottest-black-hole','sphere-six','binary-triples','ywGzxi8t8Fw','factorial-families','milne-abelian','design-intent','neptune-desert','k_KzWBDkSM8','pacioli','three-row-pawns','claude-56','00kk7jS36nY','bloch-4528','lens-lines','odd-perfect-abc','q6UwmNPJ2cM','tetris-three','same-edge-counts','octagon-turan','books-28','quanta-bsd','squares-disjoint','cover-16-7-3','hadfield-unique','eto-bsd','squared-697','voyager-ada','ada-cosmos','totally-real-bsd','alpoge-17','sun-seventeen','khawwam','tournament-64','ramsey-cycle-short','iaIAOjUN9uU','packing-strict','refuto','bsd-sutherland','ErM6EZNoC64','baykur-sphere','palindrome-36','elliptic-coefficient','1JvyLGd2Sfs','bsd-rank','sernau-sutherland','liu-zeros','liu-artin-zeros','regular-quadruples','lai-catalan','abc-pr-one','brownian-grh','lavi-bunching','liu-abc','prime-gap-156','grantham-lucas','alpoge-statement','sernau-rewrite','4Agt8OYyZm0','gnOr9TbViPk','y9RlD4GiNHY','alpoge','XLPs89mkHuw','filament','mhs-arm','steiner-xu','beal','gas','decision','gwV6j6MjZtY','5470AZ49V-Y','twEZnlF8jdY','Qltb4iDnizw','AzjjTxkaspg','paths','tilings'];
   function order({item,role}){
     const route=state.report!=null && reports[state.report].route;
     if(state.route&&route)return route.indexOf(item.id);
@@ -140,9 +157,10 @@ function runtime(seconds){
   return (minutes>=60?Math.floor(minutes/60)+':'+two(minutes%60):minutes)+':'+two(seconds%60);
 }
 function meta(i,role){
+  const stage=i.stage?'<span class="stage">'+escapeHTML(stageLabels[i.stage])+'</span>':'';
   const tags=i.categories.map(k=>'<strong style="--color:'+subjects[k][1]+'">'+names(k)+'</strong>').join(' ');
   const duration=i.duration?runtime(i.duration):'';
-  return '<div class="meta">'+tags+[i.format,duration,roles[role]].filter(Boolean).map(s=>'<span>'+escapeHTML(s)+'</span>').join('')+'</div>';
+  return '<div class="meta">'+tags+stage+[i.format,duration,roles[role]].filter(Boolean).map(s=>'<span>'+escapeHTML(s)+'</span>').join('')+'</div>';
 }
 function saveControl(i){
   const marked=bookmarks.has(i.id);
@@ -171,6 +189,7 @@ if(talk){
 }
 
 function render(){
+  $('hardware').hidden=!isHardware();
   const {days,matches,counts}=matching();
   renderDates(days);
   $('subjects').innerHTML=['',...Object.keys(subjects)].map(k=>'<button class="subject" data-subject="'+k+'" aria-pressed="'+(state.subject===k)+'"><i class="dot" style="--color:'+(k?subjects[k][1]:'#678582')+'"></i>'+(k?names(k):'All subjects')+'<span>'+(counts[k]||0)+'</span></button>').join('');
@@ -239,7 +258,7 @@ async function copyText(value,b){
   }
 }
 function resume(){
-  const prompt='Continue my on-demand digest from the latest main branch of https://github.com/rharriszzz/ai-works. Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the most recent dated checkpoint, including corrections. Use reports/history/README.md and data/digest.json for what was already covered and check the linked reports. Include mathematics, science, AI research and releases, creative works about AI, AI and society, and AI for music. Look for expert evaluations of AI tools across fields, especially first-hand tests that show methods, errors and practical limits. Look for firsthand accounts of how AI changes work, education and research. Tell me the strongest changes since the last report, using New York dates and original sources. Distinguish earlier finds, announcements, new checks and corrections. Never infer that I watched or liked a recommendation.';
+  const prompt='Continue my on-demand digest from the latest main branch of https://github.com/rharriszzz/ai-works. Read HANDOFF.md, OBJECTIVES.md, PROGRESS.md and the most recent dated checkpoint, including corrections. Use reports/history/README.md and data/digest.json for what was already covered and check the linked reports. Include mathematics, science, physics, condensed matter, electronics, semiconductor R&D with emphasis beyond silicon, AI research and releases, creative works about AI, AI and society, and AI for music. Check the source guide in reports/sources-2026-12-28.md. Distinguish available products, limited samples, prototypes and research. Look for expert evaluations of AI tools across fields, especially first-hand tests that show methods, errors and practical limits. Look for firsthand accounts of how AI changes work, education and research. Tell me the strongest changes since the last report, using New York dates and original sources. Distinguish earlier finds, announcements, new checks and corrections. Never infer that I watched or liked a recommendation.';
   pop('<h2 id="dialog-title">Resume in ChatGPT</h2><p>Paste this into a new conversation with access to GitHub. The repository holds the latest research.</p><textarea id="prompt" aria-label="Continuity prompt" readonly>'+escapeHTML(prompt)+'</textarea><div class="actions"><button class="primary" id="copyPrompt">Copy prompt</button>'+link('https://chatgpt.com/','Open ChatGPT')+'</div>'+link(repo+'HANDOFF.md','Read the current handoff'));
   $('copyPrompt').onclick=()=>copyText(prompt,$('copyPrompt'));
 }
@@ -266,7 +285,13 @@ function hash(){
   const subject=params.get('subject');
   if(subject&&Object.hasOwn(subjects,subject)){
     if(dialog.open)dialog.close();
-    reset(false);state.subject=subject;render();return;
+    reset(false);state.subject=subject;
+    if(isHardware()){
+      const stage=params.get('stage');
+      if(Object.hasOwn(stageLabels,stage))$('stage').value=stage;
+      $('beyond').checked=params.get('beyond')==='1';
+    }
+    render();return;
   }
   // Keep links shared before the two calendars were combined.
   const month=params.get('month')||params.get('recorded')||params.get('published');
@@ -317,6 +342,10 @@ $('query').oninput=()=>{
   render();
 };
 $('format').onchange=render;
+$('stage').onchange=$('beyond').onchange=()=>{
+  history.replaceState(null,'','#subject='+state.subject+($('stage').value?'&stage='+$('stage').value:'')+($('beyond').checked?'&beyond=1':''));
+  render();
+};
 $('kind').onchange=render;
 $('saved').onclick=()=>{state.saved=!state.saved;render()};
 document.addEventListener('keydown',e=>{
@@ -342,7 +371,9 @@ document.addEventListener('click',e=>{
     $('days').querySelector('[data-day="'+d.day+'"]')?.focus({preventScroll:true});
   }else if('subject' in d){
     if(location.hash.startsWith('#subject='))history.replaceState(null,'',location.href.split('#')[0]);
-    state.subject=d.subject===state.subject?'':d.subject;render();
+    state.subject=d.subject===state.subject?'':d.subject;
+    if(!isHardware()){$('stage').value='';$('beyond').checked=false}
+    render();
     $('subjects').querySelector('[data-subject="'+d.subject+'"]').focus({preventScroll:true});
   }else if('report' in d){
     dialog.close();reset();state.report=Number(d.report);state.route=!!d.route;

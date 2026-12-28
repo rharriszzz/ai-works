@@ -47,6 +47,15 @@
 <button id="saved" aria-pressed="false" title="Bookmarks on this device"><svg class="ico"><use href="#mark"/></svg>Saved <span id="count"></span></button>
 <button id="reset">Reset</button></div>
 </div>
+<div id="hardware" hidden>
+  <label>Stage <select id="stage">
+    <option value="">All stages</option><option value="product">Available products</option>
+    <option value="samples">Limited samples</option><option value="prototype">Prototypes</option>
+    <option value="research">Research</option>
+  </select></label>
+  <label><input type="checkbox" id="beyond"> Beyond silicon</label>
+  <small>Availability follows the dated source. Includes production orders with lead times. Beyond silicon includes SiC and hybrid devices.</small>
+</div>
 <div id="summary" role="status"></div>
 <div id="unplaced"></div>
 <div id="stream"></div>

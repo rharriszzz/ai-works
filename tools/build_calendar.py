@@ -7,7 +7,8 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-GROUPS = {'arts', 'ai-research', 'ai-society', 'science', 'mathematics', 'ai-music'}
+GROUPS = {'arts', 'ai-research', 'ai-society', 'science', 'mathematics', 'ai-music',
+          'physics', 'condensed-matter', 'electronics', 'semiconductors'}
 ROLES = ('recommendations', 'updates', 'readings', 'references', 'studies', 'leads',
          'resources', 'corrections', 'retrospective')
 REPO = 'https://github.com/rharriszzz/ai-works/blob/main/'
@@ -41,6 +42,14 @@ def assemble(ledger):
         check(key and key not in records, f'Duplicate item {key}')
         check(item['title'] and item['summary'] and item['creator'] and item['format'], key)
         check(item['categories'] and set(item['categories']) <= GROUPS, key)
+        groups = set(item['categories'])
+        if 'condensed-matter' in groups:
+            check('physics' in groups, f'Missing physics category for {key}')
+        if groups & {'electronics', 'semiconductors'}:
+            check(item.get('stage') in {'product', 'samples', 'prototype', 'research'},
+                  f'Unknown electronics stage for {key}')
+        if item.get('beyondSilicon'):
+            check('semiconductors' in groups and item.get('tags'), f'Missing material for {key}')
         if item.get('published'):
             day(item['published'])
         previous = -1
@@ -74,6 +83,7 @@ def assemble(ledger):
             published=w['published_utc'], dateLabel='Uploaded (UTC)', url=w['url'],
             duration=w['duration_seconds'], format='Video', essay=reading['url'] if reading else None, medium=w['format'],
             categories=w.get('categories', ['arts']), tags=w['themes'], summary=w['synopsis'],
+            **{k: w[k] for k in ('stage', 'beyondSilicon') if k in w},
             **({'moments': w['moments']} if w.get('moments') else {}),
             notes=notes, ai=w['ai_participation'], evidence=evidence, warning=w['warning'],
             related=[u for u in w['sources'][1:] if '&lc=' not in u]))

@@ -3,10 +3,12 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
+from html import unescape
+from html.parser import HTMLParser
 import re
 import sys
 from time import monotonic
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, urljoin, urlsplit
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
@@ -18,14 +20,77 @@ SNAPSHOT = ROOT / "data" / "last-scan.tsv"
 SUBJECTS = (
     "math.NT math.CO math.HO math.AP cs.CC quant-ph astro-ph.EP physics.flu-dyn "
     "cs.AI cs.CY cs.HC cs.CL gr-qc astro-ph.CO hep-ex hep-ph physics.atom-ph "
-    "physics.optics cond-mat.quant-gas cond-mat.str-el cs.SD eess.AS"
+    "physics.optics cs.SD eess.AS astro-ph.HE astro-ph.SR astro-ph.GA astro-ph.IM "
+    "physics.app-ph physics.plasm-ph physics.ins-det physics.acc-ph physics.chem-ph "
+    "physics.class-ph physics.comp-ph hep-th hep-lat nucl-ex nucl-th math-ph "
+    "cond-mat.dis-nn cond-mat.mes-hall cond-mat.mtrl-sci cond-mat.other "
+    "cond-mat.quant-gas cond-mat.soft cond-mat.stat-mech cond-mat.str-el "
+    "cond-mat.supr-con eess.SY eess.SP cs.ET cs.AR"
 )
 # These channels stay in video scans even after the recent-channel list turns over.
 PINNED_CHANNELS = {
     "UC1yNl2E66ZzKApQdRuTQ4tw": "Sabine Hossenfelder",
     "UCxZd3YThMQKZZ49kqjOkyJg": "Sihun Lee",
 }
-HEXAGON_SUBJECTS = ("math.CO", "math.NT", "math-ph")
+HEXAGON_SUBJECTS = ("math.CO", "math.NT", "math-ph", "cond-mat.mtrl-sci",
+                    "cond-mat.mes-hall", "cond-mat.supr-con", "physics.app-ph")
+# Research, reporting and product announcements have different evidentiary roles.
+# See reports/sources-2026-12-28.md before promoting a lead to the calendar.
+APS = ("physics", "prl", "prx", "pra", "prb", "prd", "prapplied", "prmaterials",
+       "prresearch", "prfluids", "prxquantum")
+IEEE_TOC = {"Electron Devices": 16, "Electron Device Letters": 55,
+            "Solid-State Circuits": 4, "Power Electronics": 63,
+            "Photonics Technology Letters": 68}
+TECH_FEEDS = {
+    "Physics World": "https://physicsworld.com/feed/",
+    "LIGO": "https://ligo.org/feed/",
+    "IEEE Spectrum · Semiconductors": "https://spectrum.ieee.org/feeds/topic/semiconductors.rss",
+    "Semiconductor Engineering": "https://semiengineering.com/feed/",
+    "Semiconductor Digest": "https://www.semiconductor-digest.com/feed/",
+    "EE Times": "https://www.eetimes.com/feed/",
+    "eeNews Europe": "https://www.eenewseurope.com/en/feed/",
+    "EDN": "https://www.edn.com/feed/",
+    "All About Circuits": "https://www.allaboutcircuits.com/rss/",
+    "Power Electronics News": "https://www.powerelectronicsnews.com/feed/",
+    "STMicroelectronics": "https://newsroom.st.com/feed/",
+    "Vishay": "https://ir.vishay.com/rss/news-releases.xml",
+    "Raspberry Pi": "https://www.raspberrypi.com/news/feed/",
+}
+
+
+COMPOUND = "https://www.semiconductor-today.com/"
+
+
+class CompoundHeadlines(HTMLParser):
+    """Read dated article links from Semiconductor Today’s public front page."""
+
+    def __init__(self):
+        super().__init__()
+        self.rows = []
+        self.article = None
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            path = dict(attrs).get("href") or ""
+            m = re.fullmatch(r"news_items/(20\d\d)/[a-z]{3}/[\w-]+-(\d{6})[a-z]?\.shtml", path)
+            self.article = None
+            if m:
+                day = datetime.strptime(m[2], "%d%m%y")
+                if str(day.year) == m[1]:
+                    self.article = day, urljoin(COMPOUND, path), []
+
+    def handle_data(self, data):
+        if self.article:
+            self.article[2].append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.article:
+            day, link, parts = self.article
+            self.article = None
+            title = "".join(parts).strip()
+            if title:
+                # The index supplies a date only. Anchor at the start of the NY day.
+                self.rows.append((day.replace(tzinfo=NY), link, title))
 
 
 def feeds(works, channels):
@@ -37,6 +102,12 @@ def feeds(works, channels):
     yield "Google AI", "https://blog.google/technology/ai/rss/"
     for code in SUBJECTS.split():
         yield code, "https://rss.arxiv.org/rss/" + code
+    for code in APS:
+        yield "APS " + code, f"https://feeds.aps.org/rss/recent/{code}.xml"
+    for name, journal in IEEE_TOC.items():
+        yield "IEEE " + name, f"https://ieeexplore.ieee.org/rss/TOC{journal}.XML"
+    yield from TECH_FEEDS.items()
+    yield "Semiconductor Today", COMPOUND
     if not channels:
         return
     selected = PINNED_CHANNELS.copy()
@@ -55,6 +126,10 @@ def identity(url):
     p = urlsplit(url)
     host = (p.hostname or "").removeprefix("www.")
     path = p.path.rstrip("/")
+    if host in {"doi.org", "dx.doi.org", "link.aps.org", "journals.aps.org"}:
+        doi = re.search(r"/(10\.\d{4,9}/.+)", path)
+        if doi:
+            return ("doi", doi[1].lower()), 0
     if host in {"youtube.com", "youtu.be"}:
         key = parse_qs(p.query).get("v", [""])[0] or path.split("/")[-1]
         if re.fullmatch(r"[\w-]{11}", key):
@@ -75,14 +150,25 @@ def read_feed(xml):
                 raise ValueError("missing video ID")
             stamp = datetime.fromisoformat(entry.findtext("{*}published").replace("Z", "+00:00"))
             yield stamp, "https://www.youtube.com/watch?v=" + video, entry.findtext("{*}title")
-    elif root.tag == "rss" and root.find("channel") is not None:
-        for item in root.iter("item"):
-            link = item.findtext("link")
+    elif root.tag in {"rss", "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}RDF"} and root.find("{*}channel") is not None:
+        for item in root.findall(".//{*}item"):
+            link = item.findtext("{*}link", "").strip()
+            if link.startswith(("http://link.aps.org/", "http://ieeexplore.ieee.org/",
+                                "http://physics.aps.org/")):
+                link = "https:" + link[5:]
             # arXiv's link omits the version. Its guid includes it.
             version = re.fullmatch(r"oai:arXiv.org:(\d{4}\.\d{4,5}v\d+)", item.findtext("guid", ""))
             if version:
                 link = "https://arxiv.org/abs/" + version[1]
-            yield parsedate_to_datetime(item.findtext("pubDate")), link, item.findtext("title")
+            title = unescape(item.findtext("{*}title", "")).strip()
+            if link.startswith("https://ieeexplore.ieee.org/") and title in {
+                    "Front Cover", "Back Cover", "Table of Contents", "Front Matter"}:
+                continue
+            # RSS 1.0 (APS) and some RSS 2.0 publishers use ISO Dublin Core dates.
+            iso = item.findtext("{http://purl.org/dc/elements/1.1/}date")
+            stamp = (datetime.fromisoformat(iso.strip().replace("Z", "+00:00"))
+                     if iso else parsedate_to_datetime(item.findtext("pubDate").strip()))
+            yield stamp, link, re.sub(r"</?(?:span|sub|sup|i|b|em)(?: [^>]*)?>", "", title) if iso else title
     else:
         raise ValueError("unexpected feed format")
 
@@ -91,8 +177,19 @@ def fetch(source):
     name, url = source
     start = monotonic()
     try:
-        with urlopen(Request(url, headers={"User-Agent": "AI-Works digest reader/1.0"}), timeout=12) as r:
-            rows = list(read_feed(r.read()))
+        headers = {"User-Agent": "AI-Works digest reader/1.0"}
+        if name in TECH_FEEDS:
+            headers["Accept"] = "application/rss+xml, application/xml, text/xml, */*"
+        with urlopen(Request(url, headers=headers), timeout=12) as r:
+            if url == COMPOUND:
+                parser = CompoundHeadlines()
+                parser.feed(r.read().decode("utf-8"))
+                parser.close()
+                rows = parser.rows
+                if not rows:
+                    raise ValueError("no dated Semiconductor Today headlines")
+            else:
+                rows = list(read_feed(r.read()))
         if any(not t.tzinfo or not u or not title for t, u, title in rows):
             raise ValueError("incomplete feed entry")
         return name, rows, None, monotonic() - start
@@ -164,7 +261,11 @@ def main():
         print("No arXiv entries returned. Check the dated listings separately.", file=sys.stderr)
     now = datetime.now(timezone.utc)
     results = compare(rows, recorded, now - timedelta(hours=args.hours), now)
-    lines = [f"{stamp.astimezone(NY):%Y-%m-%d %H:%M}\t{kind}\t{name}\t{title}\t{url}"
+
+    def shown_date(stamp, name):
+        return stamp.astimezone(NY).strftime("%Y-%m-%d" if name == "Semiconductor Today" else "%Y-%m-%d %H:%M")
+
+    lines = [f"{shown_date(stamp, name)}\t{kind}\t{name}\t{title}\t{url}"
              for _, stamp, url, title, name, kind in results]
     if args.changes:
         lines = changes(lines, SNAPSHOT, not failures, keep_arxiv=empty_arxiv)

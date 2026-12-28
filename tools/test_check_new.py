@@ -93,3 +93,43 @@ class DiscoveryTests(unittest.TestCase):
             self.assertEqual(scan.changes([b], path, True), [])
             edit = b.replace("Title", "Correction")
             self.assertEqual(scan.changes([edit], path, True), [edit])
+
+    def test_aps_rdf_and_doi_deduplication(self):
+        xml = """<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+                   xmlns="http://purl.org/rss/1.0/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+          <channel/><item><title>Iron &lt;sub&gt;2&lt;/sub&gt; at x &lt; y</title>
+          <link>http://link.aps.org/doi/10.1103/ABCD</link>
+          <dc:date>2026-12-17T10:00:00Z</dc:date></item></rdf:RDF>"""
+        stamp, url, title = next(scan.read_feed(xml))
+        self.assertEqual(stamp.hour, 10)
+        self.assertEqual(title, 'Iron 2 at x < y')
+        self.assertTrue(url.startswith('https://'))
+        self.assertFalse(self.leads([url], ['https://doi.org/10.1103/abcd']))
+        self.assertFalse(self.leads([url], ['https://journals.aps.org/prb/abstract/10.1103/abcd']))
+
+    def test_ieee_contents_and_board_news(self):
+        xml = """<rss xmlns:dc="http://purl.org/dc/elements/1.1/"><channel>
+          <item><title>Front Cover</title><link>http://ieeexplore.ieee.org/document/3</link></item>
+          <item><title>Thin films</title><link>http://ieeexplore.ieee.org/document/4</link>
+          <pubDate>TUE, 08 DEC 2026 00:00:00 -0500</pubDate></item>
+          <item><title>Boards &amp;#8212; new</title><link>https://example.com/boards</link>
+          <dc:date>2026-12-12T05:00:00Z</dc:date></item></channel></rss>"""
+        rows = list(scan.read_feed(xml))
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[0][1], 'https://ieeexplore.ieee.org/document/4')
+        self.assertEqual(rows[1][2], 'Boards — new')
+
+    def test_compound_news_and_physics_sources(self):
+        parser = scan.CompoundHeadlines()
+        parser.feed('<a href="about">Other</a><a href="news_items/2026/dec/iaf-281226.shtml">'
+                    '<strong>InGaAs</strong> &amp; GaN</a>')
+        stamp, url, title = parser.rows[0]
+        self.assertEqual((stamp.day, stamp.month, stamp.year), (28, 12, 2026))
+        self.assertEqual(url, scan.COMPOUND + 'news_items/2026/dec/iaf-281226.shtml')
+        self.assertEqual(title, 'InGaAs & GaN')
+        sources = dict(scan.feeds([], 0))
+        for code in ('cond-mat.supr-con', 'cond-mat.mtrl-sci', 'cond-mat.mes-hall',
+                     'physics.app-ph', 'nucl-ex', 'APS prb', 'APS prapplied',
+                     'IEEE Electron Devices', 'Semiconductor Today', 'EDN'):
+            self.assertIn(code, sources)
+        self.assertEqual(len(sources), len(set(sources.values())))

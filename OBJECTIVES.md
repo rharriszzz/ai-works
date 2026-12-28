@@ -4,7 +4,7 @@
 
 ## Where this fits
 
-Richard’s on-demand digest covers six subjects.
+Richard’s on-demand digest covers ten subjects.
 
 1. Mathematical discoveries, verification, simplification and applications.
 2. Interesting theoretical and experimental science, whether or not AI contributed.
@@ -12,8 +12,12 @@ Richard’s on-demand digest covers six subjects.
 4. Interesting creative works about AI, particularly those involving substantial AI creative participation.
 5. AI and society, including the effects of AI on education, research practice, careers and intellectual life.
 6. AI for music, including tools for transcription, analysis, composition, production and performance.
+7. Physics, including particles, nuclei, atoms, optics, fluids, plasmas, gravitation, astrophysics, experiments and instrumentation.
+8. Condensed matter, especially solid-state physics, magnetism, superconductivity, transport, defects, surfaces and low-dimensional systems.
+9. Electronics available today and in development, including analog, digital, RF, power, sensors, passives, boards and instruments.
+10. Semiconductor research and development from materials and devices through fabrication, integration, packaging, metrology, reliability and commercial availability. Cover silicon and give particular attention to alternatives and hybrid devices.
 
-Richard described the first four subjects on December 14, 2026 and expanded the repository to cover them on December 15. On December 17 he asked to expand the categories for [Alain Goriely’s Oxford lecture](reports/goriely-2026-12-17.md). AI and society became the fifth subject. On December 25 [Sihun Lee’s evaluation](reports/sihun-lee-2026-12-25.md) prompted the addition of AI for music. This supersedes the arts-only remit in the [earlier ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) and dated reports. Preserve those documents as research history.
+Richard described the first four subjects on December 14, 2026 and expanded the repository to cover them on December 15. On December 17 he asked to expand the categories for [Alain Goriely’s Oxford lecture](reports/goriely-2026-12-17.md). AI and society became the fifth subject. On December 25 [Sihun Lee’s evaluation](reports/sihun-lee-2026-12-25.md) prompted the addition of AI for music. On December 28 Richard requested the four additional subjects, an emphasis on semiconductors beyond silicon and coverage of products as well as research over the existing calendar interval. This supersedes the arts-only remit in the [earlier ChatGPT handoff](reports/chatgpt-handoff-2026-12-14.md) and dated reports. Preserve those documents as research history.
 
 Save the results of future investigations across these subjects, including videos, papers, experiments, verification notes, announcements and corrections. Keep a dated report with direct sources, an explanation of what merits attention, what was checked and what remains open. Identify work spanning several areas once and cross-reference it. The digest is on demand, with no quota for any category.
 
@@ -24,9 +28,11 @@ Save the results of future investigations across these subjects, including video
 - **AI and society.** Look for lectures, essays and studies grounded in the experience of people whose work is changing. Distinguish personal testimony, measured outcomes and forecasts. Cross-list technical subjects when relevant.
 - **AI for music.** Seek advances in music information retrieval and tools musicians can use. Look for audible or visible examples, what the musician controls and what remains to be corrected. File finished songs about AI under Creative works. Cross-list them here when they also illuminate a tool or method.
 
-Across all six subjects, flag [Researcher evaluations](https://rharriszzz.github.io/ai-works/#search=Researcher+evaluations) when researchers put AI tools to work in their own fields and show enough evidence to judge the outcome. Give particular weight to specific failures, comparisons with existing practice and the work left for a human.
+Use the [source guide](reports/sources-2026-12-28.md) to find journal, conference, laboratory and product news. Keep Physics broad. Cross-list Condensed matter under Physics and retain relevant Science entries. Record electronic device results once and cross-list as appropriate. Identify the material, performance metric, operating conditions and evidence for availability. Track the difference between a simulation, fabricated device, limited sample and production part. Retain the date and source for each change of status.
 
-## A searchable history across all six subjects
+Across all ten subjects, flag [Researcher evaluations](https://rharriszzz.github.io/ai-works/#search=Researcher+evaluations) when researchers put AI tools to work in their own fields and show enough evidence to judge the outcome. Give particular weight to specific failures, comparisons with existing practice and the work left for a human.
+
+## A searchable history across all ten subjects
 
 On December 15 Richard asked for a combined [research calendar](calendar/README.md), initially starting August 1, 2026. Preserve the dates when items were recorded, source publication dates, original links, verification limits and later corrections. Use the same record across related subjects. A recommendation, catalogue entry or bookmark gives no evidence of viewing or enjoyment.
 

@@ -2667,6 +2667,57 @@
         "seam-graph": "Compare yesterday’s cycle formula with the new example from He and Jian.",
         "1vd59JKbpfA": "The next episode, Evals, appeared this morning."
       }
+    },
+    {
+      "title": "From spin waves to switches · Physics and electronics",
+      "date": "2026-12-28",
+      "path": "reports/physics-electronics-2026-12-28.md",
+      "updates": [
+        "spin-spectrometer",
+        "graphite-heat"
+      ],
+      "retrospective": [
+        "vertical-oxide",
+        "whale-peak",
+        "chromium-nmr",
+        "organic-platinum",
+        "diamond-spreader",
+        "epc-low",
+        "switching-xrays",
+        "hot-ice",
+        "oxide-aging",
+        "mos2-length",
+        "ybsb-super",
+        "pac-energy",
+        "indium-dots",
+        "solar-screen",
+        "water-swirl",
+        "light-electrons",
+        "touch-mtch",
+        "oxide-traps",
+        "space-gan",
+        "quartz-lx",
+        "gan-sapphire",
+        "altery",
+        "qubit-35",
+        "stm-edge",
+        "sic-wafer",
+        "sic-traction",
+        "cfet-tio2",
+        "alscn-array",
+        "laptop-pulsar",
+        "vl53lb",
+        "red-indium",
+        "gan-copper",
+        "sic-ultraviolet",
+        "inp-radio",
+        "pal-resistor",
+        "ligo-o4c",
+        "inp-foundry",
+        "atlas-zz",
+        "epc-100",
+        "cnt-stretch"
+      ]
     }
   ],
   "items": {
@@ -2689,7 +2740,9 @@
       "title": "Cooling a polar molecular gas",
       "creator": "Nature Communications",
       "categories": [
-        "science"
+        "science",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Paper",
       "summary": "Researchers observed fewer elastic collisions as the gases cooled. That helps explain the difficulty of cooling them further. The checkpoint cites a June preprint and the December journal article.",
@@ -2768,7 +2821,9 @@
       "creator": "Hexagon",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Research note",
       "summary": "A cross-reference between statistical physics and the morning mathematics roundup. The checkpoint records no independent replay.",
@@ -2789,7 +2844,8 @@
       "creator": "Hexagon",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Research note",
       "summary": "Keep the dimension, assumptions and continuum limit explicit when comparing results.",
@@ -2810,7 +2866,8 @@
       "creator": "arXiv",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Before comparing singularity claims, check viscosity, forcing and boundary conditions.",
@@ -2903,7 +2960,8 @@
       "creator": "Alexey Cheskidov et al.",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "The same language of energy cascades appears in different systems. Check which blow-up statement concerns a reduced model and which concerns the PDE.",
@@ -2918,7 +2976,8 @@
       "title": "DESI DR2 Results II: Measurements of Baryon Acoustic Oscillations and Cosmological Constraints",
       "creator": "DESI Collaboration",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Compare the distance scale inferred from galaxy clustering with the expansion history it is used to constrain.",
@@ -3010,7 +3069,8 @@
       "title": "Discovery and Preliminary Characterization of a Third Interstellar Object: 3I/ATLAS",
       "creator": "Darryl Z. Seligman et al.",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Follow the observations behind the inference that an object came from outside the solar system.",
@@ -3025,7 +3085,8 @@
       "title": "DESI DR2 Results IV: Alcock-Paczyński Measurements from the Lyman Alpha Forest and Cosmological Constraints",
       "creator": "DESI Collaboration",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A second DESI perspective. Ask which assumptions let absorption features probe the geometry of expansion.",
@@ -3087,7 +3148,8 @@
       "creator": "Ming Cheng et al.",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Viscosity can change when a rotating star loses stability by redistributing angular momentum while preserving its total.",
@@ -3102,7 +3164,8 @@
       "title": "First detection of C2H+ in the interstellar medium",
       "creator": "Arshia M. Jacob et al.",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "How do astronomers distinguish a new interstellar ion from overlapping spectral lines?",
@@ -3118,7 +3181,9 @@
       "creator": "Quentin Berger et al.",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "Examine the role of spatial correlations in the transition between regimes of a random polymer.",
@@ -3133,7 +3198,8 @@
       "title": "How Universal Is the Black Hole Zeroth Law?",
       "creator": "Rajes Ghosh et al.",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Which assumptions make the surface gravity of a stationary horizon constant?",
@@ -3149,7 +3215,8 @@
       "creator": "Kedar S. Kolekar",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A near-horizon limit gives a different mathematical description of strings. Which degrees of freedom survive?",
@@ -3195,7 +3262,8 @@
       "creator": "Robert M. Kerr",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Can a knotted initial vortex lead to a persistent turbulence spectrum? Compare the numerical setup with a tank experiment.",
@@ -3211,7 +3279,8 @@
       "creator": "H. Terças et al.",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "How can some disturbances in a vortex gas decay while other modes grow?",
@@ -3227,7 +3296,8 @@
       "creator": "Hannah Cairo",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A condition on causal structure strongly restricts which gravitational waves qualify. Trace the hypotheses of the rigidity result.",
@@ -3413,7 +3483,8 @@
       "title": "Physics Magazine",
       "creator": "Discovery resource",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Directory",
       "summary": "Start with editorial selections and follow the underlying experiment or theory.",
@@ -3426,7 +3497,8 @@
       "title": "Physical Review Letters",
       "creator": "Discovery resource",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Directory",
       "summary": "Look for the editors’ suggestions among newly published letters.",
@@ -3815,7 +3887,8 @@
       "creator": "Anthropic",
       "categories": [
         "ai-research",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Research note",
       "summary": "The lab describes a demanding scattering-amplitude calculation. Compare its account of what the model did with the human derivation.",
@@ -3867,7 +3940,8 @@
       "title": "Buck Moon and Belt of Venus",
       "creator": "Branko Nadj · NASA Astronomy Picture of the Day",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Photograph",
       "summary": "Find Earth’s shadow above the mountain ridge as the full Moon rises. The July 28 photograph appeared in the August 1 edition.",
@@ -3880,7 +3954,8 @@
       "categories": [
         "mathematics",
         "ai-research",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Announcement",
       "summary": "Three distinct announcements. Check the dimension, the computational assumptions and the scope of each result separately.",
@@ -3916,7 +3991,8 @@
       "categories": [
         "mathematics",
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Announcement",
       "summary": "Check the role of forcing, the domain and solution class before applying the claimed result to a physical fluid.",
@@ -4252,7 +4328,8 @@
       "creator": "OpenAI",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Announcement",
       "summary": "A candidate definition raises a question about what is established at finite lattice spacing and what must survive a limit.",
@@ -4359,7 +4436,8 @@
       "title": "Corals Spin Tiny Vortices to Get Oxygen, but Not if It’s Too Hot",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Look at the fluid motion right at the surface of a coral. How does temperature change the transport of oxygen?",
@@ -4374,7 +4452,8 @@
       "title": "Neutrinos From Deep Inside Earth Provide a New Picture of the Mantle",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "How can a detector at the surface distinguish radioactive material in the mantle from material in the crust?",
@@ -4390,7 +4469,8 @@
       "creator": "Quanta Magazine",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Can one scaling relation hold as a stream grows into a river despite changing sediment and rock?",
@@ -4406,7 +4486,8 @@
       "creator": "Quanta Magazine",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Fractal gaps make it harder to concentrate a wave in two representations at once. Ask where the geometry enters.",
@@ -4422,7 +4503,8 @@
       "creator": "Quanta Magazine",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Which assumptions of classical fluid mechanics survive a change in the underlying description?",
@@ -4437,7 +4519,8 @@
       "title": "Building a Quantum Computer, One Fragile Qubit at a Time",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "What physical property makes a useful qubit so hard to keep isolated?",
@@ -4498,7 +4581,8 @@
       "creator": "Quanta Magazine",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "A geometric introduction to the space in which quantum states live.",
@@ -4589,7 +4673,8 @@
       "title": "Black Holes or Black Hole Stars? Astronomers Spar Over Webb Telescope’s ‘Little Red Dots.’",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Which observations of the little red dots would discriminate between a black hole and a more complicated source?",
@@ -4604,7 +4689,8 @@
       "title": "Where Does the Quantum World End and Ours Begin?",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "How far does decoherence go in explaining the transition from quantum behaviour to a familiar world?",
@@ -4634,7 +4720,8 @@
       "title": "Gravity Seems Holographic. What Does That Mean for Reality?",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "A conversation about how gravity in one space might be encoded in fewer dimensions.",
@@ -4694,7 +4781,8 @@
       "title": "Sea Monkeys Show Scientists How To Rewrite a Rule of Turbulence",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Follow the direction of energy transfer in the wake of swimming brine shrimp. Compare it with the cascade papers.",
@@ -4725,7 +4813,8 @@
       "title": "Triplet of ‘Ghostly’ Galaxies Hints at What Dark Matter Is — and Isn’t",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "A collision could separate matter into different components. What observations could rule out that explanation?",
@@ -4786,7 +4875,8 @@
       "title": "How Do You Take a Picture of a Black Hole?",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "How can several telescopes produce information that none of them can collect individually?",
@@ -4801,7 +4891,8 @@
       "title": "A New Map of ‘Empty’ Space Challenges a Tranquil Picture of the Galaxy",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Interstellar gas can move. What in a new map distinguishes a dynamic environment from a static one?",
@@ -4816,7 +4907,8 @@
       "title": "Is There Anything Left in the Dream of Cold Fusion?",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Separate an experiment with exotic atoms from claims about practical energy production.",
@@ -4846,7 +4938,8 @@
       "title": "A Strange Quantum Theorem Has Killed Einstein’s Reality",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Identify exactly which assumptions about physical reality are incompatible with the theorem.",
@@ -4861,7 +4954,8 @@
       "title": "What Makes Up the Cosmos? A 20-Year Survey Hints That Something Is Missing.",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "A long galaxy survey creates tension with the standard picture. What other observations could decide between explanations?",
@@ -4906,7 +5000,8 @@
       "title": "Novel Experiments Expand the Hunt for ‘Ultralight’ Dark Matter",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Compare experiments that would see different signatures of the same proposed dark matter candidate.",
@@ -4936,7 +5031,8 @@
       "title": "What Can We Learn From the Absurdity of Boltzmann Brains?",
       "creator": "Quanta Magazine",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "A statistical-mechanics puzzle about why the persistence of an observer matters.",
@@ -4952,7 +5048,8 @@
       "creator": "Quanta Magazine",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Article",
       "summary": "Separate the claimed progress in one setting from the remaining Yang–Mills question in the required dimension.",
@@ -4983,7 +5080,8 @@
       "title": "General relativity · a first reading sequence",
       "creator": "Schutz, Hughes, Carroll and Schuller",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Reading list",
       "summary": "First reading sequence — Bernard Schutz, A First Course in General Relativity, third edition, for accessibility. Scott Hughes, MIT 8.962 General Relativity (spring 2020), particularly lecture 5 on stress-energy and Christoffel symbols, then 2–4. Sean Carroll, Lecture Notes on General Relativity (1997) and Spacetime and Geometry for reference. Frederic Schuller, A Thorough Introduction to the Theory of General Relativity, for mathematical depth.",
@@ -4996,7 +5094,8 @@
       "title": "General relativity · a revised reading sequence",
       "creator": "Carroll, Wald and Schutz",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Reading list",
       "summary": "Revised sequence — Carroll as main text, Robert Wald’s General Relativity as reference and Schutz as the easier alternative. Focus on exercises in curvature, field equations and cosmology. Bishop and Goldberg were also mentioned for mathematical support."
@@ -5015,7 +5114,8 @@
       "title": "Nancy Grace Roman Space Telescope",
       "creator": "NASA Science and Space",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Digest note",
       "summary": "NASA Science and Space coverage of the Nancy Grace Roman Space Telescope. Follow launch, trajectory and commissioning. Specific articles missing."
@@ -5045,7 +5145,8 @@
       "creator": "rharriszzz",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Project",
       "summary": "September 19 follow-up — Vortex Lab as a visualization. The review found boundary-control simulation and feedback still outstanding.",
@@ -5055,7 +5156,8 @@
       "title": "Do Black Holes have Singularities?",
       "creator": "Roy Kerr",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Do Black Holes have Singularities? — Roy Kerr, 1 December 2023. Distinguish geodesic incompleteness from a physical singularity. The discussion did not establish nonsingular black holes. Responses cited included Peter Coles, Francis Villatoro, Physics Stack Exchange, Physics Forums and nLab.",
@@ -5171,7 +5273,8 @@
       "categories": [
         "mathematics",
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Digest note",
       "summary": "OpenAI Yang–Mills update. Exact statement missing. No inference about the full mass gap problem."
@@ -5180,7 +5283,8 @@
       "title": "Krein spaces and non-Hermitian quantum mechanics",
       "creator": "Bateman and Turok et al.",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Reading list",
       "summary": "Bateman and Turok (June 30 per prior reply) and Anderson, Bateman, Herzog and Turok (August 12). Compare Krein spaces and non-Hermitian quantum mechanics.",
@@ -5190,7 +5294,8 @@
       "title": "A mechanical resonator as a single-graviton detector",
       "creator": "Tobar, Manikandan, Beitel and Pikovski",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Paper",
       "summary": "Germain Tobar, Sreenath K. Manikandan, Thomas Beitel and Igor Pikovski, Nature Communications, August 22, 2024. Single-graviton detection with a mechanical resonator. A proposal. The subsequent experimental survey's item list is missing.",
@@ -5234,10 +5339,16 @@
       "creator": "Conversation summary",
       "categories": [
         "ai-research",
-        "science"
+        "science",
+        "electronics",
+        "semiconductors"
       ],
       "format": "Digest note",
-      "summary": "Lab roundup — OpenAI GPT-6.2 Astra/Sol, Google Gemini 4 Neon, Anthropic Fable/Mythos 5.2 and Qwen4-Max. Also chip design, research-agent productivity, AlphaProof Code and Signal verification, and Claude black-hole research."
+      "summary": "Lab roundup — OpenAI GPT-6.2 Astra/Sol, Google Gemini 4 Neon, Anthropic Fable/Mythos 5.2 and Qwen4-Max. Also chip design, research-agent productivity, AlphaProof Code and Signal verification, and Claude black-hole research.",
+      "stage": "research",
+      "tags": [
+        "chip design"
+      ]
     },
     "claude-pop": {
       "title": "Claude Pop, Doompop and songs about context windows",
@@ -5388,7 +5499,8 @@
       "title": "Quantum gravity experiments · funding and construction",
       "creator": "Conversation summary",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Digest note",
       "summary": "Late evening — quantum gravity experiment funding and construction follow-up. UCL, Cardiff SPI-QG, Leiden CLOSEtoQG, Caltech GQuEST and a November 30 single-graviton proposal. Track which proposed experiments reach construction."
@@ -5465,7 +5577,8 @@
       "creator": "Huang, Liu and Zhuo",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "No-slip controllability — Huang, Liu and Zhuo, for boundary control. Watery Black Holes for higher-dimensional phase diagrams.",
@@ -5475,7 +5588,8 @@
       "title": "Watery Black Holes",
       "creator": "Authors unconfirmed",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "No-slip controllability — Huang, Liu and Zhuo, for boundary control. Watery Black Holes for higher-dimensional phase diagrams.",
@@ -5605,7 +5719,8 @@
       "creator": "Sergey Litvinov and colleagues",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "With matched flow conditions, a critique reports total drag reductions of 5.7% for reinforcement learning and 5.5% for opposition control. How do actuator costs compare?",
@@ -5624,7 +5739,8 @@
       "title": "Experiments on the dynamics of reattaching jets",
       "creator": "Chris J. Nicholls and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Experiment",
       "summary": "Can a single radius predict how fast a bending jet responds to acoustic excitation when the curvature varies along the jet?",
@@ -5642,7 +5758,8 @@
       "title": "Imaging a glowing filament with undetected photons",
       "creator": "Yijia Asteria Chen et al.",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Turn up the voltage and the filament fades from the direct infrared image. A visible camera still recovers the outline from the contrast of interference fringes.",
@@ -5660,7 +5777,8 @@
       "title": "Why a symmetric pipe can sustain a lopsided flow",
       "creator": "Xuerao He, Kengo Deguchi and Hugh M. Blackburn",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "The same corrugated geometry supports ordinary turbulence and a persistent asymmetric state. In Figure 2, look for bands that stay at the same angle as time passes.",
@@ -5679,7 +5797,8 @@
       "creator": "Victor Barizien, Nicolas Brunner, Eliot Donnadieu and Pavel Sekatski",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "The authors argue that every distillable entangled state violates a Bell inequality given enough copies and joint local measurements. The general bound-entangled case remains open.",
@@ -5747,7 +5866,8 @@
       "title": "Classical simulation of quantum scrambling experiments",
       "creator": "Mateo Cárdenes Wuttig and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A smaller quantum register in a classical simulation estimates specific measured correlations. Where do the few largest differences come from?",
@@ -5765,7 +5885,8 @@
       "title": "Selecting paths in an atom interferometer",
       "creator": "Simon Kanthak and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Experiment",
       "summary": "Combining two types of diffraction helps distinguish unwanted paths. Pair with the Oddly Exact electron video.",
@@ -5838,7 +5959,8 @@
       "creator": "B. Eynard",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics"
       ],
       "format": "Preprint",
       "published": "2026-10-09",
@@ -5950,7 +6072,8 @@
       "title": "A bubble that keeps half time",
       "creator": "Kyoko Namura and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Experiment",
       "summary": "A laser-driven microbubble can lock to the driving frequency or respond once every two cycles.",
@@ -5968,7 +6091,8 @@
       "title": "Why six sides in a Saturn-like jet?",
       "creator": "Shun Furusawa",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "The fastest-growing wave in an idealized polar jet depends on its width and the neighbouring vortex.",
@@ -5984,7 +6108,8 @@
       "title": "Distillability Implies Many-Copy Bell Nonlocality",
       "creator": "Yu-Xuan Zhang, Peng Wang and Jing-Ling Chen",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Second argument for the claim covered yesterday. In a qubit–qutrit system the number of copies required may grow without bound.",
@@ -6030,7 +6155,8 @@
       "creator": "Jiajie Mei",
       "categories": [
         "ai-research",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A research team found an obstruction and stopped. A human asked whether this answered the scientific question that prompted the task.",
@@ -6071,7 +6197,8 @@
       "title": "Two measured widths and 28 ebits per photon pair",
       "creator": "James Schneeloch and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A spread of 139 picoseconds in arrival-time difference and 1.287 hertz in summed frequency give a lower bound on energy-time entanglement.",
@@ -6093,7 +6220,8 @@
       "creator": "Xiang Li, Oscar Scholin and Yukun Zhang",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "One copy per trial suffices for the proposed test on genuinely entangled pure states in finite dimensions. Allowing signaling within groups changes the claim for four or more parties.",
@@ -6263,7 +6391,9 @@
       "creator": "Dave Goel",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "A preprint claims a two-term expansion for the free energy of the isotropic quantum Heisenberg ferromagnet.",
@@ -6357,7 +6487,8 @@
       "creator": "Hermes Agent · Nous Research",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "The authors claim that even a steady repeating pattern just above its threshold admits growing disturbances in the Nikolaevskiy equation. This is a theoretical model.",
@@ -6530,7 +6661,8 @@
       "title": "One point in Webb’s image becomes two brown dwarfs at Keck",
       "creator": "Marvin Morgan and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "The companion to HIP 79431 splits into a pair roughly one Earth–Sun distance apart in projection. Could they have affected the inner giant planet’s orbit?",
@@ -6715,7 +6847,8 @@
       "creator": "Mark Gladden · EQP AI",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A two-color record looks statistically the same backwards. Can the hidden mechanism producing it still require dissipation?",
@@ -6887,7 +7020,10 @@
       "title": "Strongly coupled ultracompressed self-cavity plasmon polaritons at millikelvin temperatures",
       "creator": "Luojia Zhang, Andrew T. Pierce and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics",
+        "condensed-matter",
+        "electronics"
       ],
       "format": "Experiment",
       "summary": "A superconducting spectrometer for very cold samples reveals how a collective charge oscillation in graphene couples to light confined in a tiny cavity.",
@@ -6899,6 +7035,10 @@
       ],
       "related": [
         "https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response"
+      ],
+      "stage": "research",
+      "tags": [
+        "graphene plasmonics"
       ]
     },
     "ising-random-tc": {
@@ -6906,7 +7046,9 @@
       "creator": "Dave Goel",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "Do independent random fields at each site lower the temperature at which a cubic magnet can sustain long-range order?",
@@ -6925,7 +7067,9 @@
       "creator": "Dave Goel",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "The proposed transition temperatures agree to leading order as density tends to zero. The claim allows a difference at fixed density.",
@@ -7059,7 +7203,8 @@
       "creator": "Siddhartha Gadgil and Vamsi Pritham Pingali",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Under the paper’s exterior vacuum and tangency assumptions, exact quasisymmetry would prevent field lines from winding both ways around the torus.",
@@ -7193,7 +7338,8 @@
       "title": "What lit up the helium in Hebe?",
       "creator": "NASA and ESA",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Research news",
       "summary": "The galaxy appears as it was 440 million years after the Big Bang. The light from two clusters favors massive stars made almost entirely of hydrogen and helium.",
@@ -7351,7 +7497,8 @@
       "creator": "Yair Lavi",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "In this family of optical circuits allowing entanglement can raise the probability of all photons reaching two selected outputs by less than 54% over the best independent preparations.",
@@ -7583,7 +7730,8 @@
       "title": "A year of California sunsets",
       "creator": "NASA Astronomy Picture of the Day",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Photograph",
       "summary": "With the camera facing west from Santa Monica, find the December and June extremes of the sunset arc.",
@@ -7761,7 +7909,8 @@
       "creator": "Yunguang Han and Xingyuan Bu",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "The authors propose self-tests for all pure entangled states in finite dimensions, allowing for complex conjugation. No extra observers are required.",
@@ -8132,7 +8281,8 @@
       "creator": "G. Bruno De Luca, Eva Silverstein and Gonzalo Torroba",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A model of accelerated cosmic expansion in M-theory puts earlier ideas together with help from GPT-Ada. Stability is the central test.",
@@ -8151,7 +8301,8 @@
       "creator": "Nathaniel Craig",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "How do you prevent unwanted mirror particles from altering a calculation? Craig describes two ways of arranging the interactions.",
@@ -8420,7 +8571,8 @@
       "creator": "Lin Tao",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "In a thin-lens model, two different mass distributions can have identical complex amplification at every frequency along an entire line of source positions. A sideways shift can distinguish them.",
@@ -8640,7 +8792,8 @@
       "title": "Twenty planets in the Neptune desert",
       "creator": "Jonathan Gomez Barrientos and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Observational study",
       "summary": "The team statistically validated 20 transiting planets. The ages, metallicities and rotation of the host stars favor migration on highly eccentric orbits.",
@@ -8764,7 +8917,8 @@
       "creator": "Ian D’Ambrosio and Nth Research Collective",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Theoretical physics preprint",
       "summary": "Under specified geometric and energy conditions, the authors claim Schwarzschild gives the highest possible temperature and equality fixes the exterior geometry. The proof counts only light rays that can arrive first.",
@@ -8820,7 +8974,8 @@
       "title": "Reconstructing two components of atomic spin in hindsight",
       "creator": "Peiying Li, Junlei Duan, Suotang Jia, Klaus Mølmer and Yanhong Xiao",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Experimental physics preprint",
       "summary": "Earlier and later light pulses help reconstruct a past spin measurement. The group reports a 21% reduction in the inferred uncertainty product relative to the reference bound over 1.4 hours. The usual limit on predictions still holds.",
@@ -8955,7 +9110,8 @@
       "title": "ATLAS sees strong evidence of the Higgs decaying to two muons",
       "creator": "ATLAS Collaboration",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Experimental physics preprint",
       "summary": "The combined Run 2 and Run 3 data show an excess of 4.3 standard deviations over background for a Higgs boson turning into a muon and an antimuon. The Standard Model predicts this decay.",
@@ -9016,7 +9172,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Double the wavelength across a temperature gradient and the predicted excess spectral density rises sixteenfold. It vanishes for a wave vector along the gradient.",
@@ -9113,7 +9270,10 @@
       "title": "Quieter measurements from one nucleus",
       "creator": "Benjamin Wilhelm and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics",
+        "condensed-matter",
+        "semiconductors"
       ],
       "format": "Experiment",
       "summary": "One antimony nucleus in silicon shows a 6.6 dB reduction in spin noise variance along one direction. The uncertainty grows along another.",
@@ -9125,13 +9285,18 @@
       ],
       "related": [
         "https://arxiv.org/pdf/2612.35974v1#page=4"
+      ],
+      "stage": "research",
+      "tags": [
+        "antimony in silicon"
       ]
     },
     "quantum-grating": {
       "title": "A grating without a fixed pattern",
       "creator": "Panagiotis Christodoulou and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Experiment",
       "summary": "The pattern lies in correlations between fluctuations. The difference in the up and down atom counts is quieter than expected for independent arrivals.",
@@ -9270,7 +9435,8 @@
       "creator": "Charles C. Norton",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Computational design",
       "summary": "Turn 24 copies of one coil to follow the rotation of the plasma. A simulated design could simplify tooling for an experimental fusion machine.",
@@ -9355,7 +9521,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Under stability and energy hypotheses in four spacetime dimensions, a proposed bound limits how far a spherical horizon can stretch sideways from a path realizing its diameter. Two long thin arms can occur.",
@@ -9375,7 +9542,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A theoretical construction replaces the singularity of a rotating or charged black hole with smooth matter, allowing paths back to one’s own past behind the inner horizon.",
@@ -9519,7 +9687,9 @@
       "title": "A superconducting gap still visible at 14 tesla",
       "creator": "Zihao Huang and colleagues",
       "categories": [
-        "science"
+        "science",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "A gap persists beyond the estimated 10.4 tesla Pauli limit in K₂Cr₃As₃. A separate measurement finds a zero-voltage peak. The group argues for spin-triplet pairing with p_z symmetry.",
@@ -9538,7 +9708,8 @@
       "title": "Twice the precision in a neutral B meson decay",
       "creator": "LHCb collaboration",
       "categories": [
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Two asymmetries in decays to pairs of ϕ mesons came out at 0.0056 and 0.0038. Both are consistent with zero at the precision of the upgraded detector.",
@@ -9620,7 +9791,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A proposed local symmetry theorem for a smooth rotating horizon with zero mean surface gravity. The result concerns a neighborhood of a specially sliced horizon in stationary four-dimensional vacuum gravity.",
@@ -9722,7 +9894,9 @@
       "creator": "Teo Banica and Claude Opus",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Mathematical physics preprint",
       "summary": "A model of a supersolid gas predicts two speeds of sound. At 970 dysprosium atoms per micrometre, the slower speed first rises and then falls as the crystal becomes more pronounced.",
@@ -9852,7 +10026,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "Every pair of switches has the same history in distribution in two models. A particle responds to four switches together. Its diffusion coefficient can differ by an arbitrarily large factor.",
@@ -9930,7 +10105,8 @@
       "creator": "J-PARC E42 Collaboration",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Experimental preprint",
       "summary": "A narrow peak in pairs of Lambda particles sits at 2,250.6 MeV/c². The collaboration estimates 5.6σ globally and interprets the peak as evidence for the H-dibaryon.",
@@ -10010,7 +10186,8 @@
       "creator": "Levent Alpöge, Tristan Buckmaster and Matei P. Coiculescu",
       "categories": [
         "mathematics",
-        "science"
+        "science",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "The authors construct a periodic flow in three dimensions with bounded speed and vorticity diverging at the origin in finite time.",
@@ -10030,7 +10207,8 @@
       "categories": [
         "mathematics",
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A proposal for unforced Euler flow in ordinary three-dimensional space starts with velocity zero outside a bounded region. It cites the older periodic result.",
@@ -10067,7 +10245,9 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "In a model of helium-4, different excitation curves can agree on both speeds of sound, heat capacity and normal density. A further transport measurement could distinguish them.",
@@ -10184,7 +10364,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "In an idealized trap, the optical spectrum determines the time a sound pulse takes to cross a hydrogen condensate. Different traps can give the same spectrum.",
@@ -10204,7 +10385,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "For a nonlinear model of a string fixed at both ends, Xu proposes energy transfer to increasingly fine vibrations in finite time with total energy conserved.",
@@ -10290,7 +10472,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A proposed solution to Einstein’s equations follows two widely separated bodies while gravitational waves carry energy away. A thin cloud of matter around each body makes the construction possible.",
@@ -10366,7 +10549,8 @@
       "categories": [
         "mathematics",
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "If the required Alpöge–Buckmaster profile exists, Goel proposes picking in advance any finite nonempty set of interior points where a flow first breaks down, even with stationary walls.",
@@ -10422,7 +10606,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "The authors propose a failure of strong cosmic censorship for smooth Einstein–Maxwell data near charged black holes with a positive cosmological constant, where three horizons nearly coincide.",
@@ -10477,7 +10662,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "In a model of two fluids in porous material, two positions on their boundary approach each other. The slopes stay bounded yet approach different values.",
@@ -10498,7 +10684,9 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "In a square-lattice Hubbard model, a second missing electron can cost a number of spin units proportional to the size of the lattice. The guaranteed fraction is tiny.",
@@ -10618,7 +10806,8 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "A proposed counterexample to Barry Simon’s problem 10A. For infinitely many integer choices of electron count and nuclear charge in the model, moving an electron between two distant identical atoms would lower their combined energy.",
@@ -10638,7 +10827,9 @@
       "categories": [
         "science",
         "mathematics",
-        "ai-research"
+        "ai-research",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "A square lattice of quantum spins at zero temperature could support ballistic spin transport even while ordinary magnetic correlations fade with distance. Pairs of spins can retain a common axis.",
@@ -10844,7 +11035,8 @@
       "creator": "Aiden Smith",
       "categories": [
         "science",
-        "ai-research"
+        "ai-research",
+        "physics"
       ],
       "format": "Preprint",
       "summary": "With independent phase flips and no fresh qubits or resets, the proposed lifetime for one stored qubit grows like n/log n.",
@@ -11017,7 +11209,9 @@
       "title": "What can a boundary tell you about a spin glass?",
       "creator": "Yan Ru Pei",
       "categories": [
-        "science"
+        "science",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "A proposed test for the two-dimensional Edwards–Anderson model asks how well boundary spins predict bonds inside a smaller square.",
@@ -11075,7 +11269,9 @@
       "creator": "Shuaifan Cao, Xinyang Yu and Xiaopeng Li",
       "categories": [
         "science",
-        "mathematics"
+        "mathematics",
+        "physics",
+        "condensed-matter"
       ],
       "format": "Preprint",
       "summary": "For the zero-field isotropic spin-½ Heisenberg chain the authors claim the KPZ exponent 3/2 from microscopic dynamics. The root-mean-square distance has exponent 2/3. Ordinary diffusion gives 1/2.",
@@ -11087,6 +11283,1079 @@
       ],
       "related": [
         "https://hexagonmath.org/pdf/2612.10412v1"
+      ]
+    },
+    "whale-peak": {
+      "title": "When the peak of a whale call takes a shortcut",
+      "creator": "American Physical Society · Physics Magazine",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Physics Magazine",
+      "summary": "Interference can move the apparent peak of a wave packet faster than the underlying waves. That matters when timing a call at different hydrophones.",
+      "url": "https://physics.aps.org/articles/v19/s107",
+      "published": "2026-08-18",
+      "dateLabel": "APS report",
+      "evidence": [
+        "The August 19 correction clarifies that a moving peak cannot carry information faster than light. This is a theoretical result."
+      ],
+      "tags": [
+        "acoustics",
+        "interference",
+        "hydrophones"
+      ],
+      "related": [
+        "https://doi.org/10.1103/1mth-rs2j"
+      ]
+    },
+    "chromium-nmr": {
+      "title": "Three magnetic signatures in a chromium superconductor",
+      "creator": "American Physical Society · Physics Magazine",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Physics Magazine",
+      "summary": "Nuclear magnetic resonance reveals three superconducting regimes in K₂Cr₃As₃. The team interprets the magnetic response as evidence of parallel-spin pairing.",
+      "url": "https://physics.aps.org/articles/v19/s106",
+      "published": "2026-08-19",
+      "dateLabel": "APS report",
+      "evidence": [
+        "Compare the later gap measurements on the same compound. The two experiments use different probes."
+      ],
+      "tags": [
+        "spin triplet",
+        "K2Cr3As3",
+        "NMR",
+        "superconductivity"
+      ],
+      "related": [
+        "https://doi.org/10.1103/kykd-2nj4"
+      ]
+    },
+    "hot-ice": {
+      "title": "Making the ice inside a giant planet",
+      "creator": "American Physical Society · Physics Magazine",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Physics Magazine",
+      "summary": "Lasers heat water held between diamonds. X-ray measurements reveal hexagonal close packing at conditions relevant to Uranus and Neptune.",
+      "url": "https://physics.aps.org/articles/v19/s111",
+      "published": "2026-09-09",
+      "dateLabel": "APS report",
+      "evidence": [
+        "The laboratory study tests which structures hot dense water can adopt. The planets’ interiors remain an inference."
+      ],
+      "tags": [
+        "superionic ice",
+        "diamond anvil",
+        "planetary interiors"
+      ],
+      "related": [
+        "https://doi.org/10.1103/sdrk-3m4t"
+      ]
+    },
+    "ybsb-super": {
+      "title": "An unusual type-I superconductor",
+      "creator": "American Physical Society · Physics Magazine",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Physics Magazine",
+      "summary": "Experiments on YbSb₂ point to broken time-reversal symmetry in a material that expels magnetic fields like a type-I superconductor.",
+      "url": "https://physics.aps.org/articles/v19/s115",
+      "published": "2026-09-23",
+      "dateLabel": "APS report",
+      "evidence": [
+        "The pairing interpretation draws on electronic structure calculations. Proposed surface modes still need a direct test."
+      ],
+      "tags": [
+        "ytterbium diantimonide",
+        "superconductivity",
+        "symmetry"
+      ],
+      "related": [
+        "https://doi.org/10.1103/drzq-lfn5"
+      ]
+    },
+    "water-swirl": {
+      "title": "A quasicrystal that can spin a floating bead",
+      "creator": "American Physical Society · Physics Magazine",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Physics Magazine",
+      "summary": "In a tank of water, researchers reconstructed a vector field from the moving surface. Its vortices could trap and rotate tiny plastic spheres.",
+      "url": "https://physics.aps.org/articles/v19/s119",
+      "published": "2026-09-29",
+      "dateLabel": "APS report",
+      "evidence": [
+        "Water makes these patterns slow enough to follow. The experiment tracks a wave field rather than atomic positions."
+      ],
+      "tags": [
+        "hydrodynamics",
+        "skyrmions",
+        "quasicrystals"
+      ],
+      "related": [
+        "https://doi.org/10.1103/rfgr-n77g"
+      ]
+    },
+    "light-electrons": {
+      "title": "Fluctuating light leaves a trace in emitted electrons",
+      "creator": "American Physical Society · Physics Magazine",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Physics Magazine",
+      "summary": "When a bright squeezed light field varies from pulse to pulse, the number and energies of the electrons it liberates carry a trace of those fluctuations.",
+      "url": "https://physics.aps.org/articles/v19/s123",
+      "published": "2026-10-07",
+      "dateLabel": "APS report",
+      "evidence": [
+        "The measurement links photon statistics to strong-field ionization."
+      ],
+      "tags": [
+        "quantum optics",
+        "squeezed light",
+        "ionization"
+      ],
+      "related": [
+        "https://doi.org/10.1103/pgkx-8t5c"
+      ]
+    },
+    "qubit-35": {
+      "title": "A 35 GHz readout for a superconducting qubit",
+      "creator": "American Physical Society · Physics Magazine",
+      "categories": [
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Physics Magazine",
+      "summary": "A resonator far above the qubit transition frequency lowers the risk of accidentally changing the state during readout.",
+      "url": "https://physics.aps.org/articles/v19/s140",
+      "published": "2026-10-30",
+      "dateLabel": "APS report",
+      "evidence": [
+        "The group reports greater than 99% readout fidelity under its test conditions. This is a readout result, separate from the accuracy of gates."
+      ],
+      "tags": [
+        "millimeter waves",
+        "qubit readout",
+        "superconducting electronics"
+      ],
+      "stage": "prototype",
+      "related": [
+        "https://doi.org/10.1103/c84y-ggqs"
+      ]
+    },
+    "laptop-pulsar": {
+      "title": "A pulsar hiding between sparse photons",
+      "creator": "American Physical Society · Physics Magazine",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Physics Magazine",
+      "summary": "A new search method picked out PSR J1622−7204, a neutron star spinning 261 times per second. Earlier searches had missed it.",
+      "url": "https://physics.aps.org/articles/v19/s144",
+      "published": "2026-11-19",
+      "dateLabel": "APS report",
+      "evidence": [
+        "The reported one-hour laptop run measures this particular search. The cost of collecting the photons is separate."
+      ],
+      "tags": [
+        "astrophysics",
+        "gamma rays",
+        "pulsars"
+      ],
+      "related": [
+        "https://doi.org/10.1103/vlt2-xzgk"
+      ]
+    },
+    "atlas-zz": {
+      "title": "Finding two longitudinally polarized Z bosons",
+      "creator": "American Physical Society · Physics Magazine",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Physics Magazine",
+      "summary": "ATLAS reconstructed pairs of Z bosons using the charged particles left by their decays. Selecting pairs with both polarizations longitudinal probes how weak bosons acquire mass.",
+      "url": "https://physics.aps.org/articles/v19/s151",
+      "published": "2026-12-17",
+      "dateLabel": "APS report",
+      "evidence": [
+        "The reported rate agrees with the current theory within experimental precision."
+      ],
+      "tags": [
+        "particle physics",
+        "CERN",
+        "electroweak symmetry"
+      ],
+      "related": [
+        "https://doi.org/10.1103/sbzy-wrhr"
+      ]
+    },
+    "ligo-o4c": {
+      "title": "A hundred new candidates, 67 confident signals",
+      "creator": "LIGO, Virgo and KAGRA",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Observing report",
+      "summary": "The final part of the fourth observing run adds 100 gravitational-wave candidates. The 67 that clear the higher confidence bar are consistent with merging black holes.",
+      "url": "https://ligo.org/science-summaries/O4c_catalog_omnibus/",
+      "published": "2026-12-16",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The collaboration reports two thresholds. Counting all candidates as confident detections would conflate them."
+      ],
+      "tags": [
+        "gravitational waves",
+        "GWTC-6.0",
+        "black holes"
+      ],
+      "related": [
+        "https://arxiv.org/abs/2612.29073"
+      ]
+    },
+    "vertical-oxide": {
+      "title": "A vertical gallium oxide switch with fewer fabrication steps",
+      "creator": "Akilesh Srikanth and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Preprint",
+      "summary": "A dielectric layer isolates the source pad. The group reports normally off devices made without a planarization etch-back step, a 2 V threshold and an on/off ratio above ten million.",
+      "url": "https://arxiv.org/abs/2608.12797v1",
+      "published": "2026-08-13",
+      "dateLabel": "First submission",
+      "evidence": [
+        "The devices have 200 nm fins. Manufacturing yield across wafers remains a separate question."
+      ],
+      "tags": [
+        "gallium oxide",
+        "Ga2O3",
+        "vertical transistors",
+        "ultrawide bandgap"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "organic-platinum": {
+      "title": "Platinum clusters give a polymer transistor a memory",
+      "creator": "Arash Ghobadi and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Subnanometre platinum particles at an interface help an organic transistor hold several conductance states. The authors write states with electrical and optical stimuli.",
+      "url": "https://arxiv.org/abs/2608.20245v1",
+      "published": "2026-08-20",
+      "dateLabel": "First submission",
+      "evidence": [
+        "The authors describe features consistent with Coulomb blockade. A memory window above 20 V is a device characteristic, not a retention time."
+      ],
+      "tags": [
+        "organic semiconductor",
+        "platinum",
+        "ferroelectric",
+        "memory"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "diamond-spreader": {
+      "title": "What if a diamond heat spreader changes the transistor?",
+      "creator": "Lincoln Hogan and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Adding diamond to a GaN transistor can cool it and change charge near the interface. The authors model both effects and suggest an intermediate layer.",
+      "url": "https://arxiv.org/abs/2608.20506v1",
+      "published": "2026-08-20",
+      "dateLabel": "First submission",
+      "evidence": [
+        "Device simulation. GaN is the semiconductor channel. Diamond plays the thermal role here."
+      ],
+      "tags": [
+        "GaN",
+        "diamond",
+        "gallium nitride",
+        "thermal management",
+        "TCAD"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "switching-xrays": {
+      "title": "X-rays catch a GaN switch in motion",
+      "creator": "C. Corley-Wiciak and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A synchrotron records tiny strains at successive points in the switching cycle of an industrial GaN transistor. The team compares them with the changing voltage.",
+      "url": "https://arxiv.org/abs/2608.25980v1",
+      "published": "2026-08-26",
+      "dateLabel": "First submission",
+      "evidence": [
+        "Stroboscopic X-ray microscopy measures strain. A simulation informed by those measurements identifies transient hot spots."
+      ],
+      "tags": [
+        "GaN",
+        "gallium nitride",
+        "HEMT",
+        "reliability",
+        "X-ray microscopy"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "oxide-aging": {
+      "title": "Hundreds of hours at 600 °C for a hydrogen sensor",
+      "creator": "William A. Callahan and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Preprint",
+      "summary": "The group cycled gallium oxide diodes between nitrogen and dilute hydrogen over tests lasting 800 to 1,800 hours. The signal weakened but remained useful for weeks.",
+      "url": "https://arxiv.org/abs/2609.15881v1",
+      "published": "2026-09-14",
+      "dateLabel": "First submission",
+      "evidence": [
+        "Microscopy of aged platinum contacts showed grain growth and voids. The devices differed in both sensitivity and endurance."
+      ],
+      "tags": [
+        "Ga2O3",
+        "sensors",
+        "gallium oxide",
+        "reliability"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "mos2-length": {
+      "title": "How short is the actual channel in a MoS₂ transistor?",
+      "creator": "Lin and colleagues · Nature Communications",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Research paper",
+      "summary": "The team reports arrays of monolayer molybdenum disulfide transistors with channels shorter than 5 nm. The distinction between gate length and source-to-drain spacing matters here.",
+      "url": "https://www.nature.com/articles/s41467-026-77186-9",
+      "published": "2026-09-21",
+      "dateLabel": "Published online",
+      "evidence": [
+        "The reported 88 mV per decade describes switching in these short devices. A channel length is different from a commercial process node."
+      ],
+      "tags": [
+        "MoS2",
+        "molybdenum disulfide",
+        "2D semiconductor",
+        "short channel"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "indium-dots": {
+      "title": "Keeping carriers inside a quantum dot for telecom lasers",
+      "creator": "Anna Penkała and colleagues",
+      "categories": [
+        "semiconductors",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Researchers use InAs dots in an InAlGaAs/InP structure to separate electronic levels while targeting the optical O-band.",
+      "url": "https://arxiv.org/abs/2609.34872v1",
+      "published": "2026-09-28",
+      "dateLabel": "First submission",
+      "evidence": [
+        "Absorption spectroscopy tests the level spacing. A packaged laser’s efficiency and lifetime need their own measurements."
+      ],
+      "tags": [
+        "InP",
+        "indium phosphide",
+        "InAs",
+        "quantum dots",
+        "photonics"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "solar-screen": {
+      "title": "Spotting weak patches in a solar film before it ages",
+      "creator": "Sofiia Kosar and colleagues",
+      "categories": [
+        "semiconductors",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "The authors map microscopic impurities in perovskite films and develop a rapid imaging screen. Films with more impurities show faster early degradation.",
+      "url": "https://arxiv.org/abs/2609.35510v1",
+      "published": "2026-09-28",
+      "dateLabel": "First submission",
+      "evidence": [
+        "The screen is an early warning indicator. Long outdoor service still requires field testing."
+      ],
+      "tags": [
+        "perovskite",
+        "solar cells",
+        "reliability",
+        "photovoltaics"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "oxide-traps": {
+      "title": "Separating oxide traps from poor contacts",
+      "creator": "Kai Chen and colleagues",
+      "categories": [
+        "semiconductors",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "An oxide transistor test structure reduces artifacts from metal contacts. This helps distinguish charge trapped at the interface from shallow states.",
+      "url": "https://arxiv.org/abs/2610.16438v1",
+      "published": "2026-10-12",
+      "dateLabel": "First submission",
+      "evidence": [
+        "The authors account for leakage, series resistance and geometry. The result is a measurement method for diagnosing material losses."
+      ],
+      "tags": [
+        "amorphous oxide",
+        "trap states",
+        "transistor metrology"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "gan-sapphire": {
+      "title": "A gallium nitride amplifier transistor at 94 GHz",
+      "creator": "Ruixin Bai and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Preprint",
+      "summary": "A recessed-gate AlGaN/GaN device on sapphire produced 3.75 watts per millimetre of gate width with 31.8% power-added efficiency at 94 GHz.",
+      "url": "https://arxiv.org/abs/2610.36492v1",
+      "published": "2026-10-27",
+      "dateLabel": "First submission",
+      "evidence": [
+        "Continuous-wave measurements. The power density is normalized to gate width. The higher maximum oscillation frequency is a different quantity."
+      ],
+      "tags": [
+        "gallium nitride",
+        "GaN",
+        "HEMT",
+        "sapphire",
+        "W-band",
+        "RF"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "altery": {
+      "title": "A squeeze rearranges magnetic domains",
+      "creator": "Oak Ridge National Laboratory",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Laboratory report",
+      "summary": "The team squeezed manganese telluride and iron sulfide crystals between titanium plates. Neutron diffraction showed a change in the populations of magnetic domains.",
+      "url": "https://www.ornl.gov/news/simple-squeeze-changes-magnetic-behavior-in-emerging-materials/",
+      "published": "2026-10-27",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The researchers also tracked the anomalous Hall response. This is a material study with possible spintronic applications."
+      ],
+      "tags": [
+        "altermagnetism",
+        "neutrons",
+        "spintronics",
+        "strain"
+      ],
+      "related": [
+        "https://doi.org/10.1103/589s-s1yy",
+        "https://doi.org/10.1002/adma.74398"
+      ]
+    },
+    "cfet-tio2": {
+      "title": "A gate insulator for two-dimensional logic",
+      "creator": "Yang and colleagues · Nature",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Research paper",
+      "summary": "A transferable, single-crystal titanium dioxide layer sits against thin semiconductor sheets. Matched transistors form inverters with static power below one picowatt.",
+      "url": "https://www.nature.com/articles/s41586-026-11272-2",
+      "published": "2026-11-11",
+      "dateLabel": "Published online",
+      "evidence": [
+        "That figure covers an idle inverter. Energy per switching event and total circuit power are different measurements."
+      ],
+      "tags": [
+        "2D semiconductor",
+        "CFET",
+        "TiO2",
+        "gate dielectric",
+        "logic"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "alscn-array": {
+      "title": "A memory cell that doubles as its own selector",
+      "creator": "Kwan-Ho Kim and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Preprint",
+      "summary": "Aluminium scandium nitride diodes in a crossbar suppress unwanted paths through neighboring cells. The team reports eight distinguishable conductance levels in a 200 nm cell.",
+      "url": "https://arxiv.org/abs/2611.21381v1",
+      "published": "2026-11-16",
+      "dateLabel": "First submission",
+      "evidence": [
+        "The smallest individual devices and the 200 nm array cells are distinct. Eight levels represent three bits. Long retention of the two extreme states alone cannot establish eight-state retention."
+      ],
+      "tags": [
+        "AlScN",
+        "ferroelectric",
+        "memory",
+        "crossbar"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "red-indium": {
+      "title": "Shrinking a red micro-LED raises external efficiency",
+      "creator": "Li and colleagues · Nature Photonics",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Research paper",
+      "summary": "Peak external quantum efficiency rose from 13.2% to 21.5% as these 615 nm InGaN emitters shrank from 30 to 2.5 micrometres. The authors also built a red microdisplay.",
+      "url": "https://doi.org/10.1038/s41566-026-02058-z",
+      "published": "2026-12-02",
+      "dateLabel": "Published online",
+      "evidence": [
+        "Improved light extraction contributes to the gain. The paper predates the December 23 trade report."
+      ],
+      "tags": [
+        "InGaN",
+        "indium gallium nitride",
+        "micro-LED",
+        "photonics",
+        "display"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true,
+      "related": [
+        "https://www.semiconductor-today.com/news_items/2026/dec/xiamen-231226.shtml"
+      ]
+    },
+    "gan-copper": {
+      "title": "Bonding GaN radio transistors to a silicon wafer",
+      "creator": "CEA-Leti and STMicroelectronics",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Conference paper",
+      "summary": "A bonding process moves active GaN devices onto a 300 mm silicon wafer. The group reports 4.69 W/mm amplifier output at 28 GHz.",
+      "url": "https://www.cea.fr/cea-tech/leti/english/Documents/Press/IEDM_2026_NR_GaN_Hybrid_Bonding_FINAL_14-12-26.pdf",
+      "published": "2026-12-14",
+      "dateLabel": "Conference presentation",
+      "evidence": [
+        "A hybrid integration demonstration at IEDM. The 300 mm dimension belongs to the receiving wafer."
+      ],
+      "tags": [
+        "gallium nitride",
+        "GaN",
+        "BiCMOS",
+        "hybrid bonding",
+        "packaging",
+        "RF"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "sic-ultraviolet": {
+      "title": "Counting ultraviolet photons in silicon carbide",
+      "creator": "Ruide Liu and colleagues · Nanjing University",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Conference paper",
+      "summary": "The team reshaped the electric field in a SiC avalanche diode. They report as few as 44 dark counts per second at room temperature and peak detection efficiency of 20.6% at 310 nm.",
+      "url": "https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=35",
+      "published": "2026-12-14",
+      "dateLabel": "Conference presentation",
+      "evidence": [
+        "IEDM session 8, paper 3. The December 28 account reports a December 14 presentation. The two figures describe different aspects of the detector."
+      ],
+      "tags": [
+        "silicon carbide",
+        "SiC",
+        "SPAD",
+        "UV detectors",
+        "photonics"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true,
+      "related": [
+        "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml"
+      ]
+    },
+    "inp-radio": {
+      "title": "A 287 GHz wireless link across 56 metres",
+      "creator": "Fraunhofer IAF and Open6GHub partners",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Laboratory report",
+      "summary": "At Karlsruhe, optical signal generation and an electronic receiver using indium gallium arsenide transistors carried 256 Gbit/s gross across 56 metres.",
+      "url": "https://www.iaf.fraunhofer.de/en/media-library/press-releases/thz-modules-for-6g-mobile-communications.html",
+      "published": "2026-12-15",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The researchers specify a gross rate and a controlled link. The separate 300 GHz demonstration used a different setup. This appeared again in the trade press on December 28."
+      ],
+      "tags": [
+        "InGaAs",
+        "indium gallium arsenide",
+        "mHEMT",
+        "radio",
+        "photonics"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true,
+      "related": [
+        "https://www.semiconductor-today.com/news_items/2026/dec/fraunhoferiaf-281226.shtml"
+      ]
+    },
+    "cnt-stretch": {
+      "title": "How fast can a stretchable circuit switch?",
+      "creator": "Yuya Nishio and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Preprint",
+      "summary": "Carbon nanotube transistors drive a stretchable ring oscillator at 26.3 MHz. The authors also report logic operating at 110 mV.",
+      "url": "https://arxiv.org/abs/2612.40218v1",
+      "published": "2026-12-24",
+      "dateLabel": "First submission",
+      "evidence": [
+        "The much higher cutoff frequencies are transistor measurements. The complete oscillator is the more useful figure for judging circuit speed."
+      ],
+      "tags": [
+        "carbon nanotubes",
+        "CNT",
+        "flexible electronics",
+        "RF",
+        "ring oscillator"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "spin-spectrometer": {
+      "title": "Sorting radio signals with spin waves",
+      "creator": "Johannes Greil and colleagues · Physical Review Applied",
+      "categories": [
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Research paper",
+      "summary": "A curved grating etched into yttrium iron garnet steers different frequencies to different electrical pickups. The researchers sent two tones through at once.",
+      "url": "https://doi.org/10.1103/15sd-ftlf",
+      "published": "2026-12-28",
+      "dateLabel": "Published online",
+      "evidence": [
+        "Both electrical and magneto-optical measurements support the effect. Scaling this up to an array of spectrometers is a proposal."
+      ],
+      "tags": [
+        "magnonics",
+        "solid state",
+        "YIG",
+        "yttrium iron garnet",
+        "RF",
+        "spectroscopy"
+      ],
+      "stage": "prototype"
+    },
+    "graphite-heat": {
+      "title": "Can two crystal defects carry heat better than none?",
+      "creator": "Li and colleagues · Physical Review B",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Research paper",
+      "summary": "Paired screw dislocations of opposite handedness can bridge adjacent graphite layers. In simulations, heat conductivity across the layers increased more than tenfold.",
+      "url": "https://doi.org/10.1103/8qwx-tv5r",
+      "published": "2026-12-28",
+      "dateLabel": "Published online",
+      "evidence": [
+        "The calculation uses molecular dynamics with a machine-learned potential. A fabricated heat spreader with this performance remains to be demonstrated."
+      ],
+      "tags": [
+        "graphite",
+        "phonons",
+        "thermal conductivity",
+        "simulations"
+      ]
+    },
+    "epc-low": {
+      "title": "Why does the same GaN switch say both 15 V and 18 V?",
+      "creator": "Efficient Power Conversion",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Product announcement",
+      "summary": "EPC announced mass production of the EPC2370 for low-voltage power converters. The October 15 data sheet gives 18 V for the drain-to-source maximum and 0.28 mΩ typical on-resistance.",
+      "url": "https://epc-co.com/epc/about-epc/events-and-news/news/artmid/1627/articleid/3353/x",
+      "published": "2026-08-20",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "On December 28 the product page heading and data sheet said 18 V. The page title and a DigiKey listing still said 15 V. Confirm the orderable revision with EPC before relying on the rating."
+      ],
+      "tags": [
+        "GaN",
+        "gallium nitride",
+        "EPC2370",
+        "power FET",
+        "reliability"
+      ],
+      "stage": "product",
+      "beyondSilicon": true,
+      "related": [
+        "https://epc-co.com/epc/documents/datasheets/EPC2370_datasheet.pdf?v=1",
+        "https://epc-co.com/epc/products/gan-fets-and-ics/epc2370",
+        "https://www.digikey.com/en/products/detail/epc/EPC2370/29479827"
+      ]
+    },
+    "pac-energy": {
+      "title": "Measuring the energy a 48 V system actually uses",
+      "creator": "Microchip Technology",
+      "categories": [
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Product announcement",
+      "summary": "The PAC1761 and PAC1861 power monitors accumulate measurements over time. Two systems drawing the same peak power can consume quite different amounts of energy.",
+      "url": "https://www.microchip.com/en-us/about/news-releases/products/build-smarter-more-resilient-48v-power-systems-with-energy-aware-digital-power-monitoring",
+      "published": "2026-09-24",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "Microchip lists orderable variants and volume pricing. The specified 65 V measurement range is distinct from transient protection."
+      ],
+      "tags": [
+        "PAC1761",
+        "PAC1861",
+        "power monitoring",
+        "analog electronics"
+      ],
+      "stage": "product",
+      "related": [
+        "https://www.microchip.com/en-us/product/PAC1761"
+      ]
+    },
+    "touch-mtch": {
+      "title": "A touch panel without a display",
+      "creator": "Microchip Technology",
+      "categories": [
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Product announcement",
+      "summary": "MTCH3380P and MTCH3240P controllers read capacitive buttons, wheels and sliders behind a panel. The practical problem is scanning many electrodes without losing sensitivity.",
+      "url": "https://www.microchip.com/en-us/about/news-releases/products/microchip-introduces-its-first-turnkey-touch-controllers-for-buttons-sliders-wheels-with-parallel-sensing",
+      "published": "2026-10-08",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "The announcement gives 10,000-unit pricing. Individual purchases may cost more."
+      ],
+      "tags": [
+        "touch sensors",
+        "user interface",
+        "MTCH3380P",
+        "MTCH3240P"
+      ],
+      "stage": "product"
+    },
+    "space-gan": {
+      "title": "A 25 gram power converter for spacecraft",
+      "creator": "Microchip Technology",
+      "categories": [
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Product announcement",
+      "summary": "The POL-05-20S-T module uses gallium nitride power devices to deliver up to 20 A close to a processor. Its packaging and radiation tolerance are part of the product.",
+      "url": "https://www.microchip.com/en-us/about/news-releases/products/microchip-expands-space-power-portfolio-with-new-radiation-tolerant-gan-pol-converter",
+      "published": "2026-10-14",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "Microchip states production quantities are available. Check the qualification for a particular mission separately."
+      ],
+      "tags": [
+        "POL-05-20S-T",
+        "space electronics",
+        "gallium nitride",
+        "GaN",
+        "power converter"
+      ],
+      "stage": "product",
+      "beyondSilicon": true
+    },
+    "quartz-lx": {
+      "title": "A radiation-tolerant quartz clock for low orbit",
+      "creator": "Microchip Technology",
+      "categories": [
+        "electronics"
+      ],
+      "format": "Product announcement",
+      "summary": "The LX-820 is a quartz oscillator aimed at satellites. Frequency stability, phase noise, dimensions and power draw all enter the clock choice.",
+      "url": "https://www.microchip.com/en-us/about/news-releases/products/microchip-adds-lx-820-quartz-oscillator-to-its-l-series-timing-portfolio",
+      "published": "2026-10-22",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "The company lists production quantities through its sales channel."
+      ],
+      "tags": [
+        "quartz",
+        "LX-820",
+        "timing",
+        "oscillator"
+      ],
+      "stage": "product"
+    },
+    "stm-edge": {
+      "title": "A microcontroller splits signal processing from control",
+      "creator": "STMicroelectronics",
+      "categories": [
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Product announcement",
+      "summary": "The STM32H7P combines a 520 MHz Cortex-M7 core with accelerators for signal processing and edge AI.",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-stm32h7p-mcus-embed-digital-signal-processing-edge-ai-and-real-time-control-for-demanding-industrial-applications-n4798.html",
+      "published": "2026-11-04",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "OEM sampling at announcement. ST planned production and development kits for January 2027. Check actual delivery before promoting this entry."
+      ],
+      "tags": [
+        "microcontrollers",
+        "STM32H7P",
+        "DSP",
+        "embedded systems"
+      ],
+      "stage": "samples"
+    },
+    "sic-wafer": {
+      "title": "A 300 mm silicon carbide wafer produces working devices",
+      "creator": "Infineon Technologies",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Process demonstration",
+      "summary": "Infineon reports processing 300 mm SiC wafers into functional power devices in Villach. At the same usable fraction, one has 2.25 times the surface area of a 200 mm wafer.",
+      "url": "https://www.infineon.com/press-release/2026/infpr202611-028",
+      "published": "2026-11-09",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Process demonstration. Defects, edge losses and yield determine how much of that area becomes saleable devices. The company left the production schedule open."
+      ],
+      "tags": [
+        "SiC",
+        "silicon carbide",
+        "fabrication",
+        "300 mm",
+        "yield"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "sic-traction": {
+      "title": "750 V silicon carbide for a traction inverter",
+      "creator": "onsemi",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Product announcement",
+      "summary": "The EliteSiC M4 release offers a 750 V bare die for automotive traction inverters. Packaging and cooling remain part of the module design.",
+      "url": "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-s-elitesic-m4-pushes-power-density-higher-as-energy-demands-grow",
+      "published": "2026-11-10",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "onsemi identifies the 750 V die as available. It places additional versions up to 1,200 V on its 2027 roadmap."
+      ],
+      "tags": [
+        "SiC",
+        "silicon carbide",
+        "MOSFET",
+        "electric vehicles",
+        "power electronics"
+      ],
+      "stage": "product",
+      "beyondSilicon": true
+    },
+    "vl53lb": {
+      "title": "A time-of-flight sensor that can see beyond eight metres",
+      "creator": "STMicroelectronics",
+      "categories": [
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Product announcement",
+      "summary": "ST describes a miniature depth sensor that uses light travel time to distinguish multiple objects. The claimed range exceeds eight metres under the company’s test conditions.",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-introduces-vl53lb-its-smallest-time-of-flight-ranging-sensor-p4806.html",
+      "published": "2026-11-24",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "The VL53LB was offered to selected equipment manufacturers. ST planned broader availability for the second quarter of 2027."
+      ],
+      "tags": [
+        "time of flight",
+        "VL53LB",
+        "optical sensors",
+        "ranging"
+      ],
+      "stage": "samples"
+    },
+    "pal-resistor": {
+      "title": "What precision means for a tiny resistor",
+      "creator": "Vishay Intertechnology",
+      "categories": [
+        "electronics"
+      ],
+      "format": "Product announcement",
+      "summary": "The PAL thin-film resistor family spans four package sizes. The tightest options specify 0.05% initial tolerance and a temperature coefficient as low as 5 parts per million per degree Celsius.",
+      "url": "https://ir.vishay.com/news-releases/news-release-details/vishay-intertechnology-thin-film-chip-resistor-combines-high",
+      "published": "2026-12-15",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "Vishay announced samples and production quantities with a 19-week lead time. Availability here means the maker accepts orders."
+      ],
+      "tags": [
+        "PAL",
+        "resistor",
+        "passives",
+        "thin film",
+        "analog electronics"
+      ],
+      "stage": "product"
+    },
+    "inp-foundry": {
+      "title": "Integrating indium phosphide lasers with silicon photonics",
+      "creator": "STMicroelectronics",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Development announcement",
+      "summary": "ST announced an agreement with Almae to bring InP laser technology into its optical platform. The light source and the silicon photonic circuit play different roles.",
+      "url": "https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html",
+      "published": "2026-12-16",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Platform development and a corporate agreement. The release does not establish general ordering or a manufacturing yield for the integrated system."
+      ],
+      "tags": [
+        "InP",
+        "indium phosphide",
+        "silicon photonics",
+        "optical interconnect",
+        "lasers"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "epc-100": {
+      "title": "A 100 V gallium nitride switch and an evaluation board",
+      "creator": "Efficient Power Conversion",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Product announcement",
+      "summary": "EPC has put its EPC2375 power transistor into mass production. The EPC90189 evaluation board lets designers study a real switching circuit.",
+      "url": "https://epc-co.com/epc/about-epc/events-and-news/news/artmid/1627/articleid/3393/epc-announces-mass-production-of-epc2375-100-v-gan-fet-for-ai-data-center-industrial-and-motor-drive-power-systems",
+      "published": "2026-12-21",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "The maker names DigiKey and Mouser and lists the switch separately from the board. The quoted per-part price assumes 3,000 devices."
+      ],
+      "tags": [
+        "GaN",
+        "gallium nitride",
+        "power FET",
+        "EPC2375",
+        "EPC90189"
+      ],
+      "stage": "product",
+      "beyondSilicon": true,
+      "related": [
+        "https://epc-co.com/epc/products/gan-fets-and-ics/epc2375"
       ]
     }
   },

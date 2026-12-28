@@ -102,6 +102,26 @@ class CalendarTest(unittest.TestCase):
             moon = next(i for i in archive['items'] if i['id'] == 'archive-moon')
             self.assertEqual(moon['events'][0]['calendarDate'], '2026-12-15')
 
+    def test_physics_and_electronics_backfill(self):
+        idx = next(i for i, r in enumerate(self.data['reports'])
+                   if r['url'].endswith('physics-electronics-2026-12-28.md'))
+        dates = {i['id']: e['calendarDate'] for i in self.data['items']
+                 for e in i['events'] if e['report'] == idx}
+        self.assertEqual({s[:7] for s in dates.values()},
+                         {f'2026-{m:02}' for m in range(8, 13)})
+        self.assertEqual(dates['sic-ultraviolet'], '2026-12-14')
+        self.assertEqual(dates['epc-low'], '2026-08-20')
+        self.assertEqual(self.data['reports'][idx]['date'], '2026-12-28')
+        self.assertIn('condensed-matter', self.items['triplet-chromium']['categories'])
+        self.assertIn('physics', self.items['W9f1h89iTg0']['categories'])
+        self.assertTrue(self.items['cnt-stretch']['beyondSilicon'])
+        self.assertEqual(self.items['epc-100']['stage'], 'product')
+        self.assertEqual(self.items['vl53lb']['stage'], 'samples')
+        self.assertEqual(self.items['sic-wafer']['stage'], 'prototype')
+        self.ledger['items']['vl53lb']['stage'] = 'expected'
+        with self.assertRaisesRegex(ValueError, 'electronics stage'):
+            calendar.assemble(self.ledger)
+
     def test_orphan_notes_and_paths(self):
         self.ledger['reports'][0]['notes'] = {'missing': 'test'}
         with self.assertRaisesRegex(ValueError, 'Orphan note'):

@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 28 · Physics and electronics across five months](reports/physics-electronics-2026-12-28.md)** · [Beyond silicon](https://rharriszzz.github.io/ai-works/#subject=semiconductors&beyond=1) · [Available products](https://rharriszzz.github.io/ai-works/#subject=electronics&stage=product) · [Source review](reports/sources-2026-12-28.md)
+
 **[December 28 · A disputed bar in a Riemann proof note and a turn around a triangle](reports/midday-2026-12-28.md)** · [Turn the triangle](https://rharriszzz.github.io/ai-works/cycles/) · [Two videos in 12:43](reports/midday-2026-12-28.md#two-videos-in-1243)
 
 **[December 27 late · Where Alpöge’s proof turns up next and a better hexagon](reports/late-2026-12-27.md)** · [Try six points](https://rharriszzz.github.io/ai-works/six/) · [The Riemann finale at 1:19:56](https://www.youtube.com/watch?v=VlRx5INrRS8&t=4796s) · [Two videos in 15:38](reports/late-2026-12-27.md#two-videos-in-1538)
@@ -96,11 +98,11 @@
 
 **[Open the research calendar](https://rharriszzz.github.io/ai-works/)** · [Coverage and maintenance](calendar/README.md) · [Dated index](data/digest.json)
 
-Browse all six subjects in one calendar starting [August 1, 2026](https://rharriszzz.github.io/ai-works/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
+Browse all ten subjects in one calendar starting [August 1, 2026](https://rharriszzz.github.io/ai-works/#month=2026-08). The [monthly histories and gaps](reports/history/README.md) cover all five months. Use **Resume in ChatGPT** to start another conversation.
 
 **[Earlier YouTube roundup](reports/digest-2026-12-15.md) · [Prompt for ChatGPT](prompts/update-chatgpt.md) · [Resume here](HANDOFF.md) · [Charter](OBJECTIVES.md) · [Progress](PROGRESS.md)**
 
-AI Works is the shared record for mathematics, theoretical and experimental science, AI research and announcements, creative works about AI, [AI and society](reports/catalog.md#ai-and-society) and [AI for music](reports/catalog.md#ai-for-music). The repository keeps its original name and GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
+AI Works is the shared record for mathematics, theoretical and experimental science, [physics](https://rharriszzz.github.io/ai-works/#subject=physics), [condensed matter](https://rharriszzz.github.io/ai-works/#subject=condensed-matter), electronics, semiconductors, AI research and announcements, creative works about AI, [AI and society](reports/catalog.md#ai-and-society) and [AI for music](reports/catalog.md#ai-for-music). The repository keeps its original name and GitHub address. ChatGPT leads discussion and discovery. Codex can investigate questions through local computation, source checks and audiovisual analysis.
 
 ## YouTube · 15 December 2026
 

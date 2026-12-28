@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
 NOTES = DATA / 'reactions.jsonl'
 CATEGORIES = {'mathematics': 'Mathematics', 'science': 'Science',
+              'physics': 'Physics', 'condensed-matter': 'Condensed matter',
+              'electronics': 'Electronics', 'semiconductors': 'Semiconductors',
               'ai-research': 'AI research and releases', 'ai-society': 'AI and society',
               'ai-music': 'AI for music', 'arts': 'Creative works about AI'}
 

@@ -5580,7 +5580,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "educational presentation",
@@ -5627,7 +5628,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "educational presentation",
@@ -5674,7 +5676,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "educational presentation",
@@ -5720,7 +5723,9 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics",
+      "condensed-matter"
     ],
     "tier": "lead",
     "format": "educational presentation",
@@ -5765,7 +5770,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "educational presentation",
@@ -6446,7 +6452,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "educational presentation",
@@ -6492,7 +6499,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "educational presentation",
@@ -7659,7 +7667,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "science presentation",
@@ -8310,7 +8319,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "science presentation",
@@ -8580,7 +8590,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "science short",
@@ -10829,7 +10840,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "educational presentation",
@@ -12543,7 +12555,8 @@
     ],
     "categories": [
       "science",
-      "mathematics"
+      "mathematics",
+      "physics"
     ],
     "tier": "lead",
     "format": "applied mathematics explanation",
@@ -14638,7 +14651,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "Short explanation",
@@ -14856,7 +14870,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "year in review",
@@ -15292,7 +15307,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "explainer",
@@ -15480,7 +15496,8 @@
       }
     ],
     "categories": [
-      "science"
+      "science",
+      "physics"
     ],
     "tier": "lead",
     "format": "science explainer",

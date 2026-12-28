@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 28 · Physics and electronics across five months](reports/physics-electronics-2026-12-28.md)** · [Beyond silicon](https://rharriszzz.github.io/ai-works/#subject=semiconductors&beyond=1) · [Available products](https://rharriszzz.github.io/ai-works/#subject=electronics&stage=product) · [Source review](reports/sources-2026-12-28.md)
+
 **[December 28 · A disputed bar in a Riemann proof note and a turn around a triangle](reports/midday-2026-12-28.md)** · [Turn the triangle](https://rharriszzz.github.io/ai-works/cycles/) · [Two videos in 12:43](reports/midday-2026-12-28.md#two-videos-in-1243)
 
 **[December 27 late · Where Alpöge’s proof turns up next and a better hexagon](reports/late-2026-12-27.md)** · [Try six points](https://rharriszzz.github.io/ai-works/six/) · [The Riemann finale at 1:19:56](https://www.youtube.com/watch?v=VlRx5INrRS8&t=4796s) · [Two videos in 15:38](reports/late-2026-12-27.md#two-videos-in-1538)
@@ -98,7 +100,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 28, 2026 · The public calendar combines all six subjects. The [report index](data/digest.json) now has 775 distinct entries. Of these, 714 come from 55 documented days, including 236 explicit selections. The other 61 are retrospective suggestions. The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 28, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 817 distinct entries. Of these, 716 come from 55 documented days, including 236 explicit selections. The other 101 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
@@ -106,7 +108,7 @@ December 28, 2026 · The public calendar combines all six subjects. The [report 
 
 [Charter](OBJECTIVES.md) · [Next session](HANDOFF.md) · [Session 3 guide](reports/session-3-2026-12-14.md) · [Earlier viewing guide](reports/viewing-2026-12-14.md)
 
-**Current scope.** AI Works grew to four categories on December 15, five on December 17 and six on December 25. The [catalogue](reports/catalog.md) contains 279 unique uploads, comprising 216 arts entries and 63 presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
+**Current scope.** AI Works grew to four categories on December 15, five on December 17 six on December 25 and ten on December 28. Physics, condensed matter, electronics and semiconductors now have separate views. Watch for orderability changes, comparison tests and replication of proposed devices. The [catalogue](reports/catalog.md) contains 279 unique uploads, comprising 216 arts entries and 63 presentations. The [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) totals 30:50.
 
 | Subject | Starting point | Question to carry forward |
 |---|---|---|
@@ -124,7 +126,7 @@ December 28, 2026 · The public calendar combines all six subjects. The [report 
 | What is worth trying? | [160 creative uploads](reports/catalog.md), [four written poems](data/poems.json), [one theatre script](data/drama.json) and an [18-work guide](reports/viewing-2026-12-14.md). | Which discoveries actually stay with Richard, and why? |
 | What makes the references work? | [Close readings](reports/session-2-2026-12-14.md) of all three songs and four comparisons covering memory, refusal, persuasion and human expression. | How much does a change of performer matter when the same words return? |
 | What can we substantiate? | [Listening experiments](reports/listening-2026-12-14.md) found recurring musical passages and tested the timing of pauses and returns. | Continuous picture review, exact vocal and harmonic transcriptions, and production credits for *Hold Still*. |
-| How does this serve the wider inquiry? | The arts strand is [one of six categories](OBJECTIVES.md#where-this-fits). ChatGPT is the main interface for recommendations and discussion. | Which questions from those conversations would benefit from closer listening, viewing or computational analysis by Codex? |
+| How does this serve the wider inquiry? | The arts strand is [one of ten categories](OBJECTIVES.md#where-this-fits). ChatGPT is the main interface for recommendations and discussion. | Which questions from those conversations would benefit from closer listening, viewing or computational analysis by Codex? |
 
 Counts describe the dated snapshot. The catalogue counts uploads, including distinct edits. The arts strand’s 3 references, 16 studies and 141 leads are research categories. Several leads now have extra evidence under `session_2` or `session_3`. Check the [structured catalogue](data/works.json) for the current record.
 
