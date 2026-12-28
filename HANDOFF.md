@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 28 · Applied Science, MRI controls and five semiconductor experiments](reports/applied-science-2026-12-28.md)** · [Seven videos](https://rharriszzz.github.io/ai-works/#search=Ben+Krasnow) · [Porous silicon](https://www.youtube.com/watch?v=iwj78pR46zM)
+
 **[December 28 · A field guide to semiconductors](https://rharriszzz.github.io/ai-works/semiconductors/)** · [Inside a 110 GHz oscilloscope](https://rharriszzz.github.io/ai-works/semiconductors/#oscilloscope) · [PDF](https://rharriszzz.github.io/ai-works/semiconductors/guide-2026-12-28.pdf) · [Research notes](reports/semiconductors-2026-12-28.md)
 
 **[December 28 · How diamond electronics works](reports/diamond-2026-12-28.md)** · [Diamond in the calendar](https://rharriszzz.github.io/ai-works/#search=diamond) · [NIMS introduction](https://nimsnow.nims.go.jp/en/contents/2025no2_c03/)
@@ -104,7 +106,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 720 entries on 55 documented days through December 28. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 727 entries on 55 documented days through December 28. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -192,7 +194,7 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 
 ## Keep the semiconductor guide current
 
-Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
 
 ## Keep the record usable
 

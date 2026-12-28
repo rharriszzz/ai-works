@@ -2742,6 +2742,25 @@
         "DXYje2B04xE",
         "2GBXDwmsotI"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Applied Science · A fibre-optic mouse and five semiconductor experiments",
+      "path": "reports/applied-science-2026-12-28.md",
+      "references": [
+        "dbrvLQamR0U",
+        "X2Uj3-B_MSo",
+        "iwj78pR46zM",
+        "MUdro-6u2Zg",
+        "ih_D6OLzqo4",
+        "mT1FStxAVz4",
+        "eoRVEw5gL8c"
+      ],
+      "route": [
+        "X2Uj3-B_MSo",
+        "mT1FStxAVz4",
+        "eoRVEw5gL8c"
+      ]
     }
   ],
   "items": {
@@ -12623,6 +12642,235 @@
       "related": [
         "https://thesignalpath.com/2705/",
         "https://rharriszzz.github.io/ai-works/semiconductors/#microscope"
+      ]
+    },
+    "dbrvLQamR0U": {
+      "title": "A fibre-optic joystick with no electronics in the hand control",
+      "original": "Fiberoptic joystick with quadrature encoders and arduino",
+      "creator": "Applied Science · Ben Krasnow",
+      "categories": [
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Video",
+      "summary": "Motion changes optical signals in two channels. An Arduino reads their relative timing to tell which way the joystick moved.",
+      "url": "https://www.youtube.com/watch?v=dbrvLQamR0U",
+      "published": "2010-12-19",
+      "dateLabel": "Upload",
+      "duration": 551,
+      "evidence": [
+        "Original upload metadata and creator description. No full viewing or audio review.",
+        "Krasnow describes his MRI peripherals business in the linked interview."
+      ],
+      "tags": [
+        "MRI",
+        "NMR",
+        "fibre optics",
+        "fiber optics",
+        "quadrature",
+        "optical encoder",
+        "Arduino"
+      ],
+      "stage": "prototype",
+      "related": [
+        "https://www.machinepix.com/p/machinepix-weekly-12"
+      ]
+    },
+    "X2Uj3-B_MSo": {
+      "title": "The fibre-optic mouse and its shutter buttons",
+      "original": "Fiberoptic mouse with quadrature encoders and custom shutter buttons",
+      "creator": "Applied Science · Ben Krasnow",
+      "categories": [
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Video",
+      "summary": "Light in telecom fibres carries two axes of motion and two button signals. Krasnow’s earlier work included MRI-compatible computer peripherals for cognitive experiments.",
+      "url": "https://www.youtube.com/watch?v=X2Uj3-B_MSo",
+      "published": "2011-04-14",
+      "dateLabel": "Upload",
+      "duration": 192,
+      "evidence": [
+        "Original upload metadata and creator description. No full viewing or audio review.",
+        "Krasnow describes his MRI peripherals business in the linked interview."
+      ],
+      "tags": [
+        "MRI",
+        "NMR",
+        "fibre optics",
+        "fiber optics",
+        "quadrature",
+        "shutters",
+        "optical encoder"
+      ],
+      "stage": "prototype",
+      "related": [
+        "https://benkrasnow.blogspot.com/2011/04/fiberoptic-mouse-with-quadrature.html",
+        "https://www.machinepix.com/p/machinepix-weekly-12"
+      ]
+    },
+    "iwj78pR46zM": {
+      "title": "Writing an optical filter into porous silicon",
+      "original": "Etching silicon wafers to make colorful Rugate optical filters (porous silicon)",
+      "creator": "Applied Science · Ben Krasnow",
+      "categories": [
+        "semiconductors",
+        "condensed-matter",
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Video",
+      "summary": "A changing etch current produces layers with a changing refractive index. A Fourier transform connects the waveform to the colours reflected by the wafer.",
+      "url": "https://www.youtube.com/watch?v=iwj78pR46zM",
+      "published": "2020-11-16",
+      "dateLabel": "Upload",
+      "duration": 1769,
+      "evidence": [
+        "Original upload metadata and creator description. No full viewing or audio review."
+      ],
+      "tags": [
+        "silicon",
+        "wafer",
+        "Rugate filter",
+        "etching",
+        "Fourier transform",
+        "optics"
+      ],
+      "stage": "prototype",
+      "related": [
+        "https://rharriszzz.github.io/ai-works/semiconductors/#process"
+      ]
+    },
+    "MUdro-6u2Zg": {
+      "title": "A laser diode measures its own reflected light",
+      "original": "Laser diode self-mixing: Range-finding and sub-micron vibration measurement",
+      "creator": "Applied Science · Ben Krasnow",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Video",
+      "summary": "Returning light changes the laser output. Krasnow uses the effect to detect submicrometre vibrations and measure distance.",
+      "url": "https://www.youtube.com/watch?v=MUdro-6u2Zg",
+      "published": "2018-12-10",
+      "dateLabel": "Upload",
+      "duration": 1666,
+      "evidence": [
+        "Original upload metadata and creator description. No full viewing or audio review."
+      ],
+      "tags": [
+        "laser diode",
+        "interferometry",
+        "self-mixing",
+        "photonics",
+        "vibration"
+      ],
+      "stage": "prototype",
+      "related": [
+        "https://rharriszzz.github.io/ai-works/semiconductors/#photonics"
+      ]
+    },
+    "ih_D6OLzqo4": {
+      "title": "Atomic layer deposition of copper on glass",
+      "original": "Atomic Layer Deposition of copper - If you like sputtering, you'll love this!",
+      "creator": "Applied Science · Ben Krasnow",
+      "categories": [
+        "semiconductors",
+        "condensed-matter",
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Video",
+      "summary": "Krasnow demonstrates a thin-film deposition method relevant to chip fabrication. Copper is the deposited metal and glass is the substrate.",
+      "url": "https://www.youtube.com/watch?v=ih_D6OLzqo4",
+      "published": "2021-08-01",
+      "dateLabel": "Upload",
+      "duration": 1621,
+      "evidence": [
+        "Original upload metadata and creator description. No full viewing or audio review."
+      ],
+      "tags": [
+        "ALD",
+        "thin films",
+        "deposition",
+        "copper",
+        "glass",
+        "fabrication"
+      ],
+      "stage": "research",
+      "related": [
+        "https://rharriszzz.github.io/ai-works/semiconductors/#process"
+      ]
+    },
+    "mT1FStxAVz4": {
+      "title": "What is inside an integrated circuit package?",
+      "original": "Decapping ICs (removing epoxy packaging from chips to expose the dies)",
+      "creator": "Applied Science · Ben Krasnow",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Video",
+      "summary": "Opening a packaged integrated circuit exposes the die for inspection. This is the first of two videos on what can be seen inside a chip.",
+      "url": "https://www.youtube.com/watch?v=mT1FStxAVz4",
+      "published": "2012-08-13",
+      "dateLabel": "Upload",
+      "duration": 283,
+      "evidence": [
+        "Original upload metadata and creator description. No full viewing or audio review."
+      ],
+      "tags": [
+        "integrated circuits",
+        "IC",
+        "packaging",
+        "die",
+        "decapping"
+      ],
+      "stage": "research",
+      "related": [
+        "https://rharriszzz.github.io/ai-works/semiconductors/#packaging",
+        "https://www.youtube.com/watch?v=eoRVEw5gL8c"
+      ]
+    },
+    "eoRVEw5gL8c": {
+      "title": "Looking at a powered 555 timer with an electron microscope",
+      "original": "Viewing an active electronic circuit with a scanning electron microscope",
+      "creator": "Applied Science · Ben Krasnow",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Video",
+      "summary": "Krasnow observed charge on the socket wiring. He could not resolve the activity on the die and suggested that a surface layer might be responsible.",
+      "url": "https://www.youtube.com/watch?v=eoRVEw5gL8c",
+      "published": "2012-09-04",
+      "dateLabel": "Upload",
+      "duration": 289,
+      "evidence": [
+        "Original upload metadata and creator description. No full viewing or audio review."
+      ],
+      "tags": [
+        "SEM",
+        "555 timer",
+        "microscopy",
+        "charge",
+        "silicon",
+        "imaging"
+      ],
+      "stage": "research",
+      "related": [
+        "https://rharriszzz.github.io/ai-works/semiconductors/#microscope",
+        "https://www.youtube.com/watch?v=mT1FStxAVz4"
       ]
     }
   },

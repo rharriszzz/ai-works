@@ -46,15 +46,16 @@ class DiscoveryTests(unittest.TestCase):
     def test_science_music_and_instrument_channels_stay_visible_without_duplicates(self):
         prefix = "https://www.youtube.com/feeds/videos.xml?channel_id="
         main = "UC1yNl2E66ZzKApQdRuTQ4tw"
+        applied = "UCivA7_KLKWo43tFcCkFvydw"
         instruments = "UCKxRARSpahF1Mt-2vbPug-g"
         music = "UCxZd3YThMQKZZ49kqjOkyJg"
         other = "UC" + "A" * 22
         works = [dict(channel_url="https://www.youtube.com/channel/" + key, creator=key)
-                 for key in (other, main, music, instruments)]
+                 for key in (other, main, music, instruments, applied)]
         for sample in (works, works[::-1], works[:1]):
             urls = [url for _, url in scan.feeds(sample, 1) if url.startswith(prefix)]
             self.assertCountEqual(urls, [prefix + main, prefix + music, prefix + other,
-                                          prefix + instruments])
+                                          prefix + instruments, prefix + applied])
         no_video = dict(scan.feeds(works, 0))
         self.assertFalse(any(url.startswith(prefix) for url in no_video.values()))
         for field in ("cs.SD", "eess.AS", "quant-ph", "physics.atom-ph", "gr-qc", "hep-ex", "astro-ph.CO",

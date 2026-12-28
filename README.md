@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 28 · Applied Science, MRI controls and five semiconductor experiments](reports/applied-science-2026-12-28.md)** · [Seven videos](https://rharriszzz.github.io/ai-works/#search=Ben+Krasnow) · [Porous silicon](https://www.youtube.com/watch?v=iwj78pR46zM)
+
 **[December 28 · A field guide to semiconductors](https://rharriszzz.github.io/ai-works/semiconductors/)** · [Inside a 110 GHz oscilloscope](https://rharriszzz.github.io/ai-works/semiconductors/#oscilloscope) · [PDF](https://rharriszzz.github.io/ai-works/semiconductors/guide-2026-12-28.pdf) · [Research notes](reports/semiconductors-2026-12-28.md)
 
 **[December 28 · How diamond electronics works](reports/diamond-2026-12-28.md)** · [Diamond in the calendar](https://rharriszzz.github.io/ai-works/#search=diamond) · [NIMS introduction](https://nimsnow.nims.go.jp/en/contents/2025no2_c03/)
