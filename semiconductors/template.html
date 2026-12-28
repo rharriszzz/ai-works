@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A field guide to semiconductor materials, devices, instruments and production. Look inside a 110 GHz oscilloscope or compare power switches and optical detectors.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,<!-- icon -->">
+<title>A field guide to semiconductors · Research calendar</title>
+<style>
+:root{--paper:#fffdf8;--ink:#172f39;--teal:#006763;--line:#c9d6d2;--accent:#a14420;--muted:#506774;--tint:#e9f3ee;--ui:system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{margin:0;color:var(--ink);background:#f0f1ea;font:18px/1.58 Georgia,serif}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #ce6d26;outline-offset:2px}
+main{width:100%;max-width:910px;min-width:0;background:var(--paper)}
+.layout{max-width:1200px;display:grid;grid-template-columns:278px minmax(0,1fr);margin:auto;align-items:start}
+aside{font:14px/1.4 var(--ui);position:sticky;top:0;padding:24px 18px 0 12px;display:flex;flex-direction:column;height:100dvh;gap:12px}
+aside strong{font-size:20px;letter-spacing:-.5px}aside p{margin:0}
+aside input{font:inherit;width:100%;padding:12px;border:1px solid #769191;border-radius:5px;background:var(--paper)}
+nav{overflow:auto;padding:0 4px 16px 0;scrollbar-width:thin}
+nav a{display:flex;align-items:baseline;padding:6px 9px;text-decoration:none;gap:12px;color:var(--ink);border-left:3px solid transparent}
+nav span{font:12px monospace;color:var(--muted)}
+nav a[aria-current],nav a:hover{border-left-color:var(--teal);background:#d9e7de;color:#064e4a}
+nav a[aria-current]{font-weight:700}
+#status{color:var(--muted);font-size:13px}button{font:inherit;padding:5px 10px;background:var(--teal);color:white;border:none;border-radius:5px;cursor:pointer;display:none}
+article{padding:44px clamp(22px,5vw,68px);border-bottom:9px solid #e2e7de}
+.folio{font:600 11px/1.5 var(--ui);text-transform:uppercase;letter-spacing:1.25px;display:flex;justify-content:space-between;color:var(--muted);border-top:2px solid var(--teal);padding-top:10px}
+.folio b{color:var(--teal)}
+h1,h2,h3{line-height:1.14;text-wrap:balance}
+h1,h2{font-size:clamp(34px,4.1vw,51px);margin:24px 0;letter-spacing:-.035em}
+h1{font-size:clamp(38px,5.7vw,72px)}
+h3{font:700 1.14em/1.25 var(--ui);letter-spacing:-.025em;color:var(--teal);margin:1.5em 0 .65em}
+p{margin:.85em 0}li+li{margin-top:.52em}ul,ol{padding-left:1.32em}
+li::marker{color:var(--accent);font-family:var(--ui)}
+table{border-collapse:collapse;width:100%;font:15px/1.45 var(--ui);margin:1.45em 0;font-variant-numeric:tabular-nums}
+td,th{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td:first-child{font-weight:600;color:#113e4a}
+th{background:#144954;color:white}tr:nth-child(even){background:#edf3ef}
+.gapbar{display:block;height:4px;margin:4px 0 0 auto;background:#19857b}
+article >p:last-child,#start >p:first-of-type{font:14px/1.65 var(--ui);color:var(--muted)}
+article >p:last-child{margin-bottom:0;padding-top:10px;border-top:1px solid var(--line)}
+figure{margin:22px 0}svg{display:block;width:100%;height:auto;font-family:var(--ui)}
+.lab{margin:24px 0;padding:20px;background:var(--tint);border-left:4px solid var(--teal);font:15px/1.5 var(--ui)}
+.lab label{display:grid;grid-template-columns:1fr 5em;align-items:center;font-weight:600;gap:3px}
+.lab input{width:100%;accent-color:var(--teal);margin:8px 0 12px;grid-column:span 2}
+output{text-align:right;font-variant-numeric:tabular-nums}
+.lab p{font:inherit!important;margin:.5em 0 0!important;padding:0!important;border:0!important}
+meter{width:100%;height:18px}.bars{display:grid;grid-template-columns:auto 1fr 5em;gap:8px;align-items:center}
+.bars i{height:10px;background:var(--teal);display:block}.bars i:nth-of-type(2){background:var(--accent)}
+.jump{font:600 14px/1.5 var(--ui);display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:18px}
+[hidden]{display:none!important}
+@media screen and (max-width:870px){
+ .layout{display:block}body{font-size:17px}html{scroll-padding-top:132px}
+ aside{background:#eef1e9;padding:10px 16px;gap:6px;height:auto;z-index:3;border-bottom:1px solid var(--line)}
+ aside strong{font-size:16px}aside p,aside strong{display:none}aside input{padding:8px;width:calc(100% - 104px)}
+ button{display:block;position:absolute;top:10px;right:16px;height:38px}
+ nav{display:none;max-height:55dvh}aside.open nav{display:block}
+ article{padding:22px 4.5vw}table{font-size:clamp(12px,2.4vw,15px)}
+ td,th{padding:7px 5px;overflow-wrap:anywhere;hyphens:auto}
+ .folio span{display:none}h1,h2{overflow-wrap:anywhere}
+ #start h1{font-size:clamp(26px,10vw,54px)}
+}
+@media print{
+ @page{size:A4;margin:15mm 17mm 14mm}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{background:white;font-size:11.5pt;line-height:1.42}
+ .layout,main,article[hidden]{display:block!important;background:white}
+ aside,.lab,.jump{display:none!important}
+ article{padding:0;margin:0;border:0;break-before:page}
+ article:first-child{break-before:auto}
+ .folio{font-size:8pt;padding-top:6pt}.folio span{display:inline}
+ h1{font-size:37pt}h2{font-size:25pt}h1,h2{margin:13pt 0 11pt}
+ h3{font-size:13pt;margin:13pt 0 6pt}p{margin:8pt 0}li+li{margin-top:4pt}
+ table{font-size:9.6pt;line-height:1.34;margin:10pt 0}
+ td,th{padding:5.6pt 6pt}
+ #finder td{padding:5pt}
+ #oscilloscope td:first-child{width:19%}
+ #start h3{margin-top:10pt}
+ #start li{font-size:10.8pt}
+ article >p:last-child,#start >p:first-of-type{font-size:9.4pt;line-height:1.5}
+ figure{margin:10pt 0}a{text-underline-offset:2px}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+<strong>Semiconductors</strong>
+<p><a href="guide-2026-12-28.pdf">PDF edition</a> &nbsp; · &nbsp; <a href="../#subject=semiconductors">Calendar</a></p>
+<input type="search" id="search" placeholder="Find a material or device" aria-label="Search chapters">
+<button type="button" aria-controls="toc" aria-expanded="false">Chapters</button>
+<div role="status" id="status"></div>
+<nav aria-label="Chapters" id="toc"><!-- nav --></nav>
+</aside>
+<main><!-- chapters --></main>
+</div>
+<script>
+const $ = id => document.getElementById(id)
+const chapters = [...document.querySelectorAll('article')]
+const links = [...document.querySelectorAll('nav a')]
+const aside = document.querySelector('aside')
+const button = aside.querySelector('button')
+const insert = (selector, html) => document.querySelector(selector).insertAdjacentHTML('afterend',html)
+function art(id, title, height, shapes) {
+  insert(id, `<figure><svg viewBox="0 0 720 ${height}" role="img" aria-label="${title}"><title>${title}</title>${shapes}</svg></figure>`)
+}
+function label(x,y,txt,sz=18,col='#173d4c',anchor='middle'){
+  return `<text x="${x}" y="${y}" fill="${col}" text-anchor="${anchor}" font-weight="600" font-size="${sz}">${txt}</text>`
+}
+function box(x,y,w,h,fill,r=0){
+  return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}"/>`
+}
+const ink='#103945', copper='#f5a86a', teal='#08776f', pale='#c2e5df'
+let wafer = ''
+for(let x=-7;x<=7;x++) for(let y=-7;y<=7;y++){
+  const edge = Math.hypot(Math.abs(x)+.5, Math.abs(y)+.5) > 6.45
+  const color=edge?'#366072':x===3 && y===-1?copper:['#40a69c','#84c9ba','#57afa8','#6dbfac'][(x*5+y*3+44)%4]
+  wafer+=box(x*19-8.5,y*19-8.5,17,17,color,1)
+}
+art('#start p:nth-of-type(3)','A wafer contains many complete dies. A circular edge cuts through some of them.',262,
+  box(0,0,720,262,ink,6)+
+  '<defs><clipPath id="wafer"><circle r="122"/></clipPath></defs><g transform="translate(151 131)"><g clip-path="url(#wafer)">'+wafer+
+  '</g><circle r="122" fill="none" stroke="#afdfce" stroke-width="1.5"/></g>'+
+  '<path d="M208 112 L296 40 H335 M257 188 L300 218 H335" fill="none" stroke="#fcdfba" stroke-width="2"/>'+
+  label(350,46,'One die on a wafer',23,copper,'start')+
+  label(350,106,'A chip begins as one copy',21,'white','start')+
+  label(350,135,'of a pattern repeated across',21,'white','start')+
+  label(350,164,'a thin slice of crystal.',21,'white','start')+
+  label(350,224,'Incomplete dies at the edge',19,pale,'start'))
+art('#logic p:nth-of-type(2)','Gate control from above, on three sides, and around three nanosheet channels. Simplified cross sections.',198,
+ box(0,0,720,198,'#edf5f1',6)+
+ [0,240,480].map((x,i)=>box(x+36,132,168,9,'#90a8ad')+
+   label(x+120,168,['Planar','FinFET','Gate-all-around'][i],19)).join('')+
+ box(60,82,120,24,teal)+box(60,110,120,22,copper)+
+ box(315,39,90,93,teal)+box(335,60,50,72,'#edf5f1')+box(339,64,42,68,copper)+
+ box(534,22,132,110,teal,6)+[36,66,96].map(y=>box(548,y,104,22,'#edf5f1',10)+box(552,y+4,96,14,copper,7)).join('')+
+ box(12,12,17,12,teal)+label(36,24,'Gate',15,ink,'start')+box(88,12,17,12,copper)+label(112,24,'Channel',15,ink,'start'))
+art('#oscilloscope p:first-of-type','The InP input sampler sends samples to four SiGe branches. Each branch feeds four CMOS converter lanes.',156,
+ box(0,0,720,156,'#eaf2ee',6)+box(16,14,181,128,ink,5)+label(106,58,'1 × InP',26,'white')+
+ label(106,88,'256 GSa/s',21,pale)+label(106,116,'3.91 ps per sample',15,pale)+
+ [0,1,2,3].map(i=>`<path d="M197 78 L260 ${27+i*34} H463" stroke="#4d7875" stroke-width="2" fill="none"/>`+
+ box(260,13+i*34,170,28,teal,4)+label(345,33+i*34,'SiGe  ·  64 GSa/s',17,'white')+
+ [0,1,2,3].map(j=>box(463+j*60,13+i*34,56,28,copper,4)+label(491+j*60,33+i*34,'ADC',15)).join('')).join(''))
+insert('#start figure','<div class="jump"><a href="#finder">Choose by job ↓</a><a href="#oscilloscope">Inside an oscilloscope ↓</a><a href="#diamond">Diamond ↓</a><a href="#venus">Venus ↓</a></div>')
+function slider(id, labelText, min, max, step, value, unit) {
+  return `<label for="${id}">${labelText}<output id="${id}-value" for="${id}"></output><input id="${id}" data-unit="${unit}" type="range" min="${min}" max="${max}" step="${step}" value="${value}"></label>`
+}
+function lab(after, html, calculate) {
+  insert(after,'<div class="lab">'+html+'</div>')
+  const controls=[...document.querySelector(after).nextElementSibling.querySelectorAll('input')]
+  function update(){
+    for (const input of controls) $(input.id+'-value').value=input.value+' '+input.dataset.unit
+    calculate(...controls.map(el=>Number(el.value)))
+  }
+  controls.forEach(el=>el.addEventListener('input',update))
+  update()
+}
+lab('#bandgap table',slider('wave','Wavelength',200,2200,5,1550,'nm')+'<p id="energy" aria-live="polite"></p>',nm=>{
+  const e=1240/nm
+  const matches=[...document.querySelectorAll('#bandgap tbody tr')].filter(row=>parseFloat(row.cells[1].innerText.replace('about ',''))<=e)
+  $('energy').textContent='Photon energy ≈ '+e.toFixed(2)+' eV. Materials at or below this energy in the table include '+matches.map(r=>r.cells[0].innerText.split(' · ')[1]).join(', ')+'.'
+})
+lab('#losses p:nth-of-type(2)',slider('current','RMS current',1,30,1,10,'A')+slider('freq','Switching rate',1,600,1,100,'kHz')+
+ '<div class="bars"><b>A</b><i></i><output id="watts-a"></output><b>B</b><i></i><output id="watts-b"></output></div><p id="equal" aria-live="polite"></p>',(i,f)=>{
+  const a=.020*i*i+.040*f, b=.040*i*i+.010*f
+  const bars=document.querySelectorAll('.bars i')
+  bars[0].style.width=100*a/Math.max(a,b)+'%'
+  bars[1].style.width=100*b/Math.max(a,b)+'%'
+  $('watts-a').value=a.toFixed(2)+' W'
+  $('watts-b').value=b.toFixed(2)+' W'
+  $('equal').textContent=(Math.abs(a-b)<1e-9?'Equal losses.':(a<b?'A':'B')+' saves '+Math.abs(a-b).toFixed(2)+' W.')+' Equal at '+(i*i*2/3).toFixed(1)+' kHz with these assumptions.'
+})
+lab('#jitter table',slider('ghz','Signal frequency',1,110,1,100,'GHz')+slider('fs','RMS uncertainty',1,200,1,100,'fs')+'<p id="snr" aria-live="polite"></p>',(f,t)=>{
+ $('snr').textContent='Jitter alone limits the signal-to-noise ratio to about '+(-20*Math.log10(2*Math.PI*f*t*1e-6)).toFixed(1)+' dB.'
+})
+const normalize = s=>s.normalize('NFKC').toLowerCase().replace(/[-–‑·]/g,' ')
+const corpus = chapters.map((chapter,i)=>normalize(chapter.textContent+' '+links[i].textContent))
+function menu(open){
+  aside.classList.toggle('open',open)
+  button.setAttribute('aria-expanded',String(open))
+  button.textContent=open?'Close':'Chapters'
+}
+button.onclick=()=>menu(!aside.classList.contains('open'))
+function filter(){
+  const words=normalize($('search').value).trim().split(/\s+/)
+  let count=0
+  chapters.forEach((chapter,i)=>{
+    const hit=words.every(w=>corpus[i].includes(w))
+    if(hit)count++
+    chapter.hidden=links[i].hidden=!hit
+  })
+  $('status').textContent=count===0?'No matches. Try a shorter term.':count+' of '+chapters.length+' chapters'
+}
+function follow(){
+  const index=links.findIndex(a=>a.hash===location.hash)
+  if(index<0)return
+  if(chapters[index].hidden){$('search').value='';filter()}
+  menu(false)
+  chapters[index].scrollIntoView()
+}
+function focusChapter(){
+  const current=chapters.filter(c=>!c.hidden && c.getBoundingClientRect().top<window.innerHeight*.42).pop() || chapters.find(c=>!c.hidden)
+  links.forEach((link,i)=>{
+    if(chapters[i]===current){
+      if(link.hasAttribute('aria-current'))return
+      link.setAttribute('aria-current','location')
+      if(!aside.classList.contains('open')){
+        const nav=$('toc')
+        const top=link.getBoundingClientRect().top-nav.getBoundingClientRect().top
+        if(top<0||top>nav.clientHeight-35)nav.scrollTop+=top-80
+      }
+    }else link.removeAttribute('aria-current')
+  })
+}
+$('search').oninput=()=>{
+  filter()
+  history.replaceState(null,'',location.pathname+location.search)
+  window.scrollTo(0,0)
+  focusChapter()
+}
+$('search').onkeydown=e=>{
+  if(e.key==='Enter'){
+    const a=links.find(l=>!l.hidden)
+    if(a){a.click();$('search').blur()}
+  }else if(e.key==='Escape')menu(false)
+}
+$('toc').onclick=()=>menu(false)
+window.addEventListener('hashchange',follow)
+window.addEventListener('scroll',focusChapter,{passive:true})
+const pdfLink=document.querySelector('#start a[href$=".pdf"]')
+const pdfName=pdfLink.getAttribute('href')
+window.addEventListener('beforeprint',()=>{pdfLink.href='https://rharriszzz.github.io/ai-works/semiconductors/'+pdfName})
+window.addEventListener('afterprint',()=>{pdfLink.href=pdfName})
+filter()
+follow()
+focusChapter()
+</script>
+</body>
+</html>

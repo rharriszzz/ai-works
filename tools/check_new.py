@@ -29,6 +29,7 @@ SUBJECTS = (
 )
 # These channels stay in video scans even after the recent-channel list turns over.
 PINNED_CHANNELS = {
+    "UCKxRARSpahF1Mt-2vbPug-g": "The Signal Path",
     "UC1yNl2E66ZzKApQdRuTQ4tw": "Sabine Hossenfelder",
     "UCxZd3YThMQKZZ49kqjOkyJg": "Sihun Lee",
 }

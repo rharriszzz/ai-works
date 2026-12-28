@@ -43,16 +43,18 @@ class DiscoveryTests(unittest.TestCase):
         result = scan.compare(rows, [], self.now - timedelta(days=1), self.now)
         self.assertEqual([r[2] for r in result], [new, old])
 
-    def test_physics_and_music_channels_stay_visible_without_duplicate_fetches(self):
+    def test_science_music_and_instrument_channels_stay_visible_without_duplicates(self):
         prefix = "https://www.youtube.com/feeds/videos.xml?channel_id="
         main = "UC1yNl2E66ZzKApQdRuTQ4tw"
+        instruments = "UCKxRARSpahF1Mt-2vbPug-g"
         music = "UCxZd3YThMQKZZ49kqjOkyJg"
         other = "UC" + "A" * 22
         works = [dict(channel_url="https://www.youtube.com/channel/" + key, creator=key)
-                 for key in (other, main, music)]
+                 for key in (other, main, music, instruments)]
         for sample in (works, works[::-1], works[:1]):
             urls = [url for _, url in scan.feeds(sample, 1) if url.startswith(prefix)]
-            self.assertCountEqual(urls, [prefix + main, prefix + music, prefix + other])
+            self.assertCountEqual(urls, [prefix + main, prefix + music, prefix + other,
+                                          prefix + instruments])
         no_video = dict(scan.feeds(works, 0))
         self.assertFalse(any(url.startswith(prefix) for url in no_video.values()))
         for field in ("cs.SD", "eess.AS", "quant-ph", "physics.atom-ph", "gr-qc", "hep-ex", "astro-ph.CO",

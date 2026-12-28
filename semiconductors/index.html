@@ -1,0 +1,1276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A field guide to semiconductor materials, devices, instruments and production. Look inside a 110 GHz oscilloscope or compare power switches and optical detectors.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAzMiAzMiI+CiAgPHJlY3QgeD0iMSIgeT0iNCIgd2lkdGg9IjMwIiBoZWlnaHQ9IjI3IiByeD0iNiIgZmlsbD0iIzA4NzI2OSIvPgogIDxwYXRoIHN0cm9rZT0iIzA4NzI2OSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIGQ9Ik05IDN2NG0xNC00djQiLz4KICA8cGF0aCBmaWxsPSIjZmZmZGY1IiBkPSJNNCAxMmgyNHYxM3EwIDMtMyAzSDdxLTMgMC0zLTNaIi8+CiAgPHBhdGggZmlsbD0iIzA4NzI2OSIgZD0iTTE2IDEycTEuNSA2LjUgOSA4LTcuNSAxLjUtOSA4LTEuNS02LjUtOS04IDcuNS0xLjUgOS04WiIvPgo8L3N2Zz4K">
+<title>A field guide to semiconductors · Research calendar</title>
+<style>
+:root{--paper:#fffdf8;--ink:#172f39;--teal:#006763;--line:#c9d6d2;--accent:#a14420;--muted:#506774;--tint:#e9f3ee;--ui:system-ui,sans-serif}
+*{box-sizing:border-box}
+html{scroll-padding-top:18px}
+body{margin:0;color:var(--ink);background:#f0f1ea;font:18px/1.58 Georgia,serif}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #ce6d26;outline-offset:2px}
+main{width:100%;max-width:910px;min-width:0;background:var(--paper)}
+.layout{max-width:1200px;display:grid;grid-template-columns:278px minmax(0,1fr);margin:auto;align-items:start}
+aside{font:14px/1.4 var(--ui);position:sticky;top:0;padding:24px 18px 0 12px;display:flex;flex-direction:column;height:100dvh;gap:12px}
+aside strong{font-size:20px;letter-spacing:-.5px}aside p{margin:0}
+aside input{font:inherit;width:100%;padding:12px;border:1px solid #769191;border-radius:5px;background:var(--paper)}
+nav{overflow:auto;padding:0 4px 16px 0;scrollbar-width:thin}
+nav a{display:flex;align-items:baseline;padding:6px 9px;text-decoration:none;gap:12px;color:var(--ink);border-left:3px solid transparent}
+nav span{font:12px monospace;color:var(--muted)}
+nav a[aria-current],nav a:hover{border-left-color:var(--teal);background:#d9e7de;color:#064e4a}
+nav a[aria-current]{font-weight:700}
+#status{color:var(--muted);font-size:13px}button{font:inherit;padding:5px 10px;background:var(--teal);color:white;border:none;border-radius:5px;cursor:pointer;display:none}
+article{padding:44px clamp(22px,5vw,68px);border-bottom:9px solid #e2e7de}
+.folio{font:600 11px/1.5 var(--ui);text-transform:uppercase;letter-spacing:1.25px;display:flex;justify-content:space-between;color:var(--muted);border-top:2px solid var(--teal);padding-top:10px}
+.folio b{color:var(--teal)}
+h1,h2,h3{line-height:1.14;text-wrap:balance}
+h1,h2{font-size:clamp(34px,4.1vw,51px);margin:24px 0;letter-spacing:-.035em}
+h1{font-size:clamp(38px,5.7vw,72px)}
+h3{font:700 1.14em/1.25 var(--ui);letter-spacing:-.025em;color:var(--teal);margin:1.5em 0 .65em}
+p{margin:.85em 0}li+li{margin-top:.52em}ul,ol{padding-left:1.32em}
+li::marker{color:var(--accent);font-family:var(--ui)}
+table{border-collapse:collapse;width:100%;font:15px/1.45 var(--ui);margin:1.45em 0;font-variant-numeric:tabular-nums}
+td,th{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td:first-child{font-weight:600;color:#113e4a}
+th{background:#144954;color:white}tr:nth-child(even){background:#edf3ef}
+.gapbar{display:block;height:4px;margin:4px 0 0 auto;background:#19857b}
+article >p:last-child,#start >p:first-of-type{font:14px/1.65 var(--ui);color:var(--muted)}
+article >p:last-child{margin-bottom:0;padding-top:10px;border-top:1px solid var(--line)}
+figure{margin:22px 0}svg{display:block;width:100%;height:auto;font-family:var(--ui)}
+.lab{margin:24px 0;padding:20px;background:var(--tint);border-left:4px solid var(--teal);font:15px/1.5 var(--ui)}
+.lab label{display:grid;grid-template-columns:1fr 5em;align-items:center;font-weight:600;gap:3px}
+.lab input{width:100%;accent-color:var(--teal);margin:8px 0 12px;grid-column:span 2}
+output{text-align:right;font-variant-numeric:tabular-nums}
+.lab p{font:inherit!important;margin:.5em 0 0!important;padding:0!important;border:0!important}
+meter{width:100%;height:18px}.bars{display:grid;grid-template-columns:auto 1fr 5em;gap:8px;align-items:center}
+.bars i{height:10px;background:var(--teal);display:block}.bars i:nth-of-type(2){background:var(--accent)}
+.jump{font:600 14px/1.5 var(--ui);display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:18px}
+[hidden]{display:none!important}
+@media screen and (max-width:870px){
+ .layout{display:block}body{font-size:17px}html{scroll-padding-top:132px}
+ aside{background:#eef1e9;padding:10px 16px;gap:6px;height:auto;z-index:3;border-bottom:1px solid var(--line)}
+ aside strong{font-size:16px}aside p,aside strong{display:none}aside input{padding:8px;width:calc(100% - 104px)}
+ button{display:block;position:absolute;top:10px;right:16px;height:38px}
+ nav{display:none;max-height:55dvh}aside.open nav{display:block}
+ article{padding:22px 4.5vw}table{font-size:clamp(12px,2.4vw,15px)}
+ td,th{padding:7px 5px;overflow-wrap:anywhere;hyphens:auto}
+ .folio span{display:none}h1,h2{overflow-wrap:anywhere}
+ #start h1{font-size:clamp(26px,10vw,54px)}
+}
+@media print{
+ @page{size:A4;margin:15mm 17mm 14mm}
+ *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ body{background:white;font-size:11.5pt;line-height:1.42}
+ .layout,main,article[hidden]{display:block!important;background:white}
+ aside,.lab,.jump{display:none!important}
+ article{padding:0;margin:0;border:0;break-before:page}
+ article:first-child{break-before:auto}
+ .folio{font-size:8pt;padding-top:6pt}.folio span{display:inline}
+ h1{font-size:37pt}h2{font-size:25pt}h1,h2{margin:13pt 0 11pt}
+ h3{font-size:13pt;margin:13pt 0 6pt}p{margin:8pt 0}li+li{margin-top:4pt}
+ table{font-size:9.6pt;line-height:1.34;margin:10pt 0}
+ td,th{padding:5.6pt 6pt}
+ #finder td{padding:5pt}
+ #oscilloscope td:first-child{width:19%}
+ #start h3{margin-top:10pt}
+ #start li{font-size:10.8pt}
+ article >p:last-child,#start >p:first-of-type{font-size:9.4pt;line-height:1.5}
+ figure{margin:10pt 0}a{text-underline-offset:2px}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside>
+<strong>Semiconductors</strong>
+<p><a href="guide-2026-12-28.pdf">PDF edition</a> &nbsp; · &nbsp; <a href="../#subject=semiconductors">Calendar</a></p>
+<input type="search" id="search" placeholder="Find a material or device" aria-label="Search chapters">
+<button type="button" aria-controls="toc" aria-expanded="false">Chapters</button>
+<div role="status" id="status"></div>
+<nav aria-label="Chapters" id="toc"><a href="#start"><span>01</span>Reading guide</a>
+<a href="#finder"><span>02</span>Choose by job</a>
+<a href="#materials"><span>03</span>Names and formulas</a>
+<a href="#bandgap"><span>04</span>Bandgaps and light</a>
+<a href="#junctions"><span>05</span>Doping and junctions</a>
+<a href="#logic"><span>06</span>Silicon and CMOS</a>
+<a href="#losses"><span>07</span>Power calculator</a>
+<a href="#power"><span>08</span>Silicon, SiC or GaN</a>
+<a href="#diamond"><span>09</span>Diamond electronics</a>
+<a href="#venus"><span>10</span>Circuits on Venus</a>
+<a href="#wide"><span>11</span>Oxides and wide gaps</a>
+<a href="#radio"><span>12</span>Analog and radio</a>
+<a href="#oscilloscope"><span>13</span>110 GHz oscilloscope</a>
+<a href="#jitter"><span>14</span>Timing and precision</a>
+<a href="#microscope"><span>15</span>Inside a 40 GHz driver</a>
+<a href="#microwaves"><span>16</span>Gunn diodes and YIG</a>
+<a href="#photonics"><span>17</span>LEDs, lasers and fibre</a>
+<a href="#detectors"><span>18</span>Cameras and detectors</a>
+<a href="#solar"><span>19</span>Solar cells</a>
+<a href="#displays"><span>20</span>Displays and organics</a>
+<a href="#atomic"><span>21</span>2D materials and tubes</a>
+<a href="#memory"><span>22</span>Memory and computing</a>
+<a href="#quantum"><span>23</span>MEMS, heat and spins</a>
+<a href="#process"><span>24</span>Making wafers and chips</a>
+<a href="#packaging"><span>25</span>Packaging and heat</a>
+<a href="#evidence"><span>26</span>Checking a product claim</a></nav>
+</aside>
+<main><article id="start" aria-label="Reading guide">
+<div class="folio"><b>01 &nbsp; / &nbsp; Getting started</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h1>A field guide to semiconductors</h1>
+<p><strong>First edition · 28 December 2026</strong> · <a href="https://rharriszzz.github.io/ai-works/semiconductors/">Web edition</a> · <a href="guide-2026-12-28.pdf">Printable PDF</a> · <a href="https://rharriszzz.github.io/ai-works/#subject=semiconductors">Research calendar</a></p>
+<p>A diamond transistor, a diamond heat spreader and a diamond anvil can all appear in a paper about electronics. In only one of those examples does current have to flow through the diamond.</p>
+<p><strong>Start by asking which part of the device does the work.</strong> Then ask what the researchers actually built, under which conditions, and whether anyone else can get one.</p>
+<!-- wafer -->
+<h3>Four ways into the subject</h3>
+<ul>
+<li><strong>Open an instrument.</strong> Follow <a href="#oscilloscope">a 110 GHz oscilloscope</a> from the connector to memory. Then look inside an optical modulator driver.</li>
+<li><strong>Read for the physics.</strong> Start with the bandgap, follow electrons and holes through a switch, then see what happens on Venus.</li>
+<li><strong>Read as a designer.</strong> Compare silicon, silicon carbide and gallium nitride at the same job. Try the power calculation and then look at the package.</li>
+<li><strong>Read for discoveries.</strong> Try the diamond, oxide, atomic sheet and nanotube chapters. Each identifies a measurement that would make the next claim more convincing.</li>
+</ul>
+<p>This guide covers the main material families, device designs, fabrication methods and applications, including technologies still in the laboratory. It is a selective survey. Thousands of alloy compositions, process variants and proprietary part numbers lie within these families.</p>
+<p><strong>Scope of the evidence.</strong> Device values refer to the stated experiments or manufacturer ratings. Product examples establish commercial availability or production at the cited date. They carry no promise of current stock. The named sources are clickable in the PDF.</p>
+</article>
+<article id="finder" aria-label="Choose by job">
+<div class="folio"><b>02 &nbsp; / &nbsp; Getting started</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Find a technology by the job it does</h2>
+<p>A single phone can contain silicon logic, a compound semiconductor radio amplifier, oxide display transistors, organic light emitters and a silicon image sensor. Each solves a different problem.</p>
+<table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Usual starting points</th>
+<th>What to compare</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#logic">Compute at high density</a></td>
+<td>Silicon CMOS, FinFET, nanosheet</td>
+<td>Energy per operation, yield</td>
+</tr>
+<tr>
+<td><a href="#junctions">Mix analog and control</a></td>
+<td>Bipolar, CMOS, BCD, SOI</td>
+<td>Noise, isolation, output voltage</td>
+</tr>
+<tr>
+<td><a href="#power">Switch power</a></td>
+<td>Silicon MOSFET, IGBT, SiC, GaN</td>
+<td>Loss at load, voltage margin</td>
+</tr>
+<tr>
+<td><a href="#venus">Work in extreme heat</a></td>
+<td>SiC circuits, experimental diamond</td>
+<td>Hours under realistic conditions</td>
+</tr>
+<tr>
+<td><a href="#radio">Amplify radio signals</a></td>
+<td>SiGe, GaAs, GaN, InP</td>
+<td>Noise, linearity, efficiency</td>
+</tr>
+<tr>
+<td><a href="#photonics">Send light through fibre</a></td>
+<td>InP, InGaAsP, silicon photonics, Ge</td>
+<td>Energy per bit, coupling loss</td>
+</tr>
+<tr>
+<td><a href="#detectors">Detect light or radiation</a></td>
+<td>Si, InGaAs, InSb, HgCdTe, CdTe</td>
+<td>Wavelength, dark current, cooling</td>
+</tr>
+<tr>
+<td><a href="#solar">Harvest sunlight</a></td>
+<td>Crystalline Si, CdTe, CIGS, tandem cells</td>
+<td>Energy over a module’s life</td>
+</tr>
+<tr>
+<td><a href="#displays">Address a display</a></td>
+<td>Amorphous Si, LTPS, IGZO</td>
+<td>Leakage, uniformity, refresh</td>
+</tr>
+<tr>
+<td><a href="#photonics">Emit visible light</a></td>
+<td>InGaN, AlGaInP, OLED, quantum dots</td>
+<td>Light out, lifetime, colour</td>
+</tr>
+<tr>
+<td><a href="#memory">Store data</a></td>
+<td>SRAM, DRAM, NAND, MRAM, PCM, RRAM</td>
+<td>Latency, retention, endurance</td>
+</tr>
+<tr>
+<td><a href="#atomic">Make flexible electronics</a></td>
+<td>Organics, thin films, nanotubes</td>
+<td>Performance during strain</td>
+</tr>
+<tr>
+<td><a href="#atomic">Shrink logic further</a></td>
+<td>Stacked CMOS, MoS₂, WSe₂</td>
+<td>Contacts, variation, circuits</td>
+</tr>
+<tr>
+<td><a href="#quantum">Move heat or measure motion</a></td>
+<td>Thermoelectrics, silicon MEMS</td>
+<td>Heat rejected, drift, packaging</td>
+</tr>
+</tbody>
+</table>
+<p><strong>How to read a claim.</strong> A simulation makes a prediction. A measured device demonstrates a physical effect. A circuit connects several devices. A process demonstration asks whether they can be made together. A product needs a specified variant and a way to obtain it. One material can occupy several of these stages at once.</p>
+<p>In the <a href="https://rharriszzz.github.io/ai-works/#subject=electronics">calendar</a>, choose a stage or <a href="https://rharriszzz.github.io/ai-works/#subject=semiconductors&amp;beyond=1">look beyond silicon</a>. The latter includes silicon carbide and hybrids that retain a silicon substrate.</p>
+</article>
+<article id="materials" aria-label="Names and formulas">
+<div class="folio"><b>03 &nbsp; / &nbsp; Getting started</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Decoding the alphabet on a data sheet</h2>
+<p>An unfamiliar string of letters usually tells you one of four things. <strong>InP</strong> is a material, <strong>HBT</strong> is a transistor design, <strong>BiCMOS</strong> is a process combining bipolar and complementary MOS devices, and <strong>MMIC</strong> means a monolithic microwave integrated circuit. One chip can carry several of these descriptions.</p>
+<h3>A pocket periodic table</h3>
+<table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Examples</th>
+<th>What the shorthand hides</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Group IV</td>
+<td>C, Si, Ge, SiGe, SiC</td>
+<td>Single elements, alloys and compounds. Diamond and graphite are both carbon.</td>
+</tr>
+<tr>
+<td>III–V arsenides and phosphides</td>
+<td>GaAs, InP, AlGaAs, InGaAs, InGaAsP</td>
+<td>Tailored layers for fast transistors, lasers and detectors</td>
+</tr>
+<tr>
+<td>III–V nitrides</td>
+<td>GaN, InN, AlN and alloys</td>
+<td>Wide variation in optical gap and internal polarization</td>
+</tr>
+<tr>
+<td>III–V antimonides</td>
+<td>GaSb, InSb, AlSb</td>
+<td>Infrared applications, often with alternating layers</td>
+</tr>
+<tr>
+<td>II–VI compounds</td>
+<td>CdTe, ZnSe, HgCdTe, ZnO</td>
+<td>Strong optical absorption, emission or tunable infrared sensitivity</td>
+</tr>
+<tr>
+<td>Other oxides</td>
+<td>Ga₂O₃, IGZO, NiO</td>
+<td>Power, transparent electronics, junction layers</td>
+</tr>
+<tr>
+<td>Layered chalcogenides</td>
+<td>MoS₂, WS₂, WSe₂</td>
+<td>The number of atomic layers can change the gap</td>
+</tr>
+<tr>
+<td>Molecular and ionic materials</td>
+<td>Organic crystals, conjugated polymers, halide perovskites</td>
+<td>Structure, interfaces and processing history strongly influence transport</td>
+</tr>
+</tbody>
+</table>
+<p>III–V is the historical shorthand for compounds combining elements in modern groups 13 and 15. The name refers to columns of the periodic table. It gives no voltage rating.</p>
+<h3>What “an InP chip” can mean</h3>
+<p>Indium phosphide can provide the underlying crystal. An <a href="https://weewave.mer.utexas.edu/MED_files/Former_Students/thesis_dssrtns/Reddy_VK_diss/chap_2.pdf#page=34">In₀.₅₃Ga₀.₄₇As layer</a> has nearly the same lattice spacing. About 53% of its group III sites hold indium and the rest gallium. A layer with a different gap can therefore fit the substrate while supplying the conducting channel or absorbing light.</p>
+<p>Researchers can even engineer an effective gap by repeating thin layers. <a href="https://publica-rest.fraunhofer.de/server/api/core/bitstreams/318ab4e3-f1dc-4848-a5eb-01c07607f18e/content#page=2">InAs/GaSb superlattices</a> exploit an unusual arrangement of band edges to detect infrared light. In <a href="https://ieeexplore.ieee.org/abstract/document/8279410">resonant tunnelling diodes</a> two barriers around a well admit electrons particularly well at selected energies. Increasing bias past alignment can <strong>reduce</strong> current.</p>
+</article>
+<article id="bandgap" aria-label="Bandgaps and light">
+<div class="folio"><b>04 &nbsp; / &nbsp; How devices work</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>What does a bandgap buy you?</h2>
+<p>The <strong>bandgap</strong> is the energy between the top of the valence band and the bottom of the conduction band. A photon with enough energy can lift an electron across it, leaving a mobile vacancy called a hole. In a solar cell you want to collect that pair. In a transistor that is supposed to be off, unwanted pairs contribute leakage.</p>
+<!-- gap -->
+<table>
+<thead>
+<tr>
+<th>Semiconductor</th>
+<th style="text-align:right">Approximate gap at 300 K</th>
+<th>One implication</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Germanium · Ge</td>
+<td style="text-align:right">0.66 eV<i class="gapbar" style="width:10.8%"></i></td>
+<td>Can absorb telecom light</td>
+</tr>
+<tr>
+<td>Silicon · Si</td>
+<td style="text-align:right">1.12 eV<i class="gapbar" style="width:18.4%"></i></td>
+<td>Visible imaging and logic</td>
+</tr>
+<tr>
+<td>Indium phosphide · InP</td>
+<td style="text-align:right">1.34 eV<i class="gapbar" style="width:22.0%"></i></td>
+<td>Platform for optical alloys</td>
+</tr>
+<tr>
+<td>Gallium arsenide · GaAs</td>
+<td style="text-align:right">1.42 eV<i class="gapbar" style="width:23.3%"></i></td>
+<td>Direct gap, efficient emission</td>
+</tr>
+<tr>
+<td>4H silicon carbide · SiC</td>
+<td style="text-align:right">3.26 eV<i class="gapbar" style="width:53.4%"></i></td>
+<td>Power devices and hot circuits</td>
+</tr>
+<tr>
+<td>Gallium nitride · GaN</td>
+<td style="text-align:right">3.4 eV<i class="gapbar" style="width:55.7%"></i></td>
+<td>Direct gap, blue LED family</td>
+</tr>
+<tr>
+<td>Beta gallium oxide · β-Ga₂O₃</td>
+<td style="text-align:right">about 4.8 eV<i class="gapbar" style="width:78.7%"></i></td>
+<td>High electric-field potential</td>
+</tr>
+<tr>
+<td>Diamond · C</td>
+<td style="text-align:right">5.47 eV<i class="gapbar" style="width:89.7%"></i></td>
+<td>Very few intrinsic carriers</td>
+</tr>
+<tr>
+<td>Aluminium nitride · AlN</td>
+<td style="text-align:right">about 6.1 eV<i class="gapbar" style="width:100.0%"></i></td>
+<td>Deep ultraviolet materials</td>
+</tr>
+</tbody>
+</table>
+<h3>An optical rule you can use</h3>
+<p>Divide 1,240 by the gap in electron volts to estimate the wavelength in nanometres of a photon with that energy. At 1,550 nm a photon has about <strong>0.80 eV</strong>. It can excite a pair in bulk Ge but falls below the ordinary silicon absorption edge. This explains why a silicon photonics platform may add a germanium detector.</p>
+<p>In a <strong>direct-gap</strong> crystal, the electron can make the transition without a large change in crystal momentum. In an <strong>indirect-gap</strong> crystal such as silicon, a lattice vibration usually has to help. Absorption near the edge may be weak. Alloy composition, crystal form, temperature and thickness also matter. This estimate is neither a measured detector cutoff nor a voltage rating.</p>
+<p><strong>Sources</strong> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13514444/">Material properties</a> · <a href="https://www.ioffe.ru/SVA/NSM/Semicond/InP/bandstr.html">InP data</a> · <a href="https://www.mdpi.com/2076-3417/15/2/645">Gap table</a> · <a href="https://cfyang.stanford.edu/notes/ug/ss/ssp.pdf#page=87">Indirect transitions</a> · <a href="https://www.imec-int.com/en/imec-magazine/imec-magazine-october-2018/silicon-photonic-interposers-for-400gb-s-and-beyond-optical-interconnects">Ge detectors</a></p>
+</article>
+<article id="junctions" aria-label="Doping and junctions">
+<div class="folio"><b>05 &nbsp; / &nbsp; How devices work</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>From impurities to a switch</h2>
+<p>Silicon and diamond both have four valence electrons per atom. Substitute an atom with one more and it may <strong>donate</strong> a mobile electron. Substitute one with one fewer and it may <strong>accept</strong> an electron, leaving a hole. The crystal remains nearly neutral away from junctions. Fixed charged impurities balance the mobile carriers.</p>
+<h3>Why the same recipe can fail in another crystal</h3>
+<p>The lattice determines how tightly an impurity binds its carrier. A phosphorus donor releases electrons readily in ordinary silicon. In diamond many stay bound at room temperature. In compounds the site an impurity occupies matters too. Boron and phosphorus illustrate the principle in group IV crystals.</p>
+<p>Conductivity depends on <strong>carrier density × mobility × charge magnitude</strong> for each carrier species. Mobility measures drift speed per unit electric field. Scattering by defects or charged impurities can make a heavily doped sample a poor channel.</p>
+<table>
+<thead>
+<tr>
+<th>Building block</th>
+<th>Mechanism</th>
+<th>Where it earns its place</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>p–n diode</td>
+<td>Diffusion leaves a depleted region and internal field. Forward bias lowers the barrier.</td>
+<td>Rectifiers, light sources, solar cells</td>
+</tr>
+<tr>
+<td>Schottky diode</td>
+<td>A metal–semiconductor barrier controls majority carriers.</td>
+<td>Fast rectification, RF detection</td>
+</tr>
+<tr>
+<td>PIN diode</td>
+<td>A wide, lightly doped region between p and n sides changes the active volume.</td>
+<td>Photodetection, RF switches</td>
+</tr>
+<tr>
+<td>Bipolar transistor · BJT</td>
+<td>Carriers injected across a thin base control a larger collector current.</td>
+<td>Precision analog, amplification</td>
+</tr>
+<tr>
+<td>Junction FET · JFET</td>
+<td>A reverse-biased junction narrows a conducting channel.</td>
+<td>High-impedance inputs, hot electronics</td>
+</tr>
+<tr>
+<td>Insulated-gate FET · MOSFET</td>
+<td>The gate field changes the carrier population under an insulator.</td>
+<td>Logic, memory access, power</td>
+</tr>
+</tbody>
+</table>
+<p>A <strong>heterojunction</strong> joins different semiconductors. Their band edges can confine electrons to a very thin sheet, or confine light-producing carriers inside a laser. Much of modern electronics depends on choosing two materials that work well together.</p>
+<p><strong>Sources</strong> · <a href="https://www.physicsbook.gatech.edu/Semiconductor_Devices">Semiconductor devices</a> · <a href="https://www.microchip.com/en-us/products/rf-and-microwave/silicon-gaas-diodes">RF diodes</a> · <a href="https://www.analog.com/en/resources/technical-articles/2022/07/16/09/23/choosing-a-lownoise-amplifier.html">Analog noise</a> · <a href="https://www.infineon.com/product-information/gan-hemt-structure-architecture-physics-operation">Heterojunctions</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13848695/">Diamond donors</a></p>
+</article>
+<article id="logic" aria-label="Silicon and CMOS">
+<div class="folio"><b>06 &nbsp; / &nbsp; How devices work</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Why silicon still wins at logic</h2>
+<p>A digital circuit needs a switch that turns off, drives its neighbours and behaves predictably across an enormous number of copies. Silicon combines controlled doping, a useful insulating oxide, high-quality wafers and a mature manufacturing system. Modern gates also use metal electrodes and high-permittivity dielectrics.</p>
+<p>In <strong>complementary MOS</strong>, or CMOS, an n-channel device pulls an output down and a p-channel partner pulls it up. In an ideal settled inverter one path is off. Real chips leak and draw energy each time a node charges. For a given switching activity, dynamic power scales approximately as capacitance × voltage² × frequency. A 10% reduction in voltage cuts that component by 19% if the other terms stay fixed.</p>
+<!-- gates -->
+<h3>Moving the gate closer</h3>
+<ul>
+<li><strong>Planar MOSFET.</strong> The gate controls the channel from above. Mature processes remain valuable for controllers, sensors and analog circuits.</li>
+<li><strong>FinFET.</strong> A fin rises from the wafer, allowing the gate to control three sides.</li>
+<li><strong>Gate-all-around.</strong> Stacked nanosheets let the gate surround the channel. TSMC reports that its N2 nanosheet process entered volume manufacturing in the fourth quarter of 2025. Its node name does not specify a single physical dimension.</li>
+<li><strong>Complementary FET, or CFET.</strong> Researchers stack the n and p devices vertically. This introduces alignment, heat and wiring problems even if each transistor works alone.</li>
+</ul>
+<h3>Three other ways to use silicon</h3>
+<p><strong>Silicon on insulator (SOI)</strong> puts a buried insulator under a silicon film. Fully depleted SOI permits control of the threshold from below. RF SOI helps isolate radio switches. <strong>Silicon–germanium</strong> alloys tune strain and carrier transport. <strong>BCD</strong> combines bipolar, CMOS and high-voltage DMOS transistors so that a chip can sense, decide and drive a load.</p>
+<p><strong>Sources</strong> · <a href="https://investor.tsmc.com/static/annualReports/2025/english/index.html">TSMC production</a> · <a href="https://www.imec-int.com/en/expertise/cmos-advanced/compute/cmos-scaling">imec logic</a> · <a href="https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell">CFET</a> · <a href="https://gf.com/technologies/cmos/fdx-fd-soi/">FD-SOI</a> · <a href="https://www.imec-int.com/en/work-at-imec/job-opportunities/nanoic-topic-admittance-modeling-scoping-defects-advanced-germanium">Ge channels</a> · <a href="https://www.st.com/resource/en/brochure/st12686_brautocs1118_do_web.pdf#page=18">ST BCD</a></p>
+</article>
+<article id="losses" aria-label="Power calculator">
+<div class="folio"><b>07 &nbsp; / &nbsp; Power and extreme conditions</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>A power switch has two bills to pay</h2>
+<p>A switch wastes energy while conducting and during the transitions between on and off. A silicon part with very low resistance can win at one switching frequency and lose at another.</p>
+<p><strong>A worked example.</strong> Both hypothetical switches carry 10 A RMS over the full cycle. A has 20 mΩ resistance and spends 40 µJ on each complete switching cycle. B has 40 mΩ and spends 10 µJ. These numbers illustrate the arithmetic and do not describe any specific product.</p>
+<!-- loss -->
+<table>
+<thead>
+<tr>
+<th>Frequency</th>
+<th style="text-align:right">A · conduction + switching</th>
+<th style="text-align:right">B · conduction + switching</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20 kHz</td>
+<td style="text-align:right">2 + 0.8 = <strong>2.8 W</strong></td>
+<td style="text-align:right">4 + 0.2 = 4.2 W</td>
+</tr>
+<tr>
+<td>66.7 kHz</td>
+<td style="text-align:right">≈ 4.67 W</td>
+<td style="text-align:right">≈ 4.67 W</td>
+</tr>
+<tr>
+<td>100 kHz</td>
+<td style="text-align:right">2 + 4 = 6 W</td>
+<td style="text-align:right">4 + 1 = <strong>5 W</strong></td>
+</tr>
+</tbody>
+</table>
+<p>The crossover comes from dividing the 2 W conduction advantage by the 30 µJ switching penalty. The result is roughly <strong>67,000 cycles per second</strong>. The <a href="#losses">web calculator</a> lets you vary the current and frequency while keeping the assumed resistance and energy per cycle fixed.</p>
+<h3>What the example leaves out</h3>
+<p>On-resistance rises with temperature in many power MOSFETs. Switching energy depends on voltage, current, driver, layout and circuit topology. Include reverse recovery, output capacitance, drive power and cooling. Check which losses the published switching energy already includes. A faster device may permit smaller magnetics but make interference harder to control.</p>
+<p>For an <strong>IGBT</strong>, an insulated gate controls a bipolar conduction path. Injected carriers can lower high-voltage conduction losses but take time to clear at turn-off. Model its on-state voltage drop directly. At very high power, a <strong>thyristor</strong> can latch on until current falls below its holding level. Phase-controlled versions still serve in grid converters.</p>
+<p><strong>Sources</strong> · <a href="https://www.ti.com/lit/an/slyt801/slyt801.pdf">TI loss comparison</a> · <a href="https://www.infineon.com/assets/row/public/documents/24/54/infineon-article-wide-bandgap-how-wide-bandgap-technologies-stack-up-article-en.pdf#page=3">Infineon comparison</a> · <a href="https://toshiba.semicon-storage.com/us/semiconductor/knowledge/faq/mosfet_igbt/igbt-010.html">IGBT tail current</a> · <a href="https://www.hitachienergy.com/us/en/products-and-solutions/semiconductors/thyristors/phase-controlled-thyristors-pct">Grid thyristors</a></p>
+</article>
+<article id="power" aria-label="Silicon, SiC or GaN">
+<div class="folio"><b>08 &nbsp; / &nbsp; Power and extreme conditions</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Silicon, SiC or GaN?</h2>
+<p>In a high-voltage device the region that blocks the electric field often adds resistance when the switch conducts. A material that tolerates a stronger field can make that region thinner and more heavily doped. The contacts, channel and package still contribute their own losses.</p>
+<table>
+<thead>
+<tr>
+<th>Family</th>
+<th>A good reason to choose it</th>
+<th>A real example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Silicon MOSFET</td>
+<td>Cost, mature drive circuitry and low resistance at modest voltage. Superjunctions use alternating columns of charge to block higher voltage.</td>
+<td><a href="https://www.infineon.com/products/power/mosfet/n-channel/500v-950v/coolmos-p7/600v-coolmos-p7">600 V CoolMOS P7</a></td>
+</tr>
+<tr>
+<td>Silicon IGBT</td>
+<td>Established modules for industrial drives and high power at moderate switching rates.</td>
+<td><a href="https://toshiba.semicon-storage.com/us/semiconductor/knowledge/faq/mosfet_igbt/igbt-010.html">Turn-off behaviour</a></td>
+</tr>
+<tr>
+<td>Vertical 4H-SiC MOSFET</td>
+<td>High blocking voltage and a short path through the wafer. Useful for traction and fast chargers.</td>
+<td><a href="https://www.st.com/content/st_com/en/products/power-transistors/sic-mosfets/sct025w120g3ag.html">ST 1,200 V MOSFET</a></td>
+</tr>
+<tr>
+<td>Lateral GaN transistor</td>
+<td>Small switching charge and fast edges. Useful in compact converters, including low-voltage ones.</td>
+<td><a href="https://www.ti.com/product/LMG3522R030">TI 650 V integrated device</a> and <a href="https://epc-co.com/epc/about-epc/events-and-news/news/artmid/1627/articleid/3393/epc-announces-mass-production-of-epc2375-100-v-gan-fet-for-ai-data-center-industrial-and-motor-drive-power-systems">EPC 100 V switch</a></td>
+</tr>
+</tbody>
+</table>
+<h3>The substrate is part of the story</h3>
+<p>A common GaN <strong>high-electron-mobility transistor</strong>, or HEMT, confines electrons near an AlGaN/GaN interface. Polarization helps create a conducting sheet without conventional doping of that channel. Designers can use a p-GaN gate to make the device normally off.</p>
+<p>GaN grown on silicon can use large silicon wafers. GaN on SiC is attractive when heat extraction matters, especially in radio amplifiers. In both cases the channel remains in the nitride structure. A commercial vertical SiC switch makes a different use of SiC as the active crystal.</p>
+<h3>Read the ordering information twice</h3>
+<p><a href="https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-s-elitesic-m4-pushes-power-density-higher-as-energy-demands-grow">onsemi’s November release</a> offered a 750 V SiC <strong>bare die</strong> for traction. Its announcement placed higher-voltage members of that family on a later roadmap. The ST example above is a packaged 1,200 V product from another family. A voltage rating alone cannot tell you whether you can put the part on a board.</p>
+<p><strong>Sources</strong> · <a href="https://www.infineon.com/product-information/gan-hemt-structure-architecture-physics-operation">GaN channel design</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11721906/">SiC fabrication and devices</a> · <a href="https://www.ti.com/lit/an/slyt801/slyt801.pdf">Power comparisons</a></p>
+</article>
+<article id="diamond" aria-label="Diamond electronics">
+<div class="folio"><b>09 &nbsp; / &nbsp; Power and extreme conditions</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Diamond can carry the current</h2>
+<p>The most persuasive answer to a question about feasibility is a working device. In 2001 Koizumi and colleagues joined boron-doped p-type diamond to phosphorus-doped n-type diamond. Under forward bias their <a href="https://pubmed.ncbi.nlm.nih.gov/11397942/">all-diamond junction</a> emitted ultraviolet light at 235 nm.</p>
+<h3>Why the n side is difficult</h3>
+<p>Boron creates an acceptor level about 0.37 eV above the valence band. An isolated phosphorus donor is about 0.57 eV below the conduction band. At 27 °C the thermal energy scale is about 0.026 eV. Heating can free more carriers even as scattering increases. The energy ratio alone cannot tell you what fraction will conduct.</p>
+<p>A <a href="https://doi.org/10.1002/advs.202306013">phosphorus-doped transistor</a> showed gate control even at room temperature. At a gate bias of 10 V the authors estimated width-normalized on-resistance near 5 GΩ·mm at room temperature and 160 kΩ·mm at 300 °C. That striking improvement still leaves a large resistance. Other diamond transistors conduct through a layer associated with a hydrogen-terminated surface.</p>
+<h3>A finding to watch</h3>
+<p><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13848695/">Bi and colleagues, December 8</a>, combined boron, hydrogen and phosphorus. In Table 1 sample D250114 has roughly 10¹⁹ electrons/cm³, resistivity 0.249 Ω·cm and mobility just 2.45 cm²/(V·s). There are plenty of carriers, but they move relatively slowly. The group’s test diode paired n-diamond with p-GaN. Independent reproduction and a low-resistance transistor would be especially informative.</p>
+<p>A separate <a href="https://prtimes.com/main/html/rd/p/000000023.000118415.html">December 9 company report</a> gave 15 A of drain current for a diamond MOSFET. That measurement does not establish its switching losses, voltage rating at that current or lifetime.</p>
+<h3>Must growth take place under high pressure?</h3>
+<p>No. The December researchers grew layers on a diamond seed at roughly 100 Torr and 930 °C by microwave plasma chemical vapour deposition. A <a href="https://www.nature.com/articles/s41586-024-07339-7">2024 liquid-metal experiment</a> grew crystals and polycrystalline films without diamond seeds at one atmosphere and 1,025 °C. Neither result establishes economical production of large, flawless wafers.</p>
+<p><strong>Read further</strong> · <a href="https://nimsnow.nims.go.jp/en/contents/2025no2_c03/">NIMS introduction</a> · <a href="https://arxiv.org/abs/2608.20506v1">Diamond as a heat spreader</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13514444/">Doping and devices</a></p>
+</article>
+<article id="venus" aria-label="Circuits on Venus">
+<div class="folio"><b>10 &nbsp; / &nbsp; Power and extreme conditions</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Which electronics would you send to Venus?</h2>
+<p><strong>For a long-lived surface instrument, I would start with silicon carbide.</strong> That judgment rests on the complexity of circuits tested under realistic conditions. I found no direct experiment showing that a diamond crystal is inherently less stable there.</p>
+<table>
+<thead>
+<tr>
+<th>Evidence</th>
+<th>What operated</th>
+<th>What the experiment establishes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://ntrs.nasa.gov/citations/20205004603">NASA Glenn · 60 days</a></td>
+<td>Two SiC chips with 175 junction FETs each</td>
+<td>Circuit operation without cooling or protective chip enclosures in a simulation near 460 °C and 9.3 MPa, with reactive gases</td>
+</tr>
+<tr>
+<td><a href="https://science.nasa.gov/science-research/science-enabling-technology/hottech-attempts-to-tackle-venus/">NASA HOTTech · 30-day run</a></td>
+<td>A diamond diode measured once per hour</td>
+<td>It continued to conduct much more readily in one direction than the other throughout the exposure</td>
+</tr>
+<tr>
+<td><a href="https://science.nasa.gov/science-research/science-enabling-technology/hottech-attempts-to-tackle-venus/">Same HOTTech campaign</a></td>
+<td>A 16-bit SiC random-access memory prototype</td>
+<td>The team could store and retrieve bits under simulated surface conditions. The chip outlasted the test.</td>
+</tr>
+<tr>
+<td><a href="https://www.sciencedirect.com/science/article/abs/pii/S0925963525012300">Separate amplifier study</a></td>
+<td>A diamond transistor preamplifier at 300 °C for eight days</td>
+<td>A useful circuit for research on nuclear instrumentation. The test did not recreate Venus.</td>
+</tr>
+</tbody>
+</table>
+<h3>Why the dates and durations matter</h3>
+<p>Sixty divided by thirty does <strong>not</strong> show a twofold lifetime advantage. These were different devices and different test runs. The hour-by-hour diode scans measured rectification. An integrated circuit also needs many thresholds, contacts, interconnections and insulating layers to keep working together.</p>
+<p>A Venus instrument must start up, sense something, preserve information and pass it on. A temperature rating in dry air leaves out the dense CO₂ and reactive trace gases. NASA’s <a href="https://ntrs.nasa.gov/citations/20180006762">package study</a> found degraded insulation in a prototype support material. A semiconductor can survive while leakage elsewhere makes its signal unreadable.</p>
+<p><strong>The next comparison I would trust</strong> would use the same electrical task, load, atmosphere and duration. It would report the package construction, number of samples, drift and failure modes. A test stopped on schedule gives a lower bound on survival.</p>
+</article>
+<article id="wide" aria-label="Oxides and wide gaps">
+<div class="folio"><b>11 &nbsp; / &nbsp; Power and extreme conditions</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Materials with ultrawide bandgaps</h2>
+<p>A large energy gap can suppress leakage and permit high fields. It can also make it exceedingly difficult to introduce mobile carriers of both signs. These four examples show why picking the largest number in a table is a poor design method.</p>
+<h3>Beta gallium oxide · β-Ga₂O₃</h3>
+<p>Large crystals can be pulled from a melt. The promise is high-voltage switching on affordable substrates. The problems are poor heat conduction and the lack of a practical, reproducible p-type layer in the same crystal. Researchers have joined <strong>p-type nickel oxide</strong> to n-type gallium oxide to obtain a junction. This shifts attention to the interface.</p>
+<p>A <a href="https://arxiv.org/abs/2608.12797v1">vertical oxide transistor preprint</a> demonstrates normally off behaviour. A separate <a href="https://arxiv.org/abs/2609.15881v1">sensor study</a> tracked gallium oxide devices at 600 °C for 800 to 1,800 hours. Looking at aged platinum contacts revealed grain growth and voids. Reliability depends on what touches the crystal.</p>
+<h3>Aluminium nitride and aluminium-rich AlGaN</h3>
+<p>Changing the aluminium fraction changes the gap, polarization and ease of doping. AlGaN is valuable for deep-ultraviolet emitters and barriers in radio transistors. Supplying holes becomes difficult at high aluminium content. AlN is also used as an insulating ceramic and piezoelectric film. A sale of an AlN substrate says little about the maturity of AlN power transistors.</p>
+<h3>Two more materials worth distinguishing</h3>
+<p><strong>Cubic boron nitride</strong> has a very wide gap. Epitaxy experiments on diamond probe one route to useful films. Its layered relative, hexagonal BN, often serves as an insulator around atomically thin channels.</p>
+<p><strong>Cubic boron arsenide</strong> attracts interest for exceptional heat transport. Growing high-quality crystals in useful sizes is a key challenge. Heat spreading is already an interesting research question without making a transistor in the material.</p>
+<p><strong>Sources</strong> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11997563/">Gallium oxide review</a> · <a href="https://www.nature.com/articles/s41467-023-40194-0">Oxide junction experiment</a> · <a href="https://www.nature.com/articles/s41566-019-0359-9">Deep UV</a> · <a href="https://www.nature.com/articles/nmat870">Cubic BN</a> · <a href="https://meetings-archive.aps.org/mar/2024/m13/6/">Boron arsenide</a></p>
+</article>
+<article id="radio" aria-label="Analog and radio">
+<div class="folio"><b>12 &nbsp; / &nbsp; High-speed instruments</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>A quiet input or a powerful transmitter?</h2>
+<p>Suppose an amplifier has an input voltage noise density of 2 nV/√Hz and a current noise density of 1 pA/√Hz. Through a 100 Ω source that current adds only 0.1 nV/√Hz. Through 100 kΩ it adds <strong>100 nV/√Hz</strong>. Merely changing the sensor can change your choice of input transistor.</p>
+<p>Bipolar inputs often excel at low voltage noise. Junction FET or CMOS inputs can help with very small currents and high source impedance. Real comparisons include the sensor’s own thermal noise, frequency range, input capacitance, bias current and drift.</p>
+<h3>What the radio designer buys</h3>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Why use it?</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RF CMOS or SOI</td>
+<td>Integrate the radio with processing or isolate switches</td>
+<td>Power handling and insertion loss</td>
+</tr>
+<tr>
+<td>SiGe BiCMOS</td>
+<td>Combine fast heterojunction bipolar transistors (HBTs) with CMOS</td>
+<td>Noise and gain at the operating frequency</td>
+</tr>
+<tr>
+<td>GaAs pHEMT or HBT</td>
+<td>Low-noise receivers or efficient handset amplifiers</td>
+<td>Linearity at the required output</td>
+</tr>
+<tr>
+<td>GaN on SiC</td>
+<td>High power density and heat removal for transmitters</td>
+<td>Efficiency with a realistic modulated signal</td>
+</tr>
+<tr>
+<td>InP and InGaAs</td>
+<td>Very high carrier speeds in tailored layers for millimetre waves</td>
+<td>Bandwidth, packaging and cost</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>HBT</strong> changes the material across the emitter–base junction to improve carrier injection. A <strong>pHEMT</strong> uses a thin, strained channel in a high-electron-mobility transistor. The letters describe different physical mechanisms.</p>
+<h3>Two experiments, two kinds of evidence</h3>
+<p>A <a href="https://arxiv.org/abs/2610.36492v1">GaN-on-sapphire preprint</a> reports 3.75 W per millimetre of gate width at 94 GHz with 31.8% power-added efficiency. That is a transistor measurement. A <a href="https://www.iaf.fraunhofer.de/en/media-library/press-releases/thz-modules-for-6g-mobile-communications.html">Karlsruhe link</a> combined optical signal generation with an electronic receiver to transmit <strong>256 Gbit/s gross over 56 m</strong>. That is a system measurement. Neither gives the net throughput of a mobile network.</p>
+<p><strong>Sources</strong> · <a href="https://www.analog.com/en/resources/technical-articles/2022/07/16/09/23/choosing-a-lownoise-amplifier.html">Analog Devices noise guide</a> · <a href="https://gf.com/technologies/rf/sige/">SiGe foundry</a> · <a href="https://www.qorvo.com/products/p/RFPP3870">GaAs and GaN in one amplifier</a> · <a href="https://www.microchip.com/en-us/products/rf-and-microwave/silicon-gaas-diodes">RF diodes</a></p>
+</article>
+<article id="oscilloscope" aria-label="110 GHz oscilloscope">
+<div class="folio"><b>13 &nbsp; / &nbsp; High-speed instruments</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Inside a 110 GHz oscilloscope</h2>
+<p><a href="https://www.youtube.com/watch?v=DXYje2B04xE">The Signal Path episode 133</a> looks inside a Keysight Infiniium UXR. Follow <strong>one channel of the 110 GHz model</strong>. The stages below come from <a href="https://www.keysight.com/content/dam/keysight/en/doc/ungate/technical-overviews/Infiniium-UXR-Series-Oscilloscopes.pdf#page=9">Keysight’s technical overview, pp. 8–12</a>. Other UXR versions use different front ends. See the <a href="https://www.youtube.com/watch?v=DXYje2B04xE&amp;t=900s">annotated paths at 15:00</a> and the <a href="https://www.youtube.com/watch?v=DXYje2B04xE&amp;t=1620s">exposed package at 27:00</a>.</p>
+<!-- signal -->
+<table>
+<thead>
+<tr>
+<th>Stage</th>
+<th>What the instrument uses</th>
+<th>Why the technology changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Input and preamplifier</td>
+<td>Indium phosphide (InP) integrated circuits</td>
+<td>Preserve a continuous signal from DC to 110 GHz before dividing the work</td>
+</tr>
+<tr>
+<td>First sampler</td>
+<td>One InP sampler at 256 billion samples per second (GSa/s)</td>
+<td>Define precise instants just 3.91 ps apart</td>
+</tr>
+<tr>
+<td>Second samplers</td>
+<td>Four silicon–germanium (SiGe) samplers at 64 GSa/s each</td>
+<td>Pass staggered sequences to parallel paths</td>
+</tr>
+<tr>
+<td>Quantization</td>
+<td>Sixteen 10-bit converter lanes across four ADC chips. Keysight lists 65 nm CMOS and a 130 nm BiCMOS buffer.</td>
+<td>Lower rate per lane makes accurate conversion manageable</td>
+</tr>
+<tr>
+<td>Storage and correction</td>
+<td>Parallel memory, programmable logic and a dedicated CMOS processor</td>
+<td>Reassemble the samples, correct the response and perform measurements</td>
+</tr>
+</tbody>
+</table>
+<h3>The trick is dividing up time</h3>
+<p>Label four consecutive samples A, B, C, D. A given secondary path receives every fourth sample, 15.625 ps apart. Another four-way split gives <strong>16 GSa/s per converter lane</strong>. No single lane has to convert 256 billion values a second.</p>
+<p>One channel produces a nominal 256 × 10 = 2,560 Gbit/s of sample codes. Four channels give <strong>10.24 Tbit/s</strong> before overhead. This describes internal acquisition during a capture. It says nothing about how fast the instrument can save a file.</p>
+<p>The difficult part happens before that division. The input and first sampler must still preserve the fastest signal. An error in the timing of one branch repeats periodically and can put a false tone in a measured spectrum.</p>
+<p><strong>Read and watch</strong> · <a href="https://www.analog.com/en/resources/analog-dialogue/articles/interleaving-adcs.html">Interleaving errors</a> · <a href="https://www.keysight.com/content/dam/keysight/en/doc/ungate/technical-overviews/Infiniium-UXR-Series-Oscilloscopes.pdf#page=9">Keysight UXR</a> · <a href="https://www.youtube.com/watch?v=HV140Y8VU1s&amp;t=483s">Compare a Tektronix teardown at 8:03</a></p>
+</article>
+<article id="jitter" aria-label="Timing and precision">
+<div class="folio"><b>14 &nbsp; / &nbsp; High-speed instruments</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>How much time is a picosecond worth?</h2>
+<p>The slope of a sine wave is steepest as it crosses zero. A small uncertainty in sampling time turns into a large uncertainty in measured voltage there. This is one reason the clock and the first sampler deserve so much care.</p>
+<p>For a sine wave with frequency <em>f</em> and small, uncorrelated RMS timing uncertainty <em>t</em>, the <a href="https://www.analog.com/media/en/technical-documentation/application-notes/AN-501.pdf#page=2">jitter limit</a> on signal-to-noise ratio in decibels is approximately <strong>−20 log₁₀(2π f t)</strong>. Use hertz and seconds.</p>
+<!-- jitter -->
+<table>
+<thead>
+<tr>
+<th>Input frequency</th>
+<th style="text-align:right">100 fs RMS timing uncertainty</th>
+<th style="text-align:right">20 fs RMS timing uncertainty</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 GHz</td>
+<td style="text-align:right">64 dB</td>
+<td style="text-align:right">78 dB</td>
+</tr>
+<tr>
+<td>10 GHz</td>
+<td style="text-align:right">44 dB</td>
+<td style="text-align:right">58 dB</td>
+</tr>
+<tr>
+<td>100 GHz</td>
+<td style="text-align:right">24 dB</td>
+<td style="text-align:right">38 dB</td>
+</tr>
+</tbody>
+</table>
+<p>These are illustrative calculations. They exclude amplifier noise, quantization, nonlinearity and systematic timing errors. They are <strong>not measured specifications for the UXR</strong>.</p>
+<h3>Reading an instrument specification</h3>
+<ul>
+<li><strong>Analog bandwidth</strong> measures the response to a continuous signal. At a conventional −3 dB point, a sine wave’s voltage amplitude is about 71% of the reference value.</li>
+<li><strong>Sample rate</strong> says how often values are captured. For a 256 GSa/s real sampler, half the rate is 128 GHz. Filtering and the analog response determine what information gets through.</li>
+<li><strong>Resolution</strong> tells you the number of codes. Ten bits give 1,024 possible codes. Effective resolution depends on noise and distortion at the frequency and amplitude you care about.</li>
+<li><strong>Jitter</strong> is random timing variation. <strong>Skew</strong> between lanes is a relative timing offset. Calibration can reduce a stable offset.</li>
+</ul>
+<h3>A revealing thought experiment</h3>
+<p>Reduce the input from 100 GHz to 10 GHz at unchanged amplitude and jitter. The voltage error due to jitter becomes ten times smaller, gaining 20 dB. An instrument can have the same ADC and deliver much better precision on the slower signal.</p>
+<p><strong>Sources</strong> · <a href="https://www.analog.com/media/en/technical-documentation/application-notes/AN-501.pdf#page=2">Analog Devices AN-501</a> · <a href="https://www.analog.com/en/resources/analog-dialogue/articles/interleaving-adcs.html">Time interleaving</a> · <a href="https://www.keysight.com/content/dam/keysight/en/doc/ungate/technical-overviews/Infiniium-UXR-Series-Oscilloscopes.pdf#page=9">Instrument specifications</a></p>
+</article>
+<article id="microscope" aria-label="Inside a 40 GHz driver">
+<div class="folio"><b>15 &nbsp; / &nbsp; High-speed instruments</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>The mystery chip under the microscope</h2>
+<p><a href="https://www.youtube.com/watch?v=2GBXDwmsotI">The Signal Path episode 343</a> describes a 40 GHz driver for a lithium niobate modulator. The phrase “lithium niobate driver” tells you what the circuit drives. To learn what the transistors are made of, open the module.</p>
+<h3>Follow the electrical signal into the optical fibre</h3>
+<ol>
+<li>The <a href="https://www.youtube.com/watch?v=2GBXDwmsotI&amp;t=1988s">module teardown at 33:08</a> exposes the amplifier assembly. <a href="https://thesignalpath.com/2705/">Shahriar’s notes</a> identify <strong>two GaAs distributed amplifiers</strong>.</li>
+<li>Pause the <a href="https://www.youtube.com/watch?v=2GBXDwmsotI&amp;t=2280s">microscope view at 38:00</a>. Look for short wire bonds on either side of the die, two rows of repeated structures and a winding line. The geometry is visible. A photograph alone cannot establish the chemical composition.</li>
+<li>In a distributed amplifier the input travels along a transmission line. Successive transistors add to a wave on the output line. With the delays matched, their contributions arrive together. This arrangement incorporates device capacitance into the lines and preserves gain over a broad band.</li>
+<li>The output drives electrodes on an optical modulator. In <strong>lithium niobate (LiNbO₃)</strong> an electric field changes refractive index. In a Mach–Zehnder modulator the two light paths recombine, turning a phase change into an intensity change.</li>
+</ol>
+<p><a href="https://www.youtube.com/watch?v=2GBXDwmsotI&amp;t=2605s">At 43:25</a> the episode turns to identifying the parts. For a separate, documented example see Analog Devices’ <a href="https://www.analog.com/en/products/hmc1144-die.html">HMC1144</a>, a GaAs pHEMT distributed amplifier sold as a bare die for 35–70 GHz. This is a comparison part.</p>
+<h3>Same material, different device</h3>
+<p><a href="https://thesignalpath.com/2836/">Episode 212</a> describes a 75–110 GHz waveguide mixer. A pair of <strong>GaAs Schottky diodes</strong> combines the incoming wave with a local oscillator. A nonlinear current produces a difference frequency that is easier to measure. Here the useful property is a fast nonlinear junction. There is no need for transistor gain in that mixing element.</p>
+<p><strong>Sources</strong> · <a href="https://www.analog.com/en/resources/analog-dialogue/articles/rf-power-amplifiers-go-wide-and-high.html">Amplifier design</a> · <a href="https://www.exail.com/resources/knowledge-center/what-is-a-lithium-niobate-electro-optical-modulator">Electro-optic modulation</a> · <a href="https://thesignalpath.com/2705/">Episode 343 notes and chapters</a></p>
+</article>
+<article id="microwaves" aria-label="Gunn diodes and YIG">
+<div class="folio"><b>16 &nbsp; / &nbsp; High-speed instruments</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>A microwave bench vocabulary</h2>
+<p>A microwave instrument needs something to generate a tone, select a frequency, change it and measure what remains. These jobs explain several unfamiliar names in equipment manuals.</p>
+<h3>Why go to the trouble of using InP?</h3>
+<p>The current in a bipolar transistor has to cross a very thin base and pass through a collector. Transit time matters at microwave frequencies. So do the time needed to charge parasitic capacitances and the voltage a collector can withstand. Shrinking one dimension can improve one limit and worsen another.</p>
+<p>An <a href="https://www.ntt-review.jp/archive/ntttechnical.php?contents=ntr202604ri1.html">NTT account of InP heterojunction bipolar circuits</a> explains the value of combining speed and breakdown voltage. A broadband driver needs voltage swing as well as speed. A dense digital memory has a different requirement. That difference helps explain why an instrument designer might pay for a small InP front end and use silicon elsewhere.</p>
+<h3>Three unfamiliar diodes</h3>
+<table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Why it works</th>
+<th>What it can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://web.ece.ucsb.edu/Faculty/Kroemer/pubs/4_64GunnEffect.pdf#page=1">Gunn device</a></td>
+<td>In suitable n-type GaAs or InP, higher fields can transfer electrons into less mobile states. Drift velocity can fall as the field rises.</td>
+<td>Supply microwave oscillation in a resonant circuit without a p–n junction</td>
+</tr>
+<tr>
+<td><a href="https://www.macom.com/products/product-detail/MA144769-287T">Step-recovery diode</a></td>
+<td>Stored charge keeps current flowing briefly after polarity reverses. When the charge is exhausted the current stops abruptly.</td>
+<td>Generate a sharp transition and a comb of harmonics</td>
+</tr>
+<tr>
+<td><a href="https://thesignalpath.com/2831/">Varactor</a></td>
+<td>Reverse bias changes a junction’s depletion width and hence its capacitance.</td>
+<td>Tune a resonator or produce harmonics using a nonlinear capacitance</td>
+</tr>
+</tbody>
+</table>
+<h3>One name that belongs in a different column</h3>
+<p><strong>YIG</strong> means yttrium iron garnet. A magnetic field tunes its resonance. A <a href="https://www.keysight.com/zz/en/use-cases/optimize-spectrum-analyzer-preselection.html">spectrum analyser preselector</a> can track the desired frequency and reject unwanted signals before they reach the mixer. A switched filter bank makes a different compromise between tuning speed and selectivity. The garnet provides the magnetic resonance. The diodes or transistors elsewhere in the instrument provide electronic switching and gain.</p>
+<p><strong>Further viewing</strong> · <a href="https://thesignalpath.com/2831/">The Signal Path episode 217</a> compares microwave filter designs.</p>
+</article>
+<article id="photonics" aria-label="LEDs, lasers and fibre">
+<div class="folio"><b>17 &nbsp; / &nbsp; Light and images</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Making light and sending it down a fibre</h2>
+<p>A photon from an LED usually begins with an electron falling into an empty state. In a semiconductor laser an existing photon can stimulate the emission of another with the same frequency and phase. An optical cavity supplies feedback. Current must replace the lost carriers fast enough to sustain lasing.</p>
+<h3>Colour comes from the active layers</h3>
+<ul>
+<li><strong>Red and amber.</strong> Aluminium gallium indium phosphide (AlGaInP) is an established material system. Red also presents an interesting challenge for nitride emitters.</li>
+<li><strong>Blue and green.</strong> InGaN quantum wells confine electrons and holes in thin layers. Achieving useful p-type GaN with magnesium was a crucial step towards efficient blue LEDs. A phosphor can convert some blue light to longer wavelengths to make white.</li>
+<li><strong>Deep ultraviolet.</strong> Aluminium-rich AlGaN raises the transition energy. Hole injection, defects and getting the light out of the chip become difficult.</li>
+</ul>
+<p>A <a href="https://doi.org/10.1038/s41566-026-02058-z">red InGaN experiment</a> measured peak external quantum efficiency rising from 13.2% to 21.5% as emitter dimensions fell from 30 to 2.5 µm. The 615 nm devices extracted light particularly well. External quantum efficiency counts photons leaving per electron supplied. Electrical-to-optical energy efficiency also depends on drive voltage and photon energy.</p>
+<h3>One optical link can use four material systems</h3>
+<ol>
+<li>A short link can use a GaAs-based <strong>vertical-cavity surface-emitting laser</strong> (VCSEL). Longer fibre links often use InP-based lasers with active alloys such as InGaAsP. A distributed-feedback grating selects a narrow range of wavelengths.</li>
+<li>Silicon waveguides route telecom light. A modulator changes the transmitted signal under electrical control.</li>
+<li>A germanium photodiode converts the incoming light to current. A silicon amplifier reads it.</li>
+</ol>
+<p><strong>Integration question.</strong> When a company says “silicon photonics”, find where the laser sits. It can arrive as a separate component, a bonded layer or an external light supply.</p>
+<p><strong>Sources</strong> · <a href="https://look.ams-osram.com/m/1ba8a9f36d947e9e/original/-TOPLED-E1608-LEDs-for-automotive-interior-design.pdf#page=5">Red LEDs</a> · <a href="https://www.nobelprize.org/uploads/2018/06/advanced-physicsprize2014.pdf#page=5">Blue LED history</a> · <a href="https://www.nature.com/articles/s41566-019-0359-9">UV devices</a> · <a href="https://www.coherent.com/datacenter-and-communications/optoelectronic-devices/inp-optoelectronics/10-ghz-fp-and-dfb-laser-diode-chips.html">InP lasers</a> · <a href="https://www.coherent.com/news/press-releases/coherent-introduces-100g-pam4-vcsel-and-photodiode-arrays">VCSELs</a> · <a href="https://www.imec-int.com/en/imec-magazine/imec-magazine-october-2018/silicon-photonic-interposers-for-400gb-s-and-beyond-optical-interconnects">Photonic interposer</a> · <a href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-acquires-laser-capabilities-from-almae-and-unveils-st-lumiere-2026-c3430.html">InP foundry plans</a></p>
+</article>
+<article id="detectors" aria-label="Cameras and detectors">
+<div class="folio"><b>18 &nbsp; / &nbsp; Light and images</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Seeing a photon and measuring its energy</h2>
+<p>A camera usually counts accumulated charge. A spectrometer may need the energy of each individual interaction. A depth sensor needs the arrival time. These are different reasons to choose a detector.</p>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Typical active material</th>
+<th>Decisive consideration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Visible camera</td>
+<td>Silicon CMOS or charge-coupled device (CCD)</td>
+<td>Noise, speed, pixel size</td>
+</tr>
+<tr>
+<td>Near and short-wave infrared</td>
+<td>Ge or InGaAs</td>
+<td>Sensitivity beyond the Si absorption edge</td>
+</tr>
+<tr>
+<td>Thermal infrared</td>
+<td>InSb or mercury cadmium telluride (HgCdTe)</td>
+<td>Spectral band and cooling</td>
+</tr>
+<tr>
+<td>Ultraviolet</td>
+<td>SiC or AlGaN</td>
+<td>Suppressing visible response and false counts</td>
+</tr>
+<tr>
+<td>X-ray counting</td>
+<td>CdTe or cadmium zinc telluride (CZT)</td>
+<td>Absorption, charge sharing and pile-up</td>
+</tr>
+<tr>
+<td>Precision gamma spectroscopy</td>
+<td>High-purity germanium</td>
+<td>Energy resolution and cooling</td>
+</tr>
+</tbody>
+</table>
+<h3>Three ways to read the signal</h3>
+<p><strong>Image.</strong> A CCD shifts packets of charge towards a readout. A CMOS sensor can address pixels through electronic circuits on the array. Rolling shutters expose different rows at different times. A global shutter helps freeze a moving object.</p>
+<p><strong>Time.</strong> An avalanche photodiode uses impact ionization to multiply carriers. A single-photon avalanche diode can turn one trigger into a timed pulse. A 1 ns round trip in air corresponds to about 15 cm of range. ST’s <a href="https://newsroom.st.com/media-center/press-item.html/stmicroelectronics-introduces-vl53lb-its-smallest-time-of-flight-ranging-sensor-p4806.html">VL53LB ranging announcement</a> describes selected-customer samples. Check the illumination and target reflectivity behind the range claim.</p>
+<p><strong>Energy.</strong> In a conventional scintillator detector an X-ray first yields light. Direct-conversion CdTe can produce charge in the absorber itself. Measuring pulse height allows a photon-counting CT scanner to sort events into energy ranges.</p>
+<p><strong>Laboratory benchmark.</strong> A <a href="https://ieee-iedm.org/wp-content/uploads/2026/11/2026_IEDM_Program_v3.pdf#page=35">SiC detector report</a> gives a minimum of 44 dark counts per second at room temperature and a peak detection efficiency of 20.6% at 310 nm. Look for both values at the same bias and active area before comparing detectors.</p>
+<p><strong>Sources</strong> · <a href="https://www.onsemi.com/download/application-notes/pdf/and9195-d.pdf#page=2">Shutters</a> · <a href="https://hub.hamamatsu.com/us/en/ask-an-engineer/imaging/nir-and-swir-questions-and-answers.html">SWIR</a> · <a href="https://www.teledyneimaging.com/en/company/about-teledyne-imaging/about-teledyne-judson/">Infrared materials</a> · <a href="https://www.siemens-healthineers.com/en-us/computed-tomography/ct-technologies-and-innovations/photon-counting-ct-facts?stc=ushc209332">CT detectors</a> · <a href="https://www.nist.gov/laboratories/tools-instruments/calibrations-gamma-ray-spectrometry-system">Ge spectrometry</a></p>
+</article>
+<article id="solar" aria-label="Solar cells">
+<div class="folio"><b>19 &nbsp; / &nbsp; Light and images</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Getting more electricity from sunlight</h2>
+<p>A solar cell faces a bargain. A small gap captures more of the solar spectrum, but limits the voltage. A large gap can support more voltage, but lets low-energy photons through. In a single absorber, much of a high-energy photon’s excess energy becomes heat as the carriers relax.</p>
+<h3>What changes from one panel to another?</h3>
+<table>
+<thead>
+<tr>
+<th>Architecture</th>
+<th>What does the work?</th>
+<th>Trade-off</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crystalline silicon</td>
+<td>A silicon wafer absorbs the light. Passivated surfaces reduce loss of carriers.</td>
+<td>A mature supply chain, with continuing work on contacts</td>
+</tr>
+<tr>
+<td>CdTe thin film</td>
+<td>A few micrometres of cadmium telluride absorb strongly.</td>
+<td>Manufacturing scale, material supply and recycling</td>
+</tr>
+<tr>
+<td>CIGS thin film</td>
+<td>Copper indium gallium diselenide allows composition tuning on a substrate.</td>
+<td>Uniformity and process control over large areas</td>
+</tr>
+<tr>
+<td>III–V multijunction</td>
+<td>Several different bandgaps use different slices of the spectrum.</td>
+<td>Substantial cost can be justified in space</td>
+</tr>
+<tr>
+<td>Halide perovskite on silicon</td>
+<td>A tunable upper absorber delivers extra voltage while transmitting redder light.</td>
+<td>Stability, encapsulation, lead management and yield</td>
+</tr>
+</tbody>
+</table>
+<p><strong>PERC, TOPCon and heterojunction</strong> modules can all use crystalline silicon. PERC passivates the back surface. TOPCon uses an ultrathin tunnel oxide and a doped silicon contact layer. Silicon heterojunction cells put thin amorphous silicon layers against the crystalline wafer.</p>
+<h3>When tandem cells leave the laboratory</h3>
+<p>Two series-connected cells share a current. The weaker one can limit the whole stack when the spectrum changes. Separate terminals give more freedom at the cost of wiring and conversion complexity.</p>
+<p><a href="https://www.oxfordpv.com/press-releases/oxford-pv-recognised-in-2026-global-cleantech-100-for-breakthrough-solar-innovation">Oxford PV reports commercial shipments</a> of tandem modules. That establishes a milestone for one design. It takes time to learn how much energy a field installation will deliver in twenty years. A <a href="https://arxiv.org/abs/2609.35510v1">recent imaging study</a> links impurities to early degradation, pointing to a possible manufacturing screen.</p>
+<p><strong>Sources</strong> · <a href="https://www.energy.gov/cmei/systems/solar-photovoltaic-cell-basics">Cell families</a> · <a href="https://www.energy.gov/cmei/systems/crystalline-silicon-photovoltaics-research">Silicon contacts</a> · <a href="https://www.energy.gov/cmei/systems/space-photovoltaics-basics">Space PV</a> · <a href="https://www.energy.gov/cmei/systems/perovskite-solar-cells">Perovskite research challenges</a></p>
+</article>
+<article id="displays" aria-label="Displays and organics">
+<div class="folio"><b>20 &nbsp; / &nbsp; Light and images</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Three jobs for semiconductors in a display</h2>
+<p>Look closely at a display specification. It can describe the <strong>backplane</strong> that addresses a pixel, the <strong>emitter</strong> that makes light or a <strong>converter</strong> that changes the colour. A single panel can legitimately carry three different material labels.</p>
+<h3>A switch spread over a square metre</h3>
+<p>A thin-film transistor (TFT) can be deposited on a large sheet of glass. Very low leakage lets charge remain on a pixel between updates. High mobility helps a small transistor drive more current or switch faster.</p>
+<table>
+<thead>
+<tr>
+<th>Backplane</th>
+<th>Why choose it?</th>
+<th>Limitation to investigate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hydrogenated amorphous silicon</td>
+<td>Economical, uniform large areas</td>
+<td>Low carrier mobility</td>
+</tr>
+<tr>
+<td>Low-temperature polycrystalline silicon (LTPS)</td>
+<td>Faster switching and high drive current</td>
+<td>Grain-to-grain variation</td>
+</tr>
+<tr>
+<td>Indium gallium zinc oxide (IGZO)</td>
+<td>Low leakage and useful electron mobility</td>
+<td>Drift under bias, light and heat</td>
+</tr>
+<tr>
+<td>Hybrid LTPS and oxide</td>
+<td>Use different transistors to drive and retain the pixel state</td>
+<td>Extra process steps</td>
+</tr>
+</tbody>
+</table>
+<p>A <a href="https://arxiv.org/abs/2610.16438v1">measurement study</a> shows why contact resistance can obscure trapping in an oxide film. Transparent conducting oxides such as heavily doped indium tin oxide can also act as electrodes. The material’s role depends on its conductivity and location.</p>
+<h3>Where the light comes from</h3>
+<p>A liquid crystal modulates an existing light source. In an <strong>OLED</strong>, injected electrons and holes recombine in organic layers. In a <strong>microLED</strong>, microscopic inorganic diodes supply the light. Transferring many tiny emitters while keeping defective pixels rare is a manufacturing challenge.</p>
+<p>A semiconductor <strong>quantum dot</strong> confines electrons and holes in three dimensions. Smaller dots of a given composition generally emit bluer light. A dot excited by a blue LED is a colour converter. Directly injecting current into a dot layer makes a different device.</p>
+<p>Organic molecules and polymers can be transistor channels too. A <a href="https://arxiv.org/abs/2608.20245v1">research device</a> uses platinum particles near an organic channel to retain multiple electrical states.</p>
+<p><strong>Sources</strong> · <a href="https://global.samsungdisplay.com/29193?category=67&amp;page=1&amp;type=list">Amorphous silicon</a> · <a href="https://global.sharp/brand/eshowroom/item/b19.html">IGZO</a> · <a href="https://iopscience.iop.org/article/10.1149/2162-8777/ada3a2/meta">Oxide films</a> · <a href="https://www.energy.gov/cmei/ssl/oled-basics">OLED</a> · <a href="https://www.nobelprize.org/uploads/2023/12/popular-chemistryprize2023-3.pdf#page=1">Quantum dots</a> · <a href="https://www.nature.com/articles/s41928-021-00642-5">Organic circuits</a></p>
+</article>
+<article id="atomic" aria-label="2D materials and tubes">
+<div class="folio"><b>21 &nbsp; / &nbsp; New devices and memory</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>How thin can a switch become?</h2>
+<p>An ordinary transistor can lose gate control when the source and drain get close together. A very thin channel helps. The attraction of a layered semiconductor is that nature can supply a thin sheet with a well-defined surface. What happens at its edges and contacts can still dominate its performance.</p>
+<h3>Graphene, MoS₂ and WSe₂</h3>
+<p>Ordinary monolayer graphene has no useful bandgap for switching off digital logic. Molybdenum disulfide (MoS₂) and tungsten diselenide (WSe₂) are layered compounds with a gap. Researchers explore electron and hole devices in this family. Metal contacts can impede injection, and a gate insulator must cover a chemically quiet surface without damaging it.</p>
+<p>A <a href="https://www.nature.com/articles/s41467-026-77186-9">short-channel paper</a> reports monolayer MoS₂ transistors with less than 5 nm between source and drain. A gate can be very short while the current still travels much farther. Check the micrograph, the authors’ definition of length and how many devices they measured.</p>
+<p>In a <a href="https://www.nature.com/articles/s41586-026-11272-2">complementary inverter</a>, single-crystal titanium dioxide serves as the <strong>gate insulator</strong> beside thin semiconductor sheets. Static power below a picowatt is encouraging. To estimate energy per operation one would also need the load, speed and switching energy.</p>
+<h3>Rolling a sheet into a tube</h3>
+<p>The wrapping direction of a carbon nanotube helps determine whether it is metallic or semiconducting. A film with metallic paths can leak when off. Sorting, alignment and contact consistency matter.</p>
+<p>A <a href="https://arxiv.org/abs/2612.40218v1">stretchable nanotube study</a> reports a 26.3 MHz ring oscillator and logic operation down to 110 mV. The paper also gives much higher transistor cutoff frequencies. An oscillator has to charge other gates through real wiring. Ask which measurement was made under strain, at what voltage and for how many cycles.</p>
+<p><strong>Sources</strong> · <a href="https://www.nature.com/articles/nnano.2010.279">Monolayer MoS₂</a> · <a href="https://www.imec-int.com/en/articles/introducing-2d-material-based-devices-logic-scaling-roadmap">Integrating 2D channels</a> · <a href="https://www.imec-int.com/en/articles/advancing-cfet-based-device-roadmap-novel-integration-modules-and-standard-cell">Stacked logic</a></p>
+</article>
+<article id="memory" aria-label="Memory and computing">
+<div class="folio"><b>22 &nbsp; / &nbsp; New devices and memory</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Where a bit lives</h2>
+<p>A computer uses several kinds of memory because the fastest bit can occupy a lot of area, and the densest bit can be slow to rewrite. The first question to ask is what physical quantity must survive after the write pulse.</p>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Physical state</th>
+<th>What sets the trade-off?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SRAM</td>
+<td>Feedback between transistor circuits</td>
+<td>Very fast cache, many transistors per bit, needs power</td>
+</tr>
+<tr>
+<td>DRAM</td>
+<td>Charge on a tiny capacitor</td>
+<td>Dense working memory, needs refresh</td>
+</tr>
+<tr>
+<td>NOR flash</td>
+<td>Charge shifts a transistor threshold</td>
+<td>Random reads for code, costly area per bit</td>
+</tr>
+<tr>
+<td>3D NAND flash</td>
+<td>Charge in cells along vertical strings</td>
+<td>Dense storage, erase blocks and wear</td>
+</tr>
+<tr>
+<td>MRAM</td>
+<td>Relative orientation of magnetic layers in a tunnel junction</td>
+<td>Fast nonvolatile reads, write current and retention</td>
+</tr>
+<tr>
+<td>Phase-change memory (PCM)</td>
+<td>Different degrees of crystalline order in a heated material</td>
+<td>Programming energy and resistance drift</td>
+</tr>
+<tr>
+<td>Resistive RAM (RRAM)</td>
+<td>Adjustable conduction path in a thin film, often an oxide</td>
+<td>Forming, variation and cycling</td>
+</tr>
+<tr>
+<td>Ferroelectric memory</td>
+<td>Persistent electric polarization in a capacitor or transistor gate</td>
+<td>Sensing margin, fatigue and retention</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Commercial examples.</strong> <a href="https://www.everspin.com/products/series/em004lxq">Everspin’s serial MRAM</a>, <a href="https://documentation.infineon.com/psocedge/docs/bwb1750411526047">Infineon’s embedded RRAM</a> and <a href="https://newsroom.st.com/media-center/press-item.html/p4477.html">ST’s automotive PCM</a> illustrate three routes to retaining data. A product in one niche leaves open whether the technology can compete with commodity DRAM or NAND.</p>
+<h3>Can the memory also compute?</h3>
+<p>In a crossbar, voltage on a row drives current through cells with different conductances. Each column sums currents, approximating a weighted sum. <a href="https://research.ibm.com/publications/a-64-core-mixed-signal-in-memory-compute-chip-based-on-phase-change-memory-for-deep-neural-network-inference">IBM’s 64-core prototype</a> used PCM for neural inference. Conversion between digital and analog signals costs energy too.</p>
+<p>An <a href="https://arxiv.org/abs/2611.21381v1">aluminium scandium nitride diode array</a> showed eight conductance levels in a 200 nm cell. Eight distinguishable states could encode three bits. Demonstrating that capacity in a complete memory requires readings across many cells after cycling, aging and temperature changes.</p>
+<p><strong>Sources</strong> · <a href="https://www.micron.com/content/dam/micron/educatorhub/intro-to-memory/MicronIntroduction-to-Memory-Presentation.pdf#page=16">Memory basics</a> · <a href="https://www.micron.com/products/storage/nand-flash/176-layer-nand">3D NAND</a> · <a href="https://www.imec-int.com/en/articles/mram-technologies-space-applications-unified-cache-memory">MRAM</a> · <a href="https://www.imec-int.com/en/articles/view-memory-and-storage-technology-roadmaps">Memory roadmap</a></p>
+</article>
+<article id="quantum" aria-label="MEMS, heat and spins">
+<div class="folio"><b>23 &nbsp; / &nbsp; New devices and memory</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Motion, heat and a single spin</h2>
+<p>Some of the most useful things made in a semiconductor factory work by moving a mass, pumping heat or storing a quantum state. The wafer may supply a mechanical structure, an electrical channel or both.</p>
+<h3>Motion in silicon</h3>
+<p>A silicon <strong>microelectromechanical system</strong> (MEMS) accelerometer contains a suspended mass. Acceleration displaces the mass, changing the capacitance to fixed electrodes. An electronic circuit measures the difference. The <a href="https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/adxl150_250.pdf#page=7">ADXL150 documentation</a> illustrates the principle. Packaging stress and temperature drift can matter as much as the circuit’s noise.</p>
+<h3>Heat from charge</h3>
+<p>Put p-type and n-type thermoelectric legs electrically in series and thermally in parallel. Current transfers heat from one face to the other by the <strong>Peltier effect</strong>. The reverse use of a temperature difference to generate voltage is the Seebeck effect. <a href="https://thermal.ferrotec.com/technology/thermoelectric-reference-guide/thermalref02/">Bismuth telluride alloys</a> are common near room temperature.</p>
+<p>A cooler moving 3 W from a detector while consuming 5 W of electricity must reject <strong>8 W</strong> at the hot face in steady state. Cooling a detector can increase the total thermal load on an instrument.</p>
+<h3>When a semiconductor is a quantum host</h3>
+<p><a href="https://www.intel.com/content/www/us/en/newsroom/news/quantum-computing-chip-to-advance-research.html">Intel’s Tunnel Falls</a> is a research chip in which gates confine electrons in silicon quantum dots. Their spins provide quantum states. A <a href="https://arxiv.org/abs/2612.35974v1">different experiment</a> manipulated a single antimony nucleus in silicon. The measured 6.6 dB reduction in spin noise along one axis came with increased uncertainty along another.</p>
+<p>In a superconducting <a href="https://research.ibm.com/publications/the-merged-element-transmon">transmon</a>, a Josephson junction supplies the essential nonlinearity. Silicon can support the circuit while the quantum behaviour comes from superconductivity. <a href="https://www.nist.gov/programs-projects/topological-insulators">Topological insulators</a> offer another instructive distinction. The interior can be insulating even when special states conduct at the surface. Demonstrating surface transport is only one step towards a usable device.</p>
+</article>
+<article id="process" aria-label="Making wafers and chips">
+<div class="folio"><b>24 &nbsp; / &nbsp; From wafer to product</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>How to make a billion copies</h2>
+<h3>First make a crystal</h3>
+<p>In the <strong>Czochralski</strong> process a seed rotates and rises from molten silicon. The ingot is sliced into wafers and polished. Float-zone growth moves a small molten region through a rod and avoids a crucible. Silicon carbide is often grown by sublimation and vapour transport. Diamond can grow from a plasma. A good growth method for one crystal may be completely unsuitable for another.</p>
+<p><strong>Epitaxy</strong> grows an ordered layer on a crystal. Metalorganic chemical vapour deposition delivers reactive precursors in a gas. Molecular beam epitaxy directs atomic or molecular beams at the surface in vacuum. Both allow deliberate changes of composition with depth. Strain from a lattice mismatch can be useful in a thin layer and generate defects in a thick one.</p>
+<h3>Then repeat a set of operations</h3>
+<ol>
+<li>Deposit material or grow an oxide. Atomic layer deposition can coat deep features by repeating self-limiting chemical reactions.</li>
+<li>Coat with light-sensitive resist. Project a pattern using deep ultraviolet or extreme ultraviolet light. Develop the resist and transfer the pattern by etching or other selective processing.</li>
+<li>Introduce dopants by implantation, diffusion or during growth. Annealing can repair damage and activate dopants.</li>
+<li>Form contacts and interconnects. Fill holes between levels with conductors and polish the surface flat for the next layer.</li>
+<li>Measure dimensions, alignment and defects throughout. Electrically test the wafer, separate the dies, package them and test again.</li>
+</ol>
+<h3>What a larger wafer proves</h3>
+<p>A 300 mm wafer has <strong>2.25 times</strong> the area of a 200 mm one. <a href="https://www.infineon.com/press-release/2026/infpr202611-028">Infineon reports functional SiC devices on 300 mm wafers</a>. To predict costs, also ask how many complete dies fit around the edge, how uniform the epitaxy is, how many pass electrical tests and how long the factory takes per wafer.</p>
+<p><strong>Sources</strong> · <a href="https://www.siltronic.com/en/products">Silicon crystals</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11721906/">SiC growth</a> · <a href="https://chtm.unm.edu/facilities/crystal-growth-facility.html">Compound epitaxy</a> · <a href="https://www.asml.com/en/technology/all-about-microchips/how-microchips-are-made">ASML fabrication sequence</a></p>
+</article>
+<article id="packaging" aria-label="Packaging and heat">
+<div class="folio"><b>25 &nbsp; / &nbsp; From wafer to product</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>Where chips meet and where the heat goes</h2>
+<p>Cutting a large chip into pieces lets each piece use a suitable process. A dense logic die can share a package with memory, analog circuitry and optical interfaces. The seams cost energy and area. Every bond introduces another potential point of failure.</p>
+<table>
+<thead>
+<tr>
+<th>Method</th>
+<th>What is joined?</th>
+<th>What becomes difficult?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wire bonding</td>
+<td>Fine wires from die pads to the package</td>
+<td>Inductance, high-frequency return paths</td>
+</tr>
+<tr>
+<td>Flip chip</td>
+<td>An array of bumps across the face of a die</td>
+<td>Stress, routing, inspection</td>
+</tr>
+<tr>
+<td>2.5D integration</td>
+<td>Dies side by side on a fine-wiring interposer or bridge</td>
+<td>Large substrates, bandwidth and cost</td>
+</tr>
+<tr>
+<td>3D stacking</td>
+<td>Dies above one another with vertical connections</td>
+<td>Heat, alignment and testing buried dies</td>
+</tr>
+<tr>
+<td>Hybrid bonding</td>
+<td>Very fine direct metal and dielectric connections</td>
+<td>Cleanliness and flatness</td>
+</tr>
+</tbody>
+</table>
+<p><strong>High-bandwidth memory (HBM)</strong> stacks DRAM dies and connects them through many vertical conductors. A wide interface links the stack to the processor. HBM describes how memory is assembled and accessed. Its bits are still DRAM bits.</p>
+<h3>Why smaller dies can help</h3>
+<p>Suppose fatal defects occur independently at random with density 0.2 per cm². The simple Poisson model gives a defect-free probability of exp(−density × area). A 4 cm² die yields about 45%. A 1 cm² die yields 82%. Cutting first, testing and sorting lets you assemble four <strong>known-good</strong> small dies from different locations. You still pay for four dies, the extra links, assembly and its yield losses.</p>
+<h3>The thermal budget</h3>
+<p>At steady state, a package dissipating 20 W through a total thermal resistance of 3 K/W runs about 60 °C above its surroundings. A thin, poorly bonded interface can dominate the result. A <a href="https://arxiv.org/abs/2608.20506v1">diamond heat-spreader simulation</a> illustrates why the thermal boundary matters. A separate <a href="https://www.cea.fr/cea-tech/leti/english/Documents/Press/IEDM_2026_NR_GaN_Hybrid_Bonding_FINAL_14-12-26.pdf">GaN experiment</a> transferred active devices onto a silicon wafer and measured radio-frequency performance.</p>
+<p><strong>Sources</strong> · <a href="https://3dfabric.tsmc.com/english/dedicatedFoundry/technology/cowos.htm">CoWoS packaging</a> · <a href="https://www.imec-int.com/en/articles/chiplets-piecing-together-next-generation-chips-part-i">Chiplet integration</a> · <a href="https://staging.imec-int.com/en/articles/when-does-it-make-sense-move-monolithic-asic-chiplet-based-design">Yield and cost</a></p>
+</article>
+<article id="evidence" aria-label="Checking a product claim">
+<div class="folio"><b>26 &nbsp; / &nbsp; From wafer to product</b><span>Semiconductors &nbsp; · &nbsp; December 2026</span></div>
+<h2>When can you buy one?</h2>
+<p>A spectacular transistor in a paper can be ten years from a useful instrument. A less spectacular device may already be available inside a system. Check the form in which the technology can actually be obtained.</p>
+<table>
+<thead>
+<tr>
+<th>Public evidence</th>
+<th>What you can conclude</th>
+<th>Next thing to request</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Simulation</td>
+<td>A model predicts an effect under stated assumptions.</td>
+<td>Fabrication and an independent measurement</td>
+</tr>
+<tr>
+<td>Measured device</td>
+<td>A sample did something under test.</td>
+<td>Distribution across a wafer and after stress</td>
+</tr>
+<tr>
+<td>Working circuit</td>
+<td>Devices operated together.</td>
+<td>Load, clock, voltage, temperature and duration</td>
+</tr>
+<tr>
+<td>Process demonstration</td>
+<td>A fabrication route exists.</td>
+<td>Yield, reproducibility and access to the process</td>
+</tr>
+<tr>
+<td>Selected samples</td>
+<td>Some customers can evaluate a part.</td>
+<td>Eligibility, package and qualification status</td>
+</tr>
+<tr>
+<td>Production announcement</td>
+<td>A supplier reports manufacture.</td>
+<td>Exact order code, stock and delivery</td>
+</tr>
+<tr>
+<td>Data sheet and evaluation kit</td>
+<td>There is a defined part and a way to test it.</td>
+<td>Latest revision, test conditions and errata</td>
+</tr>
+</tbody>
+</table>
+<h3>Try it on two GaN parts</h3>
+<p><strong><a href="https://epc-co.com/epc/about-epc/events-and-news/news/artmid/1627/articleid/3353/x">EPC2370</a>.</strong> The launch describes a low-voltage switch. The <a href="https://epc-co.com/epc/documents/datasheets/EPC2370_datasheet.pdf?v=1">dated data sheet</a> gives 18 V as the drain-to-source maximum and 0.28 mΩ as typical on-resistance. A typical resistance, an absolute maximum and the recommended conditions for a converter serve different purposes. Keep the revision you used.</p>
+<p><strong><a href="https://epc-co.com/epc/about-epc/events-and-news/news/artmid/1627/articleid/3393/epc-announces-mass-production-of-epc2375-100-v-gan-fet-for-ai-data-center-industrial-and-motor-drive-power-systems">EPC2375</a>.</strong> A production announcement for this 100 V device identifies an EPC90189 evaluation board. The board lets you investigate the influence of layout, gate drive and cooling. The observed result belongs to that whole circuit.</p>
+<h3>A short checklist for the next discovery</h3>
+<p>Record <strong>which layer</strong>, <strong>which device</strong>, <strong>what job</strong>, <strong>measured against what</strong>, <strong>under which conditions</strong>, <strong>how many samples</strong> and <strong>how to get it</strong>. Keep the earlier evidence when a status changes. This makes it possible to follow a technology from the first observation to an instrument someone can use.</p>
+<p><a href="https://rharriszzz.github.io/ai-works/#subject=electronics&amp;stage=product">Browse electronics by availability</a> · <a href="https://rharriszzz.github.io/ai-works/#subject=semiconductors&amp;beyond=1">Follow semiconductors beyond silicon</a></p>
+</article></main>
+</div>
+<script>
+const $ = id => document.getElementById(id)
+const chapters = [...document.querySelectorAll('article')]
+const links = [...document.querySelectorAll('nav a')]
+const aside = document.querySelector('aside')
+const button = aside.querySelector('button')
+const insert = (selector, html) => document.querySelector(selector).insertAdjacentHTML('afterend',html)
+function art(id, title, height, shapes) {
+  insert(id, `<figure><svg viewBox="0 0 720 ${height}" role="img" aria-label="${title}"><title>${title}</title>${shapes}</svg></figure>`)
+}
+function label(x,y,txt,sz=18,col='#173d4c',anchor='middle'){
+  return `<text x="${x}" y="${y}" fill="${col}" text-anchor="${anchor}" font-weight="600" font-size="${sz}">${txt}</text>`
+}
+function box(x,y,w,h,fill,r=0){
+  return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}"/>`
+}
+const ink='#103945', copper='#f5a86a', teal='#08776f', pale='#c2e5df'
+let wafer = ''
+for(let x=-7;x<=7;x++) for(let y=-7;y<=7;y++){
+  const edge = Math.hypot(Math.abs(x)+.5, Math.abs(y)+.5) > 6.45
+  const color=edge?'#366072':x===3 && y===-1?copper:['#40a69c','#84c9ba','#57afa8','#6dbfac'][(x*5+y*3+44)%4]
+  wafer+=box(x*19-8.5,y*19-8.5,17,17,color,1)
+}
+art('#start p:nth-of-type(3)','A wafer contains many complete dies. A circular edge cuts through some of them.',262,
+  box(0,0,720,262,ink,6)+
+  '<defs><clipPath id="wafer"><circle r="122"/></clipPath></defs><g transform="translate(151 131)"><g clip-path="url(#wafer)">'+wafer+
+  '</g><circle r="122" fill="none" stroke="#afdfce" stroke-width="1.5"/></g>'+
+  '<path d="M208 112 L296 40 H335 M257 188 L300 218 H335" fill="none" stroke="#fcdfba" stroke-width="2"/>'+
+  label(350,46,'One die on a wafer',23,copper,'start')+
+  label(350,106,'A chip begins as one copy',21,'white','start')+
+  label(350,135,'of a pattern repeated across',21,'white','start')+
+  label(350,164,'a thin slice of crystal.',21,'white','start')+
+  label(350,224,'Incomplete dies at the edge',19,pale,'start'))
+art('#logic p:nth-of-type(2)','Gate control from above, on three sides, and around three nanosheet channels. Simplified cross sections.',198,
+ box(0,0,720,198,'#edf5f1',6)+
+ [0,240,480].map((x,i)=>box(x+36,132,168,9,'#90a8ad')+
+   label(x+120,168,['Planar','FinFET','Gate-all-around'][i],19)).join('')+
+ box(60,82,120,24,teal)+box(60,110,120,22,copper)+
+ box(315,39,90,93,teal)+box(335,60,50,72,'#edf5f1')+box(339,64,42,68,copper)+
+ box(534,22,132,110,teal,6)+[36,66,96].map(y=>box(548,y,104,22,'#edf5f1',10)+box(552,y+4,96,14,copper,7)).join('')+
+ box(12,12,17,12,teal)+label(36,24,'Gate',15,ink,'start')+box(88,12,17,12,copper)+label(112,24,'Channel',15,ink,'start'))
+art('#oscilloscope p:first-of-type','The InP input sampler sends samples to four SiGe branches. Each branch feeds four CMOS converter lanes.',156,
+ box(0,0,720,156,'#eaf2ee',6)+box(16,14,181,128,ink,5)+label(106,58,'1 × InP',26,'white')+
+ label(106,88,'256 GSa/s',21,pale)+label(106,116,'3.91 ps per sample',15,pale)+
+ [0,1,2,3].map(i=>`<path d="M197 78 L260 ${27+i*34} H463" stroke="#4d7875" stroke-width="2" fill="none"/>`+
+ box(260,13+i*34,170,28,teal,4)+label(345,33+i*34,'SiGe  ·  64 GSa/s',17,'white')+
+ [0,1,2,3].map(j=>box(463+j*60,13+i*34,56,28,copper,4)+label(491+j*60,33+i*34,'ADC',15)).join('')).join(''))
+insert('#start figure','<div class="jump"><a href="#finder">Choose by job ↓</a><a href="#oscilloscope">Inside an oscilloscope ↓</a><a href="#diamond">Diamond ↓</a><a href="#venus">Venus ↓</a></div>')
+function slider(id, labelText, min, max, step, value, unit) {
+  return `<label for="${id}">${labelText}<output id="${id}-value" for="${id}"></output><input id="${id}" data-unit="${unit}" type="range" min="${min}" max="${max}" step="${step}" value="${value}"></label>`
+}
+function lab(after, html, calculate) {
+  insert(after,'<div class="lab">'+html+'</div>')
+  const controls=[...document.querySelector(after).nextElementSibling.querySelectorAll('input')]
+  function update(){
+    for (const input of controls) $(input.id+'-value').value=input.value+' '+input.dataset.unit
+    calculate(...controls.map(el=>Number(el.value)))
+  }
+  controls.forEach(el=>el.addEventListener('input',update))
+  update()
+}
+lab('#bandgap table',slider('wave','Wavelength',200,2200,5,1550,'nm')+'<p id="energy" aria-live="polite"></p>',nm=>{
+  const e=1240/nm
+  const matches=[...document.querySelectorAll('#bandgap tbody tr')].filter(row=>parseFloat(row.cells[1].innerText.replace('about ',''))<=e)
+  $('energy').textContent='Photon energy ≈ '+e.toFixed(2)+' eV. Materials at or below this energy in the table include '+matches.map(r=>r.cells[0].innerText.split(' · ')[1]).join(', ')+'.'
+})
+lab('#losses p:nth-of-type(2)',slider('current','RMS current',1,30,1,10,'A')+slider('freq','Switching rate',1,600,1,100,'kHz')+
+ '<div class="bars"><b>A</b><i></i><output id="watts-a"></output><b>B</b><i></i><output id="watts-b"></output></div><p id="equal" aria-live="polite"></p>',(i,f)=>{
+  const a=.020*i*i+.040*f, b=.040*i*i+.010*f
+  const bars=document.querySelectorAll('.bars i')
+  bars[0].style.width=100*a/Math.max(a,b)+'%'
+  bars[1].style.width=100*b/Math.max(a,b)+'%'
+  $('watts-a').value=a.toFixed(2)+' W'
+  $('watts-b').value=b.toFixed(2)+' W'
+  $('equal').textContent=(Math.abs(a-b)<1e-9?'Equal losses.':(a<b?'A':'B')+' saves '+Math.abs(a-b).toFixed(2)+' W.')+' Equal at '+(i*i*2/3).toFixed(1)+' kHz with these assumptions.'
+})
+lab('#jitter table',slider('ghz','Signal frequency',1,110,1,100,'GHz')+slider('fs','RMS uncertainty',1,200,1,100,'fs')+'<p id="snr" aria-live="polite"></p>',(f,t)=>{
+ $('snr').textContent='Jitter alone limits the signal-to-noise ratio to about '+(-20*Math.log10(2*Math.PI*f*t*1e-6)).toFixed(1)+' dB.'
+})
+const normalize = s=>s.normalize('NFKC').toLowerCase().replace(/[-–‑·]/g,' ')
+const corpus = chapters.map((chapter,i)=>normalize(chapter.textContent+' '+links[i].textContent))
+function menu(open){
+  aside.classList.toggle('open',open)
+  button.setAttribute('aria-expanded',String(open))
+  button.textContent=open?'Close':'Chapters'
+}
+button.onclick=()=>menu(!aside.classList.contains('open'))
+function filter(){
+  const words=normalize($('search').value).trim().split(/\s+/)
+  let count=0
+  chapters.forEach((chapter,i)=>{
+    const hit=words.every(w=>corpus[i].includes(w))
+    if(hit)count++
+    chapter.hidden=links[i].hidden=!hit
+  })
+  $('status').textContent=count===0?'No matches. Try a shorter term.':count+' of '+chapters.length+' chapters'
+}
+function follow(){
+  const index=links.findIndex(a=>a.hash===location.hash)
+  if(index<0)return
+  if(chapters[index].hidden){$('search').value='';filter()}
+  menu(false)
+  chapters[index].scrollIntoView()
+}
+function focusChapter(){
+  const current=chapters.filter(c=>!c.hidden && c.getBoundingClientRect().top<window.innerHeight*.42).pop() || chapters.find(c=>!c.hidden)
+  links.forEach((link,i)=>{
+    if(chapters[i]===current){
+      if(link.hasAttribute('aria-current'))return
+      link.setAttribute('aria-current','location')
+      if(!aside.classList.contains('open')){
+        const nav=$('toc')
+        const top=link.getBoundingClientRect().top-nav.getBoundingClientRect().top
+        if(top<0||top>nav.clientHeight-35)nav.scrollTop+=top-80
+      }
+    }else link.removeAttribute('aria-current')
+  })
+}
+$('search').oninput=()=>{
+  filter()
+  history.replaceState(null,'',location.pathname+location.search)
+  window.scrollTo(0,0)
+  focusChapter()
+}
+$('search').onkeydown=e=>{
+  if(e.key==='Enter'){
+    const a=links.find(l=>!l.hidden)
+    if(a){a.click();$('search').blur()}
+  }else if(e.key==='Escape')menu(false)
+}
+$('toc').onclick=()=>menu(false)
+window.addEventListener('hashchange',follow)
+window.addEventListener('scroll',focusChapter,{passive:true})
+const pdfLink=document.querySelector('#start a[href$=".pdf"]')
+const pdfName=pdfLink.getAttribute('href')
+window.addEventListener('beforeprint',()=>{pdfLink.href='https://rharriszzz.github.io/ai-works/semiconductors/'+pdfName})
+window.addEventListener('afterprint',()=>{pdfLink.href=pdfName})
+filter()
+follow()
+focusChapter()
+</script>
+</body>
+</html>

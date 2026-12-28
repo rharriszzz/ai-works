@@ -4,6 +4,7 @@ from base64 import b64encode
 from datetime import date
 import json
 from pathlib import Path
+from shutil import copyfile
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -176,4 +177,8 @@ if __name__ == '__main__':
         target.parent.mkdir(parents=True, exist_ok=True)
         source = (ROOT / 'calendar' / page / 'index.html').read_text(encoding='utf-8')
         target.write_text(with_favicon(source), encoding='utf-8')
+    guide = dest.parent / 'semiconductors'
+    guide.mkdir(parents=True, exist_ok=True)
+    for filename in ('index.html', 'guide-2026-12-28.pdf'):
+        copyfile(ROOT / 'semiconductors' / filename, guide / filename)
     print(f'Wrote {dest} ({dest.stat().st_size:,} bytes)')

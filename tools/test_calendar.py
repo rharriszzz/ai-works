@@ -122,6 +122,25 @@ class CalendarTest(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'electronics stage'):
             calendar.assemble(self.ledger)
 
+    def test_semiconductor_reading_and_instruments(self):
+        guide = self.items['semiconductor-guide']
+        self.assertTrue(guide['beyondSilicon'])
+        self.assertIn('semiconductors/', guide['url'])
+        self.assertIn('href="semiconductors/"', calendar.build())
+        folder = calendar.ROOT / 'semiconductors'
+        article = (folder / 'index.html').read_text(encoding='utf-8')
+        for url in guide['related']:
+            if url.endswith('.pdf'):
+                path = folder / url.split('/')[-1]
+                self.assertTrue(path.read_bytes().startswith(b'%PDF-'))
+                self.assertIn(path.name, article)
+        for key in ('DXYje2B04xE', '2GBXDwmsotI'):
+            record = self.items[key]
+            self.assertIn(record['url'], article)
+            self.assertEqual(record['creator'], 'The Signal Path')
+            self.assertEqual(record['events'][0]['role'], 'references')
+            self.assertEqual(record['events'][0]['calendarDate'], '2026-12-28')
+
     def test_orphan_notes_and_paths(self):
         self.ledger['reports'][0]['notes'] = {'missing': 'test'}
         with self.assertRaisesRegex(ValueError, 'Orphan note'):

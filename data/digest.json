@@ -2730,6 +2730,18 @@
         "diamond-bhp",
         "diamond-15a"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "A field guide to semiconductors",
+      "path": "reports/semiconductors-2026-12-28.md",
+      "resources": [
+        "semiconductor-guide"
+      ],
+      "references": [
+        "DXYje2B04xE",
+        "2GBXDwmsotI"
+      ]
     }
   ],
   "items": {
@@ -12469,6 +12481,148 @@
       "beyondSilicon": true,
       "related": [
         "https://nimsnow.nims.go.jp/en/contents/2025no2_c03/"
+      ]
+    },
+    "semiconductor-guide": {
+      "title": "A field guide to semiconductors",
+      "creator": "Research calendar",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Field guide",
+      "summary": "Find a semiconductor by the job it does. Follow one signal through a 110 GHz oscilloscope, compare power switches, or see what SiC and diamond actually did in a Venus simulator.",
+      "url": "https://rharriszzz.github.io/ai-works/semiconductors/",
+      "published": "2026-12-28",
+      "dateLabel": "First edition",
+      "evidence": [
+        "A research survey with manufacturer specifications, papers, worked examples and links to four instrument teardowns. Product, sample and experimental status vary by device."
+      ],
+      "tags": [
+        "silicon",
+        "CMOS",
+        "SiC",
+        "GaN",
+        "diamond",
+        "InP",
+        "GaAs",
+        "SiGe",
+        "Ga₂O₃",
+        "memory",
+        "photovoltaics",
+        "bandgap",
+        "high speed electronics",
+        "The Signal Path",
+        "TSP"
+      ],
+      "stage": "research",
+      "beyondSilicon": true,
+      "related": [
+        "https://rharriszzz.github.io/ai-works/semiconductors/guide-2026-12-28.pdf",
+        "https://rharriszzz.github.io/ai-works/semiconductors/#oscilloscope",
+        "https://github.com/rharriszzz/ai-works/tree/main/semiconductors"
+      ]
+    },
+    "DXYje2B04xE": {
+      "title": "TSP 133 · A 110 GHz oscilloscope, from the input to memory",
+      "creator": "The Signal Path",
+      "categories": [
+        "electronics",
+        "semiconductors",
+        "physics",
+        "science"
+      ],
+      "format": "Video",
+      "summary": "The Keysight UXR uses indium phosphide for the fastest stages, silicon–germanium for four parallel samplers and CMOS converters. The guide works through the rates for each stage.",
+      "url": "https://www.youtube.com/watch?v=DXYje2B04xE",
+      "published": "2018-09-18",
+      "dateLabel": "Upload",
+      "duration": 3274,
+      "evidence": [
+        "Sampled silent frames every three minutes from 3:00 to 36:00, including the annotated paths at 15:00. Component assignments come from Keysight’s technical overview. The product designation refers to the complete instrument."
+      ],
+      "tags": [
+        "TSP",
+        "Shahriar Shahramian",
+        "Keysight",
+        "UXR",
+        "InP",
+        "SiGe",
+        "BiCMOS",
+        "ADC",
+        "CMOS",
+        "oscilloscope"
+      ],
+      "stage": "product",
+      "beyondSilicon": true,
+      "moments": [
+        {
+          "seconds": 180,
+          "label": "Compare oscilloscope architectures"
+        },
+        {
+          "seconds": 900,
+          "label": "Annotated paths through the front end"
+        },
+        {
+          "seconds": 1620,
+          "label": "A package between the heat sinks"
+        }
+      ],
+      "related": [
+        "https://www.keysight.com/content/dam/keysight/en/doc/ungate/technical-overviews/Infiniium-UXR-Series-Oscilloscopes.pdf#page=9",
+        "https://rharriszzz.github.io/ai-works/semiconductors/#oscilloscope"
+      ]
+    },
+    "2GBXDwmsotI": {
+      "title": "TSP 343 · The GaAs amplifiers inside a 40 GHz optical modulator driver",
+      "creator": "The Signal Path",
+      "categories": [
+        "electronics",
+        "semiconductors",
+        "physics",
+        "science"
+      ],
+      "format": "Video",
+      "summary": "The Anritsu module drives lithium niobate optics. Shahriar identifies two distributed gallium arsenide amplifiers in the circuit. See the repeated structures on the die.",
+      "url": "https://www.youtube.com/watch?v=2GBXDwmsotI",
+      "published": "2026-08-09",
+      "dateLabel": "Upload",
+      "duration": 3564,
+      "evidence": [
+        "Sampled silent frames from 37:13 to 38:33. Material identification and other chapter times come from the author’s description. The commercial instrument is an older unit bought used."
+      ],
+      "tags": [
+        "TSP",
+        "Shahriar Shahramian",
+        "Anritsu",
+        "GaAs",
+        "lithium niobate",
+        "distributed amplifier",
+        "microwave"
+      ],
+      "stage": "product",
+      "beyondSilicon": true,
+      "moments": [
+        {
+          "seconds": 1988,
+          "label": "Module teardown"
+        },
+        {
+          "seconds": 2280,
+          "label": "Magnified die and wire bonds"
+        },
+        {
+          "seconds": 2605,
+          "label": "Finding the data sheets"
+        }
+      ],
+      "related": [
+        "https://thesignalpath.com/2705/",
+        "https://rharriszzz.github.io/ai-works/semiconductors/#microscope"
       ]
     }
   },
