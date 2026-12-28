@@ -2718,6 +2718,18 @@
         "epc-100",
         "cnt-stretch"
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Diamond electronics works. Why is the n side so difficult?",
+      "path": "reports/diamond-2026-12-28.md",
+      "readings": [
+        "diamond-nims"
+      ],
+      "retrospective": [
+        "diamond-bhp",
+        "diamond-15a"
+      ]
     }
   ],
   "items": {
@@ -12356,6 +12368,107 @@
       "beyondSilicon": true,
       "related": [
         "https://epc-co.com/epc/products/gan-fets-and-ics/epc2375"
+      ]
+    },
+    "diamond-nims": {
+      "title": "Diamond electronics works. Why is the n side so difficult?",
+      "creator": "National Institute for Materials Science",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Research explainer",
+      "summary": "Boron supplies holes and phosphorus can supply electrons. This short article explains the role of the crystal surface and contacts in an n-channel diamond transistor.",
+      "url": "https://nimsnow.nims.go.jp/en/contents/2025no2_c03/",
+      "published": "2025-03-22",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The original transistor paper highlights mobility at 573 K. An earlier all-diamond p–n diode emitted ultraviolet light. The linked growth study demonstrates seedless diamond at one atmosphere."
+      ],
+      "tags": [
+        "diamond",
+        "carbon",
+        "phosphorus",
+        "boron",
+        "n-type",
+        "p-type",
+        "CVD",
+        "MOSFET"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true,
+      "related": [
+        "https://pubmed.ncbi.nlm.nih.gov/38243629/",
+        "https://pubmed.ncbi.nlm.nih.gov/11397942/",
+        "https://www.nature.com/articles/s41586-024-07339-7",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13848695/"
+      ]
+    },
+    "diamond-bhp": {
+      "title": "Can three dopants loosen diamond’s grip on electrons?",
+      "creator": "Hongjia Bi and colleagues · Advanced Science",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Research paper",
+      "summary": "Adding boron, hydrogen and phosphorus together produced electron conduction in single-crystal diamond. The team grew its layers at about 100 Torr and 930 °C on existing diamond.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13848695/",
+      "published": "2026-12-08",
+      "dateLabel": "Source date",
+      "evidence": [
+        "I checked Table 1 and the growth conditions. The sample with the lowest reported resistivity still had modest mobility. The test diode used gallium nitride on its p side."
+      ],
+      "tags": [
+        "diamond",
+        "carbon",
+        "boron",
+        "hydrogen",
+        "phosphorus",
+        "n-type",
+        "doping",
+        "Hall effect",
+        "chemical vapor deposition"
+      ],
+      "stage": "research",
+      "beyondSilicon": true,
+      "related": [
+        "https://doi.org/10.1002/advs.79080",
+        "https://nimsnow.nims.go.jp/en/contents/2025no2_c03/"
+      ]
+    },
+    "diamond-15a": {
+      "title": "A diamond power transistor carries 15 amperes",
+      "creator": "Power Diamond Systems",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Company demonstration",
+      "summary": "Power Diamond Systems reports 15 A of drain current in a diamond MOSFET and describes a half-bridge board for testing power conversion.",
+      "url": "https://prtimes.com/main/html/rd/p/000000023.000118415.html",
+      "published": "2026-12-09",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Manufacturer report. The current figure alone cannot establish conversion efficiency, lifetime or commercial availability. This is separate from the December co-doping study."
+      ],
+      "tags": [
+        "diamond",
+        "carbon",
+        "power electronics",
+        "MOSFET",
+        "half-bridge"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true,
+      "related": [
+        "https://nimsnow.nims.go.jp/en/contents/2025no2_c03/"
       ]
     }
   },

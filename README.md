@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 28 · How diamond electronics works](reports/diamond-2026-12-28.md)** · [Diamond in the calendar](https://rharriszzz.github.io/ai-works/#search=diamond) · [NIMS introduction](https://nimsnow.nims.go.jp/en/contents/2025no2_c03/)
+
 **[December 28 · Physics and electronics across five months](reports/physics-electronics-2026-12-28.md)** · [Beyond silicon](https://rharriszzz.github.io/ai-works/#subject=semiconductors&beyond=1) · [Available products](https://rharriszzz.github.io/ai-works/#subject=electronics&stage=product) · [Source review](reports/sources-2026-12-28.md)
 
 **[December 28 · A disputed bar in a Riemann proof note and a turn around a triangle](reports/midday-2026-12-28.md)** · [Turn the triangle](https://rharriszzz.github.io/ai-works/cycles/) · [Two videos in 12:43](reports/midday-2026-12-28.md#two-videos-in-1243)

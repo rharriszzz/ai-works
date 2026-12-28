@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 28 · How diamond electronics works](reports/diamond-2026-12-28.md)** · [Diamond in the calendar](https://rharriszzz.github.io/ai-works/#search=diamond) · [NIMS introduction](https://nimsnow.nims.go.jp/en/contents/2025no2_c03/)
+
 **[December 28 · Physics and electronics across five months](reports/physics-electronics-2026-12-28.md)** · [Beyond silicon](https://rharriszzz.github.io/ai-works/#subject=semiconductors&beyond=1) · [Available products](https://rharriszzz.github.io/ai-works/#subject=electronics&stage=product) · [Source review](reports/sources-2026-12-28.md)
 
 **[December 28 · A disputed bar in a Riemann proof note and a turn around a triangle](reports/midday-2026-12-28.md)** · [Turn the triangle](https://rharriszzz.github.io/ai-works/cycles/) · [Two videos in 12:43](reports/midday-2026-12-28.md#two-videos-in-1243)
@@ -100,7 +102,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 28, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 817 distinct entries. Of these, 716 come from 55 documented days, including 236 explicit selections. The other 101 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 28, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 820 distinct entries. Of these, 717 come from 55 documented days, including 236 explicit selections. The other 103 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
