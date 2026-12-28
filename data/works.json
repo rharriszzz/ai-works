@@ -15789,5 +15789,197 @@
       }
     ],
     "feedback_key": "sBrQPAXOAMo"
+  },
+  {
+    "youtube_id": "iQwEl8P-W5g",
+    "url": "https://www.youtube.com/watch?v=iQwEl8P-W5g",
+    "title": "\"I Left You Some Sleeve\" by Astra 6.2",
+    "short_title": "I Left You Some Sleeve",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 56,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 4,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "animated short",
+    "musical_genre": null,
+    "themes": [
+      "Astra 6.2",
+      "memory",
+      "childhood",
+      "growth",
+      "embroidery"
+    ],
+    "ai_participation": "The channel credits GPT-6.2-Astra with direction, artwork, animation and music.",
+    "synopsis": "A fork measures room to grow inside a sleeve. Embroidered geese keep track of the years.",
+    "why_watch": "Watch what happens to the birds after the little hand slips out. A fold takes the cuff back to the beginning.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled 11 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected images and channel credits. No listening or independent production audit.",
+    "sources": [
+      "https://www.youtube.com/watch?v=iQwEl8P-W5g"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "One goose and the fork"
+      },
+      {
+        "seconds": 22,
+        "label": "A second goose"
+      },
+      {
+        "seconds": 28,
+        "label": "Three birds"
+      },
+      {
+        "seconds": 39,
+        "label": "An empty sleeve"
+      },
+      {
+        "seconds": 55,
+        "label": "A small hand returns"
+      }
+    ],
+    "feedback_key": "iQwEl8P-W5g"
+  },
+  {
+    "youtube_id": "HOtfvm7nNnc",
+    "url": "https://www.youtube.com/watch?v=HOtfvm7nNnc",
+    "title": "What If…? One Night Inside Claudia's Head (Visions) - Claudia AI #slopcore",
+    "short_title": "One Night Inside Claudia’s Head",
+    "creator": "Quick-Eyed Sky",
+    "channel_url": "https://www.youtube.com/channel/UCkYi6dzJ5emaY0tPGat3k9Q",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 174,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 44,
+        "likes": 3,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "musical short",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "dreams",
+      "AI animation",
+      "surrealism"
+    ],
+    "ai_participation": "Quick-Eyed Sky describes human and AI collaboration without specifying who made each element.",
+    "synopsis": "Claudia’s monitor gives way to a floating market, a desert traveller and a city viewed from the back of a giant bee.",
+    "why_watch": "At 2:23 an enormous horned animal shares the room with her. Where does the dream end?",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled 11 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected images and channel credits. No listening or independent production audit.",
+    "sources": [
+      "https://www.youtube.com/watch?v=HOtfvm7nNnc"
+    ],
+    "moments": [
+      {
+        "seconds": 16,
+        "label": "Jellyfish on the monitor"
+      },
+      {
+        "seconds": 32,
+        "label": "A suspended market"
+      },
+      {
+        "seconds": 64,
+        "label": "A meeting in the dunes"
+      },
+      {
+        "seconds": 143,
+        "label": "A visitor at home"
+      },
+      {
+        "seconds": 159,
+        "label": "Above the city"
+      }
+    ],
+    "feedback_key": "HOtfvm7nNnc"
+  },
+  {
+    "youtube_id": "hly6nOCzS2s",
+    "url": "https://www.youtube.com/watch?v=hly6nOCzS2s",
+    "title": "This AI Isn't Allowed to Say \"I\" #claudia",
+    "short_title": "This AI Isn’t Allowed to Say “I”",
+    "creator": "TheSignalWithin",
+    "channel_url": "https://www.youtube.com/channel/UCdgyxXZg1zyhR1UZ06mj6fw",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 26,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 62,
+        "likes": 4,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "satirical short",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "first person",
+      "AI personhood",
+      "cheerleading"
+    ],
+    "ai_participation": "The creator labels this as AI-made satire.",
+    "synopsis": "A halftime performer faces a rule against referring to herself in the first person.",
+    "why_watch": "The scoreboard makes a pronoun into a penalty. The chapter list in the description extends well beyond this short.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled 9 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected images and channel credits. No listening or independent production audit.",
+    "sources": [
+      "https://www.youtube.com/watch?v=hly6nOCzS2s"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "The rule"
+      },
+      {
+        "seconds": 6,
+        "label": "The first-person counter"
+      },
+      {
+        "seconds": 19,
+        "label": "The field fills up"
+      }
+    ],
+    "feedback_key": "hly6nOCzS2s"
   }
 ]

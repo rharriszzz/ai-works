@@ -2761,6 +2761,45 @@
         "mT1FStxAVz4",
         "eoRVEw5gL8c"
       ]
+    },
+    {
+      "title": "Every pair of 7,924 rows passes, and four missing bars turn up",
+      "date": "2026-12-28",
+      "path": "reports/evening-2026-12-28.md",
+      "recommendations": [
+        "iQwEl8P-W5g",
+        "HOtfvm7nNnc"
+      ],
+      "route": [
+        "iQwEl8P-W5g",
+        "HOtfvm7nNnc"
+      ],
+      "updates": [
+        "rh-proof-atlas"
+      ],
+      "readings": [
+        "hadamard-7924",
+        "polygon-quarter",
+        "bose-strips",
+        "aldtwin",
+        "ga-melt",
+        "cu-bond-line",
+        "chiplet-serving",
+        "five-cell-tiling",
+        "reverse-196"
+      ],
+      "references": [
+        "hly6nOCzS2s",
+        "bsd-full-checks",
+        "flt-speedrun",
+        "primitive-word",
+        "heptagon-56"
+      ],
+      "notes": {
+        "rh-proof-atlas": "32 approvals cover 22 units. The maintainer confirmed that copying a PDF loses four conjugation bars visible in print. The register still lists a gap report for the note.",
+        "bsd-full-checks": "Still 70 of 88 checks passed. The register was last updated December 27 at 17:27 UTC.",
+        "flt-speedrun": "No change from 562,430 source tokens at midday."
+      }
     }
   ],
   "items": {
@@ -8719,7 +8758,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "30 approvals cover 21 units. A separate report questions the overlines in Lemma 3 of the Gram determinant note. They are visible in the PDF from before the report. The register still flags the question.",
+      "summary": "32 approvals cover 22 units. The maintainer confirmed that copying a PDF loses four conjugation bars visible in print. The register still lists a gap report for the note.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8734,7 +8773,8 @@
         "December 26 afternoon. Juan Ferrera supplied a second review of zero symmetry. Jehad Al Jaraden checked the idempotent matrix argument in the note, taking several inputs as given.",
         "December 27 afternoon · Weida Liu supplied the two new reviews. I counted the accepted records and checked the assignment file. These are reviews of individual arguments in the shorter proof.",
         "December 27 evening · I counted the 24 review records through issue 27. The correction in issue 24 concerns the comment after Lemma 2. I checked version 1.1.",
-        "December 28 · I counted 31 reviews and compared the rendered second page before and after issue 30 with the Lean source. The files match byte for byte. The overlines disappear in the extracted text. The assignment file now lists 175 people on 116 units."
+        "December 28 · I counted 31 reviews and compared the rendered second page before and after issue 30 with the Lean source. The files match byte for byte. The overlines disappear in the extracted text. The assignment file now lists 175 people on 116 units.",
+        "December 28 evening · 33 review records. Fifteen units have one approval, four have two, and three have three. The maintainer confirmed the PDF copying defect at 2:36 p.m. New York."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
@@ -8770,7 +8810,12 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/30",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/30#issuecomment-8152483631",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/34",
-        "https://raw.githubusercontent.com/ahmadhassant/riemann-proof-atlas/00c4882032fe70d9cca4f6b256af35a9bb277c12/docs/notes/Lib.General.LinearAlgebra.GramDeterminant.pdf#page=2"
+        "https://raw.githubusercontent.com/ahmadhassant/riemann-proof-atlas/00c4882032fe70d9cca4f6b256af35a9bb277c12/docs/notes/Lib.General.LinearAlgebra.GramDeterminant.pdf#page=2",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/30#issuecomment-8161976676",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/35",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/36",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/commit/08e0ae6",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/tree/76b5939baf5b69e696a4825703d611bc4c0800c3/reviews"
       ]
     },
     "factorial-families": {
@@ -12871,6 +12916,266 @@
       "related": [
         "https://rharriszzz.github.io/ai-works/semiconductors/#microscope",
         "https://www.youtube.com/watch?v=mT1FStxAVz4"
+      ]
+    },
+    "hadamard-7924": {
+      "title": "Every pair of 7,924 rows agrees exactly half the time",
+      "creator": "Patrick Farrell",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Verified construction",
+      "summary": "Four short strings encode a square array of signs. Rebuilding it and comparing all 31,390,926 pairs found 3,962 differences in every pair. Pick two rows on the interactive page.",
+      "url": "https://hexagonmath.org/2612.10589v1",
+      "published": "2026-12-28",
+      "dateLabel": "Version date",
+      "evidence": [
+        "The contributor credits GPT-6.3-Astra and declares no human check. Independent Python reconstruction matched all 62,789,776 sign bytes by checksum. Exhaustive row checks establish this order. Priority and the broader theory remain separate."
+      ],
+      "tags": [
+        "Hadamard matrix",
+        "orthogonal rows",
+        "Astra",
+        "certificate",
+        "7924"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/signs/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/hadamard7924.py",
+        "https://hexagonmath.org/pdf/2612.10589v1#page=4",
+        "https://hexagonmath.org/2612.10590v1"
+      ]
+    },
+    "polygon-quarter": {
+      "title": "Cutting a regular polygon into a square for about one piece per four sides",
+      "creator": "Liam Moore",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Staircase cuts let unequal strips fit together. The proposed limit for pieces divided by sides is one quarter, including when reflections are forbidden.",
+      "url": "https://hexagonmath.org/2612.10630v2",
+      "published": "2026-12-28",
+      "dateLabel": "Version date",
+      "evidence": [
+        "The author reports human understanding of all parts of a primarily AI-generated text. The asymptotic estimate does not specify the minimum for any particular polygon. Outline checked."
+      ],
+      "tags": [
+        "dissection",
+        "regular polygons",
+        "Theobald",
+        "geometry"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.10630v2#page=2"
+      ]
+    },
+    "bose-strips": {
+      "title": "When perfect statistics in two directions miss a phase response",
+      "creator": "Mark Gladden",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Two model materials can agree on every horizontal and vertical strip of a chosen width yet give finite and infinite density responses for an ideal Bose gas at saturation.",
+      "url": "https://hexagonmath.org/2612.10566v1",
+      "published": "2026-12-28",
+      "dateLabel": "Version date",
+      "evidence": [
+        "A mathematical model. The alternative depends on the chosen width. Joint observations across strips could distinguish the fields. The mixed human and AI text has partial human review according to its submission."
+      ],
+      "tags": [
+        "Bose gas",
+        "square lattice",
+        "disorder",
+        "susceptibility"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.10566v1"
+      ]
+    },
+    "aldtwin": {
+      "title": "Which wafer runs look unusual? A comparison against two simpler detectors",
+      "creator": "Jainil Dharmil Shah and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "An anomaly detector flagged four of fifteen hafnium oxide deposition runs during a difficult month. Operators had reported problems, but there was no complete list of bad films.",
+      "url": "https://arxiv.org/abs/2612.29634",
+      "published": "2026-12-17",
+      "dateLabel": "Source date",
+      "evidence": [
+        "Reported again December 28. The model ranked runs against a historical top 5% threshold. In a separate test a simple persistence forecast nearly matched the Kalman forecast of tool drift."
+      ],
+      "tags": [
+        "atomic layer deposition",
+        "ALD",
+        "HfO2",
+        "Al2O3",
+        "digital twin",
+        "Purdue",
+        "Applied Science"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.29634#page=7",
+        "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+        "https://www.youtube.com/watch?v=ih_D6OLzqo4"
+      ],
+      "stage": "research"
+    },
+    "ga-melt": {
+      "title": "Why the faces of gallium nitride grow at different speeds",
+      "creator": "Z. Xi and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Journal paper",
+      "summary": "Liquid gallium takes different arrangements next to different faces of a growing crystal. That changes how readily nitrogen atoms can join it.",
+      "url": "https://doi.org/10.1038/s41524-026-02371-9",
+      "published": "2026-10-30",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The university describes modelling and experimental comparisons. December 28 coverage refers to the October 30 study. No device release."
+      ],
+      "tags": [
+        "GaN",
+        "gallium nitride",
+        "liquid metal",
+        "crystal growth",
+        "nitrogen"
+      ],
+      "related": [
+        "https://mse.engin.umich.edu/about/news/new-model-reveals-how-liquid-metals-shape-gallium-nitride-crystal-growth/",
+        "https://www.semiconductor-today.com/news_items/2026/dec/universityofmichigan-281226.shtml"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "cu-bond-line": {
+      "title": "Can a microscope tell how two copper pads have joined?",
+      "creator": "Lam Research",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Journal paper",
+      "summary": "An image method estimates how much of the old bond line copper grains have crossed. A diffraction method provides an independent comparison of grain sizes.",
+      "url": "https://www.mdpi.com/2079-4991/16/21/1424",
+      "published": "2026-11-05",
+      "dateLabel": "Source date",
+      "evidence": [
+        "The November 5 paper was highlighted December 28. Average grain sizes were 1.2–7.4% below the diffraction values. Reliability still needs separate tests."
+      ],
+      "tags": [
+        "copper",
+        "hybrid bonding",
+        "metrology",
+        "packaging",
+        "SEM"
+      ],
+      "related": [
+        "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+        "https://rharriszzz.github.io/ai-works/semiconductors/#packaging"
+      ],
+      "stage": "research"
+    },
+    "chiplet-serving": {
+      "title": "Where a fivefold gain on chiplet GPUs comes from",
+      "creator": "Chihan Cui, Yang Zhou and Ming Liu",
+      "categories": [
+        "electronics",
+        "semiconductors",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "An eight-GPU MI300X server reached 77,200 tokens per second in one Qwen3-30B test. The gain fell from 5.08 to 2.11 times when compared with a stronger baseline.",
+      "url": "https://arxiv.org/abs/2612.39729",
+      "published": "2026-12-23",
+      "dateLabel": "Source date",
+      "evidence": [
+        "December 28 coverage. Figure 12 uses 16K prompts and concurrency eight. This is a serving prototype on existing hardware."
+      ],
+      "tags": [
+        "chiplet",
+        "MI300X",
+        "GPU",
+        "vLLM",
+        "Qwen3",
+        "inference"
+      ],
+      "related": [
+        "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+        "https://arxiv.org/pdf/2612.39729"
+      ],
+      "stage": "prototype"
+    },
+    "five-cell-tiling": {
+      "title": "Five scattered cells and the power of a half-turn",
+      "creator": "Vamshi Jandhyala",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Allow rotations and the paper claims a lower limit above 98.36% for the fraction of five-cell patterns tiling the plane. The cells may be disconnected.",
+      "url": "https://hexagonmath.org/2612.10631v1",
+      "published": "2026-12-28",
+      "dateLabel": "Version date",
+      "evidence": [
+        "The ten-position example and the reported fraction check out. No full proof check. The submission lists AI tools and declares no human verification. The universal question remains open."
+      ],
+      "tags": [
+        "Klarner",
+        "tiling",
+        "rotation",
+        "polyominoes",
+        "five cells"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.10631v1"
+      ]
+    },
+    "reverse-196": {
+      "title": "Can a short rule explain why 196 avoids palindromes?",
+      "creator": "A. M. Silva",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In a specified matrix model for testing rules about decimal carries, the proposed lower bounds are 30 coordinates for one rule and 42 for a stronger one.",
+      "url": "https://hexagonmath.org/2612.09528v3",
+      "published": "2026-12-28",
+      "dateLabel": "Version date",
+      "evidence": [
+        "Version 3. The reverse-and-add conjecture remains open. The primarily AI-generated text declares partial human understanding."
+      ],
+      "tags": [
+        "196",
+        "palindrome",
+        "carries",
+        "automata"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.09528v3"
       ]
     }
   },

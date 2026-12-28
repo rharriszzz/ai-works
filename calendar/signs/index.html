@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Half the signs change · AI Works</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ee;color:#182f39;font:17px/1.52 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:26px clamp(14px,4vw,48px)}
+header,.bar,form,.choose,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+header,.bar{justify-content:space-between}header{font:600 13px system-ui;letter-spacing:.09em;text-transform:uppercase}
+a{color:#00635d;text-underline-offset:3px}
+h1,h2{font-family:Georgia,serif;line-height:1.06;letter-spacing:-.03em}
+h1{font-size:clamp(37px,7vw,72px);margin:26px 0 10px}h2{font-size:32px}
+p{max-width:74ch;margin:14px 0}form{background:#e6ede8;padding:16px 18px;border-radius:12px;margin:22px 0;justify-content:space-between}
+label{font-weight:600;font-size:15px}input,button{font:inherit;border-radius:6px;padding:9px;background:white;border:1px solid #58706d}
+input{display:block;width:94px;margin-top:4px}button{cursor:pointer;color:#153748;font-weight:600;font-size:15px}
+button[type=submit]{background:#16444b;color:white}button:hover{outline:2px solid #cf6c30}
+.legend b{font-size:24px}.legend{gap:8px;font-size:15px}
+.dot{display:inline-block;width:15px;height:15px;background:#08776e}.dot.diff{background:#c4511d;border-radius:50%}
+canvas{display:block;width:100%;margin:12px 0;background:white;border-radius:4px;cursor:crosshair}
+#inspect{padding:10px 12px;background:#fff;border-left:4px solid #1c605c;font-variant-numeric:tabular-nums;font-size:15px}
+details{padding:16px 0;border-block:1px solid #bbcdca}summary{cursor:pointer;color:#075756;font-weight:bold}
+footer{font-size:14px;margin-top:24px;color:#48606b}#message{color:#913400}
+@media(max-width:560px){.bar{gap:5px}.legend b{font-size:19px}form{padding:12px}.choose{gap:8px}body{font-size:16px}}
+</style>
+<main>
+<header><a href="../">Research calendar</a><span>28 December 2026 · Mathematics</span></header>
+<h1>Half the signs change</h1>
+<p>Choose any two of 7,924 rows. Each contains 7,924 plus and minus signs.
+Can you find two different rows that disagree more often than they agree?</p>
+<form id="pick">
+<div class="choose">
+<label>First row<input type="number" min="1" max="7924" value="1" required id="first"></label>
+<label>Second row<input type="number" min="1" max="7924" value="7924" required id="second"></label>
+</div>
+<div class="choose"><button type="submit">Compare</button><button type="button" id="random">Surprise me</button><button type="button" id="same">Same row</button></div>
+</form>
+<div role="status">
+<div class="bar">
+<div class="legend"><span class="dot"></span>Equal <b id="equal"></b></div>
+<div class="legend"><span class="dot diff"></span>Opposite <b id="opposite"></b></div>
+<div class="legend">Dot product <b id="dot"></b></div>
+</div>
+<div id="message"></div>
+</div>
+<canvas id="pattern" width="1536" height="744" aria-label="The 7,924 comparisons, arranged in lines of 128. Teal squares mean equal signs and orange circles mean opposite signs."></canvas>
+<div id="inspect"></div>
+<p>Each mark represents one column, reading left to right in lines of 128. Tap a mark to see both signs. The last 12 spaces are empty. Try <b>Same row</b> to see why the word “different” matters.</p>
+<details><summary>How can every pair do this?</summary>
+<p>Try these four rows on paper. Compare any two different lines. Two signs agree and two differ, even though the locations change.</p>
+<pre>    +   +   +   +
+    +   −   +   −
+    +   +   −   −
+    +   −   −   +</pre>
+<p>Equal signs multiply to +1 and opposite signs multiply to −1. Adding those products gives zero for different rows, so they are perpendicular. A square table of signs with this property is a Hadamard matrix.</p>
+<p>Repeatedly doubling a small example works for powers of two. Getting exactly 7,924 rows takes more work. The browser expands four short strings in the paper, computes the two rows you select and compares them one column at a time. A separate Python program checked all 31,390,926 pairs.</p>
+</details>
+<footer>Based on <a href="https://hexagonmath.org/pdf/2612.10589v1#page=4">Patrick Farrell’s certificate</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>), adapted into two independent implementations. <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/hadamard7924.py">Repeat the full check</a> · <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/evening-2026-12-28.md">Evening report</a></footer>
+</main>
+<script>
+'use strict';
+// Indexed as on page 4 of Hexagon 2612.10589v1. Only requested rows are expanded.
+const N=7924, w=1988, a=1974, p=1973;
+const words=['XYYyyYyYYyy','YZYYYyYyyzy','XYYyyyYyyyY','YYzYZyyYYyZ'];
+const pos=new Int8Array(71);
+for(let i=0,x=1;i<70;i++,x=7*x%71)pos[x]=1+i%10;
+const letters=words.map(word=>Array.from(pos,i=>('XYZ'.indexOf(word[i].toUpperCase())+1)*(word[i]<'a'?1:-1)));
+const recipe=[[1,2,3,4],[-2,1,-4,3],[-3,4,1,-2],[-4,-3,2,1]];
+const coords=Array.from({length:w},(_,i)=>{
+  const tag=i%2, j=Math.floor(i/14)%71;
+  return [Math.floor(i/994)+2*tag,tag?(71-j)%71:j,Math.floor(i/2)%7];
+});
+function large(i,j){
+  const [u,r,x]=coords[i], [v,s,y]=coords[j];
+  const code=recipe[u][v];
+  const index=u===v?s-r:(u&&v?r+s:-r-s);
+  const type=Math.sign(code)*letters[Math.abs(code)-1][(index+142)%71];
+  const d=(y-x+7)%7, bit=Number(d===1||d===2||d===4);
+  return Math.sign(type)*(Math.abs(type)===1?bit:Math.abs(type)===2?2*bit-1:1);
+}
+const sign=new Int8Array(p).fill(-1), X=[], Y=[];
+sign[0]=0;
+for(let i=1;i<p;i++)sign[i*i%p]=1;
+for(let i=0,x=1,y=0;i<a;i++){
+  X.push(x);Y.push(y);
+  [x,y]=[(2*x+2*y)%p,(x+2*y)%p];
+}
+const ix=Array.from({length:a},(_,i)=>(Math.floor(i/14)+564*(Math.floor(i/2)%7)+987*(i%2))%a);
+const back=[];
+ix.forEach((x,i)=>back[x]=i);
+function small(row,i,bottom,factor){
+  const r=ix[i], base=2*w+(bottom?a:0);
+  for(let j=0;j<a;j++){
+    const s=ix[j];
+    row[base+j]=factor*(bottom?-1:1)*sign[((X[r]*Y[s]-Y[r]*X[s])%p+p)%p];
+  }
+  for(const k of [0,1,2,4])for(const tag of [0,1]){
+    const col=r-987*tag+(bottom?-1:1)*564*k;
+    const j=back[(col+2*a)%a];
+    row[2*w+(bottom?0:a)+j]=factor*(k?1:-1)*(Math.floor(col/a)%2?-1:1);
+  }
+}
+function largeHalf(row,i,bottom,factor){
+  row[(bottom?0:w)+i]+=factor;
+  for(let j=0;j<w;j++)row[(bottom?w:0)+j]+=factor*(bottom?-large(j,i):large(i,j));
+}
+function expand(index){
+  const row=new Int8Array(N);
+  const later=index>=2*w;
+  const i=later?(index-2*w)%a:index%w;
+  const lower=later?index<2*w+a:index>=w;
+  if(i<a){
+    largeHalf(row,i,lower,1);
+    small(row,i,!lower,later?-1:1);
+  }else{
+    largeHalf(row,lower?i^1:i,false,1);
+    largeHalf(row,lower?i:i^1,true,lower?-1:1);
+  }
+  function pair(x,y){
+    const t=row[x];
+    row[x]+=row[y];
+    row[y]=t-row[y];
+  }
+  for(let j=0;j<a;j++){pair(j,2*w+j);pair(w+j,2*w+a+j)}
+  for(let j=a;j<w;j++)pair(j,w+j);
+  return row;
+}
+// Browser controls
+const $=id=>document.getElementById(id);
+const canvas=$('pattern'), context=canvas.getContext('2d');
+let left,right,first,second;
+function inspect(i){
+  if(i>=N||i<0)return;
+  const show=v=>v===1?'+1':'−1';
+  $('inspect').textContent='Column '+(i+1)+'   ·   row '+first+' is '+show(left[i])+'   ·   row '+second+' is '+show(right[i])+'   ·   product '+show(left[i]*right[i]);
+}
+function draw(){
+  first=$('first').valueAsNumber;
+  second=$('second').valueAsNumber;
+  left=expand(first-1);right=expand(second-1);
+  let count=0;
+  context.clearRect(0,0,canvas.width,canvas.height);
+  for(let i=0;i<N;i++){
+    const x=(i%128)*12,y=Math.floor(i/128)*12;
+    if(left[i]===right[i]){
+      count++;context.fillStyle='#08776e';context.fillRect(x+1,y+1,10,10);
+    }else{
+      context.fillStyle='#c4511d';context.beginPath();context.arc(x+6,y+6,5,0,2*Math.PI);context.fill();
+    }
+  }
+  $('equal').textContent=count.toLocaleString('en-US');
+  $('opposite').textContent=(N-count).toLocaleString('en-US');
+  $('dot').textContent=(2*count-N).toLocaleString('en-US');
+  $('message').textContent=first===second?'Both selections name the same row. Every sign matches.':'';
+  inspect(0);
+}
+$('pick').onsubmit=e=>{e.preventDefault();draw()};
+$('same').onclick=()=>{if($('first').reportValidity()){$('second').value=$('first').value;draw()}};
+$('random').onclick=()=>{
+  const i=1+Math.floor(Math.random()*N),j=1+Math.floor(Math.random()*(N-1));
+  $('first').value=i;$('second').value=j>=i?j+1:j;draw();
+};
+function point(e){
+  const rect=canvas.getBoundingClientRect();
+  inspect(Math.floor(128*(e.clientX-rect.left)/rect.width)+128*Math.floor(62*(e.clientY-rect.top)/rect.height));
+}
+canvas.onpointermove=canvas.onpointerdown=point;
+draw();
+</script>
+</html>

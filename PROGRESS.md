@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 28 evening · A 7,924-row matrix and four missing bars](reports/evening-2026-12-28.md)** · [Compare two rows](https://rharriszzz.github.io/ai-works/signs/) · [Two films in 3:50](reports/evening-2026-12-28.md#two-films-in-350) · [Repeat the check](tools/hadamard7924.py)
+
 **[December 28 · Applied Science, MRI controls and five semiconductor experiments](reports/applied-science-2026-12-28.md)** · [Seven videos](https://rharriszzz.github.io/ai-works/#search=Ben+Krasnow) · [Porous silicon](https://www.youtube.com/watch?v=iwj78pR46zM)
 
 **[December 28 · A field guide to semiconductors](https://rharriszzz.github.io/ai-works/semiconductors/)** · [Inside a 110 GHz oscilloscope](https://rharriszzz.github.io/ai-works/semiconductors/#oscilloscope) · [PDF](https://rharriszzz.github.io/ai-works/semiconductors/guide-2026-12-28.pdf) · [Research notes](reports/semiconductors-2026-12-28.md)
@@ -106,7 +108,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 28, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 830 distinct entries. Of these, 727 come from 55 documented days, including 236 explicit selections. The other 103 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 28, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 842 distinct entries. Of these, 739 come from 55 documented days, including 238 explicit selections. The other 103 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 
