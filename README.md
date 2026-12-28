@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 28 · A disputed bar in a Riemann proof note and a turn around a triangle](reports/midday-2026-12-28.md)** · [Turn the triangle](https://rharriszzz.github.io/ai-works/cycles/) · [Two videos in 12:43](reports/midday-2026-12-28.md#two-videos-in-1243)
+
 **[December 27 late · Where Alpöge’s proof turns up next and a better hexagon](reports/late-2026-12-27.md)** · [Try six points](https://rharriszzz.github.io/ai-works/six/) · [The Riemann finale at 1:19:56](https://www.youtube.com/watch?v=VlRx5INrRS8&t=4796s) · [Two videos in 15:38](reports/late-2026-12-27.md#two-videos-in-1538)
 
 **[December 27 evening · Three beeps in two million moves and a new claim about simple zeros](reports/evening-2026-12-27.md)** · [Step through the machine](https://rharriszzz.github.io/ai-works/beeps/) · [Two videos in 18:32](reports/evening-2026-12-27.md#two-videos-in-1832)

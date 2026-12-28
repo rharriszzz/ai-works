@@ -2632,6 +2632,41 @@
         "pouly-cubic": "The larger exponent in tonight’s new result has additional hypotheses.",
         "hear-surface": "The new stability paper concerns richer local measurements."
       }
+    },
+    {
+      "date": "2026-12-28",
+      "title": "A disputed bar in a Riemann proof note and a turn around a triangle",
+      "path": "reports/midday-2026-12-28.md",
+      "recommendations": [
+        "Kz-PdPkVXdM",
+        "W9f1h89iTg0",
+        "gvOTlAFORvo",
+        "unCvDGRvFUo",
+        "Yb04023PWWw",
+        "sBrQPAXOAMo"
+      ],
+      "route": [
+        "Kz-PdPkVXdM",
+        "W9f1h89iTg0"
+      ],
+      "updates": [
+        "rh-proof-atlas",
+        "cycle-formula",
+        "primitive-word",
+        "kpz-chain",
+        "flt-speedrun",
+        "heptagon-56"
+      ],
+      "references": [
+        "bsd-full-checks",
+        "seam-graph",
+        "1vd59JKbpfA"
+      ],
+      "notes": {
+        "bsd-full-checks": "MIT still reports 70 passes from 88 checks.",
+        "seam-graph": "Compare yesterday’s cycle formula with the new example from He and Jian.",
+        "1vd59JKbpfA": "The next episode, Evals, appeared this morning."
+      }
     }
   ],
   "items": {
@@ -7786,7 +7821,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Entry 85 lowered checking cost to 269,872,981,980 instructions. Entry 84 lowered the source count to 565,441 tokens. Both byte records held.",
+      "summary": "Rudy Alvarez’s entry 86 brought the source down to 562,430 tokens. Entry 85 still holds the checking record of 269,872,981,980 instructions. Both byte records held.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7811,7 +7846,8 @@
         "December 27 midnight · Compared published releases 15 for cost, 34 for tokens, 37 above Mathlib and 34 from the axioms. The official cost differs slightly from the pull request title. I did not rerun the proof.",
         "December 27 afternoon · Checked the official releases. Entry 77 by imyesung credits GPT-6.3 Astra and Claude Fable 5.2. The 574,228-token submission was still awaiting a published verdict at 2:18 p.m. Eastern.",
         "December 27 evening · Matched records 37–39 to the published token board. The decrease since 575,328 is 6,843 tokens. I did not rerun the Fermat proof.",
-        "December 27 late · Compared releases 17 and 18 for checking cost and 40 for tokens with the published scores. The three releases appeared on December 28 UTC. No local replay."
+        "December 27 late · Compared releases 17 and 18 for checking cost and 40 for tokens with the published scores. The three releases appeared on December 28 UTC. No local replay.",
+        "December 28 · Release 41 removes 3,011 tokens, a drop of 0.53%. The next qualifying score is at most 559,617 tokens. I checked the official scores and release, without a local replay."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -7873,7 +7909,9 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0039",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0017",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0040",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0018"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0018",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0041",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/98"
       ]
     },
     "eto-bsd": {
@@ -8486,7 +8524,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "24 approvals cover 18 units. One has three approvals and four have two. The assignment file lists 154 people and 114 units.",
+      "summary": "30 approvals cover 21 units. A separate report questions the overlines in Lemma 3 of the Gram determinant note. They are visible in the PDF from before the report. The register still flags the question.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8500,7 +8538,8 @@
         "December 26. The Hecke operators unit received its first approval. A second reader of the matrix norm unit identified reversed index sets in a remark. The note was corrected.",
         "December 26 afternoon. Juan Ferrera supplied a second review of zero symmetry. Jehad Al Jaraden checked the idempotent matrix argument in the note, taking several inputs as given.",
         "December 27 afternoon · Weida Liu supplied the two new reviews. I counted the accepted records and checked the assignment file. These are reviews of individual arguments in the shorter proof.",
-        "December 27 evening · I counted the 24 review records through issue 27. The correction in issue 24 concerns the comment after Lemma 2. I checked version 1.1."
+        "December 27 evening · I counted the 24 review records through issue 27. The correction in issue 24 concerns the comment after Lemma 2. I checked version 1.1.",
+        "December 28 · I counted 31 reviews and compared the rendered second page before and after issue 30 with the Lean source. The files match byte for byte. The overlines disappear in the extracted text. The assignment file now lists 175 people on 116 units."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
@@ -8532,7 +8571,11 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/25",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/26",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/27",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/main/docs/notes/Lib.General.LinearAlgebra.MatrixNormBounds.pdf"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/blob/main/docs/notes/Lib.General.LinearAlgebra.MatrixNormBounds.pdf",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/30",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/30#issuecomment-8152483631",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/34",
+        "https://raw.githubusercontent.com/ahmadhassant/riemann-proof-atlas/00c4882032fe70d9cca4f6b256af35a9bb277c12/docs/notes/Lib.General.LinearAlgebra.GramDeterminant.pdf#page=2"
       ]
     },
     "factorial-families": {
@@ -10687,12 +10730,14 @@
       "published": "2026-12-27",
       "dateLabel": "Hexagon date",
       "evidence": [
-        "I summed seven primary ledgers and found 49,626 rows and 47,531,475,220 recorded steps. The other 166 rows use an alternative encoding. I did not replay the certificates. The team reports partial Lean coverage and no human proof check."
+        "I summed seven primary ledgers and found 49,626 rows and 47,531,475,220 recorded steps. The other 166 rows use an alternative encoding. I did not replay the certificates. The team reports partial Lean coverage and no human proof check.",
+        "December 28 · Version 2 keeps the proposed guarantee at 56 and adds detail on cross-checking some of the two-sided cases. The authors still report partial coverage for the smaller one-sided cases."
       ],
       "related": [
         "https://hexagonmath.org/2612.09275v1",
         "https://github.com/macklpgr/convex-heptagon-56",
-        "https://hexagonmath.org/2612.08767v1"
+        "https://hexagonmath.org/2612.08767v1",
+        "https://hexagonmath.org/2612.09518v2"
       ]
     },
     "pouly-52": {
@@ -10984,6 +11029,64 @@
       ],
       "related": [
         "https://doi.org/10.5281/zenodo.25114959"
+      ]
+    },
+    "cycle-formula": {
+      "title": "What changes when you close a triangle?",
+      "creator": "Kun He and Wenjie Jian",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In an extension of OpenAI’s arithmetic Riemann–Roch formula, three links with fixed energies can give any value from −2 to 2 at zero width. The deciding quantity is the net angle round the loop.",
+      "url": "https://hexagonmath.org/2612.10119v1",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I compared page 22 with 8,640 direct determinants. This checks the example only. The authors report AI-assisted self-review and rely on earlier arithmetic inputs. See also Liu and Liu’s related work."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.10119v1#page=22",
+        "https://hexagonmath.org/2612.09483v1"
+      ]
+    },
+    "primitive-word": {
+      "title": "Can a grammar describe all the words that never repeat a whole block?",
+      "creator": "Ryuya Hora",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "ABAB is two copies of AB. ABABA has a two-letter rhythm but cannot be divided into identical shorter blocks. Hora reports a proof that no context-free grammar generates exactly the primitive words on a finite alphabet with at least two letters.",
+      "url": "https://hexagonmath.org/2612.10507v1",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Hora credits Codex with most of the mathematics and the Lean files. He checked the statement. I inspected the target in the archive and tested small binary examples. I did not rebuild the proof."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.10507v1"
+      ]
+    },
+    "kpz-chain": {
+      "title": "How fast does a disturbance spread down a quantum spin chain?",
+      "creator": "Shuaifan Cao, Xinyang Yu and Xiaopeng Li",
+      "categories": [
+        "science",
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "For the zero-field isotropic spin-½ Heisenberg chain the authors claim the KPZ exponent 3/2 from microscopic dynamics. The root-mean-square distance has exponent 2/3. Ordinary diffusion gives 1/2.",
+      "url": "https://hexagonmath.org/2612.10412v1",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The statement takes the thermodynamic limit first. The exponent alone leaves the full shape open. The authors describe Gemini and Codex assistance and partial human review. I did not verify the proof."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.10412v1"
       ]
     }
   },

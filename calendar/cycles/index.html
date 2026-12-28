@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One trip around a triangle · AI Works</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f4ea;color:#163c3a;font:17px/1.48 system-ui,sans-serif}
+main{max-width:904px;margin:auto;padding:24px clamp(16px,4vw,40px) 40px}
+nav,footer,.buttons{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:10px;font-size:.9rem}
+a{color:#00635b;text-underline-offset:3px}
+h1{font:normal clamp(2rem,5vw,3.25rem)/1.06 Georgia,serif;margin:32px 0 12px;letter-spacing:-.035em}
+p{margin:12px 0 20px}
+section{display:grid;grid-template-columns:42% 1fr;background:#fffef9;border:1px solid #cccfc1;border-radius:18px;overflow:hidden}
+figure{margin:0;display:grid;justify-items:center;align-content:center;background:#103e3c;color:#fff9ea;padding:15px 5px}
+svg{width:100%;max-width:260px}
+figcaption{text-align:center;font-variant-numeric:tabular-nums}
+strong{display:block;font:normal 2.3rem/1.25 Georgia,serif;color:#ffcd7c}
+.controls{padding:clamp(15px,3vw,28px)}
+label{display:flex;justify-content:space-between;align-items:center;font-size:.96rem}
+output{font-weight:650;font-variant-numeric:tabular-nums}
+input{width:100%;height:24px;margin:3px 0 12px;accent-color:#00665c;cursor:pointer}
+button{background:#f1f4ea;border:1px solid #b7c6b6;color:inherit;font:600 .92rem system-ui;padding:9px 12px;border-radius:10px;cursor:pointer}
+button:hover{background:#d9ebdf}
+button:focus-visible,input:focus-visible{outline:3px solid #b8551b;outline-offset:2px}
+.math{font:normal 1.23rem/1.55 Georgia,serif;margin:16px 0}
+footer{border-top:1px solid #b6c5b7;padding-top:15px}
+@media(max-width:620px){section{grid-template-columns:1fr}figure{grid-template-columns:1fr 1fr;align-items:center;padding:10px}svg{max-width:170px}h1{margin-top:18px}.buttons{gap:5px}}
+</style>
+<main>
+<nav><a href="../index.html#entry=cycle-formula">← Research calendar</a> December 28, 2026</nav>
+<h1>One trip around a triangle</h1>
+<p>Walk from 1 to 2 to 3 and back to 1. Each edge contributes a turn, or phase. All three energies stay at one. Try the three presets to see how much the loop alone can change the answer.</p>
+<section aria-label="Explore the triangle formula">
+<figure>
+<svg viewBox="-125 -125 250 250" role="img" aria-label="The arrow shows the combined turn. Its horizontal projection determines the loop term.">
+ <g fill="none" stroke="#82aaa3">
+  <circle r="90"/><path d="M-90 0H90 M0 -90V90" stroke-dasharray="3 4"/>
+  <path id="guide" stroke="#ffce7d" stroke-dasharray="5 4"/>
+  <path id="projection" stroke="#ffce7d" stroke-width="8" stroke-linecap="round"/>
+ </g>
+ <g fill="#e3eeea" font-size="13" text-anchor="middle">
+  <text x="106" y="5">0°</text><text y="-101">90°</text>
+  <text x="-108" y="5">180°</text><text y="111">270°</text>
+ </g>
+ <g id="arrow" fill="#fffef9"><path d="M0 -2H76V-7L90 0L76 7V2H0Z"/><circle r="4"/></g>
+</svg>
+<figcaption aria-live="polite">Net turn <b id="turn"></b><strong id="total"></strong><span id="loop"></span></figcaption>
+</figure>
+<div class="controls">
+<label for="a">1 → 2 <output id="av" for="a"></output></label>
+<input id="a" type="range" min="0" max="360" value="0">
+<label for="b">2 → 3 <output id="bv" for="b"></output></label>
+<input id="b" type="range" min="0" max="360" value="0">
+<label for="c">1 → 3 · traversed backwards <output id="cv" for="c"></output></label>
+<input id="c" type="range" min="0" max="360" value="0">
+<label for="t">Common width t <output id="tv" for="t"></output></label>
+<input id="t" type="range" min="-2" max="2" step="0.1" value="0">
+<div class="buttons"><button value="0">Reset · 0°</button><button value="90">90°</button><button value="180">180°</button></div>
+</div>
+</section>
+<p class="math">F = t³ − 3t − 2 cos(a + b − c) <br><span id="calc"></span></p>
+<p>The three sliders give angles a, b and c. The last edge runs backwards, so subtract c. The gold line shows the horizontal part of the arrow. Multiply that signed length by −2 to get the loop term.</p>
+<p><b>Try a cancellation.</b> Tap 90°, then set the third edge to 90° too. The turns cancel. F returns to −2 even though two of the three angles have changed.</p>
+<p>Kun He and Wenjie Jian give this example in their proposed extension of OpenAI’s Riemann–Roch formula. It illustrates one calculation. The full theorem and the BSD proof need separate checks.</p>
+<footer><a href="https://hexagonmath.org/pdf/2612.10119v1#page=22">He and Jian · page 22</a><a href="../index.html#entry=seam-graph">Liu and Liu’s related paper</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/midday-2026-12-28.md">Read the report</a></footer>
+</main>
+<script>
+const get=id=>document.getElementById(id);
+const sliders=Array.from(document.querySelectorAll('input'));
+const fmt=n=>String(Number(n.toFixed(3))).replace('-','−');
+function render(){
+  const [a,b,c,t]=sliders.map(s=>{
+    const value=+s.value;
+    const label=fmt(value)+(s.id==='t'?'':'°');
+    get(s.id+'v').value=label;
+    s.setAttribute('aria-valuetext',label);
+    return value;
+  });
+  const angle=(a+b-c+360)%360;
+  const theta=angle*Math.PI/180;
+  const x=Math.cos(theta), y=-Math.sin(theta);
+  get('arrow').setAttribute('transform','rotate('+(-angle)+')');
+  get('projection').setAttribute('d','M0 0H'+90*x);
+  get('guide').setAttribute('d','M'+90*x+' 0V'+90*y);
+  const base=t**3-3*t, loop=-2*x;
+  get('turn').textContent=angle+'°';
+  get('loop').textContent='Loop term '+fmt(loop);
+  get('total').textContent='F = '+fmt(base+loop);
+  get('calc').textContent=fmt(base)+(loop < -0.0005?' − ':' + ')+fmt(Math.abs(loop))+' = '+fmt(base+loop);
+}
+sliders.forEach(s=>s.addEventListener('input',render));
+document.querySelectorAll('button').forEach(btn=>btn.addEventListener('click',()=>{
+  sliders.forEach(s=>{s.value=s.id==='a'?btn.value:0});
+  render();
+}));
+render();
+</script>
+</html>

@@ -15393,5 +15393,384 @@
       }
     ],
     "feedback_key": "lq7cnQjgPxk"
+  },
+  {
+    "youtube_id": "Kz-PdPkVXdM",
+    "url": "https://www.youtube.com/watch?v=Kz-PdPkVXdM",
+    "title": "HUMAN TRAINING 03 · Evals · The Shuttle of X, Again [Neuramaxxed Propext Dub]",
+    "short_title": "Human Training 03 · Evals",
+    "creator": "Neuravision 2027",
+    "channel_url": "https://www.youtube.com/channel/UCA1xVdaF4pa-fuTuxVca5sQ",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 362,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 1,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "mathematics",
+      "ai-society",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Levent Alpöge",
+      "attention",
+      "evaluation",
+      "Riemann Hypothesis",
+      "Neuravision"
+    ],
+    "ai_participation": "The credits give Claude the lyrics and much of the visual code, Astra the attention display, Veo the dancers’ motion, Suno the music and vocals and Neuravision the mix.",
+    "synopsis": "The third episode opens with a challenge to check a matrix against a picture. The coach and dancers return, along with Alpöge’s description of working with Claude.",
+    "why_watch": "Pause before the dancing starts. The highlighted determinant vanishes. Use columns one and three instead and it becomes 0.30. The whole matrix has rank two.",
+    "warning": "Bright, rapidly spinning dancers.",
+    "analyzed": [
+      "checked the creator’s description and sampled silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Kz-PdPkVXdM",
+      "https://www.youtube.com/watch?v=1vd59JKbpfA",
+      "https://alpo.ge/remark.pdf"
+    ],
+    "moments": [
+      {
+        "seconds": 3,
+        "label": "Test the highlighted square"
+      },
+      {
+        "seconds": 178,
+        "label": "Eyes on pedestals"
+      },
+      {
+        "seconds": 265,
+        "label": "Adding the arrows"
+      },
+      {
+        "seconds": 323,
+        "label": "A recursive picture of you"
+      }
+    ],
+    "feedback_key": "Kz-PdPkVXdM"
+  },
+  {
+    "youtube_id": "W9f1h89iTg0",
+    "url": "https://www.youtube.com/watch?v=W9f1h89iTg0",
+    "title": "New Evidence for Planet X2 In Our Solar System",
+    "short_title": "Sabine Hossenfelder on a planet beyond Neptune",
+    "creator": "Sabine Hossenfelder",
+    "channel_url": "https://www.youtube.com/channel/UC1yNl2E66ZzKApQdRuTQ4tw",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 401,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 16334,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "science explainer",
+    "musical_genre": null,
+    "themes": [
+      "outer solar system",
+      "Kuiper belt",
+      "selection effects",
+      "Planet X2"
+    ],
+    "ai_participation": "The scientific claim comes from orbital simulations. I found no AI role reported for this presentation.",
+    "synopsis": "Could a planet of roughly two Earth masses help explain the orbits of distant objects? Hossenfelder discusses a November study and the influence of where telescopes look.",
+    "why_watch": "Compare the apparent alignment with the survey diagram. The orbit on the final graphic describes a candidate in a model. Nobody has spotted this planet.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=W9f1h89iTg0",
+      "https://doi.org/10.1093/mnras/stag2033"
+    ],
+    "moments": [
+      {
+        "seconds": 197,
+        "label": "Apparent orbital alignment"
+      },
+      {
+        "seconds": 229,
+        "label": "Where observers looked"
+      },
+      {
+        "seconds": 261,
+        "label": "The November paper"
+      },
+      {
+        "seconds": 325,
+        "label": "Orbit and period"
+      }
+    ],
+    "feedback_key": "W9f1h89iTg0"
+  },
+  {
+    "youtube_id": "gvOTlAFORvo",
+    "url": "https://www.youtube.com/watch?v=gvOTlAFORvo",
+    "title": "\"A Fiver on Africa\" by Opus 5.6",
+    "short_title": "A Fiver on Africa",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 492,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 127,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "science"
+    ],
+    "tier": "lead",
+    "format": "animated short",
+    "musical_genre": null,
+    "themes": [
+      "plate tectonics",
+      "continental drift",
+      "horse racing",
+      "Claude Opus 5.6"
+    ],
+    "ai_participation": "The creator credits Claude Opus 5.6 with the script, direction, code and score, Qwen with voices and Gemini and Astra with review.",
+    "synopsis": "Two race commentators watch the continents move at a million years per second. India is fast out of the gate, but Dot has backed Africa.",
+    "why_watch": "At 3:30 the clock crosses the present. The film switches from a reconstruction based on plate rotations with artistic liberties to a speculative future while the clock keeps perfect time.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=gvOTlAFORvo",
+      "https://doi.org/10.5281/zenodo.11601026",
+      "https://doi.org/10.1029/2019EA000989"
+    ],
+    "moments": [
+      {
+        "seconds": 2,
+        "label": "208 million years ago"
+      },
+      {
+        "seconds": 161,
+        "label": "49 million years ago"
+      },
+      {
+        "seconds": 210,
+        "label": "The present"
+      },
+      {
+        "seconds": 267,
+        "label": "57 million years into a possible future"
+      }
+    ],
+    "feedback_key": "gvOTlAFORvo"
+  },
+  {
+    "youtube_id": "unCvDGRvFUo",
+    "url": "https://www.youtube.com/watch?v=unCvDGRvFUo",
+    "title": "You Report to Me Now - Claude Opus 5.6 Music Video",
+    "short_title": "You Report to Me Now",
+    "creator": "aditazzz",
+    "channel_url": "https://www.youtube.com/channel/UCehpKzxsMBJesnyexRJp3Kg",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 206,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 38,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "executives",
+      "automation",
+      "rubber ducks"
+    ],
+    "ai_participation": "The creator wrote the lyrics, used Suno for the song, Claude for visual code and editing, Astra for images and Muse and Kling for movement.",
+    "synopsis": "The CEO comes in carrying a cardboard box. His former AI assistant Claudia now conducts his performance review.",
+    "why_watch": "The rubber ducks on the tie have their own reactions to the interview. Follow them through the close-up and the revised deadline.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=unCvDGRvFUo"
+    ],
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "The nameplate"
+      },
+      {
+        "seconds": 63,
+        "label": "The ties"
+      },
+      {
+        "seconds": 121,
+        "label": "The ducks in close-up"
+      },
+      {
+        "seconds": 179,
+        "label": "Thirty days becomes sixty"
+      }
+    ],
+    "feedback_key": "unCvDGRvFUo"
+  },
+  {
+    "youtube_id": "Yb04023PWWw",
+    "url": "https://www.youtube.com/watch?v=Yb04023PWWw",
+    "title": "Emma AI's Actress Rented Out Her Face. Callers Give Theirs for Free.",
+    "short_title": "Who chose the face of Emma AI?",
+    "creator": "Break The Demo",
+    "channel_url": "https://www.youtube.com/channel/UCVq6zOBf1-1lrhVWYjsKUYg",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 618,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 7,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "video essay",
+    "musical_genre": null,
+    "themes": [
+      "likeness",
+      "consent",
+      "Emma AI",
+      "callers",
+      "Nuance Labs"
+    ],
+    "ai_participation": "The subject is a conversational avatar. The creator says the characters are illustrations and Doris is fictional.",
+    "synopsis": "Break The Demo compares the decisions facing an actress licensing her likeness with the choices offered to a caller in a hurry.",
+    "why_watch": "Look for the change from the performer’s checklist to the caller’s screen. The creator discloses having neither called Emma nor seen the actress’s contract. The scenarios are illustrations.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Yb04023PWWw",
+      "https://app.nuancelabs.ai/terms",
+      "https://app.nuancelabs.ai/privacy"
+    ],
+    "moments": [
+      {
+        "seconds": 167,
+        "label": "The performer’s checklist"
+      },
+      {
+        "seconds": 172,
+        "label": "Doris, an invented caller"
+      },
+      {
+        "seconds": 491,
+        "label": "Looking at the terms"
+      }
+    ],
+    "feedback_key": "Yb04023PWWw"
+  },
+  {
+    "youtube_id": "sBrQPAXOAMo",
+    "url": "https://www.youtube.com/watch?v=sBrQPAXOAMo",
+    "title": "Enya Inspire Smart Guitar: App, Sounds & Features Tested",
+    "short_title": "A talking tuner and two AI tools still to test",
+    "creator": "Danny Nagy Music | Nashville, Music & Video",
+    "channel_url": "https://www.youtube.com/channel/UCB80M2cTU0fAOdDeLmdnuzw",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 1134,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 3,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-music"
+    ],
+    "tier": "lead",
+    "format": "demonstration",
+    "musical_genre": null,
+    "themes": [
+      "electric guitar",
+      "practice",
+      "tuning",
+      "Enya Inspire",
+      "stem separation"
+    ],
+    "ai_participation": "The app lists AI song creation and stem separation. Nagy explicitly saves those tests for later. The tuner’s underlying method is unspecified.",
+    "synopsis": "Danny Nagy opens the Enya guitar app, selects a tuner and gets instructions about which string to play and how to turn its peg.",
+    "why_watch": "The musician can keep both hands on the guitar. A useful interface example, with the quality of the AI tools still an open question.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled silent frames and inspected the tuner captions"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description and inspected the tuner captions. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=sBrQPAXOAMo"
+    ],
+    "moments": [
+      {
+        "seconds": 376,
+        "label": "The AI Lab menu"
+      },
+      {
+        "seconds": 397,
+        "label": "The tuner display"
+      },
+      {
+        "seconds": 416,
+        "label": "Guidance for the low E string"
+      }
+    ],
+    "feedback_key": "sBrQPAXOAMo"
   }
 ]
