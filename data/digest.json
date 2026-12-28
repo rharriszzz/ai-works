@@ -2589,6 +2589,49 @@
         "pouly-52": "The cubic norm manuscript now claims the much larger gain 0.00001.",
         "A5dqJqYgR70": "A producer’s reaction appeared on December 26."
       }
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Where Alpöge’s proof turns up next and a better hexagon",
+      "path": "reports/late-2026-12-27.md",
+      "recommendations": [
+        "VlRx5INrRS8",
+        "P0WQfY9SH8E",
+        "cgf0pe4qVrU",
+        "lq7cnQjgPxk"
+      ],
+      "route": [
+        "P0WQfY9SH8E",
+        "cgf0pe4qVrU"
+      ],
+      "updates": [
+        "axiom-families",
+        "axiom-higher",
+        "adjoint-twist",
+        "mazur-tower",
+        "erdos-1045",
+        "du-complement",
+        "hear-stability",
+        "pouly-factor",
+        "spin-boundary",
+        "flt-speedrun"
+      ],
+      "references": [
+        "shortgrh",
+        "axiom-critical",
+        "bsd-full-checks",
+        "rh-proof-atlas",
+        "pouly-cubic",
+        "hear-surface"
+      ],
+      "notes": {
+        "shortgrh": "Both new family papers use the Dirichlet result.",
+        "axiom-critical": "The family estimates use a different denominator from the earlier fixed-function estimate.",
+        "bsd-full-checks": "The posted register remained at 70 of 88.",
+        "rh-proof-atlas": "The review directory still showed 24 approvals on 18 units.",
+        "pouly-cubic": "The larger exponent in tonight’s new result has additional hypotheses.",
+        "hear-surface": "The new stability paper concerns richer local measurements."
+      }
     }
   ],
   "items": {
@@ -7743,7 +7786,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Entry 82 by Moiseis Cecconello with Claude Opus 5.6 brings the official source count down to 568,485 tokens. Both byte records and the checking cost held.",
+      "summary": "Entry 85 lowered checking cost to 269,872,981,980 instructions. Entry 84 lowered the source count to 565,441 tokens. Both byte records held.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -7767,7 +7810,8 @@
         "December 26 afternoon. The second run succeeded. The official release at 11:40 a.m. New York records 7,200,271 fewer instructions than the preliminary count. I checked release cost-0014 and the leaderboard.",
         "December 27 midnight · Compared published releases 15 for cost, 34 for tokens, 37 above Mathlib and 34 from the axioms. The official cost differs slightly from the pull request title. I did not rerun the proof.",
         "December 27 afternoon · Checked the official releases. Entry 77 by imyesung credits GPT-6.3 Astra and Claude Fable 5.2. The 574,228-token submission was still awaiting a published verdict at 2:18 p.m. Eastern.",
-        "December 27 evening · Matched records 37–39 to the published token board. The decrease since 575,328 is 6,843 tokens. I did not rerun the Fermat proof."
+        "December 27 evening · Matched records 37–39 to the published token board. The decrease since 575,328 is 6,843 tokens. I did not rerun the Fermat proof.",
+        "December 27 late · Compared releases 17 and 18 for checking cost and 40 for tokens with the published scores. The three releases appeared on December 28 UTC. No local replay."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -7826,7 +7870,10 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/51974847113",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0037",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0038",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0039"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0039",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0017",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0040",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0018"
       ]
     },
     "eto-bsd": {
@@ -10763,6 +10810,181 @@
         "I checked the assumptions and resource count. This is a theoretical result assisted by Codex. The author reports no formal verification."
       ],
       "related": []
+    },
+    "axiom-families": {
+      "title": "Alpöge’s proof at work · Counting simple zeros across families",
+      "creator": "Axiom Math · Jesse Thorner",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The new lower bounds exceed 86.688% in degree two and 81.530% in degree three across the specified families. The earlier 2.24% bound treats one fixed function at a time.",
+      "url": "https://hexagonmath.org/2612.09715v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I compared Theorem 3.2 with Sernau’s Lean statements and located its use in Lemma A.9.2. The independent Lean checks cover the input. The new analytic argument needs review."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.09715v1#page=89",
+        "https://github.com/lsernau/grh-lean/blob/72fead102f663d5c7a407964a13dc0cf9d977207/grh-compact/src/Statements.lean#L6-L12",
+        "https://math.mit.edu/~drew/shortgrh/",
+        "https://hexagonmath.org/2612.09714v1"
+      ]
+    },
+    "axiom-higher": {
+      "title": "How many simple zeros survive in higher degrees?",
+      "creator": "Axiom Math · Jesse Thorner",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A companion paper claims a positive proportion for each fixed degree from four up. At degree four, the lower bounds are 28.747331% under natural counting and 71.125424% with harmonic weights and the stated restrictions.",
+      "url": "https://hexagonmath.org/2612.09718v1",
+      "published": "2026-12-27",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Compared the columns of Theorem 1.1 and the Dirichlet zero input on page 34. No independent proof check."
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.09718v1#page=34",
+        "https://math.mit.edu/~drew/shortgrh/"
+      ]
+    },
+    "adjoint-twist": {
+      "title": "A sharper bound toward generalized Ramanujan",
+      "creator": "Axiom Math · Jesse Thorner",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A twisted adjoint result would improve the exponent bound for degrees five and above. The target is zero.",
+      "url": "https://hexagonmath.org/2612.09728v1",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Checked the two cases of Theorem 1.2 and traced the cited Artin and Dedekind inputs to the separate Alpöge, Anonymous and Claude release. The new result is a preprint."
+      ],
+      "related": [
+        "https://math.mit.edu/~drew/alpoge-anon-claude/projects/14-l-function-zeros/"
+      ]
+    },
+    "mazur-tower": {
+      "title": "Does an infinite tower eventually stop adding points?",
+      "creator": "Liam Price",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed proof of Mazur’s finite-generation conjecture says all points of an abelian variety in a particular infinite tower already occur at one finite stage.",
+      "url": "https://hexagonmath.org/2612.09802v1",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Price credits GPT-6.3 Astra with the result and manuscript and calls the proof unverified. Theorem A depends on recent work of Fan and Wan and OpenAI’s Mumford–Tate claim."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.01654v1",
+        "https://github.com/openai/math/tree/main/preprints/The-Mumford-Tate-conjecture-for-abelian-varieties-December-11-2026"
+      ]
+    },
+    "erdos-1045": {
+      "title": "Can you beat a regular hexagon? · Erdős 1045",
+      "creator": "Brian Yu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "With a fixed maximum distance, multiply all squared pairwise distances. Yu proposes a unique optimal shape for every number of points. For six, alternating corners improve the regular hexagon’s score by 31.09%.",
+      "url": "https://hexagonmath.org/2612.09875v2",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 2",
+      "evidence": [
+        "I checked the six-point example, the all-orders statement, the posted Lean build and axiom logs, and the scope of the separate Palomar run. No local Lean replay for this paper."
+      ],
+      "related": [
+        "https://github.com/spiderduckpig/erdos-1045-lean/releases/tag/all-orders-build-v1",
+        "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/52079278822"
+      ]
+    },
+    "du-complement": {
+      "title": "How much can you remove and stay connected?",
+      "creator": "Justin Du",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Du proposes that an Erdős question about removing continuum many points while keeping a nontrivial connected subset is independent of ZFC, assuming consistency.",
+      "url": "https://hexagonmath.org/2612.09957v1",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I compared Theorem 1.1, Corollary 1.2 and the earlier counterexample under the continuum hypothesis. Du reports extensive Codex work and no complete human check."
+      ],
+      "related": []
+    },
+    "hear-stability": {
+      "title": "How accurately can local waves reveal a hidden shape?",
+      "creator": "Matti Lassas, Jinpeng Lu and Lauri Oksanen",
+      "categories": [
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Tiny errors in local wave, heat or spectral data can hide comparatively large differences in the geometry. The authors give logarithmic stability and examples of exponential instability.",
+      "url": "https://hexagonmath.org/2612.09940v1",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I checked the data assumptions. The authors credit Astra and Claude Fable with proofs building on their earlier work. This mathematical inverse problem uses more data than the spectrum alone."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.06799v1"
+      ]
+    },
+    "pouly-factor": {
+      "title": "A larger exponent with a restriction on the moduli",
+      "creator": "Brice Pouly",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A new estimate allows a gain below 1/19,926 if the modulus has a factor in a specified range and the allowed classes meet a quotient condition.",
+      "url": "https://hexagonmath.org/2612.09874v1",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I compared Theorem 1.1 to the earlier fixed-class claim. The larger exponent does not cover the same set of moduli. The author reports only partial machine checks."
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.09689v1"
+      ]
+    },
+    "spin-boundary": {
+      "title": "What can a boundary tell you about a spin glass?",
+      "creator": "Yan Ru Pei",
+      "categories": [
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed test for the two-dimensional Edwards–Anderson model asks how well boundary spins predict bonds inside a smaller square.",
+      "url": "https://hexagonmath.org/2612.09780v1",
+      "published": "2026-12-28",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "This is a sufficient condition. The needed averaged estimate remains open. The manuscript is dated December 11 and the Hexagon listing appeared tonight."
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.25114959"
+      ]
     }
   },
   "undated": [

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Can you beat a regular hexagon? · AI Works</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f4ea;color:#173a38;font:17px/1.48 system-ui,sans-serif}
+main{max-width:905px;margin:auto;padding:24px clamp(14px,4vw,42px) 48px}nav,header,footer{font-size:.88rem}
+a{color:#00635b;text-underline-offset:3px}nav,header,.buttons{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.1;margin:24px 0 10px}
+h1{font-size:clamp(2.15rem,5vw,3.5rem);letter-spacing:-.04em}h2{font-size:1.63rem}p{margin:10px 0 18px}
+section{display:grid;grid-template-columns:1.1fr 1fr;background:#103b39;color:#f6f8ee;border-radius:20px;align-items:center;overflow:hidden}
+svg{display:block;width:100%;max-height:380px}aside{padding:22px 26px 24px 0}
+output{font:2.6rem Georgia,serif;display:block;color:#ffda89;font-variant-numeric:tabular-nums}
+#gain{font-weight:650;color:#ffd083}button{font:600 .9rem system-ui;padding:11px 14px;border:0;border-radius:24px;cursor:pointer;color:#183d3a;background:#e7efe7}
+button:hover,button[aria-pressed=true]{background:#ffda89}input{width:100%;accent-color:#ffcf77;margin:12px 0 17px}
+label,dt{font-size:.92rem}label{display:block;margin-top:9px}dl{margin:13px 0;border-top:1px solid #ffffff3b}
+dl div{display:flex;justify-content:space-between;gap:9px;border-bottom:1px solid #ffffff3b;padding:7px 0}dd{margin:0;font-variant-numeric:tabular-nums}
+:focus-visible{outline:3px solid #e9853e;outline-offset:4px}footer{border-top:1px solid #b1c5b9;padding-top:14px}
+@media(max-width:710px){section{display:block}svg{max-height:263px}aside{padding:0 17px 20px}output{font-size:2.2rem}button{padding:11px 12px}}
+</style>
+<main>
+<nav><a href="../index.html#entry=erdos-1045">← Research calendar</a><span>Erdős 1045 · December 27, 2026</span></nav>
+<h1>Can you beat a regular hexagon?</h1>
+<p>Put six points anywhere you like. No two may be more than two units apart. Square the distance for each of the 15 pairs and multiply the results. How high can you get?</p>
+<section>
+<svg viewBox="-160 -160 320 320" role="img" aria-label="Six points at alternating radii. Gold lines mark distances of exactly two.">
+<circle r="115" fill="none" stroke="#8faea5" stroke-dasharray="3 5"/>
+<g id="links"></g><g id="points"></g>
+</svg>
+<aside>
+<header>Product of squared distances <span id="gain"></span></header>
+<output id="score" for="spread"></output>
+<dl><div><dt>Largest distance</dt><dd id="maxdist"></dd></div><div><dt>Pairs at distance 2</dt><dd id="pairs"></dd></div></dl>
+<label for="spread">Move alternate corners in and out</label>
+<input id="spread" type="range" min="0" max="100" value="0">
+<div class="buttons"><button id="start">Regular hexagon</button><button id="end">Stretch to limit</button></div>
+</aside>
+</section>
+<p id="result"></p>
+<h2>Why does the product rise?</h2>
+<p>The dashed circle marks the starting position. Each gold line joins points two units apart. Pull three corners out by <i>a</i> and bring the opposite three in by the same amount. All three long diagonals stay exactly two. The six sides get longer. Among the remaining six pairs, three distances grow and three shrink.</p>
+<p>The squared product is <b>46,656 × [(1 − a²)(1 + 3a²)]⁶</b>. The outward corners first reach their limit when they form an equilateral triangle of side two, at <i>a</i> = 2/√3 − 1. That’s where this slider stops.</p>
+<p>The improvement is visible with six points. The harder question is what happens for every possible number of points. Brian Yu’s preprint gives regular polygons for odd numbers and a different pattern for even numbers from six onward. The figure checks one family of configurations.</p>
+<footer><a href="https://hexagonmath.org/2612.09875v2">Read Yu’s paper</a> · <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/late-2026-12-27.md">Read the late report</a></footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function measure(percent){
+  const a=percent*(2/Math.sqrt(3)-1)/100;
+  const points=Array.from({length:6},(_,i)=>{
+    const r=1+(i%2?-a:a), angle=i*Math.PI/3;
+    return [r*Math.sin(angle),-r*Math.cos(angle)];
+  });
+  const edges=[];
+  let product=1;
+  for(const [i,[x,y]] of points.entries()){
+    for(const [u,v] of points.slice(i+1)){
+      const square=(x-u)**2+(y-v)**2;
+      edges.push({x,y,u,v,square,full:Math.abs(square-4)<1e-10});
+      product*=square;
+    }
+  }
+  return {points,edges,product};
+}
+function draw(n){
+  const {points,edges,product}=measure(n);
+  $('spread').value=n;
+  $('links').innerHTML=edges.sort((a,b)=>a.full-b.full).map(({x,y,u,v,full})=>
+    '<line x1="'+115*x+'" y1="'+115*y+'" x2="'+115*u+'" y2="'+115*v+'" stroke="'+(full?'#facb78':'#6e9f96')+'" stroke-width="'+(full?2.6:1.2)+'"/>').join('');
+  $('points').innerHTML=points.map(([x,y],i)=>'<circle cx="'+115*x+'" cy="'+115*y+'" r="7" stroke="#103b39" stroke-width="2" fill="'+(i%2?'#bcecdf':'#ffcb76')+'"/>').join('');
+  $('score').textContent=product.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+  $('gain').textContent='+'+((product/46656-1)*100).toFixed(2)+'%';
+  $('maxdist').textContent=Math.sqrt(Math.max(...edges.map(e=>e.square))).toFixed(3);
+  $('pairs').textContent=edges.filter(e=>e.full).length+' of 15';
+  $('result').textContent=n===100?'Three more pairs have reached two. The product is 31.09% higher than at the start.':n===0?'Three long diagonals reach the limit. Try moving the slider to the right.':'Watch the triangle formed by the three gold points. Its sides are getting closer to two.';
+  $('start').setAttribute('aria-pressed',String(n===0));
+  $('end').setAttribute('aria-pressed',String(n===100));
+}
+$('spread').oninput=e=>draw(Number(e.target.value));
+$('start').onclick=()=>draw(0);
+$('end').onclick=()=>draw(100);
+draw(0);
+</script>
+</html>

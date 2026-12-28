@@ -15137,5 +15137,261 @@
     ],
     "moments": [],
     "feedback_key": "KAYNgH2OXHo"
+  },
+  {
+    "youtube_id": "VlRx5INrRS8",
+    "url": "https://www.youtube.com/watch?v=VlRx5INrRS8",
+    "title": "The Riemann Hypothesis: What If a Zero Had Real Part 0.501? | Part 15",
+    "short_title": "What if a zero had real part 0.501? · Riemann finale",
+    "creator": "Academic Comeback",
+    "channel_url": "https://www.youtube.com/channel/UCochODhn4wqxBCpVZHUYn9w",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 5354,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 6,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "lecture",
+    "musical_genre": null,
+    "themes": [
+      "Levent Alpöge",
+      "Dirichlet L-functions",
+      "Riemann hypothesis",
+      "Academic Comeback",
+      "Part 15"
+    ],
+    "ai_participation": "The series follows a written AI-assisted account of Alpöge’s Lean development.",
+    "synopsis": "The final episode tries to fit a hypothetical zero just to the right of the line. Nine small losses must still leave room to rule it out.",
+    "why_watch": "At 1:19:56 the total fits below 0.5005. Compare the same diagram at the beginning. This illustrates the last estimate in a long argument.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s chapter notes and sampled silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=VlRx5INrRS8",
+      "https://rh.academiccomeback.com/study/#part/15",
+      "https://github.com/academiccomeback/riemann-hypothesis-paper"
+    ],
+    "moments": [
+      {
+        "seconds": 24,
+        "label": "The proposed zero"
+      },
+      {
+        "seconds": 4298,
+        "label": "Reconstruct the factor of nine"
+      },
+      {
+        "seconds": 4736,
+        "label": "Choose the tolerance last"
+      },
+      {
+        "seconds": 4796,
+        "label": "The nine losses fit"
+      },
+      {
+        "seconds": 4895,
+        "label": "Gaps between windows"
+      }
+    ],
+    "feedback_key": "VlRx5INrRS8"
+  },
+  {
+    "youtube_id": "P0WQfY9SH8E",
+    "url": "https://www.youtube.com/watch?v=P0WQfY9SH8E",
+    "title": "Birch and Swinnerton-Dyer Conjecture Explained With Socks | OpenAI's $1 Million Math Proof",
+    "short_title": "Birch and Swinnerton-Dyer with socks and houses",
+    "creator": "Vital Currents",
+    "channel_url": "https://www.youtube.com/channel/UCaO1SSBlJbt0maP_L-5PiPg",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 678,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 1,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "explainer",
+    "musical_genre": null,
+    "themes": [
+      "BSD",
+      "rank",
+      "elliptic curves",
+      "OpenAI",
+      "rational points"
+    ],
+    "ai_participation": "Vital Currents reports using AI imagery and a synthetic voice. The film discusses OpenAI’s rank claim.",
+    "synopsis": "Count behind five curtains, then compare houses 1, 5 and 34. The film uses a game of hide-and-seek to introduce the rank of an elliptic curve.",
+    "why_watch": "The tally of 48 checks concerns the earlier rank release. Keep the later full formula and its 88 checks separate.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s chapter notes and sampled silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=P0WQfY9SH8E",
+      "https://math.mit.edu/~drew/openai-bsd/",
+      "https://math.mit.edu/~drew/full-bsd/"
+    ],
+    "moments": [
+      {
+        "seconds": 242,
+        "label": "Five curtains"
+      },
+      {
+        "seconds": 590,
+        "label": "Four steps with socks"
+      },
+      {
+        "seconds": 610,
+        "label": "Three houses and their ranks"
+      },
+      {
+        "seconds": 619,
+        "label": "When to stop looking"
+      }
+    ],
+    "feedback_key": "P0WQfY9SH8E"
+  },
+  {
+    "youtube_id": "cgf0pe4qVrU",
+    "url": "https://www.youtube.com/watch?v=cgf0pe4qVrU",
+    "title": "How Far Is 24 Trillion Miles? | 3 Body Problem Season 2 Trailer Explained",
+    "short_title": "How long until a birthday reply from Proxima Centauri?",
+    "creator": "Sphota",
+    "channel_url": "https://www.youtube.com/channel/UC6mIlxvCmCmosfwuR-htdHg",
+    "published_utc": "2026-12-28",
+    "duration_seconds": 260,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "explainer",
+    "musical_genre": null,
+    "themes": [
+      "Proxima Centauri",
+      "Alpha Centauri",
+      "light travel time",
+      "3 Body Problem"
+    ],
+    "ai_participation": "Sphota describes synthetic narration. The distances concern the real star system.",
+    "synopsis": "A trailer prompts a calculation. An eight-year-old sends a message to the nearest star beyond the Sun. How old will the child be when a reply arrives?",
+    "why_watch": "At 3:31 compare the running clock with the distance. The example assumes a light-speed signal and an immediate response.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s chapter notes and sampled silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=cgf0pe4qVrU",
+      "https://science.nasa.gov/exoplanets/what-is-a-light-year/"
+    ],
+    "moments": [
+      {
+        "seconds": 94,
+        "label": "The 4.24 light-year distance"
+      },
+      {
+        "seconds": 150,
+        "label": "A planet’s calendar"
+      },
+      {
+        "seconds": 211,
+        "label": "The birthday message"
+      }
+    ],
+    "feedback_key": "cgf0pe4qVrU"
+  },
+  {
+    "youtube_id": "lq7cnQjgPxk",
+    "url": "https://www.youtube.com/watch?v=lq7cnQjgPxk",
+    "title": "Did OpenAI Really Ban MIDI in GPT-6.3 Astra? (Live Test)",
+    "short_title": "A music producer’s test of Astra and Logic Pro",
+    "creator": "Busy Works Beats",
+    "channel_url": "https://www.youtube.com/channel/UCHzcS9Hm5dieyRWDMY-earw",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 727,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-28",
+        "views": 12446,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-music",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "demonstration",
+    "musical_genre": null,
+    "themes": [
+      "Busy Works Beats",
+      "MIDI",
+      "Logic Pro",
+      "GPT-6.3 Astra",
+      "score"
+    ],
+    "ai_participation": "Busy Works Beats reports testing Astra in a desktop session with Logic Pro.",
+    "synopsis": "A producer responds to a claim about MIDI support by showing a session, a multitrack arrangement and notation.",
+    "why_watch": "An earlier upload newly found tonight. The screen demonstration cannot establish what accounts generally support or the provenance of every file.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s chapter notes and sampled silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected visuals and description. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=lq7cnQjgPxk",
+      "https://www.youtube.com/watch?v=k0drL5IIkGw"
+    ],
+    "moments": [
+      {
+        "seconds": 24,
+        "label": "The desktop test"
+      },
+      {
+        "seconds": 180,
+        "label": "Multitrack view"
+      },
+      {
+        "seconds": 268,
+        "label": "Notation and project windows"
+      }
+    ],
+    "feedback_key": "lq7cnQjgPxk"
   }
 ]
