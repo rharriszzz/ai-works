@@ -16337,5 +16337,316 @@
       }
     ],
     "feedback_key": "rJXJPir23Gs"
+  },
+  {
+    "youtube_id": "wt6z7ppviBw",
+    "url": "https://www.youtube.com/watch?v=wt6z7ppviBw",
+    "title": "\"The Fire Has Shoulders\" by Astra 6.3",
+    "short_title": "The Fire Has Shoulders",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 45,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 137,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "animated short",
+    "musical_genre": null,
+    "themes": [
+      "Astra",
+      "fire",
+      "animal chase",
+      "stripes",
+      "code animation"
+    ],
+    "ai_participation": "The channel credits GPT-6.3 Astra with writing, direction, code, animation and sound design. Gemini 4 Neon is credited with checking the mix.",
+    "synopsis": "A striped piglet runs through a burning forest. The flames acquire stripes too, and a face.",
+    "why_watch": "Follow the stripes through the chase. The switch to a blue underwater view makes the heat above seem even more intense.",
+    "warning": null,
+    "analyzed": [
+      "checked the description and sampled 9 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator’s description only. No listening or independent audit of production methods.",
+    "sources": [
+      "https://www.youtube.com/watch?v=wt6z7ppviBw"
+    ],
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "Stripes along the back"
+      },
+      {
+        "seconds": 15,
+        "label": "A face in the blaze"
+      },
+      {
+        "seconds": 35,
+        "label": "Underwater"
+      }
+    ],
+    "feedback_key": "wt6z7ppviBw"
+  },
+  {
+    "youtube_id": "8aVm6yS70ug",
+    "url": "https://www.youtube.com/watch?v=8aVm6yS70ug",
+    "title": "Ivory Tower [Music Video]",
+    "short_title": "Ivory Tower",
+    "creator": "Sabine Hossenfelder [Music Videos]",
+    "channel_url": "https://www.youtube.com/channel/UCPtRwW9i43BXbCRQa7BJaiA",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 213,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 597,
+        "likes": 91,
+        "comments": 24
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-music",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "satirical music video",
+    "musical_genre": null,
+    "themes": [
+      "academic ambition",
+      "voice cloning",
+      "Suno",
+      "Claude",
+      "Blender",
+      "ChatGPT",
+      "Anima"
+    ],
+    "ai_participation": "Hossenfelder credits herself with words, music and direction. The end card lists a clone of her voice, Suno for arrangement and mix, ChatGPT, Blender and Anima for visuals, and Claude for animation and editing.",
+    "synopsis": "A satire of academic life sets a struggle for status inside a fantastically tall university.",
+    "why_watch": "Compare a party hat among stacks of paper with a professor towering over the battlements. The end card divides the credits by task.",
+    "warning": null,
+    "analyzed": [
+      "checked the description and sampled 10 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator’s description only. No listening or independent audit of production methods.",
+    "sources": [
+      "https://www.youtube.com/watch?v=8aVm6yS70ug"
+    ],
+    "moments": [
+      {
+        "seconds": 23,
+        "label": "A pair of portraits"
+      },
+      {
+        "seconds": 69,
+        "label": "Party hat and papers"
+      },
+      {
+        "seconds": 115,
+        "label": "Above the clouds"
+      },
+      {
+        "seconds": 207,
+        "label": "Production credits"
+      }
+    ],
+    "feedback_key": "8aVm6yS70ug"
+  },
+  {
+    "youtube_id": "atiRsVO3Xy8",
+    "url": "https://www.youtube.com/watch?v=atiRsVO3Xy8",
+    "title": "Was This You? (Your AI Agents Are Living Your Life)",
+    "short_title": "Was This You?",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 185,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 4,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "satirical music video",
+    "musical_genre": null,
+    "themes": [
+      "AI agents",
+      "identity",
+      "notifications",
+      "automation",
+      "satire"
+    ],
+    "ai_participation": "The creator describes a generated character using Qwen Image 2.1 and FastH3 video.",
+    "synopsis": "An account alert narrates a growing crowd of software agents acting in one person’s name.",
+    "why_watch": "Track the active sessions and the map, then watch the ordinary request to prove you are human.",
+    "warning": null,
+    "analyzed": [
+      "checked the description and sampled 10 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator’s description only. No listening or independent audit of production methods.",
+    "sources": [
+      "https://www.youtube.com/watch?v=atiRsVO3Xy8"
+    ],
+    "moments": [
+      {
+        "seconds": 40,
+        "label": "A copy walks away"
+      },
+      {
+        "seconds": 100,
+        "label": "Crowded map"
+      },
+      {
+        "seconds": 140,
+        "label": "Verification box"
+      },
+      {
+        "seconds": 160,
+        "label": "Session count jumps"
+      }
+    ],
+    "feedback_key": "atiRsVO3Xy8"
+  },
+  {
+    "youtube_id": "YhCgvvIt9Ac",
+    "url": "https://www.youtube.com/watch?v=YhCgvvIt9Ac",
+    "title": "Where Can I Buy Claudia's Hair Clip? ⭐ - #Claudia #AI #Slopcore",
+    "short_title": "Where Can I Buy Claudia’s Hair Clip?",
+    "creator": "Quick-Eyed Sky",
+    "channel_url": "https://www.youtube.com/channel/UCkYi6dzJ5emaY0tPGat3k9Q",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 67,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "satirical short",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "orange star",
+      "advertising",
+      "identity"
+    ],
+    "ai_participation": "The channel identifies the Claudia series as AI work. Tools for this particular upload are unverified.",
+    "synopsis": "An orange star gets a luxury advertising campaign. The creator says no physical clips were made.",
+    "why_watch": "Watch the satin cushion give way to rows of faces. The product seems easier to duplicate than to sell.",
+    "warning": null,
+    "analyzed": [
+      "checked the description and sampled 9 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator’s description only. No listening or independent audit of production methods.",
+    "sources": [
+      "https://www.youtube.com/watch?v=YhCgvvIt9Ac"
+    ],
+    "moments": [
+      {
+        "seconds": 8,
+        "label": "On a satin cushion"
+      },
+      {
+        "seconds": 16,
+        "label": "A wall of faces"
+      },
+      {
+        "seconds": 32,
+        "label": "Product close-up"
+      }
+    ],
+    "feedback_key": "YhCgvvIt9Ac"
+  },
+  {
+    "youtube_id": "8NTg0RBrd8Y",
+    "url": "https://www.youtube.com/watch?v=8NTg0RBrd8Y",
+    "title": "How a Gold Chandelier Cools Quantum Chips to 10 mK",
+    "short_title": "How a dilution refrigerator cools a quantum chip",
+    "creator": "Past the Obvious",
+    "channel_url": "https://www.youtube.com/channel/UCxWKP2XR6u8CHBhkwtMS_YQ",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 171,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "physics",
+      "science"
+    ],
+    "tier": "lead",
+    "format": "physics explainer",
+    "musical_genre": null,
+    "themes": [
+      "cryogenics",
+      "dilution refrigerator",
+      "helium",
+      "quantum computing"
+    ],
+    "ai_participation": "Production methods unverified.",
+    "synopsis": "A cutaway illustration follows the helium mixture through the cold stages of a dilution refrigerator.",
+    "why_watch": "Look for the return path near the end. The simplified drawing makes continuous cooling easier to picture.",
+    "warning": null,
+    "analyzed": [
+      "checked the description and sampled 9 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator’s description only. No listening or independent audit of production methods.",
+    "sources": [
+      "https://www.youtube.com/watch?v=8NTg0RBrd8Y"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "Cold stages"
+      },
+      {
+        "seconds": 76,
+        "label": "Energy diagram"
+      },
+      {
+        "seconds": 133,
+        "label": "Return path"
+      },
+      {
+        "seconds": 152,
+        "label": "Cables"
+      }
+    ],
+    "feedback_key": "8NTg0RBrd8Y"
   }
 ]

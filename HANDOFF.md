@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 29 morning · All 88 BSD checks pass and a fourth step brings you home](reports/morning-2026-12-29.md)** · [Try four switches](https://rharriszzz.github.io/ai-works/cube-walk/) · [Check the MIT timelines](tools/bsd_timelines.py) · [Two films in 4:18](reports/morning-2026-12-29.md#two-films-in-418)
+
 **[December 28 late · Six forced tiles and one stranded square](reports/late-2026-12-28.md)** · [Try the puzzle](https://rharriszzz.github.io/ai-works/tromino/) · [Repeat the 267,573 tests](tools/tromino_check.cpp) · [Two videos in 2:35](reports/late-2026-12-28.md#two-minutes-and-thirty-five-seconds-to-watch)
 
 **[December 28 evening · A 7,924-row matrix and four missing bars](reports/evening-2026-12-28.md)** · [Compare two rows](https://rharriszzz.github.io/ai-works/signs/) · [Two films in 3:50](reports/evening-2026-12-28.md#two-films-in-350) · [Repeat the check](tools/hadamard7924.py)
@@ -110,7 +112,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 756 entries on 55 documented days through December 28. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 773 entries on 56 documented days through December 29. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -199,6 +201,12 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 29 morning edition
+
+See [the morning report](reports/morning-2026-12-29.md). All 199 feeds responded at 10:32 and again at 10:43 a.m. Eastern. The December 29 arXiv batch contains earlier submissions and revisions. Keep publication dates distinct.
+
+Check [Sutherland’s index](https://math.mit.edu/~drew/) for new verification pages as well as changes to existing ones. Run `python3 tools/check_gln.py` for the anonymous GLₙ submission. At 06:34 UTC four checks passed, two were still running and two had no verdict. Watch for specialist assessment of the definitions, including Langlands reciprocity. The separate [full BSD checks](https://math.mit.edu/~drew/full-bsd/) reached 88/88, nine of eleven challenges on patched proofs. Run `python3 tools/bsd_timelines.py` to compare each reported pass with the machine’s timeline. Track source integration of the patches and independent review of the formal statements. For hardware, compare both width conventions in the Nomoto transistor paper. For the music agent, watch for a listening study.
 
 ## Follow up after the December 28 late edition
 

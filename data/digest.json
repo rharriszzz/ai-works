@@ -2840,6 +2840,52 @@
         "flt-speedrun": "Entry 87 takes the checking record at 267,529,528,631 instructions, down about 0.87%. Source unchanged at 562,430 tokens.",
         "bsd-full-checks": "At the late check the full BSD register still showed 70 of 88. Verification of the ERH ingredient in the rank-32 paper is separate."
       }
+    },
+    {
+      "title": "All 88 BSD checks pass, and a fourth step brings you home",
+      "date": "2026-12-29",
+      "path": "reports/morning-2026-12-29.md",
+      "recommendations": [
+        "wt6z7ppviBw",
+        "8aVm6yS70ug"
+      ],
+      "route": [
+        "wt6z7ppviBw",
+        "8aVm6yS70ug"
+      ],
+      "updates": [
+        "bsd-full-checks",
+        "rank32-pair"
+      ],
+      "readings": [
+        "gln-checks",
+        "cube-walk",
+        "graceful-gnang",
+        "physics-rh-review",
+        "gln-guide",
+        "gan-three-channels",
+        "diamond-lead",
+        "sic-uv-310",
+        "sic-vanadium",
+        "sic-ageing",
+        "nex-two-pins",
+        "pma-editable"
+      ],
+      "references": [
+        "bsd-full",
+        "atiRsVO3Xy8",
+        "YhCgvvIt9Ac",
+        "8NTg0RBrd8Y",
+        "tromino-check",
+        "smale-six"
+      ],
+      "notes": {
+        "bsd-full-checks": "88 of 88 posted passes. Matched every one to the exit code and time in the check-machine timelines. Two challenges used the original commit and nine used patched proofs.",
+        "rank32-pair": "The author added a link to an interactive companion.",
+        "bsd-full": "Independent formal checks are complete. Interpretation of the formal statements remains a separate question.",
+        "smale-six": "Version 1 remains current.",
+        "tromino-check": "Version 1 remains current."
+      }
     }
   ],
   "items": {
@@ -10985,7 +11031,8 @@
       "published": "2026-12-27",
       "dateLabel": "Released at 2:10 a.m. New York · papers dated December 25",
       "evidence": [
-        "I counted 2,478 PDF pages. Both main Lean theorem headers match the corresponding proof declarations after whitespace normalization. On curve 389.a1 the arithmetic and analytic values agree to over 30 decimal places using the stated basis and trivial Sha. These checks cover a single example and two statements. Independent verification continues."
+        "I counted 2,478 PDF pages. Both main Lean theorem headers match the corresponding proof declarations after whitespace normalization. On curve 389.a1 the arithmetic and analytic values agree to over 30 decimal places using the stated basis and trivial Sha. These checks cover a single example and two statements. Independent verification continues.",
+        "December 29 · All 88 Family 387 checks passed, nine challenges with patches. See the independent register for scope and limitations."
       ],
       "related": [
         "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md",
@@ -10998,25 +11045,30 @@
       ]
     },
     "bsd-full-checks": {
-      "title": "Full BSD · Sutherland’s eleven independent challenges",
+      "title": "Full BSD · Sutherland reports all 88 checks passed",
       "creator": "Andrew V. Sutherland",
       "categories": [
         "mathematics",
         "ai-research"
       ],
       "format": "Verification register",
-      "summary": "70 of 88 checks passed at 17:27 UTC. Six of eight passed on each main BSD statement. All eight passed on elliptic curve RH and on independence of monodromy. The earlier 48 passes belong to a separate release.",
+      "summary": "All 11 formal challenges passed eight checks each. Two passed on the published commit. For nine, the authors supplied two patches to reduce memory use. The challenge statements stayed the same.",
       "url": "https://math.mit.edu/~drew/full-bsd/",
       "published": "2026-12-27",
       "dateLabel": "Register snapshot · 12:27 p.m. New York",
       "evidence": [
         "I recounted the table. The two outstanding checks on nine statements are comparator and the Lean paranoid kernel. Earlier runs stopped by memory limits or unsupported syntax gave no verdict. These checks address formal statements. Their mathematical interpretation still needs review.",
-        "December 27 evening · Recounted the 11 rows. The posted result remained 70/88 at the register’s 17:27 UTC update."
+        "December 27 evening · Recounted the 11 rows. The posted result remained 70/88 at the register’s 17:27 UTC update.",
+        "December 29 at 06:46 UTC · Matched all 88 successful exits to UTC minutes in eleven machine timelines and counted 22 older checker declines separately. Verified the three patch checksums and six changed proof files. No local Lean rerun. Matching formal statements to the intended mathematics is a separate review."
       ],
       "related": [
         "https://github.com/openai/math/blob/0364b3e06d1c3b91010358658966a9ae79491f15/lean/docs/387.md",
         "https://github.com/rharriszzz/ai-works/blob/main/tools/check_full_bsd.py",
-        "https://math.mit.edu/~drew/openai-bsd/"
+        "https://math.mit.edu/~drew/openai-bsd/",
+        "https://math.mit.edu/~drew/full-bsd/#patches",
+        "https://math.mit.edu/~drew/full-bsd/record/check-q-nfbsd/timeline.txt",
+        "https://math.mit.edu/~drew/full-bsd/patches/combined.diff",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/bsd_timelines.py"
       ]
     },
     "seam-graph": {
@@ -13264,7 +13316,8 @@
       "published": "2026-12-29",
       "dateLabel": "Version date (UTC)",
       "evidence": [
-        "Compared the stated dependence in §5.1 against Sutherland’s ERH verification register. The submission reports no human understanding. The new curve calculations have not been rerun here."
+        "Compared the stated dependence in §5.1 against Sutherland’s ERH verification register. The submission reports no human understanding. The new curve calculations have not been rerun here.",
+        "December 29 · The author’s repository now links a companion page. No new independent verification claimed."
       ],
       "tags": [
         "elliptic curves",
@@ -13278,7 +13331,9 @@
         "https://math.mit.edu/~drew/erh/",
         "https://github.com/macklpgr/rank-32-curves",
         "https://elliptic-rank.icarm.cloud/curve/9196",
-        "https://elliptic-rank.icarm.cloud/curve/9197"
+        "https://elliptic-rank.icarm.cloud/curve/9197",
+        "https://onlytheorems.com/paper/rank-32-curves",
+        "https://github.com/macklpgr/rank-32-curves/commit/7f49628e7acc1e28553dcb0bd4696eea4e5ba4be"
       ]
     },
     "causal-orders": {
@@ -13520,6 +13575,334 @@
       ],
       "related": [
         "https://hexagonmath.org/pdf/2612.10832v1#page=3"
+      ]
+    },
+    "cube-walk": {
+      "title": "Can you flip four switches without coming back?",
+      "creator": "Shashanka Kulamarva",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Counterexample and interactive puzzle",
+      "summary": "Flip a switch at a time, using successively higher link numbers. There are 16 increasing four-step walks in this example. All end where they started.",
+      "url": "https://arxiv.org/abs/2612.43876v1",
+      "published": "2026-12-27",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Rebuilt the numbering from Theorem 15. Checked all 1,536 oriented four-step paths with distinct vertices. None increases. A token argument gives the matching lower bound of three."
+      ],
+      "tags": [
+        "hypercube",
+        "Q4",
+        "altitude",
+        "increasing path",
+        "edge ordering",
+        "counterexample"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/cube-walk/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/cube_paths.py",
+        "https://arxiv.org/pdf/2612.43876v1#page=5"
+      ]
+    },
+    "graceful-gnang": {
+      "title": "A revised Lean argument for sufficiently large graceful trees",
+      "creator": "Edinah K. Gnang",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint · version 4",
+      "summary": "Use consecutive labels starting at zero so the edge differences cover each positive length once. The revision follows Akram Younso’s approach and corrects an endpoint calculation.",
+      "url": "https://arxiv.org/abs/2202.03178v4",
+      "published": "2026-12-27",
+      "dateLabel": "Revision (UTC)",
+      "evidence": [
+        "A 2022 submission with a December 27 revision. The paper reports a Lean formalization. No independent replay here. The claim applies to sufficiently large trees."
+      ],
+      "tags": [
+        "graceful tree",
+        "Kotzig–Ringel–Rosa",
+        "Younso",
+        "Lean",
+        "graph labeling"
+      ]
+    },
+    "physics-rh-review": {
+      "title": "What could physics still contribute to the Riemann hypothesis?",
+      "creator": "E. Torrente-Lujan",
+      "categories": [
+        "physics",
+        "mathematics",
+        "science"
+      ],
+      "format": "Research perspective",
+      "summary": "A spectral model constructed using known locations of zeros leaves a critical question open. Where could the required positivity come from independently?",
+      "url": "https://arxiv.org/abs/2612.45167v1",
+      "published": "2026-12-28",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "A survey and research programme. Its account of proof status is the author’s assessment."
+      ],
+      "tags": [
+        "Riemann hypothesis",
+        "Hilbert–Pólya",
+        "quantum theory",
+        "positivity"
+      ]
+    },
+    "gln-guide": {
+      "title": "Reading the anonymous argument for the Grand Riemann hypothesis",
+      "creator": "Joseph Shunia",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Exposition",
+      "summary": "An off-line zero would produce a pairing that is forced to vanish despite a sum-of-squares expression implying it is nonzero. A reading guide to constantterm/gln.",
+      "url": "https://hexagonmath.org/2612.11294v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The contributor declares mainly AI-generated text and no human understanding. The exposition gives no new independent verification here."
+      ],
+      "tags": [
+        "Riemann hypothesis",
+        "automorphic L-functions",
+        "Grand Riemann hypothesis",
+        "constantterm",
+        "Lean"
+      ],
+      "related": [
+        "https://github.com/constantterm/gln"
+      ]
+    },
+    "gan-three-channels": {
+      "title": "Why one GaN transistor has two current figures",
+      "creator": "Kazuki Nomoto et al.",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Measured prototype",
+      "summary": "Three stacked AlScN/GaN channels give 3.83 A/mm using the effective conducting width or 0.88 A/mm using gate width. Both imply about 44 mA. Measured current-gain cutoff is 33.4 GHz.",
+      "url": "https://arxiv.org/abs/2612.43656v1",
+      "published": "2026-06-11",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Compared 11.5 µm and 50 µm widths in the paper. Small-signal maximum oscillation frequency was 17.7 GHz. June submission surfaced in the December 29 listings."
+      ],
+      "tags": [
+        "AlScN",
+        "GaN",
+        "gallium nitride",
+        "RF transistor",
+        "castellated FET",
+        "SLCFET",
+        "normalization"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true,
+      "related": [
+        "https://arxiv.org/pdf/2612.43656v1#page=2"
+      ]
+    },
+    "diamond-lead": {
+      "title": "Which atom makes diamond glow at 574.7 nm?",
+      "creator": "Kirill Danilov et al.",
+      "categories": [
+        "semiconductors",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Spectroscopy experiment",
+      "summary": "A radioactive tracer helps distinguish a lead-related line from a nearby nitrogen-vacancy line. It becomes prominent after annealing at 1,100 °C.",
+      "url": "https://arxiv.org/abs/2612.43466v1",
+      "published": "2026-12-27",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "The neutral lead-vacancy assignment is tentative. The paper concerns optical defects. It does not demonstrate useful n-type doping."
+      ],
+      "tags": [
+        "diamond",
+        "PbV",
+        "lead vacancy",
+        "radiotracer",
+        "ISOLDE",
+        "colour centre"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "sic-uv-310": {
+      "title": "Counting ultraviolet photons with a SiC avalanche diode",
+      "creator": "Liu et al. · Nanjing University and Hefei Laboratory",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "IEDM device report",
+      "summary": "The prototype recorded 44 dark counts per second with 20.6% single-photon detection efficiency at 310 nm and room temperature. Operation at 150 °C was reported separately.",
+      "url": "https://www.semiconductor-today.com/news_items/2026/dec/nanjing-281226.shtml",
+      "published": "2026-12-28",
+      "dateLabel": "Publication",
+      "evidence": [
+        "December 28 coverage of an earlier IEDM presentation. This entry uses the conference report. It does not establish commercial availability."
+      ],
+      "tags": [
+        "SiC",
+        "silicon carbide",
+        "UV",
+        "SPAD",
+        "dark counts",
+        "IEDM"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "sic-vanadium": {
+      "title": "More than 20 milliseconds of spin coherence in silicon carbide",
+      "creator": "S. Abi Mershed et al.",
+      "categories": [
+        "semiconductors",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Spin experiment",
+      "summary": "A single echo pulse yielded 1.45 ms of coherence for an ensemble of vanadium spins. Multiple pulses pushed that beyond 20 ms.",
+      "url": "https://arxiv.org/abs/2612.44829v1",
+      "published": "2026-12-28",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "The team used commercial SiC with natural isotopic abundance, cooled below 100 millikelvin."
+      ],
+      "tags": [
+        "SiC",
+        "silicon carbide",
+        "vanadium",
+        "clock transition",
+        "spin coherence",
+        "Hahn echo"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "sic-ageing": {
+      "title": "Is the transistor wearing out or is the temperature estimate off?",
+      "creator": "Eymen Ipek and Mario Hirz",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "science"
+      ],
+      "format": "Model and measurements",
+      "summary": "The study calculates how large a resistance increase must be to detect wear in a SiC MOSFET with a 90% detection probability and a 1% false alarm rate.",
+      "url": "https://arxiv.org/abs/2612.41488v1",
+      "published": "2026-12-24",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "The authors tested predictions against measured ageing histories of six power-cycled devices with added temperature errors."
+      ],
+      "tags": [
+        "SiC",
+        "silicon carbide",
+        "MOSFET",
+        "wear-out",
+        "temperature",
+        "reliability"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "nex-two-pins": {
+      "title": "Where did the middle lead go?",
+      "creator": "Nexperia",
+      "categories": [
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Production rectifier",
+      "summary": "The PNE650100EJ is a 650 V, 10 A hyperfast recovery rectifier. Its two-lead D²PAK still connects the mounting base to the cathode. Typical reverse recovery is 17 ns.",
+      "url": "https://www.nexperia.com/product/PNE650100EJ",
+      "published": "2024-05-03",
+      "dateLabel": "Datasheet",
+      "evidence": [
+        "December 29 coverage prompted a date check. Nexperia lists production status and a 2024 datasheet. Actual distributor inventory was not checked."
+      ],
+      "tags": [
+        "PNE650100EJ",
+        "D2PAK",
+        "SOT8018",
+        "rectifier",
+        "clearance",
+        "two pins"
+      ],
+      "stage": "product",
+      "related": [
+        "https://assets.nexperia.com/documents/data-sheet/PNE650100EJ.pdf#page=2",
+        "https://www.allaboutcircuits.com/news/nexperia-drops-idle-center-pin-in-400-v-650-v-recovery-rectifiers/"
+      ]
+    },
+    "pma-editable": {
+      "title": "A music agent that leaves you an editable project",
+      "creator": "Ziyang Wu",
+      "categories": [
+        "ai-music",
+        "ai-research"
+      ],
+      "format": "Music production study",
+      "summary": "A language model uses 24 tools to arrange and mix without hearing the render. Effects and automation remain editable. The strongest comparison system did better on two automated musical assessments.",
+      "url": "https://arxiv.org/abs/2612.41971v1",
+      "published": "2026-12-25",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Five systems completed 20 briefs. The comparisons use automatic metrics. No human listening result is inferred."
+      ],
+      "tags": [
+        "programmatic music agent",
+        "PMA",
+        "editable arrangement",
+        "automation",
+        "MCP",
+        "ACE Music V1"
+      ]
+    },
+    "gln-checks": {
+      "title": "An anonymous claim for Langlands reciprocity reaches independent checks",
+      "creator": "constantterm · independent register by Andrew V. Sutherland",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Lean verification in progress",
+      "summary": "The claims include Langlands reciprocity for GLₙ over number fields and Grand Riemann hypothesis results. Four checks passed. Two were running and two yielded no verdict. Interpretation of the formal statements remains open.",
+      "url": "https://math.mit.edu/~drew/gln/",
+      "published": "2026-12-29",
+      "dateLabel": "Register update",
+      "evidence": [
+        "At 06:34 UTC the register reported no rejection. Matched all 3,858 target names to the list for export, including 29 main results and 3,829 auxiliaries. Checked names and status only. No proof replay or independent audit of definitions."
+      ],
+      "tags": [
+        "Langlands",
+        "GLn",
+        "constantterm",
+        "Ramanujan",
+        "Selberg",
+        "Grand Riemann hypothesis",
+        "Lean",
+        "Sutherland"
+      ],
+      "related": [
+        "https://github.com/constantterm/gln",
+        "https://math.mit.edu/~drew/gln/challenge/comparator.json",
+        "https://math.mit.edu/~drew/gln/challenge/names-Results.txt",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/check_gln.py",
+        "https://hexagonmath.org/2612.11294v1"
       ]
     }
   },

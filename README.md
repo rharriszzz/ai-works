@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 29 morning · All 88 BSD checks pass and a fourth step brings you home](reports/morning-2026-12-29.md)** · [Try four switches](https://rharriszzz.github.io/ai-works/cube-walk/) · [Check the MIT timelines](tools/bsd_timelines.py) · [Two films in 4:18](reports/morning-2026-12-29.md#two-films-in-418)
+
 **[December 28 late · Six forced tiles and one stranded square](reports/late-2026-12-28.md)** · [Try the puzzle](https://rharriszzz.github.io/ai-works/tromino/) · [Repeat the 267,573 tests](tools/tromino_check.cpp) · [Two videos in 2:35](reports/late-2026-12-28.md#two-minutes-and-thirty-five-seconds-to-watch)
 
 **[December 28 evening · A 7,924-row matrix and four missing bars](reports/evening-2026-12-28.md)** · [Compare two rows](https://rharriszzz.github.io/ai-works/signs/) · [Two films in 3:50](reports/evening-2026-12-28.md#two-films-in-350) · [Repeat the check](tools/hadamard7924.py)
