@@ -18,6 +18,8 @@ python3 tools/check_new.py --hours 72 --channels 35
 
 Use this to find leads. A short feed can roll over between checks. Hexagon’s [main feed](https://hexagonmath.org/feeds) holds only 50 works. Check subject listings, official release and verification pages, channels outside the sample and direct searches as well. Look separately for corrections to existing URLs and future premieres. The script leaves recommendations, publication and scheduling unchanged.
 
+For mathematics, also check [Jihao Liu’s liuxiv index](https://jihaoliu.org/liuxiv.html). Search by author and identifier in addition to titles. For example, [Hexagon’s author-name search](https://hexagonmath.org/search?q=Jihao+Liu) found a review whose title gave only the liuxiv number for Liu’s Langlands paper. Record versions separately from later reviews and distinguish an author’s AI checks from independent formal verification.
+
 ## Six-subject digest · 25 December 2026
 
 Follow the [current charter](OBJECTIVES.md) across all ten areas. Keep dated reports in reports/ with links to research papers, announcements, verification records, presentations and other evidence. Record the publication date separately from the date discovered. Label preprints, distinguish models from observations and attribute independent checks. State what Codex or ChatGPT actually verified. Link earlier reports when a result changes. Record the latest report in HANDOFF.md and PROGRESS.md.

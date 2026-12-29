@@ -2859,6 +2859,8 @@
       ],
       "readings": [
         "gln-checks",
+        "liu-function-fields",
+        "liu-barton",
         "cube-walk",
         "graceful-gnang",
         "physics-rh-review",
@@ -2884,7 +2886,8 @@
         "rank32-pair": "The author added a link to an interactive companion.",
         "bsd-full": "Independent formal checks are complete. Interpretation of the formal statements remains a separate question.",
         "smale-six": "Version 1 remains current.",
-        "tromino-check": "Version 1 remains current."
+        "tromino-check": "Version 1 remains current.",
+        "gln-checks": "Updated at 10:31 a.m. Eastern. Five of eight checks passed for constantterm. See separate entries for Liu and Barton on function fields."
       }
     }
   ],
@@ -13880,12 +13883,13 @@
         "mathematics"
       ],
       "format": "Lean verification in progress",
-      "summary": "The claims include Langlands reciprocity for GLₙ over number fields and Grand Riemann hypothesis results. Four checks passed. Two were running and two yielded no verdict. Interpretation of the formal statements remains open.",
+      "summary": "The anonymous constantterm submission claims Langlands reciprocity for GLₙ over number fields. Five checks passed, one was running and two gave no verdict. The definitions still need expert review.",
       "url": "https://math.mit.edu/~drew/gln/",
       "published": "2026-12-29",
       "dateLabel": "Register update",
       "evidence": [
-        "At 06:34 UTC the register reported no rejection. Matched all 3,858 target names to the list for export, including 29 main results and 3,829 auxiliaries. Checked names and status only. No proof replay or independent audit of definitions."
+        "At 06:34 UTC the register reported no rejection. Matched all 3,858 target names to the list for export, including 29 main results and 3,829 auxiliaries. Checked names and status only. No proof replay or independent audit of definitions.",
+        "December 29 at 15:31 UTC · The paranoid kernel passed at 15:27. The comparator was still running. Both con-ron checks returned no verdict due to the size of the export. This register covers constantterm, separate from Jihao Liu’s function-field paper."
       ],
       "tags": [
         "Langlands",
@@ -13902,7 +13906,71 @@
         "https://math.mit.edu/~drew/gln/challenge/comparator.json",
         "https://math.mit.edu/~drew/gln/challenge/names-Results.txt",
         "https://github.com/rharriszzz/ai-works/blob/main/tools/check_gln.py",
-        "https://hexagonmath.org/2612.11294v1"
+        "https://hexagonmath.org/2612.11294v1",
+        "https://jihaoliu.org/abs/2612.0205/"
+      ]
+    },
+    "liu-function-fields": {
+      "title": "Global Langlands reciprocity and functoriality over function fields",
+      "creator": "Jihao Liu · provisional attribution",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "LiuXiv preprint · version 2",
+      "summary": "Liu claims reciprocity for quasi-split groups and a transfer result over function fields. The revised manuscript has 396 pages, down from 2,596. The constantterm submission addresses number fields.",
+      "url": "https://jihaoliu.org/abs/2612.0205/",
+      "published": "2026-12-29",
+      "dateLabel": "Version 2 (UTC)",
+      "evidence": [
+        "The archived first listing credits Danus and GPT-6.3 Astra and invites human verification. The author site presented a browser verification screen. Version 2 details come from T.J. Barton’s review. A full proof check remains open."
+      ],
+      "tags": [
+        "Langlands",
+        "Jihao Liu",
+        "liuxiv:2612.0205",
+        "function fields",
+        "reciprocity",
+        "functoriality",
+        "Danus",
+        "GPT-6.3 Astra",
+        "Opus 5.6"
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.10710v2",
+        "https://hexagonmath.org/pdf/2612.10710v2#page=11",
+        "https://yavchn.com/story/hn/51088637",
+        "https://www.laurentlafforgue.org/math/fulltext.pdf#page=1"
+      ]
+    },
+    "liu-barton": {
+      "title": "Which steps in Liu’s revised Langlands argument have been checked?",
+      "creator": "T.J. Barton",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Audit and partial Lean formalization",
+      "summary": "Barton maps the proof’s dependencies and formalizes selected calculations. The final Lean implication takes important mathematical inputs as hypotheses.",
+      "url": "https://hexagonmath.org/2612.10710v2",
+      "published": "2026-12-29",
+      "dateLabel": "Version 2 (UTC)",
+      "evidence": [
+        "Independently compared the published JSON with the table in the Lean source. All 204 entries and 669 links agree. Theorem 1.2 reaches 201 entries including itself. The check covers the data supplied by Barton, with no replay of Lean or review of the entire manuscript."
+      ],
+      "tags": [
+        "Langlands",
+        "Jihao Liu",
+        "liuxiv:2612.0205",
+        "function fields",
+        "proof dependencies",
+        "Lean"
+      ],
+      "related": [
+        "https://jihaoliu.org/abs/2612.0205/",
+        "https://hexagonmath.org/pdf/2612.10710v2#page=3",
+        "https://hexagonmath.org/src/2612.10710v2/files",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/liu_dependencies.py"
       ]
     }
   },
