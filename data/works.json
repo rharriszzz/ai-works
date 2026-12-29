@@ -16648,5 +16648,251 @@
       }
     ],
     "feedback_key": "8NTg0RBrd8Y"
+  },
+  {
+    "youtube_id": "dEVUis_uG-Y",
+    "url": "https://www.youtube.com/watch?v=dEVUis_uG-Y",
+    "title": "Physicists Are Closing In on Dark Energy",
+    "short_title": "What radio galaxies add to the dark energy debate",
+    "creator": "Sabine Hossenfelder",
+    "channel_url": "https://www.youtube.com/channel/UC1yNl2E66ZzKApQdRuTQ4tw",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 426,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 25852,
+        "likes": 3082,
+        "comments": 273
+      }
+    ],
+    "categories": [
+      "physics",
+      "science"
+    ],
+    "tier": "lead",
+    "format": "cosmology explainer",
+    "musical_genre": null,
+    "themes": [
+      "polarization",
+      "cosmic birefringence",
+      "dark energy",
+      "POSSUM",
+      "CMB"
+    ],
+    "ai_participation": "Production methods unverified.",
+    "synopsis": "Two radio lobes give a reference direction for measuring how much light’s polarization has turned.",
+    "why_watch": "At 4:30 distinguish the combined five-sigma result from the radio measurement alone, about 1.4 sigma. The identity of dark energy remains open.",
+    "warning": null,
+    "analyzed": [
+      "read description and English captions and sampled 10 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Based on captions, description and sampled images. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=dEVUis_uG-Y",
+      "https://arxiv.org/abs/2611.31411"
+    ],
+    "moments": [
+      {
+        "seconds": 45,
+        "label": "Cosmological constant"
+      },
+      {
+        "seconds": 180,
+        "label": "The radio galaxy test"
+      },
+      {
+        "seconds": 270,
+        "label": "Five sigma from combined data"
+      }
+    ],
+    "feedback_key": "dEVUis_uG-Y"
+  },
+  {
+    "youtube_id": "P2pOH11-5qk",
+    "url": "https://www.youtube.com/watch?v=P2pOH11-5qk",
+    "title": "AI's Impossible Geometry — The 80-Year-Old Problem Everyone Got Wrong",
+    "short_title": "Four dots and five sticks",
+    "creator": "Proof & Parallax",
+    "channel_url": "https://www.youtube.com/channel/UCU78xl7ppseN9NbWIioXfhg",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 382,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 1,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "animated mathematics explainer",
+    "musical_genre": null,
+    "themes": [
+      "unit distances",
+      "Erdős",
+      "geometry",
+      "OpenAI",
+      "Codex"
+    ],
+    "ai_participation": "The creators credit OpenAI Codex and disclose synthetic narration.",
+    "synopsis": "Two equilateral triangles share an edge. Can a sixth unit stick join the four points without leaving the plane?",
+    "why_watch": "Watch the jump at 4:12 from a puzzle you can solve on the table to a construction that beats a prediction about very large sets of points.",
+    "warning": null,
+    "analyzed": [
+      "read description and English captions and sampled 10 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Based on captions, description and sampled images. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=P2pOH11-5qk",
+      "https://openai.com/index/model-disproves-discrete-geometry-conjecture/"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "The fifth stick"
+      },
+      {
+        "seconds": 88,
+        "label": "Leaving the plane"
+      },
+      {
+        "seconds": 252,
+        "label": "The construction"
+      },
+      {
+        "seconds": 336,
+        "label": "What remains open"
+      }
+    ],
+    "feedback_key": "P2pOH11-5qk"
+  },
+  {
+    "youtube_id": "xnho3kmbO5Y",
+    "url": "https://www.youtube.com/watch?v=xnho3kmbO5Y",
+    "title": "Did OpenAI Just Solve a Million-Dollar Math Problem?",
+    "short_title": "A triangle of area 157 and the BSD rank theorem",
+    "creator": "Nick Gerdes | WisTube",
+    "channel_url": "https://www.youtube.com/channel/UCCjYK0P-2u8DW2Ou775sbJw",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 517,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 16,
+        "likes": 9,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "animated mathematics explainer",
+    "musical_genre": null,
+    "themes": [
+      "BSD",
+      "Birch and Swinnerton-Dyer",
+      "elliptic curves",
+      "congruent numbers",
+      "OpenAI"
+    ],
+    "ai_participation": "The maker discloses AI reconstructions of Cambridge. The film covers an AI-assisted formal proof.",
+    "synopsis": "Two elliptic curves with very different sets of rational points lead back to a triangle whose sides are hard to find.",
+    "why_watch": "The film’s eight checks apply to the rank theorem. Compare the separate register with 88 checks for the stronger formula.",
+    "warning": null,
+    "analyzed": [
+      "read description and English captions and sampled 10 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Based on captions, description and sampled images. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=xnho3kmbO5Y",
+      "https://math.mit.edu/~drew/full-bsd/"
+    ],
+    "moments": [
+      {
+        "seconds": 110,
+        "label": "Two curves"
+      },
+      {
+        "seconds": 385,
+        "label": "Rank and order of vanishing"
+      },
+      {
+        "seconds": 495,
+        "label": "Area 157"
+      }
+    ],
+    "feedback_key": "xnho3kmbO5Y"
+  },
+  {
+    "youtube_id": "CwEMhfYoICA",
+    "url": "https://www.youtube.com/watch?v=CwEMhfYoICA",
+    "title": "Two moths vs. every light in town | We Can Have a Party",
+    "short_title": "Two moths vs. every light in town",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 41,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "animated song short",
+    "musical_genre": "pop",
+    "themes": [
+      "moths",
+      "light",
+      "party",
+      "switch"
+    ],
+    "ai_participation": "No tool credit in the short’s description. Production methods unverified.",
+    "synopsis": "A pair of moths keeps finding brighter places to throw a party.",
+    "why_watch": "Watch the switch and the crowd growing around it. The last few seconds fill the frame.",
+    "warning": null,
+    "analyzed": [
+      "read description and sampled 7 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator’s description only. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=CwEMhfYoICA",
+      "https://www.youtube.com/watch?v=lDJoAsJFk8w"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "The light"
+      },
+      {
+        "seconds": 24,
+        "label": "The switch"
+      },
+      {
+        "seconds": 36,
+        "label": "A crowd of moths"
+      }
+    ],
+    "feedback_key": "CwEMhfYoICA"
   }
 ]

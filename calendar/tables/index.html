@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>129 guests, 15 meetings · Research calendar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f7f5ee;color:#163936;font:1rem/1.45 system-ui,sans-serif}
+main{max-width:890px;margin:auto;padding:22px clamp(12px,3vw,28px)}
+nav,footer,.controls,.turn{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+nav{justify-content:space-between;font-size:.88rem}
+a{color:#176359;text-underline-offset:3px}
+h1{font:normal clamp(2rem,6vw,3.3rem)/1.07 Georgia,serif;letter-spacing:-.026em;margin:25px 0 12px}
+p{margin:8px 0 14px;max-width:72ch}
+section{padding:16px clamp(10px,2vw,20px);border-radius:16px;border:1px solid #ccd9cd;background:#fffefa}
+input,button{font:inherit;font-variant-numeric:tabular-nums;border:1px solid #8caaa1;color:inherit;border-radius:8px;background:#fff;padding:6px 9px}
+input{width:4.5em;font-weight:bold}
+button{cursor:pointer}
+button:hover{border-color:#20564b;background:#e1ece3}
+:focus-visible{outline:3px solid #a94a1a;outline-offset:2px}
+label{display:flex;align-items:center;gap:6px}
+.controls{gap:10px 22px}
+.bubble,.seat{display:grid;place-items:center;border-radius:30px}
+.bubble{width:1.6em;height:1.6em;font-weight:bold}
+.A{background:#095f55;color:white}
+.B{background:#f4bd65;color:#352400}
+#meetings{display:flex;gap:6px;flex-wrap:wrap}
+#meetings button{padding:5px 2px;min-width:41px;flex:1}
+[aria-pressed=true],[aria-pressed=true]:hover{background:#163936;color:white}
+#notice{margin:12px 0 7px;font-size:.94rem}
+.turn{margin:18px 0 9px}
+.turn button{font-size:1.2rem;padding:2px 10px}
+#status{margin-left:auto;font-size:.94rem;font-weight:600}
+#room{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.table{background:white;border:1px solid #d1dacf;border-radius:12px;padding:6px 10px 9px}
+.table.both{border-color:#095f55;box-shadow:inset 0 0 0 1px #095f55}
+h2{font:600 .8rem system-ui;letter-spacing:.04em;text-transform:uppercase;margin:1px 0 6px 4px}
+.seats{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;font-variant-numeric:tabular-nums;font-size:.96rem}
+.seat{height:1.9em}
+.seat:not(.A,.B){background:#f2f4ee}
+details{padding:12px 0}
+summary{cursor:pointer;font-weight:600}
+footer{font-size:.9rem;gap:10px 24px}
+@media(max-width:700px){#meetings{display:grid;grid-template-columns:repeat(5,1fr)}#room{grid-template-columns:1fr}.seats{font-size:.91rem;gap:3px}.turn{gap:6px}#status{width:100%}.controls{gap:8px}input{padding:6px;width:4.1em}.table{padding:6px}}
+</style>
+<main>
+<nav><a href="../index.html#entry=round-tables">← Research calendar</a><span>December 29, 2026</span></nav>
+<h1>129 guests, 15 meetings</h1>
+<p>Eight tables seat 16 people each. One guest sits out each round. Pick any two guests from 1 to 129 and jump to a round when they sit together.</p>
+<section aria-label="Find meetings">
+<div class="controls">
+<label><span class="bubble A">A</span> <input id="first" aria-label="Guest A" type="number" min="1" max="129" value="11" required></label>
+<label><span class="bubble B">B</span> <input id="second" aria-label="Guest B" type="number" min="1" max="129" value="15" required></label>
+<button id="shuffle">Random pair</button>
+</div>
+<p id="notice" aria-live="polite"></p>
+<div id="meetings" aria-label="Meeting rounds"></div>
+</section>
+<div class="turn">
+<button id="back" aria-label="Previous round">←</button>
+<label>Round <input id="round" type="number" min="1" max="129" value="129" required></label>
+<button id="next" aria-label="Next round">→</button>
+<span id="status" aria-live="polite"></span>
+</div>
+<div id="room"></div>
+<details><summary>Why exactly 15 meetings?</summary>
+<p>Round 129 is the starting plan. To move forward one round, add one to each guest number, wrapping 129 back to 1. The missing guest always has the round number.</p>
+<p>Choose two guests in order and count how many steps forward take you from the first to the second, wrapping around as needed. That gap never changes as the seats rotate. Every possible nonzero gap occurs exactly 15 times among the ordered pairs sitting together in the starting plan. Each occurrence rotates onto your chosen pair in exactly one round.</p>
+<p>The checker also verifies that all 1,032 groups of 16 are different.</p>
+</details>
+<footer><a href="https://hexagonmath.org/2612.11452v1">Christopher Nelson’s preprint</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/round_tables.cpp">Check all six sizes</a></footer>
+</main>
+<script>
+'use strict';
+const seed=[[11, 15, 23, 24, 27, 33, 42, 43, 65, 69, 89, 90, 93, 95, 104, 123], [3, 18, 20, 32, 47, 63, 70, 75, 76, 77, 86, 101, 108, 110, 112, 120], [4, 7, 28, 31, 44, 45, 51, 53, 55, 62, 64, 74, 80, 83, 87, 106], [6, 12, 14, 17, 34, 40, 48, 50, 67, 68, 71, 82, 85, 92, 100, 115], [19, 25, 30, 36, 37, 41, 58, 59, 72, 88, 107, 118, 122, 125, 127, 128], [2, 5, 10, 21, 26, 38, 39, 46, 54, 78, 79, 84, 94, 96, 109, 121], [1, 52, 56, 60, 61, 66, 81, 91, 98, 103, 105, 113, 116, 117, 124, 126], [8, 9, 13, 16, 22, 29, 35, 49, 57, 73, 97, 99, 102, 111, 114, 119]];
+const wrap=n=>(n+128)%129+1;
+function plan(round){return seed.map(t=>t.map(n=>wrap(n+round)))}
+function meetings(a,b){
+  const rounds=[];
+  for(let r=1;r<=129;r++)if(plan(r).some(t=>t.includes(a)&&t.includes(b)))rounds.push(r);
+  return rounds;
+}
+const el=id=>document.getElementById(id);
+const first=el('first'),second=el('second'),round=el('round');
+function render(){
+  const a=first.valueAsNumber,b=second.valueAsNumber,r=round.valueAsNumber;
+  const ok=first.validity.valid&&second.validity.valid&&a!==b;
+  const list=el('meetings'),room=el('room');
+  list.replaceChildren();
+  room.replaceChildren();
+  const rounds=ok?meetings(a,b):[];
+  el('notice').textContent=ok?'Guests '+a+' and '+b+' share a table in these '+rounds.length+' rounds.':'Choose two different guest numbers from 1 to 129.';
+  for(const n of rounds){
+    const btn=document.createElement('button');
+    btn.textContent=n;
+    btn.setAttribute('aria-pressed',String(n===r));
+    btn.onclick=()=>{go(n);list.querySelector('[aria-pressed=true]').focus({preventScroll:true})};
+    list.append(btn);
+  }
+  if(!round.validity.valid){el('status').textContent='Choose a round from 1 to 129.';return}
+  let result='Guest '+r+' sits out';
+  if(ok&&r!==a&&r!==b&&!rounds.includes(r))result+=' · Separate tables';
+  plan(r).forEach((t,i)=>{
+    const card=document.createElement('div'),title=document.createElement('h2'),seats=document.createElement('div');
+    const together=ok&&t.includes(a)&&t.includes(b);
+    card.className=together?'table both':'table';
+    title.textContent='Table '+(i+1);
+    if(together)result+=' · Together at table '+(i+1);
+    seats.className='seats';
+    for(const n of t){
+      const span=document.createElement('span');
+      span.className='seat'+(ok&&n===a?' A':ok&&n===b?' B':'');
+      span.textContent=n;
+      seats.append(span);
+    }
+    card.append(title,seats);
+    room.append(card);
+  });
+  el('status').textContent=result;
+}
+function go(n){round.value=wrap(n);render()}
+for(const input of [first,second,round])input.oninput=render;
+el('back').onclick=()=>go((round.validity.valid?round.valueAsNumber:1)-1);
+el('next').onclick=()=>go((round.validity.valid?round.valueAsNumber:0)+1);
+el('shuffle').onclick=()=>{
+  const a=1+Math.floor(Math.random()*129),b=wrap(a+1+Math.floor(Math.random()*128));
+  first.value=a;second.value=b;go(meetings(a,b)[0]);
+};
+render();
+</script>
+</html>

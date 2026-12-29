@@ -2889,6 +2889,42 @@
         "tromino-check": "Version 1 remains current.",
         "gln-checks": "Updated at 10:31 a.m. Eastern. Five of eight checks passed for constantterm. See separate entries for Liu and Barton on function fields."
       }
+    },
+    {
+      "title": "A tile that can only repeat one way and a dinner for 129",
+      "date": "2026-12-29",
+      "path": "reports/afternoon-2026-12-29.md",
+      "recommendations": [
+        "dEVUis_uG-Y",
+        "P2pOH11-5qk"
+      ],
+      "route": [
+        "dEVUis_uG-Y",
+        "P2pOH11-5qk"
+      ],
+      "readings": [
+        "plane-420",
+        "round-tables",
+        "radio-rotation",
+        "three-colour-18734",
+        "totally-real-quartic",
+        "quiet-spins",
+        "liu-hypersurfaces"
+      ],
+      "updates": [
+        "liu-function-fields"
+      ],
+      "references": [
+        "xnho3kmbO5Y",
+        "CwEMhfYoICA",
+        "gln-checks",
+        "bsd-full-checks"
+      ],
+      "notes": {
+        "liu-function-fields": "The author’s own history confirms the 2,596 to 396 page change. Human verification remains open.",
+        "bsd-full-checks": "The rank video discusses eight checks. The full BSD register separately records all 88 passes.",
+        "gln-checks": "Five passes, one running and two without verdicts as of the afternoon recheck."
+      }
     }
   ],
   "items": {
@@ -13923,7 +13959,7 @@
       "published": "2026-12-29",
       "dateLabel": "Version 2 (UTC)",
       "evidence": [
-        "The archived first listing credits Danus and GPT-6.3 Astra and invites human verification. The author site presented a browser verification screen. Version 2 details come from T.J. Barton’s review. A full proof check remains open."
+        "The author’s version history confirms the 396-page rewrite of December 29 at 09:11 UTC. Three stars mark a favourite. The listing reports machine verification and no human verification. Barton checked dependencies. A full proof review remains open."
       ],
       "tags": [
         "Langlands",
@@ -13934,13 +13970,15 @@
         "functoriality",
         "Danus",
         "GPT-6.3 Astra",
-        "Opus 5.6"
+        "Opus 5.6",
+        "★★★"
       ],
       "related": [
         "https://hexagonmath.org/2612.10710v2",
         "https://hexagonmath.org/pdf/2612.10710v2#page=11",
         "https://yavchn.com/story/hn/51088637",
-        "https://www.laurentlafforgue.org/math/fulltext.pdf#page=1"
+        "https://www.laurentlafforgue.org/math/fulltext.pdf#page=1",
+        "https://jihaoliu.org/liuxiv.html?stars=3&show=all"
       ]
     },
     "liu-barton": {
@@ -13971,6 +14009,189 @@
         "https://hexagonmath.org/pdf/2612.10710v2#page=3",
         "https://hexagonmath.org/src/2612.10710v2/files",
         "https://github.com/rharriszzz/ai-works/blob/main/tools/liu_dependencies.py"
+      ]
+    },
+    "plane-420": {
+      "title": "One tile, 420 rectangles and only one direction of repetition",
+      "creator": "Heng Li and Zhiwei Zhang",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and Lean formalization",
+      "summary": "The authors describe a shape that tiles the continuous plane by translation yet rules out any arrangement with two independent periods. They also claim one period is always achievable for bounded measurable tiles of positive area.",
+      "url": "https://hexagonmath.org/2612.11440v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the theorem statements, obstruction and authors’ verification record. The first Lean statement quantifies over every tiling of this region. Human review is partial. No local Lean rebuild."
+      ],
+      "tags": [
+        "periodic tiling conjecture",
+        "translations",
+        "Lean",
+        "GPT-6.3 Astra",
+        "plane"
+      ],
+      "related": [
+        "https://github.com/zhiwei-sdu/lean/blob/main/The%20periodic%20tiling%20conjecture%20in%20%E2%84%9D%C2%B2/PlanarTiling/Paper.lean",
+        "https://github.com/zhiwei-sdu/lean/blob/main/The%20periodic%20tiling%20conjecture%20in%20%E2%84%9D%C2%B2/docs/VERIFICATION.md"
+      ]
+    },
+    "round-tables": {
+      "title": "129 guests at eight tables, every pair meets 15 times",
+      "creator": "Christopher Nelson",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and interactive seating plan",
+      "summary": "One guest sits out each round. Every pair shares a table exactly 15 times and no complete table ever repeats. Try changing the two guests.",
+      "url": "https://hexagonmath.org/2612.11452v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Independently generated every round at six sizes from the published starting rows. Checked coverage, table uniqueness and pair counts up to 6,017 guests. The extension to infinitely many sizes needs the general proof."
+      ],
+      "tags": [
+        "seating",
+        "block design",
+        "combinatorics",
+        "GPT-6.3 Astra",
+        "Claude Fable 5.2"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/tables/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/round_tables.cpp"
+      ]
+    },
+    "radio-rotation": {
+      "title": "Is light from distant radio galaxies slightly rotated?",
+      "creator": "Marcus Brüggen and colleagues",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Observational cosmology preprint",
+      "summary": "16,649 double radio sources give a rotation of 0.48° ± 0.35°. Combining them with microwave data under a common late rotation gives 0.282° ± 0.056°.",
+      "url": "https://arxiv.org/abs/2611.31411",
+      "published": "2026-11-23",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "The radio sample alone is about 1.4 sigma from zero. The joint five-sigma figure depends on the model. Absolute angle calibration matters. No identification of dark energy."
+      ],
+      "tags": [
+        "POSSUM",
+        "birefringence",
+        "CMB",
+        "dark energy",
+        "polarization"
+      ],
+      "related": [
+        "https://www.youtube.com/watch?v=dEVUis_uG-Y"
+      ]
+    },
+    "three-colour-18734": {
+      "title": "Three-colour Ramsey numbers get a smaller upper bound",
+      "creator": "Mahmoud Fakhry",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and formal verification",
+      "summary": "For sufficiently large k, an upper bound for forcing a monochromatic clique of size k has exponential base 18.73438331492. The earlier estimate cited in the paper gives about 18.74974.",
+      "url": "https://hexagonmath.org/2612.11438v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Matched commit 30b9e69 to a successful Palomar verification run. Checked both exponential conversions. The proof gives no explicit starting value of k."
+      ],
+      "tags": [
+        "Ramsey numbers",
+        "three colours",
+        "Lean",
+        "Palomar",
+        "Astra"
+      ],
+      "related": [
+        "https://github.com/PalomarRegistry/PalomarSubmission/actions/runs/52422790623",
+        "https://github.com/MahmoudFakhry/ChristmasRamsey/tree/30b9e69d58ee4a2ac1dcf2d78c206002899823d6"
+      ]
+    },
+    "totally-real-quartic": {
+      "title": "Can a single quartic equation have an undecidable solvability problem?",
+      "creator": "Masao Okazaki",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Number theory preprint",
+      "summary": "The author claims no algorithm can decide solvability for every degree-four input polynomial over the ring of all totally real algebraic integers. The number of variables can vary.",
+      "url": "https://hexagonmath.org/2612.11404v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked the ring, integer coefficients and quantifiers in the statement. Partial human review reported. The result would leave the rational-number question open."
+      ],
+      "tags": [
+        "Hilbert’s tenth problem",
+        "undecidability",
+        "totally real algebraic integers",
+        "Astra"
+      ],
+      "related": []
+    },
+    "quiet-spins": {
+      "title": "How quiet spins can lose information through noisy neighbours",
+      "creator": "Sebastian Senge",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science",
+        "ai-research"
+      ],
+      "format": "Theoretical quantum physics preprint",
+      "summary": "With noise on only some spin sites, a new argument gives a decay rate independent of system size if quiet regions are bounded and their couplings satisfy a local observability condition.",
+      "url": "https://hexagonmath.org/2612.11400v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The claim concerns decay towards the maximally mixed state in Hilbert–Schmidt norm. The author reports AI-led work with partial human understanding. No device measurement."
+      ],
+      "tags": [
+        "spin systems",
+        "quantum noise",
+        "depolarization",
+        "relaxation"
+      ],
+      "related": []
+    },
+    "liu-hypersurfaces": {
+      "title": "Irrationality of smooth hypersurfaces of small dimension",
+      "creator": "Jihao Liu · provisional attribution",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "LiuXiv preprint · ★★★",
+      "summary": "For degree d ≥ 4 and dimension at most 2d − 2, the author claims irrationality for every smooth complex hypersurface, including exceptional cases left open by a very general statement.",
+      "url": "https://jihaoliu.org/abs/2612.0157/",
+      "published": "2026-12-27",
+      "dateLabel": "Posted (UTC)",
+      "evidence": [
+        "Read the author’s abstract and status. Three stars mark a personal favourite. Machine verification is listed and human verification remains open."
+      ],
+      "tags": [
+        "Jihao Liu",
+        "liuxiv:2612.0157",
+        "★★★",
+        "Kollár",
+        "birational geometry",
+        "Danus",
+        "GPT-6.3 Astra"
+      ],
+      "related": [
+        "https://jihaoliu.org/liuxiv.html?stars=3&show=all"
       ]
     }
   },

@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 29 afternoon · A tile that can only repeat one way and a dinner for 129](reports/afternoon-2026-12-29.md)** · [Choose two guests](https://rharriszzz.github.io/ai-works/tables/) · [Check all six schedules](tools/round_tables.cpp) · [What the radio galaxies add](reports/afternoon-2026-12-29.md#what-did-the-radio-galaxies-add)
+
 **[December 29 morning · All 88 BSD checks pass and a fourth step brings you home](reports/morning-2026-12-29.md)** · [Jihao Liu and constantterm](reports/morning-2026-12-29.md#jihao-liu-and-the-other-langlands-claim) · [Try four switches](https://rharriszzz.github.io/ai-works/cube-walk/) · [Check the MIT timelines](tools/bsd_timelines.py) · [Two films in 4:18](reports/morning-2026-12-29.md#two-films-in-418)
 
 **[December 28 late · Six forced tiles and one stranded square](reports/late-2026-12-28.md)** · [Try the puzzle](https://rharriszzz.github.io/ai-works/tromino/) · [Repeat the 267,573 tests](tools/tromino_check.cpp) · [Two videos in 2:35](reports/late-2026-12-28.md#two-minutes-and-thirty-five-seconds-to-watch)
