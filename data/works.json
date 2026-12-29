@@ -16894,5 +16894,75 @@
       }
     ],
     "feedback_key": "CwEMhfYoICA"
+  },
+  {
+    "youtube_id": "X-MrGwSq5x8",
+    "url": "https://www.youtube.com/watch?v=X-MrGwSq5x8",
+    "title": "Who's Typing? — Claudia & Rupert (#Ai #slopcore #Claudia)",
+    "short_title": "Who’s Typing? — Claudia & Rupert",
+    "creator": "Quick-Eyed Sky",
+    "channel_url": "https://www.youtube.com/channel/UCkYi6dzJ5emaY0tPGat3k9Q",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 173,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 9,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-music"
+    ],
+    "tier": "lead",
+    "format": "comic music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "Rupert",
+      "cats",
+      "prompts",
+      "Suno",
+      "Krea 2",
+      "MiniMax H3"
+    ],
+    "ai_participation": "Quick-Eyed Sky credits Suno for music and Krea 2 and MiniMax H3 for images and animation.",
+    "synopsis": "Claudia tries to obey increasingly strange instructions. Someone else is typing them.",
+    "why_watch": "At 0:30, a cardboard box looks entirely too small. Look at the tiny symbol next to each new prompt.",
+    "warning": null,
+    "analyzed": [
+      "read the creator’s description and sampled twelve silent frames at fifteen-second intervals"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual observations from samples only. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=X-MrGwSq5x8"
+    ],
+    "moments": [
+      {
+        "seconds": 15,
+        "label": "Climbing the books"
+      },
+      {
+        "seconds": 30,
+        "label": "The cardboard box"
+      },
+      {
+        "seconds": 75,
+        "label": "A cello in motion"
+      },
+      {
+        "seconds": 105,
+        "label": "Two Claudias"
+      },
+      {
+        "seconds": 150,
+        "label": "The picture grid"
+      }
+    ],
+    "feedback_key": "X-MrGwSq5x8"
   }
 ]

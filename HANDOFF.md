@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 29 late afternoon · Almost home, but never on a loop](reports/later-2026-12-29.md)** · [Play Five people, ten questions](https://rharriszzz.github.io/ai-works/friends/) · [Langlands audit](tools/gln_statements.py) · [Diamond thermometer](tools/diamond_thermometer.py)
+
 **[December 29 afternoon · A tile that can only repeat one way and a dinner for 129](reports/afternoon-2026-12-29.md)** · [Choose two guests](https://rharriszzz.github.io/ai-works/tables/) · [Check all six schedules](tools/round_tables.cpp) · [What the radio galaxies add](reports/afternoon-2026-12-29.md#what-did-the-radio-galaxies-add)
 
 **[December 29 morning · All 88 BSD checks pass and a fourth step brings you home](reports/morning-2026-12-29.md)** · [Jihao Liu and constantterm](reports/morning-2026-12-29.md#jihao-liu-and-the-other-langlands-claim) · [Try four switches](https://rharriszzz.github.io/ai-works/cube-walk/) · [Check the MIT timelines](tools/bsd_timelines.py) · [Two films in 4:18](reports/morning-2026-12-29.md#two-films-in-418)
@@ -114,7 +116,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 786 entries on 56 documented days through December 29. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 796 entries on 56 documented days through December 29. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -203,6 +205,12 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 29 late afternoon edition
+
+Read the [late afternoon report](reports/later-2026-12-29.md). All 199 feeds responded at 3:38 p.m. Eastern. Look for independent verification of [Chen’s C² closing example](https://github.com/dongchen-research/c2-closing-lemma/tree/v1.0.0) and the separate four-dimensional proposal he mentions. Check for expert reviews of the two Hubbard preprints.
+
+For [Barton’s GLₙ audit](https://hexagonmath.org/2612.11274v2), run `python3 tools/gln_statements.py` to compare the v2 checklist with MIT’s source. One embedded reference was missing in row 26, while the paper and NV9 both recorded it correctly. Track any correction separately from MIT’s actual pass count. [The thermometer check](tools/diamond_thermometer.py) uses SciPy and the authors’ Caltech archive.
 
 ## Follow up after the December 29 afternoon edition
 

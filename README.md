@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 29 late afternoon · Almost home, but never on a loop](reports/later-2026-12-29.md)** · [Play Five people, ten questions](https://rharriszzz.github.io/ai-works/friends/) · [Langlands audit](tools/gln_statements.py) · [Diamond thermometer](tools/diamond_thermometer.py)
+
 **[December 29 afternoon · A tile that can only repeat one way and a dinner for 129](reports/afternoon-2026-12-29.md)** · [Choose two guests](https://rharriszzz.github.io/ai-works/tables/) · [Check all six schedules](tools/round_tables.cpp) · [What the radio galaxies add](reports/afternoon-2026-12-29.md#what-did-the-radio-galaxies-add)
 
 **[December 29 morning · All 88 BSD checks pass and a fourth step brings you home](reports/morning-2026-12-29.md)** · [Jihao Liu and constantterm](reports/morning-2026-12-29.md#jihao-liu-and-the-other-langlands-claim) · [Try four switches](https://rharriszzz.github.io/ai-works/cube-walk/) · [Check the MIT timelines](tools/bsd_timelines.py) · [Two films in 4:18](reports/morning-2026-12-29.md#two-films-in-418)

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five people, ten questions · Research calendar</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;padding:24px 16px;max-width:850px;font:1rem/1.5 system-ui,sans-serif;color:#182b43;background:#f7f5ef}
+nav,header,footer{display:flex;align-items:center;flex-wrap:wrap;justify-content:space-between;gap:12px}
+a{color:#11625e;text-underline-offset:3px}
+nav,footer{font-size:.9rem}
+h1{font:normal clamp(2.1rem,6vw,3.5rem)/1.05 Georgia,serif;margin:26px 0 14px;letter-spacing:-.03em}
+h2{margin:0;font-size:1.1rem}
+p{margin:6px 0 16px;max-width:69ch}
+section{border:1px solid #ced3d1;background:#fffefa;border-radius:18px;padding:clamp(12px,2.6vw,24px)}
+header{border-bottom:1px solid #d9dfdd;padding-bottom:12px}
+main{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:18px;margin:10px auto 18px}
+svg{width:100%;max-height:346px;display:block;overflow:visible}
+line{stroke:#9caab5;stroke-width:2;stroke-dasharray:4 6}
+line.yes{stroke:#106660;stroke-width:6;stroke-dasharray:none}
+circle{fill:#f1f4f6;stroke:#98a6ae;stroke-width:1.5}
+text{font:600 15px system-ui;text-anchor:middle;fill:#12334a}
+.met circle{fill:#105b55;stroke:#105b55}.met text{fill:white}
+#pairs{display:grid;grid-template-columns:repeat(2,1fr);gap:7px}
+button{color:inherit;background:white;border:1px solid #87a49f;border-radius:10px;padding:9px 12px;font:600 .98rem system-ui;cursor:pointer}
+button:hover:not(:disabled){background:#e7f3ee;border-color:#11625e}
+button:focus-visible{outline:3px solid #b9521b;outline-offset:2px}
+button:disabled{cursor:default;color:#5a636c;background:#f2f1ee;border-color:#d4d5d4}
+button.yes{background:#deeee8;border-color:#93b9ab;color:#12564a}
+#answer{background:#f3eedb;border-radius:12px;padding:15px;font-weight:600;margin-bottom:8px}
+#answer.done{background:#d7ede5}
+#range,figcaption{font-size:.92rem}
+figure{margin:0;text-align:center}
+details{margin:18px 4px}
+summary{font-weight:bold;cursor:pointer}
+footer{justify-content:flex-start;gap:22px}
+@media(max-width:610px){main{grid-template-columns:1fr;gap:10px}svg{max-height:230px}body{padding:14px 10px}#pairs button{padding:7px 2px}}
+</style>
+<nav><a href="../index.html#entry=degree-game">← Research calendar</a> December 29, 2026</nav>
+<h1>Five people, ten questions</h1>
+<p><strong>Do at least three people each know at least two of the others?</strong> Ask about any pair. I’ll answer consistently and try to make you ask all ten questions. Every acquaintance is mutual.</p>
+<section aria-label="Game">
+<header><h2 id="count">0 of 10 asked</h2><button id="reset">Start over</button></header>
+<main>
+<figure>
+<svg viewBox="0 0 320 303" role="img" aria-label="Acquaintances"></svg>
+<figcaption>Solid lines show friends. Dashes show unknown pairs. Each number counts confirmed friends.</figcaption>
+</figure>
+<div><p>Choose a pair to ask about.</p><div id="pairs"></div></div>
+</main>
+<div aria-live="polite" aria-atomic="true"><div id="answer"></div><div id="range"></div></div>
+</section>
+<details>
+<summary>How can the last question always matter?</summary>
+<p>After nine questions, imagine two worlds. In one, the last two people know each other. In the other, they don’t. If the answer to the big question changes, those two worlds prove that nine questions weren’t enough.</p>
+<p>The computer works backwards. For every pair you could ask about, it checks whether at least one possible answer keeps that last question decisive. It commits to an answer as you play and never changes one. All the answers you get could have come from a single fixed group of friends.</p>
+<p>Stephanie S. Buss and Sam Buss claim this works for any number of people and any nontrivial pair of thresholds. The five-person instance was already known. This game checks the small instance directly.</p>
+</details>
+<footer><a href="https://hexagonmath.org/2612.11513v1">Read the preprint</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/degree_game.py">Check 40 small cases</a></footer>
+<script>
+'use strict';
+const names=['Ana','Bo','Cy','Dee','Eli'],edges=[];
+for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)edges.push([i,j]);
+const full=(1<<edges.length)-1;
+const degrees=Array.from({length:full+1},(_,mask)=>{
+  const d=names.map(()=>0);
+  edges.forEach(([i,j],k)=>{if(mask&(1<<k)){d[i]++;d[j]++;}});
+  return d;
+});
+const scores=degrees.map(d=>d.filter(x=>x>=2).length);
+const memo=new Map();
+// The interval [lo,hi] contains every completion consistent with the answers.
+// The score is monotone. Its two extreme values therefore settle certainty.
+function forceLast(lo,hi){
+  if(lo===hi)return true;
+  if(scores[lo]>=3||scores[hi]<3)return false;
+  const key=lo*1024+hi;
+  if(memo.has(key))return memo.get(key);
+  for(let left=lo^hi;left;left&=left-1){
+    const b=left&-left;
+    if(!forceLast(lo|b,hi)&&!forceLast(lo,hi^b)){
+      memo.set(key,false);return false;
+    }
+  }
+  memo.set(key,true);return true;
+}
+function answerYes(lo,hi,bit){
+  if(!(bit&(lo^hi)))throw Error('Already asked');
+  const yes=forceLast(lo|bit,hi), no=forceLast(lo,hi^bit);
+  if(!yes&&!no)throw Error('Cannot force the last question');
+  return yes&&(!no||degrees[lo].reduce((a,b)=>a+b,0)<8);
+}
+const el=id=>document.getElementById(id);
+const xy=[[160,30],[285,123],[238,269],[82,269],[35,123]];
+let lo=0,hi=full,asked=0;
+function render(last=''){
+  let lines='';
+  const buttons=el('pairs');
+  buttons.replaceChildren();
+  edges.forEach(([i,j],k)=>{
+    const bit=1<<k,known=!(bit&(hi^lo)),yes=!!(bit&lo);
+    const label=names[i]+' + '+names[j];
+    if(!known||yes)lines+='<line class="'+(yes?'yes':'')+'" x1="'+xy[i][0]+'" y1="'+xy[i][1]+'" x2="'+xy[j][0]+'" y2="'+xy[j][1]+'"/>';
+    const b=document.createElement('button');
+    b.textContent=label+(known?(yes?' · yes':' · no'):'?');
+    b.disabled=known;b.className=yes?'yes':'';
+    b.onclick=()=>{
+      const reply=answerYes(lo,hi,bit);
+      if(reply)lo|=bit;else hi^=bit;
+      asked++;
+      render(names[i]+' and '+names[j]+(reply?' know each other. ':' are strangers. '));
+      (buttons.querySelector('button:enabled')||el('reset')).focus({preventScroll:true});
+    };
+    buttons.append(b);
+  });
+  document.querySelector('svg').innerHTML=lines+xy.map(([x,y],i)=>
+    '<g transform="translate('+x+' '+y+')" class="'+(degrees[lo][i]>=2?'met':'')+'"><circle r="28"/><text y="-2">'+names[i]+'</text><text y="16">'+degrees[lo][i]+'</text></g>').join('');
+  el('count').textContent=asked+' of 10 asked';
+  const done=lo===hi;
+  el('answer').className=done?'done':'';
+  el('answer').textContent=last+(done?(scores[lo]>=3?'The final answer is yes.':'The final answer is no.'):asked===9?'One pair left. Its answer will decide the game.':'Both answers are still possible.');
+  el('range').textContent=done?scores[lo]+' people have at least two friends.':
+    'If all remaining pairs are strangers, '+scores[lo]+' qualify. If all are friends, '+scores[hi]+' qualify.';
+}
+el('reset').onclick=()=>{lo=0;hi=full;asked=0;render()};
+render();
+</script>
+</html>

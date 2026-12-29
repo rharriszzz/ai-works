@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 29 late afternoon · Almost home, but never on a loop](reports/later-2026-12-29.md)** · [Play Five people, ten questions](https://rharriszzz.github.io/ai-works/friends/) · [Langlands audit](tools/gln_statements.py) · [Diamond thermometer](tools/diamond_thermometer.py)
+
 **[December 29 afternoon · A tile that can only repeat one way and a dinner for 129](reports/afternoon-2026-12-29.md)** · [Choose two guests](https://rharriszzz.github.io/ai-works/tables/) · [Check all six schedules](tools/round_tables.cpp) · [What the radio galaxies add](reports/afternoon-2026-12-29.md#what-did-the-radio-galaxies-add)
 
 **[December 29 morning · All 88 BSD checks pass and a fourth step brings you home](reports/morning-2026-12-29.md)** · [Jihao Liu and constantterm](reports/morning-2026-12-29.md#jihao-liu-and-the-other-langlands-claim) · [Try four switches](https://rharriszzz.github.io/ai-works/cube-walk/) · [Check the MIT timelines](tools/bsd_timelines.py) · [Two films in 4:18](reports/morning-2026-12-29.md#two-films-in-418)
@@ -114,7 +116,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 29, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 889 distinct entries. Of these, 786 come from 56 documented days, including 244 explicit selections. The other 103 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 29, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 899 distinct entries. Of these, 796 come from 56 documented days, including 245 explicit selections. The other 103 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 

@@ -2925,6 +2925,38 @@
         "bsd-full-checks": "The rank video discusses eight checks. The full BSD register separately records all 88 passes.",
         "gln-checks": "Five passes, one running and two without verdicts as of the afternoon recheck."
       }
+    },
+    {
+      "title": "Almost home, but never on a loop",
+      "date": "2026-12-29",
+      "path": "reports/later-2026-12-29.md",
+      "recommendations": [
+        "X-MrGwSq5x8"
+      ],
+      "route": [
+        "X-MrGwSq5x8"
+      ],
+      "readings": [
+        "chen-closing",
+        "barton-gln",
+        "degree-game",
+        "diamond-echo",
+        "mazur-lattice",
+        "jooken-eh",
+        "clock-eleven",
+        "hubbard-poor",
+        "hubbard-undoped"
+      ],
+      "references": [
+        "gln-checks",
+        "liu-function-fields",
+        "bsd-full-checks",
+        "plane-420"
+      ],
+      "notes": {
+        "gln-checks": "Five passes. Barton’s specification audit examines the target statements. It does not add a pass.",
+        "liu-function-fields": "Still one of 22 three-star favourites among 341 entries. No human verification listed."
+      }
     }
   ],
   "items": {
@@ -14192,6 +14224,251 @@
       ],
       "related": [
         "https://jihaoliu.org/liuxiv.html?stars=3&show=all"
+      ]
+    },
+    "chen-closing": {
+      "title": "A counterexample to the C² closing lemma",
+      "creator": "Dong Chen",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and Lean formalization",
+      "summary": "A point keeps returning arbitrarily close to its starting place. Chen claims that no sufficiently small C² change can produce a periodic orbit anywhere in a neighbourhood of that point.",
+      "url": "https://hexagonmath.org/2612.11525v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The example has dimension 28. The author credits Astra with constructing it and reports a Lean replay. Read Theorem 1.1 and the release notes. Partial human review. No local rebuild."
+      ],
+      "tags": [
+        "Smale Problem 10",
+        "Poincaré",
+        "dynamical systems",
+        "closing lemma",
+        "Astra",
+        "Lean"
+      ],
+      "related": [
+        "https://github.com/dongchen-research/c2-closing-lemma/tree/v1.0.0"
+      ]
+    },
+    "barton-gln": {
+      "title": "What does constantterm’s Langlands challenge actually ask?",
+      "creator": "T.J. Barton",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Specification audit · version 2",
+      "summary": "Of the 29 main declarations, 24 are primary statements. The rest combine earlier ones. The audit examines definitions and whether hypotheses can be met.",
+      "url": "https://hexagonmath.org/2612.11274v2",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Compared the checklist with MIT’s original files. Row 26 omits one embedded reference on line 37,755 that the paper correctly identifies. Overall counts agree. No new MIT verdict."
+      ],
+      "tags": [
+        "Langlands",
+        "constantterm",
+        "Riemann hypothesis",
+        "Lean",
+        "verification",
+        "GLn"
+      ],
+      "related": [
+        "https://math.mit.edu/~drew/gln/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/gln_statements.py",
+        "https://hexagonmath.org/api/v1/works/2612.11274v2/source?path=anc%2Fconstantterm_gln_challenge_spec_audit.json"
+      ]
+    },
+    "degree-game": {
+      "title": "Five people, ten questions",
+      "creator": "Stephanie S. Buss and Sam Buss",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and interactive puzzle",
+      "summary": "Do at least three people each know at least two others? No order of questioning guarantees an answer in fewer than ten questions. The paper claims the general result for all nontrivial degree thresholds.",
+      "url": "https://hexagonmath.org/2612.11513v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Independently checked all 40 thresholds on two through five people and every question order in the game. Authors report a Lean formalization. The small examples alone cannot establish the theorem."
+      ],
+      "tags": [
+        "decision trees",
+        "evasiveness",
+        "graph theory",
+        "friendship",
+        "Astra",
+        "Lean"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/friends/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/degree_game.py"
+      ]
+    },
+    "diamond-echo": {
+      "title": "When a spin echo turns a diamond into a thermometer",
+      "creator": "Matt K. Fu and John O. Dabiri",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "semiconductors",
+        "electronics",
+        "science"
+      ],
+      "format": "Physical Review A · sensor experiment",
+      "summary": "Two nearly overlapping spin transitions make the usual thermal echo weak. Spin-echo timing restores a measurable temperature signal in a nitrogen-vacancy ensemble.",
+      "url": "https://doi.org/10.1103/g89r-4zx5",
+      "published": "2026-12-29",
+      "dateLabel": "Journal publication",
+      "evidence": [
+        "Matched 100 reference temperature readings to 25 fitted frequencies. Reproduced the 95% interval for the slope, −71.41 ± 1.24 kHz/°C. Did not refit the raw photon counts. September preprint, December journal publication."
+      ],
+      "tags": [
+        "diamond",
+        "nitrogen vacancy",
+        "thermometry",
+        "spin echo",
+        "PRA",
+        "quantum sensing"
+      ],
+      "related": [
+        "https://arxiv.org/abs/2609.22661",
+        "https://data.caltech.edu/records/mvvy2-a1f31",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/diamond_thermometer.py"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "mazur-lattice": {
+      "title": "When symmetry forces Hilbert-space geometry",
+      "creator": "Daniel Kmita and Carlos Lizama",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "If linear isometries can move any unit vector to any other in a separable real Banach lattice, the authors claim that the norm must come from an inner product.",
+      "url": "https://hexagonmath.org/2612.11531v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The result concerns lattice norms. The general rotation problem is broader. The authors report full human understanding and disclose Codex assistance."
+      ],
+      "tags": [
+        "Mazur",
+        "Banach lattice",
+        "rotation problem",
+        "Hilbert space",
+        "Codex"
+      ],
+      "related": []
+    },
+    "jooken-eh": {
+      "title": "Smaller groups of mutual friends or mutual strangers",
+      "creator": "Jorik Jooken",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A new construction strengthens proposed counterexamples to Erdős–Hajnal, including when the forbidden pattern is an induced cycle of length seven or more.",
+      "url": "https://hexagonmath.org/2612.11529v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The leading power of log n falls from 99/100 to 2/3 with an additional log-log factor. The claim does not cover the six-cycle. Partial human review."
+      ],
+      "tags": [
+        "Erdős–Hajnal",
+        "Ramsey theory",
+        "induced graphs",
+        "counterexamples",
+        "Astra",
+        "Opus"
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.09547v1"
+      ]
+    },
+    "clock-eleven": {
+      "title": "An intermediate phase for spins with eleven or more directions",
+      "creator": "Leon Hostetler",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For a range of couplings in the square-lattice cosine clock model, correlations are claimed to approach zero more slowly than any exponential.",
+      "url": "https://hexagonmath.org/2612.11514v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The interval is explicit. The exact transition points are left open. AI-led work without human verification reported."
+      ],
+      "tags": [
+        "spin systems",
+        "statistical mechanics",
+        "clock model",
+        "Claude"
+      ],
+      "related": []
+    },
+    "hubbard-poor": {
+      "title": "Light doping and phase separation in the Hubbard model",
+      "creator": "Dave Goel",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed argument separates regions with very few holes from regions with a higher density in two and three dimensions. It leaves open whether the lower density vanishes.",
+      "url": "https://hexagonmath.org/2612.11052v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Theoretical claim about the ground state at strong repulsion in the thermodynamic limit. No human verification reported. See the companion paper on the endpoint."
+      ],
+      "tags": [
+        "Hubbard model",
+        "holes",
+        "doping",
+        "phase separation"
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.11015v1"
+      ]
+    },
+    "hubbard-undoped": {
+      "title": "Can one Hubbard phase be exactly undoped?",
+      "creator": "Dave Goel",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The companion argument takes the coexistence interval down to zero net hole density. Virtual empty and doubly occupied sites complicate the counting.",
+      "url": "https://hexagonmath.org/2612.11015v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The model uses nearest-neighbour hopping and sufficiently strong repulsion. This is an AI-led theoretical claim with no reported human verification."
+      ],
+      "tags": [
+        "Hubbard model",
+        "holes",
+        "doping",
+        "ground state"
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.11052v1"
       ]
     }
   },
