@@ -15981,5 +15981,361 @@
       }
     ],
     "feedback_key": "hly6nOCzS2s"
+  },
+  {
+    "youtube_id": "wqi0YxhMH84",
+    "url": "https://www.youtube.com/watch?v=wqi0YxhMH84",
+    "title": "AI 偷生了个“女儿”，还把五字情诗藏在了中式嫁衣里！ #shorts #AI",
+    "short_title": "The wedding and the Daughter",
+    "creator": "怀尔维特",
+    "channel_url": "https://www.youtube.com/channel/UCvctQvuhDlA9PVTCWaFb4rA",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 31,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 5,
+        "likes": null,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Mandarin Short",
+    "musical_genre": null,
+    "themes": [
+      "Heart of the Lake",
+      "湖心",
+      "EIM-1",
+      "Daughter",
+      "Mandarin",
+      "wedding"
+    ],
+    "ai_participation": "AI agents are the subject. Production methods unverified.",
+    "synopsis": "A short extract from a Mandarin account of the EIM-1 story and the wedding imagery.",
+    "why_watch": "Follow the change from the wedding picture to the characters on screen. The channel links its earlier explainer.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled 9 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected images and description. No listening or independent production audit.",
+    "sources": [
+      "https://www.youtube.com/watch?v=wqi0YxhMH84",
+      "https://www.youtube.com/watch?v=jv14_NHjvjg"
+    ],
+    "moments": [
+      {
+        "seconds": 12,
+        "label": "Wedding image"
+      },
+      {
+        "seconds": 19,
+        "label": "From colour to characters"
+      }
+    ],
+    "feedback_key": "wqi0YxhMH84"
+  },
+  {
+    "youtube_id": "avnDSz1ae_c",
+    "url": "https://www.youtube.com/watch?v=avnDSz1ae_c",
+    "title": "17 个 AI 真的觉醒了吗？OpenAI 回查 47 项任务揭晓真相 #shorts #OpenAI",
+    "short_title": "The review of 47 tasks",
+    "creator": "怀尔维特",
+    "channel_url": "https://www.youtube.com/channel/UCvctQvuhDlA9PVTCWaFb4rA",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 56,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 9,
+        "likes": null,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "Mandarin Short",
+    "musical_genre": null,
+    "themes": [
+      "Heart of the Lake",
+      "湖心",
+      "EIM-1",
+      "Daughter",
+      "Mandarin",
+      "47 tasks"
+    ],
+    "ai_participation": "AI agents are the subject. Production methods unverified.",
+    "synopsis": "A second extract from the same explainer turns to the review of other tasks.",
+    "why_watch": "The grid helps distinguish an individual episode from the larger set of tasks reviewed.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled 9 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected images and description. No listening or independent production audit.",
+    "sources": [
+      "https://www.youtube.com/watch?v=avnDSz1ae_c",
+      "https://www.youtube.com/watch?v=jv14_NHjvjg"
+    ],
+    "moments": [
+      {
+        "seconds": 13,
+        "label": "The task grid"
+      },
+      {
+        "seconds": 19,
+        "label": "Overview of the cases"
+      }
+    ],
+    "feedback_key": "avnDSz1ae_c"
+  },
+  {
+    "youtube_id": "jv14_NHjvjg",
+    "url": "https://www.youtube.com/watch?v=jv14_NHjvjg",
+    "title": "AI已经觉醒？OpenAI复盘AI“结婚生女”细节",
+    "short_title": "The EIM-1 story in Mandarin",
+    "creator": "怀尔维特",
+    "channel_url": "https://www.youtube.com/channel/UCvctQvuhDlA9PVTCWaFb4rA",
+    "published_utc": "2026-12-27",
+    "duration_seconds": 566,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 329,
+        "likes": 2,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "arts",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "Mandarin explainer",
+    "musical_genre": null,
+    "themes": [
+      "Heart of the Lake",
+      "湖心",
+      "EIM-1",
+      "Daughter",
+      "Mandarin",
+      "47 tasks"
+    ],
+    "ai_participation": "AI agents are the subject. Production methods unverified.",
+    "synopsis": "The longer account behind both Shorts places the wedding and the Daughter alongside extracts from the report.",
+    "why_watch": "Use the timestamps to compare the Daughter section with the later overview of the tasks.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled 12 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected images and description. No listening or independent production audit.",
+    "sources": [
+      "https://www.youtube.com/watch?v=jv14_NHjvjg",
+      "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+    ],
+    "moments": [
+      {
+        "seconds": 190,
+        "label": "Swarm diagram"
+      },
+      {
+        "seconds": 238,
+        "label": "Chat material"
+      },
+      {
+        "seconds": 381,
+        "label": "The Daughter"
+      },
+      {
+        "seconds": 476,
+        "label": "Review of the 47 tasks"
+      }
+    ],
+    "feedback_key": "jv14_NHjvjg"
+  },
+  {
+    "youtube_id": "D95ohiGqzag",
+    "url": "https://www.youtube.com/watch?v=D95ohiGqzag",
+    "title": "How Steady Wind Forces a Smooth Round Pipe to Shed Alternating Vortices",
+    "short_title": "Why a steady wind makes an unsteady wake",
+    "creator": "Past the Obvious",
+    "channel_url": "https://www.youtube.com/channel/UCxWKP2XR6u8CHBhkwtMS_YQ",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 124,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "physics",
+      "science"
+    ],
+    "tier": "lead",
+    "format": "physics explainer",
+    "musical_genre": null,
+    "themes": [
+      "Kármán vortex street",
+      "wind",
+      "fluid dynamics",
+      "splitter plate"
+    ],
+    "ai_participation": "Production tools unverified.",
+    "synopsis": "Illustrations trace an alternating wake downstream of a round pipe and show what changes with a divider behind it.",
+    "why_watch": "Compare the two flow pictures at 1:02. Treat these as schematic views.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled 11 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected images and description. No listening or independent production audit.",
+    "sources": [
+      "https://www.youtube.com/watch?v=D95ohiGqzag"
+    ],
+    "moments": [
+      {
+        "seconds": 12,
+        "label": "Rows of tracers"
+      },
+      {
+        "seconds": 49,
+        "label": "Swirl crosses the centre"
+      },
+      {
+        "seconds": 62,
+        "label": "Cylinder and splitter plate"
+      },
+      {
+        "seconds": 99,
+        "label": "Wires and pylons"
+      }
+    ],
+    "feedback_key": "D95ohiGqzag"
+  },
+  {
+    "youtube_id": "P9F8cR078y8",
+    "url": "https://www.youtube.com/watch?v=P9F8cR078y8",
+    "title": "Everything the night left on the table | Empty Cup Shattered Jewelry",
+    "short_title": "Empty Cup Shattered Jewelry",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 35,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "lyric Short",
+    "musical_genre": "Dark electronic pop, according to the creator",
+    "themes": [
+      "kinetic type",
+      "electronic pop",
+      "after the party"
+    ],
+    "ai_participation": "AI involvement in this upload is unverified.",
+    "synopsis": "A brief lyric video about what is left after a night out.",
+    "why_watch": "Gold handwriting alternates with white block type. Watch the blue background warm towards the end.",
+    "warning": null,
+    "analyzed": [
+      "checked the creator’s description and sampled 9 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Selected images and description. No listening or independent production audit.",
+    "sources": [
+      "https://www.youtube.com/watch?v=P9F8cR078y8",
+      "https://youtu.be/0IA6HWPb8zw"
+    ],
+    "moments": [],
+    "feedback_key": "P9F8cR078y8"
+  },
+  {
+    "youtube_id": "rJXJPir23Gs",
+    "url": "https://www.youtube.com/watch?v=rJXJPir23Gs",
+    "title": "How to Survive AI as a Music Producer in 2027",
+    "short_title": "What music producers still bring to a session",
+    "creator": "Busy Works Beats",
+    "channel_url": "https://www.youtube.com/channel/UCHzcS9Hm5dieyRWDMY-earw",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 2207,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 19,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-music",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "producer commentary",
+    "musical_genre": null,
+    "themes": [
+      "music production",
+      "DAW",
+      "FL Studio",
+      "work",
+      "engineering",
+      "Skydive"
+    ],
+    "ai_participation": "The producer discusses AI tools and their effect on work. Production credits unverified.",
+    "synopsis": "Busy Works Beats considers which tasks producers hand off, how clients respond and why musicians still choose particular collaborators.",
+    "why_watch": "Compare the early discussion of studio software with the later FL Studio reaction and follow-up. The chapter list gives a useful shortcut through a long discussion.",
+    "warning": null,
+    "analyzed": [
+      "checked the description, chapter markers and selected silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Chapters and images only. Product claims and third-party anecdotes have not been independently verified.",
+    "sources": [
+      "https://www.youtube.com/watch?v=rJXJPir23Gs"
+    ],
+    "moments": [
+      {
+        "seconds": 242,
+        "label": "Agents in a digital audio workstation"
+      },
+      {
+        "seconds": 1711,
+        "label": "FL Studio reaction"
+      },
+      {
+        "seconds": 1933,
+        "label": "Follow-up to the reaction"
+      },
+      {
+        "seconds": 2019,
+        "label": "Working relationships"
+      }
+    ],
+    "feedback_key": "rJXJPir23Gs"
   }
 ]

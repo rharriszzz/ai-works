@@ -14,6 +14,8 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 ## Coverage through December 28, 2026
 
+**[December 28 late · Six forced tiles and one stranded square](../reports/late-2026-12-28.md)** · [Try the puzzle](https://rharriszzz.github.io/ai-works/tromino/) · [Repeat the 267,573 tests](../tools/tromino_check.cpp) · [Two videos in 2:35](../reports/late-2026-12-28.md#two-minutes-and-thirty-five-seconds-to-watch)
+
 **[December 28 evening · A 7,924-row matrix and four missing bars](../reports/evening-2026-12-28.md)** · [Compare two rows](https://rharriszzz.github.io/ai-works/signs/) · [Two films in 3:50](../reports/evening-2026-12-28.md#two-films-in-350) · [Repeat the check](../tools/hadamard7924.py)
 
 **[December 28 · Applied Science, MRI controls and five semiconductor experiments](../reports/applied-science-2026-12-28.md)** · [Seven videos](https://rharriszzz.github.io/ai-works/#search=Ben+Krasnow) · [Porous silicon](https://www.youtube.com/watch?v=iwj78pR46zM)
@@ -120,7 +122,7 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 842 entries include 739 from the documented history, of which 238 are explicit selections, and 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 859 entries include 756 from the documented history, of which 240 are explicit selections, and 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 

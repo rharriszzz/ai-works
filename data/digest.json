@@ -2800,6 +2800,46 @@
         "bsd-full-checks": "Still 70 of 88 checks passed. The register was last updated December 27 at 17:27 UTC.",
         "flt-speedrun": "No change from 562,430 source tokens at midday."
       }
+    },
+    {
+      "title": "Six forced tiles and one stranded square",
+      "date": "2026-12-28",
+      "path": "reports/late-2026-12-28.md",
+      "recommendations": [
+        "wqi0YxhMH84",
+        "D95ohiGqzag"
+      ],
+      "route": [
+        "wqi0YxhMH84",
+        "D95ohiGqzag"
+      ],
+      "updates": [
+        "flt-speedrun"
+      ],
+      "readings": [
+        "tromino-check",
+        "rank32-pair",
+        "causal-orders",
+        "divisor-window",
+        "smale-six",
+        "zeta-joint",
+        "strain-graphene",
+        "hydrogen-mt2",
+        "junction-hydrogen",
+        "hall-fe3gate2",
+        "nuscope-tagging"
+      ],
+      "references": [
+        "avnDSz1ae_c",
+        "jv14_NHjvjg",
+        "P9F8cR078y8",
+        "bsd-full-checks",
+        "rJXJPir23Gs"
+      ],
+      "notes": {
+        "flt-speedrun": "Entry 87 takes the checking record at 267,529,528,631 instructions, down about 0.87%. Source unchanged at 562,430 tokens.",
+        "bsd-full-checks": "At the late check the full BSD register still showed 70 of 88. Verification of the ERH ingredient in the rank-32 paper is separate."
+      }
     }
   ],
   "items": {
@@ -8052,7 +8092,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Rudy Alvarez’s entry 86 brought the source down to 562,430 tokens. Entry 85 still holds the checking record of 269,872,981,980 instructions. Both byte records held.",
+      "summary": "Entry 87 by imyesung brought checking down to 267,529,528,631 instructions. Rudy Alvarez’s entry 86 still holds the source record at 562,430 tokens.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -8078,7 +8118,8 @@
         "December 27 afternoon · Checked the official releases. Entry 77 by imyesung credits GPT-6.3 Astra and Claude Fable 5.2. The 574,228-token submission was still awaiting a published verdict at 2:18 p.m. Eastern.",
         "December 27 evening · Matched records 37–39 to the published token board. The decrease since 575,328 is 6,843 tokens. I did not rerun the Fermat proof.",
         "December 27 late · Compared releases 17 and 18 for checking cost and 40 for tokens with the published scores. The three releases appeared on December 28 UTC. No local replay.",
-        "December 28 · Release 41 removes 3,011 tokens, a drop of 0.53%. The next qualifying score is at most 559,617 tokens. I checked the official scores and release, without a local replay."
+        "December 28 · Release 41 removes 3,011 tokens, a drop of 0.53%. The next qualifying score is at most 559,617 tokens. I checked the official scores and release, without a local replay.",
+        "December 28 late · Official board for cost record 19, down 0.87% from entry 85. The leaderboard credits GPT-6.3 Astra and Claude Opus 5.6. No local kernel run."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -8142,7 +8183,9 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0040",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0018",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0041",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/98"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/98",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0019",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/99"
       ]
     },
     "eto-bsd": {
@@ -13176,6 +13219,307 @@
       ],
       "related": [
         "https://hexagonmath.org/pdf/2612.09528v3"
+      ]
+    },
+    "tromino-check": {
+      "title": "Six tips, one trap. Can eighteen Ls cover 54 squares?",
+      "creator": "Igor Pak",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and interactive puzzle",
+      "summary": "A proposed linear-time algorithm would settle a 2001 question about tiling hole-free regions. Try the corner puzzle, then move just one square and see why the answer changes.",
+      "url": "https://hexagonmath.org/2612.10731v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Pak credits ChatGPT-6.3 Astra Pro and says he did not check the computations. A fresh exact search here passed all 267,573 tests in Lemma 3.2 and rejected the counterexample in §3.3. The general proof remains to be reviewed."
+      ],
+      "tags": [
+        "L-tromino",
+        "tiling",
+        "Moore and Robson",
+        "Astra",
+        "exact cover",
+        "puzzle"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/tromino/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/tromino_check.cpp",
+        "https://hexagonmath.org/pdf/2612.10731v1#page=4",
+        "https://hexagonmath.org/pdf/2612.10731v1#page=10"
+      ]
+    },
+    "rank32-pair": {
+      "title": "Ruling out a 33rd independent direction",
+      "creator": "Mack Grenfell · points found by FNacc",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Number theory preprint",
+      "summary": "Two proposed rank ceilings of 24 + 8 and 18 + 14 meet the lower bounds for ICARM 9196 and 9197. Earlier rank-32 examples exist. An extended Riemann hypothesis result enters the upper bounds.",
+      "url": "https://hexagonmath.org/2612.10830v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Compared the stated dependence in §5.1 against Sutherland’s ERH verification register. The submission reports no human understanding. The new curve calculations have not been rerun here."
+      ],
+      "tags": [
+        "elliptic curves",
+        "rank 32",
+        "ICARM",
+        "Dedekind zeta",
+        "2-Selmer",
+        "ERH"
+      ],
+      "related": [
+        "https://math.mit.edu/~drew/erh/",
+        "https://github.com/macklpgr/rank-32-curves",
+        "https://elliptic-rank.icarm.cloud/curve/9196",
+        "https://elliptic-rank.icarm.cloud/curve/9197"
+      ]
+    },
+    "causal-orders": {
+      "title": "Can possible patterns of cause and effect reveal the shape of space?",
+      "creator": "Elazar Gershuni",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "physics",
+        "science"
+      ],
+      "format": "Geometry preprint",
+      "summary": "In a static product spacetime with a connected closed spatial manifold, the set of all finite causal orders avoiding lightlike pairs is claimed to recover the spatial geometry up to scale. No fixed sample size suffices in general.",
+      "url": "https://hexagonmath.org/2612.10834v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read Theorem 1.1 and the qualification on size. The author describes extensive AI work and partial human understanding. The linked Lean proof was not independently replayed here."
+      ],
+      "tags": [
+        "causal order",
+        "Riemannian manifold",
+        "geometry",
+        "spacetime",
+        "Lean"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.10834v1#page=2",
+        "https://github.com/elazarg/physical-memory/blob/94564b3/FiniteCausalOrders/Proofs.lean"
+      ]
+    },
+    "smale-six": {
+      "title": "How many shapes can six gravitating masses hold as they turn?",
+      "creator": "Tejasvi Singh Tomar",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "physics",
+        "science"
+      ],
+      "format": "Celestial mechanics preprint",
+      "summary": "The proposed answer for each choice of six positive masses in the plane is a finite number of central configurations up to similarity. The precise count can depend on the masses.",
+      "url": "https://hexagonmath.org/2612.10692v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The author reports separate Lean checks and describes how they fit together. Version 1.2 corrects supporting material and leaves proof text unchanged. Independent verification is still open here."
+      ],
+      "tags": [
+        "six bodies",
+        "Smale’s sixth problem",
+        "central configurations",
+        "gravity",
+        "Lean"
+      ],
+      "related": [
+        "https://github.com/tejasvi/smale6-six-bodies"
+      ]
+    },
+    "zeta-joint": {
+      "title": "How many zeta zeros have multiplicity at most two?",
+      "creator": "Cheng Huang",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Conditional result",
+      "summary": "Assuming RH, the claimed lower limit is at least 97.9% for simple and double zeros combined. A double zero counts twice. The second derivative can still detect a double zero.",
+      "url": "https://hexagonmath.org/2612.10821v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the theorem and verification notes. The author reports nanoda passing 227,855 declarations and a three-hour timeout before the final Lean replay completed."
+      ],
+      "tags": [
+        "Riemann hypothesis",
+        "zeta zeros",
+        "multiplicity",
+        "Lean",
+        "nanoda"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.10821v1#page=6"
+      ]
+    },
+    "strain-graphene": {
+      "title": "Stretching graphene produces stripes in its electronic states",
+      "creator": "Liu et al.",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science",
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Physical Review X · experiment",
+      "summary": "Narrow channels between differently stacked domains develop a strain-induced potential. The team sees nearly flat bands, an energy gap and stripes in the local density of states without an external field.",
+      "url": "https://doi.org/10.1103/trh9-rzrc",
+      "published": "2026-12-28",
+      "dateLabel": "Publication",
+      "evidence": [
+        "The article reports atomic-scale microscopy and spectroscopy. This is a materials experiment. No commercial device is claimed."
+      ],
+      "tags": [
+        "multilayer graphene",
+        "strain",
+        "pseudoelectric field",
+        "flat bands",
+        "scanning tunnelling microscopy"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "hydrogen-mt2": {
+      "title": "Where does hydrogen sit in a shallow silicon donor?",
+      "creator": "Han et al.",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Physical Review B · calculation",
+      "summary": "Putting hydrogen into a bond in a cluster of four extra silicon atoms gives calculated electrical, spin and optical properties consistent with the elusive MT2 centre.",
+      "url": "https://doi.org/10.1103/f9v6-9229",
+      "published": "2026-12-28",
+      "dateLabel": "Publication",
+      "evidence": [
+        "A density functional candidate for the microscopic structure in silicon. The study does not establish a new donor in diamond."
+      ],
+      "tags": [
+        "silicon",
+        "hydrogen",
+        "MT2",
+        "shallow donor",
+        "defect",
+        "photoluminescence"
+      ],
+      "stage": "research"
+    },
+    "junction-hydrogen": {
+      "title": "How hydrogen could change the current through an oxide barrier",
+      "creator": "Zhu et al.",
+      "categories": [
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Physical Review Applied · simulation",
+      "summary": "In 400 simulated runs of aluminium oxide growth, hydrogen tends to sit near the surface. A separate transport model links a dipole there to easier tunnelling in a Josephson junction.",
+      "url": "https://doi.org/10.1103/8rtf-lq4v",
+      "published": "2026-12-28",
+      "dateLabel": "Publication",
+      "evidence": [
+        "The 400 samples are simulated oxidation histories. Device-to-device variability is a proposed consequence."
+      ],
+      "tags": [
+        "Josephson junction",
+        "hydrogen",
+        "aluminium oxide",
+        "superconducting qubit",
+        "variability"
+      ],
+      "stage": "research"
+    },
+    "hall-fe3gate2": {
+      "title": "A room-temperature Hall signal that changes sign with magnetization",
+      "creator": "Cao et al.",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science",
+        "electronics"
+      ],
+      "format": "Physical Review Letters · experiment",
+      "summary": "A transverse electrical response in layered Fe₃GaTe₂ varies as the cube of the applied drive. It persists at room temperature and changes sign when the magnetization reverses.",
+      "url": "https://doi.org/10.1103/hsf5-sld3",
+      "published": "2026-12-28",
+      "dateLabel": "Publication",
+      "evidence": [
+        "The response is measured. The attribution to a symplectic connection also draws on calculations."
+      ],
+      "tags": [
+        "Fe3GaTe2",
+        "van der Waals magnet",
+        "third-order Hall effect",
+        "quantum geometry"
+      ],
+      "stage": "research"
+    },
+    "nuscope-tagging": {
+      "title": "What if you knew the origin of each neutrino?",
+      "creator": "Blanchet et al.",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Physical Review Letters · feasibility",
+      "summary": "Monitoring the parent decay would help reconstruct the starting flavour, energy and path length of each neutrino. A study models what the proposed nuSCOPE facility could measure near CERN.",
+      "url": "https://doi.org/10.1103/b11r-j369",
+      "published": "2026-12-28",
+      "dateLabel": "Publication",
+      "evidence": [
+        "The paper forecasts sensitivity to sterile-neutrino oscillations. The proposed experiment has yet to make these measurements."
+      ],
+      "tags": [
+        "nuSCOPE",
+        "neutrino tagging",
+        "CERN",
+        "oscillations",
+        "particle physics"
+      ]
+    },
+    "divisor-window": {
+      "title": "How many divisors fit inside one sliding window?",
+      "creator": "Hoonseok Yoon",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Number theory preprint",
+      "summary": "Slide an interval whose upper endpoint is e times its lower endpoint. What is the most divisors you can catch? For a random integer up to X the paper claims that the mean maximum beats the typical scale by a factor of order log log X.",
+      "url": "https://hexagonmath.org/2612.10832v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The author reports a formalization of the Ford–Green–Koukoulopoulos conjecture and other core results in Lean. Section 1.3 distinguishes extensions proved in prose. Checked the example for 60 only."
+      ],
+      "tags": [
+        "Erdős–Hooley",
+        "divisors",
+        "probability",
+        "Ford",
+        "Green",
+        "Koukoulopoulos",
+        "Lean"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.10832v1#page=3"
       ]
     }
   },

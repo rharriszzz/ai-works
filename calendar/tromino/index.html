@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Six tips, one trap · Research calendar</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#17342f;--teal:#13594f;--rust:#9a3d20;--paper:#f8f6ef}
+body{margin:0 auto;padding:0 5vw;max-width:1130px;background:var(--paper);color:var(--ink);font:17px/1.5 system-ui,sans-serif}
+a{color:var(--teal);text-underline-offset:4px}
+header,footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem;padding:1.25rem 0;font-size:.9rem}
+header{border-bottom:1px solid #aabaa9}
+header span,.kicker{font:bold .76rem/1.4 ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--rust)}
+h1,h2{font:normal clamp(2.2rem,5.7vw,4rem)/1.06 Georgia,serif;letter-spacing:-.035em;margin:.5em 0 .28em}
+h2{font-size:1.95rem;margin:.35em 0}
+p{margin:.65em 0 1.15em}
+main{display:grid;grid-template-columns:1.06fr 1fr;align-items:center;gap:5%;padding:.8em 0 1.6em}
+figure{margin:0}
+svg{display:block;width:100%;background:#dfebe3;border-radius:16px;padding:3%}
+figcaption{font: .85rem/1.5 ui-monospace,monospace;text-align:center;margin-top:.65rem}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin:.6rem 0}
+button{font:600 .94rem/1.25 system-ui,sans-serif;border:1px solid var(--teal);color:var(--teal);padding:.7rem .89rem;border-radius:7px;background:transparent;cursor:pointer}
+button:hover{background:#dbe9db}
+button.main{background:var(--teal);color:white}
+button.main:hover{background:#063d35}
+button:disabled{opacity:.4;cursor:default}
+:focus-visible{outline:3px solid #bd5112;outline-offset:3px}
+aside,footer{border-top:1px solid #aabaa9}
+aside{padding:1.2rem 0 .5rem}
+@media(max-width:720px){
+body{font-size:16px}header{padding:.7rem 0}main{display:block;padding:0 0 1rem}
+figure{max-width:min(89vw,45vh);margin:0 auto 1rem}
+h2{font-size:1.5rem}h1{margin-top:.45em}p{margin:.5em 0 .8em}
+button{font-size:.88rem;padding:.68rem}
+}
+</style>
+<header><a href="../#month=2026-12">← Research calendar</a><span>28 Dec 2026 · Tiling</span></header>
+<h1>Six tips, one trap</h1>
+<p>Can 18 L-shaped pieces cover all 54 squares? Each piece fills three corners of a 2 × 2 block. You can turn it any way you like.</p>
+<main>
+<figure>
+<svg id="board" viewBox="0 0 320 320" role="img" aria-label="Eight by eight grid with three tips along the top and three down the left. One square is missing on the right."></svg>
+<figcaption id="count"></figcaption>
+</figure>
+<section>
+<div aria-live="polite" aria-atomic="true">
+<div class="kicker" id="step"></div>
+<h2 id="title"></h2>
+<p id="explain"></p>
+</div>
+<div class="actions"><button id="back">Back</button><button class="main" id="next">Place one L</button></div>
+<div class="actions"><button id="switch">Move one tip</button><button id="reset">Start over</button></div>
+<noscript>Enable JavaScript to try the puzzle, or read the linked account below.</noscript>
+</section>
+</main>
+<aside><strong>Why check a single corner?</strong> When an algorithm fills a large region one block at a time, tiles crossing the boundary can leave a ragged edge. A test for the six tips alone would let the original block slip through. Requiring the inner corner to be covered at the same time catches it.</aside>
+<p>This small puzzle uses exhaustive search. The <a href="https://hexagonmath.org/pdf/2612.10731v1#page=4">example in §3.3</a> comes from a preprint on a linear-time algorithm. Moving one tip is an extra experiment here.</p>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/late-2026-12-28.md">Read the evening report</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/tromino_check.cpp">Check all 267,573 cases ↗</a></footer>
+<script>
+'use strict';
+const bit=i=>1n<<BigInt(i);
+const mask=cells=>cells.reduce((a,i)=>a|bit(i),0n);
+const cells=Array.from({length:64},(_,i)=>i);
+const tips=[7,5,3,56,40,24];
+const original=mask(cells.filter(i=>i%8 && i>=8 && i!==31)) | mask(tips);
+const changed=original ^ bit(3) ^ bit(2);
+const through=cells.map(()=>[]);
+for(let i of cells) if(i%8<7 && i<56){
+  const box=[i,i+1,i+8,i+9];
+  for(const skip of box){
+    const tile=box.filter(j=>j!==skip);
+    tile.forEach(j=>through[j].push(mask(tile)));
+  }
+}
+const dead=new Set();
+function solve(b){
+  if(!b) return [];
+  if(dead.has(b)) return null;
+  const i=cells.find(j=>b&bit(j));
+  for(const t of through[i]) if((b&t)===t){
+    const tail=solve(b^t);
+    if(tail) return [t,...tail];
+  }
+  dead.add(b);
+  return null;
+}
+function forcedSteps(){
+  let b=original;
+  return tips.map(i=>{
+    const options=through[i].filter(t=>(b&t)===t);
+    if(options.length!==1) throw Error('Expected a forced move');
+    b^=options[0];
+    return options[0];
+  });
+}
+const forced=forcedSteps(), answer=solve(changed);
+const palette=['#126b63','#eab34a','#6557a2','#c56444','#69aba0','#40547a'];
+const el=id=>document.getElementById(id);
+function paint(board,tiles,focus,symbol){
+  let svg='';
+  for(const i of cells) if(board&bit(i)){
+    const x=40*(i%8),y=40*Math.floor(i/8),n=tiles.findIndex(t=>t&bit(i));
+    const same=j=>n>=0 && j>=0 && j<64 && !!(tiles[n]&bit(j));
+    const right=i%8<7 && same(i+1),bottom=same(i+8);
+    const color=n>=0?palette[n%palette.length]:i===focus?'#9a3d20':'#fffefa';
+    svg+='<rect x="'+(x+2)+'" y="'+(y+2)+'" width="36" height="36" rx="3" fill="'+color+'"/>';
+    if(right) svg+='<rect x="'+(x+32)+'" y="'+(y+2)+'" width="16" height="36" fill="'+color+'"/>';
+    if(bottom) svg+='<rect x="'+(x+2)+'" y="'+(y+32)+'" width="36" height="16" fill="'+color+'"/>';
+    if(i===focus) svg+='<text x="'+(x+20)+'" y="'+(y+28)+'" font-size="24" text-anchor="middle" fill="white">'+symbol+'</text>';
+  }
+  el('board').innerHTML=svg;
+  el('count').textContent=tiles.length+' / 18 pieces · '+(54-3*tiles.length)+' squares left';
+}
+let alt=false,step=0;
+function show(){
+  const end=alt?1:6,done=step===end;
+  let title,explain;
+  if(alt){
+    title=done?'All 54 squares fit':'One square to the left';
+    explain=done?'Count the eighteen Ls. The shifted tip now shares a tile with the corner square in the second row.':'The leftmost top tip has moved from column four to column three. The area is unchanged. Can an L now reach the second square in row two?';
+  } else if(done){
+    title='One square is stranded';
+    explain='The marked square has no free neighbour along any edge. Every L needs one. None of the six moves could change, so this board is impossible. Now move one tip.';
+  } else {
+    title=['Start at the far right','The next tip has one choice','Finish the top row','Turn the corner','Follow the left edge','Watch the inner corner'][step];
+    explain=['Only two other squares in the upper-right 2 × 2 block are available. They have to go with the dot.','The first L took the square just below and to the right of this dot. The next L has to point left.','The second L has done the same thing to the next tip. Put the third L in the only place it fits.','Start again from the bottom left. There is just one way to include that tip.','The previous piece blocks the square below and to the right of the dot. Take the only remaining pair.','Look at the second square in the second row. Which of its neighbours will still be free after this move?'][step];
+  }
+  el('title').textContent=title;
+  el('explain').textContent=explain;
+  el('step').textContent=(alt?'Shifted tip':'Original board')+' · '+(done?'Result':alt?'Try again':'Move '+(step+1)+' of 6');
+  el('next').textContent=done?(alt?'Original board':'Move one tip'):alt?'Find a tiling':'Place one L';
+  el('back').disabled=!step;
+  el('switch').hidden=done;
+  el('switch').textContent=alt?'Original board':'Move one tip';
+  paint(alt?changed:original,alt?(done?answer:[]):forced.slice(0,step),alt?(done?-1:2):done?9:tips[step],done?'×':'•');
+  el('board').setAttribute('aria-label',el('step').textContent+'. '+el('count').textContent+'. '+title);
+}
+function toggle(){alt=!alt;step=0;show()}
+el('switch').onclick=toggle;
+el('next').onclick=()=>{if(step===(alt?1:6))toggle();else{step++;show()}};
+el('back').onclick=()=>{if(step)step--;show()};
+el('reset').onclick=()=>{alt=false;step=0;show()};
+show();
+</script>
+</html>
