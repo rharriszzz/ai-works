@@ -2,6 +2,7 @@ data/reactions.jsonl
 data/interests.md
 data/last-scan.tsv
 data/last-scan.tsv.tmp
+data/liu-visits/
 __pycache__/
 *.vtt
 *.mp4

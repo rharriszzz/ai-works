@@ -17,6 +17,8 @@ from build_calendar import ROOT, assemble, load
 
 NY = ZoneInfo("America/New_York")
 SNAPSHOT = ROOT / "data" / "last-scan.tsv"
+LIU_DAYS = ROOT / "data" / "liu-visits"
+AZIMUTH = "https://johncarlosbaez.wordpress.com"
 SUBJECTS = (
     "math.NT math.CO math.HO math.AP cs.CC quant-ph astro-ph.EP physics.flu-dyn "
     "cs.AI cs.CY cs.HC cs.CL gr-qc astro-ph.CO hep-ex hep-ph physics.atom-ph "
@@ -95,7 +97,20 @@ class CompoundHeadlines(HTMLParser):
                 self.rows.append((day.replace(tzinfo=NY), link, title))
 
 
+def claim_liu_day(folder, now):
+    """Reserve the one manual Chrome check allowed per New York date."""
+    folder.mkdir(parents=True, exist_ok=True)
+    marker = folder / now.astimezone(NY).date().isoformat()
+    try:
+        marker.touch(exist_ok=False)
+    except FileExistsError:
+        return False
+    return True
+
+
 def feeds(works, channels):
+    yield "John Baez · Azimuth", AZIMUTH + "/feed/"
+    yield "John Baez · comments", AZIMUTH + "/comments/feed/"
     yield "Hexagon", "https://hexagonmath.org/rss/all"
     # The all-subject feed can roll past fifty papers in just a few hours.
     for code in HEXAGON_SUBJECTS:
@@ -128,6 +143,8 @@ def identity(url):
     p = urlsplit(url)
     host = (p.hostname or "").removeprefix("www.")
     path = p.path.rstrip("/")
+    if host == urlsplit(AZIMUTH).hostname and re.fullmatch(r"comment-\d+", p.fragment):
+        return (host, path, p.fragment), 0
     if host in {"doi.org", "dx.doi.org", "link.aps.org", "journals.aps.org"}:
         doi = re.search(r"/(10\.\d{4,9}/.+)", path)
         if doi:
@@ -143,7 +160,7 @@ def identity(url):
     return (host, path, p.query), 0
 
 
-def read_feed(xml):
+def read_feed(xml, *, author=None):
     root = ElementTree.fromstring(xml)
     if root.tag.endswith("feed"):
         for entry in root.findall("{*}entry"):
@@ -154,6 +171,8 @@ def read_feed(xml):
             yield stamp, "https://www.youtube.com/watch?v=" + video, entry.findtext("{*}title")
     elif root.tag in {"rss", "{http://www.w3.org/1999/02/22-rdf-syntax-ns#}RDF"} and root.find("{*}channel") is not None:
         for item in root.findall(".//{*}item"):
+            if author and item.findtext("{*}creator", "").strip() != author:
+                continue
             link = item.findtext("{*}link", "").strip()
             if link.startswith(("http://link.aps.org/", "http://ieeexplore.ieee.org/",
                                 "http://physics.aps.org/")):
@@ -191,7 +210,8 @@ def fetch(source):
                 if not rows:
                     raise ValueError("no dated Semiconductor Today headlines")
             else:
-                rows = list(read_feed(r.read()))
+                author = "John Baez" if url == AZIMUTH + "/comments/feed/" else None
+                rows = list(read_feed(r.read(), author=author))
         if any(not t.tzinfo or not u or not title for t, u, title in rows):
             raise ValueError("incomplete feed entry")
         return name, rows, None, monotonic() - start
@@ -245,7 +265,15 @@ def main():
     parser.add_argument("--match", type=re.compile, help="regular expression on the displayed line")
     parser.add_argument("--changes", action="store_true",
                         help="show changes since last --changes and refresh the local snapshot")
+    parser.add_argument("--claim-liu", action="store_true",
+                        help="reserve today's manual Liu visit and exit without fetching any feeds")
     args = parser.parse_args()
+    if args.claim_liu:
+        if claim_liu_day(LIU_DAYS, datetime.now(timezone.utc)):
+            print("Reserved one Chrome visit. Read the full list once and select ★★★ locally.")
+        else:
+            print("Skip Jihao Liu's site. Today's New York visit is already recorded.")
+        return 0
     if args.hours <= 0 or args.channels < 0:
         parser.error("use positive hours and nonnegative channel count")
     recorded = [i["url"] for i in assemble(load("digest"))["items"] if i.get("url")]

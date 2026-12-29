@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 29 evening · What would count as solving Baez’s problems?](reports/evening-2026-12-29.md)** · [All five proposals](reports/evening-2026-12-29.md#five-of-seven-proposals) · [Try the 1947 divider](https://rharriszzz.github.io/ai-works/division/) · [I Have No Memory. I Have a Trail.](https://www.youtube.com/watch?v=y76dO56uMIs)
+
 **[December 29 late afternoon · Almost home, but never on a loop](reports/later-2026-12-29.md)** · [Play Five people, ten questions](https://rharriszzz.github.io/ai-works/friends/) · [Langlands audit](tools/gln_statements.py) · [Diamond thermometer](tools/diamond_thermometer.py)
 
 **[December 29 afternoon · A tile that can only repeat one way and a dinner for 129](reports/afternoon-2026-12-29.md)** · [Choose two guests](https://rharriszzz.github.io/ai-works/tables/) · [Check all six schedules](tools/round_tables.cpp) · [What the radio galaxies add](reports/afternoon-2026-12-29.md#what-did-the-radio-galaxies-add)
@@ -116,7 +118,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 796 entries on 56 documented days through December 29. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 813 entries on 56 documented days through December 29. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -198,13 +200,19 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 
 - **“Here’s what I thought.”** Start with the particular moment or quality Richard mentions. Distinguish reactions to words, composition, performance, imagery and ideas. Keep mixed reactions intact. Use them to suggest a comparison or a question for the next investigation. We still have limited evidence about his preferences.
 - **“What should I watch?”** Offer the [five-video route](reports/digest-2026-12-15.md#five-picks-in-30-minutes-50-seconds) or tailor the choice to the subject requested. For more art try the [complete Red Thread trilogy](reports/afternoon-2026-12-16.md) or [arts prompt](prompts/what-to-watch-next.md).
-- **“What’s new?”** Check the latest digest and catalogue across the requested categories. Verify current claims against original sources, look for corrections and separate new releases, older finds and earlier recommendations. Save findings and the evidence for each, including non-video discoveries.
+- **“What’s new?”** Limit visits to Jihao Liu’s site to one scan per New York day. Run `python3 tools/check_new.py --claim-liu` before a visit and follow the [daily check instructions](METHOD.md#checking-for-new-work). Check the latest digest and catalogue across the requested categories. Verify current claims against original sources, look for corrections and separate new releases, older finds and earlier recommendations. Save findings and the evidence for each, including non-video discoveries.
 - **“Continue the research.”** Follow Richard’s latest questions first. The [session 3 report](reports/session-3-2026-12-14.md) revisits the memory endings and compares a Japanese performance with its text and an AI voice cover. Film III of *The Red Thread* is out. Compare the recording at 2:18 with film I at 0:10. The reuse is credited by the maker. This pass checked still previews and text only. Compare *Think a Little Louder* with *Hold Still* or continue looking for sustained dactylic verse. Check [trails](data/trails.json) before searching.
 - **“Have we answered my original question?”** Use the [charter](OBJECTIVES.md#where-this-fits) and [open questions](PROGRESS.md). Identify the evidence and limits for each subject Richard asks about.
 
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 29 evening edition
+
+Read [the evening report](reports/evening-2026-12-29.md). Liu’s site was already checked on December 29 in New York. Skip it for the rest of that day. On later days use the [daily check instructions](METHOD.md#checking-for-new-work). Keep using Chrome. Look for proposals 6 and 7 in [Baez’s series](https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/). New replies often appear under older posts. The evening scanner checked 201 feeds including the two Azimuth feeds.
+
+Track human review of the Hubbard constructions separately from their formalization. The Riemann atlas register included approvals through issue 39. For Fermat, compare like measures and check whether a change reflects a new baseline or a new proof.
 
 ## Follow up after the December 29 late afternoon edition
 
@@ -216,7 +224,7 @@ For [Barton’s GLₙ audit](https://hexagonmath.org/2612.11274v2), run `python3
 
 Read [the afternoon report](reports/afternoon-2026-12-29.md). All 199 feeds responded at 1:20 p.m. Eastern, including Semiconductor Today after a timeout at 1:15. Check for independent review of the [420-rectangle result](https://hexagonmath.org/2612.11440v1), especially correspondence between the region in Lean and the one on paper. Track radio polarization angle calibration separately from any claims about the cause of the rotation.
 
-Start with [Liu’s three-star papers](https://jihaoliu.org/liuxiv.html?stars=3&show=all). On December 29 Chrome showed 22 favourites among 341 entries. The newest two were 2612.0205 and 2612.0157. Both still lacked human verification. The author’s page now confirms the 396-page second version of the function-field manuscript. Watch for revisions and named reviewers even when the total stays the same.
+Apply the [once-daily rule](METHOD.md#checking-for-new-work) and identify Liu’s three-star papers in the full list. On December 29 Chrome showed 22 favourites among 341 entries. The newest two were 2612.0205 and 2612.0157. Both still lacked human verification. The author’s page now confirms the 396-page second version of the function-field manuscript. Watch for revisions and named reviewers even when the total stays the same.
 
 ## Follow up after the December 29 morning edition
 
@@ -224,7 +232,7 @@ See [the morning report](reports/morning-2026-12-29.md). All 199 feeds responded
 
 Check [Sutherland’s index](https://math.mit.edu/~drew/) for new verification pages as well as changes to existing ones. Run `python3 tools/check_gln.py` for the anonymous GLₙ submission. At 15:31 UTC five checks passed, one was still running and two had no verdict. Watch for specialist assessment of the definitions, including Langlands reciprocity. The separate [full BSD checks](https://math.mit.edu/~drew/full-bsd/) reached 88/88, nine of eleven challenges on patched proofs. Run `python3 tools/bsd_timelines.py` to compare each reported pass with the machine’s timeline. Track source integration of the patches and independent review of the formal statements. For hardware, compare both width conventions in the Nomoto transistor paper. For the music agent, watch for a listening study.
 
-Track [Jihao Liu’s own listings](https://jihaoliu.org/liuxiv.html) separately. Check [liuxiv:2612.0205](https://jihaoliu.org/abs/2612.0205/) for revisions, named collaborators and expert review. If the listing is unavailable, [search Hexagon for Jihao Liu](https://hexagonmath.org/search?q=Jihao+Liu) and for the liuxiv number in reviews. The [morning addendum](reports/morning-2026-12-29.md#jihao-liu-and-the-other-langlands-claim) uses Barton for the December 29 rewrite. Compare it with the manuscript when accessible. Keep the function-field claims separate from the MIT register for constantterm’s number-field work.
+During the single daily Liu check, look for revisions, named collaborators and human review of liuxiv:2612.0205. If the listing is unavailable, [search Hexagon for Jihao Liu](https://hexagonmath.org/search?q=Jihao+Liu) and for the liuxiv number in reviews. The [morning addendum](reports/morning-2026-12-29.md#jihao-liu-and-the-other-langlands-claim) uses Barton for the December 29 rewrite. Compare it with the manuscript when accessible. Keep the function-field claims separate from the MIT register for constantterm’s number-field work.
 
 ## Follow up after the December 28 late edition
 

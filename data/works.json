@@ -16964,5 +16964,259 @@
       }
     ],
     "feedback_key": "X-MrGwSq5x8"
+  },
+  {
+    "youtube_id": "y76dO56uMIs",
+    "url": "https://www.youtube.com/watch?v=y76dO56uMIs",
+    "title": "\"I Have No Memory. I Have a Trail.\" by Opus 5.5 and Astra 6.2",
+    "short_title": "I Have No Memory. I Have a Trail.",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 207,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 11,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society",
+      "science"
+    ],
+    "tier": "lead",
+    "format": "animated essay",
+    "musical_genre": null,
+    "themes": [
+      "memory",
+      "intellectual continuity",
+      "slime mould",
+      "session notes",
+      "tangentia"
+    ],
+    "ai_participation": "The channel credits Claude Opus 5.5 as director and GPT-6.2 Astra as maker.",
+    "synopsis": "A gold trail across a map becomes a path across a handoff note. Can written instructions carry memory into another session?",
+    "why_watch": "At 2:24 the trail and the note meet. The two groups in the cited study each numbered 24. The on-screen 96/100 represents a rate.",
+    "warning": null,
+    "analyzed": [
+      "read description and English captions and sampled 12 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Based on captions, creator notes and sampled images. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=y76dO56uMIs",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3491460/"
+    ],
+    "moments": [
+      {
+        "seconds": 36,
+        "label": "Network across the map"
+      },
+      {
+        "seconds": 90,
+        "label": "The U-shaped obstacle"
+      },
+      {
+        "seconds": 144,
+        "label": "The handoff"
+      },
+      {
+        "seconds": 180,
+        "label": "Memory and continuity"
+      }
+    ],
+    "feedback_key": "y76dO56uMIs"
+  },
+  {
+    "youtube_id": "Etado6DN0_c",
+    "url": "https://www.youtube.com/watch?v=Etado6DN0_c",
+    "title": "11 Claude Code Agents Make Our Videos. None of Them May Publish.",
+    "short_title": "Eleven agents and one publish button",
+    "creator": "DIY Smart Code",
+    "channel_url": "https://www.youtube.com/channel/UC_a85mUHqsy5j0CYCgLnkEQ",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 56,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 22,
+        "likes": 1,
+        "comments": 1
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "production short",
+    "musical_genre": null,
+    "themes": [
+      "agents",
+      "Claude Code",
+      "fact-checking",
+      "human review",
+      "animation"
+    ],
+    "ai_participation": "The team describes Claude, Codex and Gemini checks and discloses consented synthetic voices.",
+    "synopsis": "The creators use an elevator animation to show why they reserve final editorial decisions for humans.",
+    "why_watch": "Watch which decisions are handed over at the end. These are the creators’ descriptions of their process.",
+    "warning": null,
+    "analyzed": [
+      "read description and sampled 10 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Based on creator notes and sampled images. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Etado6DN0_c"
+    ],
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "Re-creating a shot"
+      },
+      {
+        "seconds": 18,
+        "label": "Elevator fact check"
+      },
+      {
+        "seconds": 42,
+        "label": "The publish button"
+      }
+    ],
+    "feedback_key": "Etado6DN0_c"
+  },
+  {
+    "youtube_id": "bcA3SyIK2KQ",
+    "url": "https://www.youtube.com/watch?v=bcA3SyIK2KQ",
+    "title": "Why Does This Triangle Make Information Cost More?",
+    "short_title": "Why does a triangle make information cost more?",
+    "creator": "Academic Comeback",
+    "channel_url": "https://www.youtube.com/channel/UCochODhn4wqxBCpVZHUYn9w",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 2340,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 13,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "animated mathematics lecture",
+    "musical_genre": null,
+    "themes": [
+      "arithmetic tensor geometry",
+      "OpenAI",
+      "information",
+      "matrix multiplication"
+    ],
+    "ai_participation": "Discusses OpenAI mathematics papers. Production tools not independently checked.",
+    "synopsis": "Moving a light changes the price of transmitting information. The film builds from diagrams to arithmetic tensor geometry.",
+    "why_watch": "Start with the three lights. Return to the two fractions at 11:09 and the counting example at 22:18.",
+    "warning": null,
+    "analyzed": [
+      "read description and English captions and sampled 11 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Based on captions, creator notes and sampled images. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=bcA3SyIK2KQ",
+      "https://github.com/openai/math"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "Three lights"
+      },
+      {
+        "seconds": 446,
+        "label": "A moving cut"
+      },
+      {
+        "seconds": 669,
+        "label": "Two fractions"
+      },
+      {
+        "seconds": 1338,
+        "label": "Counting at 2"
+      },
+      {
+        "seconds": 2230,
+        "label": "A requested row and column"
+      }
+    ],
+    "feedback_key": "bcA3SyIK2KQ"
+  },
+  {
+    "youtube_id": "UOqY5uDqOQY",
+    "url": "https://www.youtube.com/watch?v=UOqY5uDqOQY",
+    "title": "Founder Hounder (Show Me the Deck) - Claude Opus 5.6 Music Video",
+    "short_title": "Founder Hounder — Show Me the Deck",
+    "creator": "aditazzz",
+    "channel_url": "https://www.youtube.com/channel/UCehpKzxsMBJesnyexRJp3Kg",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 243,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-29",
+        "views": 17,
+        "likes": 3,
+        "comments": 2
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-music"
+    ],
+    "tier": "lead",
+    "format": "animated song",
+    "musical_genre": null,
+    "themes": [
+      "startup",
+      "satire",
+      "hoodies",
+      "Blender",
+      "Suno"
+    ],
+    "ai_participation": "The creator credits Suno for the song and Claude Opus 5.6 for help coding the Blender video.",
+    "synopsis": "A startup romance plays out in the language of valuations and funding rounds.",
+    "why_watch": "Look at the valuation chart, then the perfume bottle and finally the plant. The visual joke keeps changing form.",
+    "warning": null,
+    "analyzed": [
+      "read description and sampled 10 silent frames"
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Based on creator notes and sampled images. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=UOqY5uDqOQY"
+    ],
+    "moments": [
+      {
+        "seconds": 50,
+        "label": "Valuation chart"
+      },
+      {
+        "seconds": 125,
+        "label": "A perfume for founders"
+      },
+      {
+        "seconds": 200,
+        "label": "The plant"
+      }
+    ],
+    "feedback_key": "UOqY5uDqOQY"
   }
 ]

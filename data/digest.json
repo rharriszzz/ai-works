@@ -2957,6 +2957,50 @@
         "gln-checks": "Five passes. Barton’s specification audit examines the target statements. It does not add a pass.",
         "liu-function-fields": "Still one of 22 three-star favourites among 341 entries. No human verification listed."
       }
+    },
+    {
+      "title": "What would count as solving Baez’s problems?",
+      "date": "2026-12-29",
+      "path": "reports/evening-2026-12-29.md",
+      "recommendations": [
+        "y76dO56uMIs",
+        "Etado6DN0_c"
+      ],
+      "route": [
+        "y76dO56uMIs",
+        "Etado6DN0_c"
+      ],
+      "readings": [
+        "baez-replies",
+        "baez-p0",
+        "baez-p1",
+        "baez-p2",
+        "baez-p3",
+        "baez-p4",
+        "baez-p5",
+        "ias-division",
+        "ramanujan-70",
+        "song-yue-16428",
+        "misaki-attraction",
+        "misaki-repulsion",
+        "fab-spotfire"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "rh-proof-atlas"
+      ],
+      "references": [
+        "bcA3SyIK2KQ",
+        "UOqY5uDqOQY",
+        "gln-checks",
+        "bsd-full-checks"
+      ],
+      "notes": {
+        "gln-checks": "Five passes, one running and two without verdicts.",
+        "bsd-full-checks": "All 88 checks still show passes.",
+        "rh-proof-atlas": "Three additional unit reviews since the previous count.",
+        "flt-speedrun": "New source record of 548,998 tokens."
+      }
     }
   ],
   "items": {
@@ -8209,7 +8253,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Entry 87 by imyesung brought checking down to 267,529,528,631 instructions. Rudy Alvarez’s entry 86 still holds the source record at 562,430 tokens.",
+      "summary": "Rudy Alvarez’s entry 90 leads the source-token board with 548,998 tokens. Entry 87 still holds the checking-cost record.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -8236,7 +8280,8 @@
         "December 27 evening · Matched records 37–39 to the published token board. The decrease since 575,328 is 6,843 tokens. I did not rerun the Fermat proof.",
         "December 27 late · Compared releases 17 and 18 for checking cost and 40 for tokens with the published scores. The three releases appeared on December 28 UTC. No local replay.",
         "December 28 · Release 41 removes 3,011 tokens, a drop of 0.53%. The next qualifying score is at most 559,617 tokens. I checked the official scores and release, without a local replay.",
-        "December 28 late · Official board for cost record 19, down 0.87% from entry 85. The leaderboard credits GPT-6.3 Astra and Claude Opus 5.6. No local kernel run."
+        "December 28 late · Official board for cost record 19, down 0.87% from entry 85. The leaderboard credits GPT-6.3 Astra and Claude Opus 5.6. No local kernel run.",
+        "December 29 evening · Entry 90 saves 2,819 tokens versus the preceding submission. The baseline for line counts also changed. Confirmed against the public board and pull requests."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -8302,7 +8347,9 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0041",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/98",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0019",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/99"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/99",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/102",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/103"
       ]
     },
     "eto-bsd": {
@@ -8918,7 +8965,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "32 approvals cover 22 units. The maintainer confirmed that copying a PDF loses four conjugation bars visible in print. The register still lists a gap report for the note.",
+      "summary": "35 approvals cover 25 units. The latest notes concern prime sums, Gaussian integrals and crystalline representations. One gap report remains listed.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8934,7 +8981,8 @@
         "December 27 afternoon · Weida Liu supplied the two new reviews. I counted the accepted records and checked the assignment file. These are reviews of individual arguments in the shorter proof.",
         "December 27 evening · I counted the 24 review records through issue 27. The correction in issue 24 concerns the comment after Lemma 2. I checked version 1.1.",
         "December 28 · I counted 31 reviews and compared the rendered second page before and after issue 30 with the Lean source. The files match byte for byte. The overlines disappear in the extracted text. The assignment file now lists 175 people on 116 units.",
-        "December 28 evening · 33 review records. Fifteen units have one approval, four have two, and three have three. The maintainer confirmed the PDF copying defect at 2:36 p.m. New York."
+        "December 28 evening · 33 review records. Fifteen units have one approval, four have two, and three have three. The maintainer confirmed the PDF copying defect at 2:36 p.m. New York.",
+        "December 29 evening · Counted 36 public records. Eighteen units have one approval, four have two and three have three. This reviews parts of the exposition."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
@@ -8975,7 +9023,10 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/35",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/36",
         "https://github.com/ahmadhassant/riemann-proof-atlas/commit/08e0ae6",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/tree/76b5939baf5b69e696a4825703d611bc4c0800c3/reviews"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/tree/76b5939baf5b69e696a4825703d611bc4c0800c3/reviews",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/37",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/38",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/39"
       ]
     },
     "factorial-families": {
@@ -14470,6 +14521,362 @@
       "related": [
         "https://hexagonmath.org/2612.11052v1"
       ]
+    },
+    "baez-replies": {
+      "title": "What would count as solving the first problem?",
+      "creator": "John Baez · Azimuth",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Discussion · December 29",
+      "summary": "Baez discusses the anonymous Langlands submission and links the function-field claim. He wants clear papers, expert acceptance and a separate exposition.",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228554",
+      "published": "2026-12-29",
+      "dateLabel": "Comment (UTC)",
+      "evidence": [
+        "Checked the December 29 comment thread on the December 25 post. The two manuscripts concern different fields. Baez says his first problem remains open by his criteria."
+      ],
+      "tags": [
+        "Langlands",
+        "John Baez",
+        "Riemann hypothesis",
+        "Lean",
+        "constantterm",
+        "Jihao Liu"
+      ],
+      "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228553",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228556",
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/#comment-228552"
+      ]
+    },
+    "baez-p0": {
+      "title": "Seven proposed successors to the Millennium problems",
+      "creator": "John Baez · Azimuth",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Post-Millennium series",
+      "summary": "Baez describes how he would judge a solution and why he wants a separate exposition for mathematicians from other fields.",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+      "published": "2026-12-21",
+      "dateLabel": "Published (UTC)",
+      "evidence": [
+        "Read the author’s proposal. Personal selection in a seven-part series. No new prize or certification of proof."
+      ],
+      "tags": [
+        "John Baez",
+        "Azimuth",
+        "Post-Millennium",
+        "Millennium problems",
+        "Lean",
+        "exposition"
+      ],
+      "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+        "https://johncarlosbaez.wordpress.com/2026/12/26/post-millennium-problem-2/",
+        "https://johncarlosbaez.wordpress.com/2026/12/27/post-millennium-problem-3/",
+        "https://johncarlosbaez.wordpress.com/2026/12/28/post-millennium-problem-4/",
+        "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/"
+      ]
+    },
+    "baez-p1": {
+      "title": "Langlands reciprocity and the Grand Riemann Hypothesis",
+      "creator": "John Baez · Azimuth",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Post-Millennium Problem 1",
+      "summary": "Baez asks for an account of the zeros and poles of zeta functions attached to algebraic varieties.",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "published": "2026-12-25",
+      "dateLabel": "Published (UTC)",
+      "evidence": [
+        "Read the author’s proposal. Personal selection in a seven-part series. No new prize or certification of proof."
+      ],
+      "tags": [
+        "John Baez",
+        "Azimuth",
+        "Post-Millennium",
+        "Langlands",
+        "Grand Riemann Hypothesis"
+      ],
+      "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+      ]
+    },
+    "baez-p2": {
+      "title": "Beyond BSD to Bloch–Kato",
+      "creator": "John Baez · Azimuth",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Post-Millennium Problem 2",
+      "summary": "Can orders of vanishing and leading coefficients at integer arguments describe arithmetic objects far beyond elliptic curves?",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/26/post-millennium-problem-2/",
+      "published": "2026-12-26",
+      "dateLabel": "Published (UTC)",
+      "evidence": [
+        "Read the author’s proposal. Personal selection in a seven-part series. No new prize or certification of proof."
+      ],
+      "tags": [
+        "John Baez",
+        "Azimuth",
+        "Post-Millennium",
+        "BSD",
+        "Bloch–Kato",
+        "L-functions"
+      ],
+      "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+      ]
+    },
+    "baez-p3": {
+      "title": "Pure motives and Grothendieck’s dream",
+      "creator": "John Baez · Azimuth",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Post-Millennium Problem 3",
+      "summary": "Baez groups the Hodge, Tate and standard conjectures into one programme for understanding algebraic varieties.",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/27/post-millennium-problem-3/",
+      "published": "2026-12-27",
+      "dateLabel": "Published (UTC)",
+      "evidence": [
+        "Read the author’s proposal. Personal selection in a seven-part series. No new prize or certification of proof."
+      ],
+      "tags": [
+        "John Baez",
+        "Azimuth",
+        "Post-Millennium",
+        "motives",
+        "Grothendieck",
+        "Hodge",
+        "Tate"
+      ],
+      "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+      ]
+    },
+    "baez-p4": {
+      "title": "Confinement and chiral symmetry breaking",
+      "creator": "John Baez · Azimuth",
+      "categories": [
+        "mathematics",
+        "physics",
+        "science"
+      ],
+      "format": "Post-Millennium Problem 4",
+      "summary": "Construct a rigorous theory of quarks and gluons with two massless flavours and account for its particles.",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/28/post-millennium-problem-4/",
+      "published": "2026-12-28",
+      "dateLabel": "Published (UTC)",
+      "evidence": [
+        "Read the author’s proposal. Personal selection in a seven-part series. No new prize or certification of proof."
+      ],
+      "tags": [
+        "John Baez",
+        "Azimuth",
+        "Post-Millennium",
+        "QCD",
+        "quarks",
+        "Yang–Mills",
+        "pions"
+      ],
+      "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+      ]
+    },
+    "baez-p5": {
+      "title": "Why turbulence still turns motion into heat",
+      "creator": "John Baez · Azimuth",
+      "categories": [
+        "mathematics",
+        "physics",
+        "science"
+      ],
+      "format": "Post-Millennium Problem 5",
+      "summary": "Can typical stirred flows stay smooth and dissipate energy at a rate bounded below by a fixed multiple of speed cubed over box size?",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/",
+      "published": "2026-12-29",
+      "dateLabel": "Published (UTC)",
+      "evidence": [
+        "Read the full replacement for the early draft. Baez specifies random initial conditions and forcing, stationary walls and a bound independent of viscosity."
+      ],
+      "tags": [
+        "John Baez",
+        "Azimuth",
+        "Post-Millennium",
+        "fluid dynamics",
+        "Navier–Stokes",
+        "zeroth law of turbulence",
+        "viscosity"
+      ],
+      "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+      ]
+    },
+    "ias-division": {
+      "title": "The missing endpoint in a 1947 division rule",
+      "creator": "C. M. Hong",
+      "categories": [
+        "mathematics",
+        "electronics",
+        "ai-research"
+      ],
+      "format": "Preprint and interactive calculation",
+      "summary": "Dividing ¼ by ½ reaches a remainder of −½. The joint report by Burks, Goldstine and von Neumann claimed the magnitude was always strictly smaller than the divisor.",
+      "url": "https://hexagonmath.org/2612.11603v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked section 5.14 of the second edition. Independently tested every allowed pair from two to ten fractional bits. The correction changes the bound and preserves the algorithm."
+      ],
+      "tags": [
+        "von Neumann",
+        "Burks",
+        "Goldstine",
+        "IAS computer",
+        "rounding",
+        "binary division"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/division/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/ias_arithmetic.py",
+        "https://grch.com.ar/docs/p1/Apuntes/eng/Logical%20Design%20of%20an%20Electronic%20Computing%20Instrument.pdf#page=20"
+      ],
+      "stage": "research"
+    },
+    "ramanujan-70": {
+      "title": "How 12 disproves inequality (70)",
+      "creator": "C. M. Hong",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Historical correction",
+      "summary": "A negative lower bound gets squared. At the first example the left side is ½ and the right side is about 31,262.86. The next inequality survives.",
+      "url": "https://hexagonmath.org/2612.11595v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked the original expression on page 368 and evaluated it at all 25 divisor-count records from 12 through 100,000. The general claim goes beyond this finite check."
+      ],
+      "tags": [
+        "Ramanujan",
+        "highly composite numbers",
+        "divisor function",
+        "Lean"
+      ],
+      "related": [
+        "https://zenodo.org/records/1433496/files/article.pdf#page=22",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/ias_arithmetic.py"
+      ]
+    },
+    "song-yue-16428": {
+      "title": "A smaller extra factor in a near-Goldbach result",
+      "creator": "Zhao Song and Song Yue",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Number theory preprint",
+      "summary": "For sufficiently large even N, the authors claim many sums p + rq with p and q prime, r prime or 1, and r at most q raised to 0.6428.",
+      "url": "https://hexagonmath.org/2612.11555v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the statement and compared the exponent with the paper’s title. The multiplier need not be 1, so the two-prime problem remains open."
+      ],
+      "tags": [
+        "Goldbach",
+        "Chen",
+        "primes"
+      ],
+      "related": []
+    },
+    "misaki-attraction": {
+      "title": "Pairing at positive temperature with strong attraction",
+      "creator": "Kou Misaki · Sakana AI",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "ai-research"
+      ],
+      "format": "Theoretical physics preprint",
+      "summary": "Misaki claims a finite-temperature paired phase in dilute attractive Hubbard models on square and cubic lattices.",
+      "url": "https://hexagonmath.org/2612.11625v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The author reports partial human review. The paper is dated December 30. Hexagon published it on December 29 UTC. No material or device was tested."
+      ],
+      "tags": [
+        "Hubbard model",
+        "superfluid stiffness",
+        "electron pairing",
+        "BKT"
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.11615v1"
+      ]
+    },
+    "misaki-repulsion": {
+      "title": "Can repulsive electrons sustain d-wave pairing?",
+      "creator": "Kou Misaki · Sakana AI",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "ai-research"
+      ],
+      "format": "Theoretical physics preprint",
+      "summary": "A proposed low-temperature phase has slowly decaying d-wave pair correlations in a specially arranged array of weakly coupled clusters.",
+      "url": "https://hexagonmath.org/2612.11615v1",
+      "published": "2026-12-29",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The author reports partial human review. The paper is dated December 30. Hexagon published it on December 29 UTC. No material or device was tested."
+      ],
+      "tags": [
+        "Hubbard model",
+        "superfluid stiffness",
+        "electron pairing",
+        "BKT"
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.11625v1"
+      ]
+    },
+    "fab-spotfire": {
+      "title": "Tracing a pattern of failures at wafer edges",
+      "creator": "Spotfire · IEEE Spectrum",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "ai-research"
+      ],
+      "format": "Sponsored industry article",
+      "summary": "An example of using manufacturing records to narrow the search for a source of lost yield. A shared chamber alone cannot establish a physical cause.",
+      "url": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "published": "2026-12-29",
+      "dateLabel": "Posted (UTC)",
+      "evidence": [
+        "Checked the sponsor disclosure and the worked example. This describes a manufacturing workflow. Independent performance evidence remains open."
+      ],
+      "tags": [
+        "wafer fabrication",
+        "failure analysis",
+        "yield",
+        "equipment history",
+        "sponsored"
+      ],
+      "related": [],
+      "stage": "product"
     }
   },
   "undated": [
