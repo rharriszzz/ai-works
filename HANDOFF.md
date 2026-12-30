@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 30 afternoon · What the Langlands files say and how to pack eleven squares](reports/afternoon-2026-12-30.md)** · [Pack squares](https://rharriszzz.github.io/ai-works/packing/) · [Check the layouts](tools/test_packing.js)
+
 **[December 30 morning · Six Langlands checks, Baez’s sixth problem and the ninth point](reports/morning-2026-12-30.md)** · [Pick nine points](https://rharriszzz.github.io/ai-works/triangles/) · [Check the count](tools/triangle17.py)
 
 **[December 29 night · Three colours, nine couples and two new Fermat records](reports/night-2026-12-29.md)** · [Try a swap](https://rharriszzz.github.io/ai-works/matching/) · [Count the stable matchings](tools/stable_nine.py)
@@ -122,7 +124,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 840 entries on 57 documented days through December 30. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 852 entries on 57 documented days through December 30. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -211,6 +213,12 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 30 afternoon edition
+
+[The afternoon report](reports/afternoon-2026-12-30.md) compares Raum’s note against two places in MIT’s GLₙ challenge. Check for human assessments of the translations, Wu’s use of the weight-one result, and Leng’s revised sections 11 and 18. Baez linked AI Copium and Samuel Allen Alexander. The separate Proof & Parallax video includes MIT’s six passes. Look for his seventh proposal. Keep Liu’s next visit for December 31 in New York.
+
+For the packing calculator, run `node tools/test_packing.js` from the repository root. The supplied data and compacting script credit Matthew Badger’s catalogue 0.2.0. The tests check the supplied examples and placements. Completeness and minimality are separate questions.
 
 ## Follow up after the December 30 morning edition
 

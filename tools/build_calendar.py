@@ -172,11 +172,13 @@ if __name__ == '__main__':
     html = build()
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding='utf-8')
-    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division', 'matching', 'triangles'):
+    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division', 'matching', 'triangles', 'packing'):
         target = dest.parent / page / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
         source = (ROOT / 'calendar' / page / 'index.html').read_text(encoding='utf-8')
         target.write_text(with_favicon(source), encoding='utf-8')
+    for filename in ('catalog.js', 'solve.js'):
+        copyfile(ROOT / 'calendar' / 'packing' / filename, dest.parent / 'packing' / filename)
     guide = dest.parent / 'semiconductors'
     guide.mkdir(parents=True, exist_ok=True)
     for filename in ('index.html', 'guide-2026-12-28.pdf'):

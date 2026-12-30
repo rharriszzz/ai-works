@@ -3094,6 +3094,54 @@
         "liu-function-fields": "Index rechecked at 11:17 a.m. Eastern. Still three stars and 396 pages. Liu still reports no human verification.",
         "liu-hypersurfaces": "Index rechecked at 11:17 a.m. Eastern. Still three stars and 31 pages. Liu still reports no human verification."
       }
+    },
+    {
+      "title": "What the Langlands files say and how to pack eleven squares",
+      "date": "2026-12-30",
+      "path": "reports/afternoon-2026-12-30.md",
+      "recommendations": [
+        "vIPKvwG3J8c",
+        "Wm_ty0r23iU",
+        "-1r0foFj3bY"
+      ],
+      "route": [
+        "vIPKvwG3J8c",
+        "Wm_ty0r23iU",
+        "-1r0foFj3bY"
+      ],
+      "readings": [
+        "raum-gln",
+        "wu-gln",
+        "packing-11",
+        "gu-witten",
+        "hwang-positive",
+        "alscn-tin",
+        "hbm4e-32"
+      ],
+      "updates": [
+        "baez-replies",
+        "pythagorean-all",
+        "rh-proof-atlas"
+      ],
+      "references": [
+        "gln-checks",
+        "gln-overlap",
+        "bsd-full-checks",
+        "flt-speedrun",
+        "stable-nine",
+        "wppnMmDReNc",
+        "V0d_8sPp4ZA"
+      ],
+      "notes": {
+        "gln-checks": "Still six passes and two checks without verdicts. See Raum’s discussion of the statements.",
+        "bsd-full-checks": "All 88 checks still show passes.",
+        "gln-overlap": "MIT’s source count predates the repository’s creation by about 27 hours.",
+        "rh-proof-atlas": "Two new approvals, including a second one for the quadratic twist note.",
+        "flt-speedrun": "The board now displays 61,481 lines.",
+        "baez-replies": "Two videos on the authorship question. The uploaders’ guesses remain unconfirmed.",
+        "pythagorean-all": "Version 3 revises sections 11 and 18.",
+        "stable-nine": "Still version 1."
+      }
     }
   ],
   "items": {
@@ -9065,7 +9113,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "The review register has 41 approvals covering 31 separate units. Seven units have at least two approvals. One gap report is still listed.",
+      "summary": "The register has 43 approvals across 32 separate units. Eight units have at least two approvals. One gap report is still listed.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -9084,7 +9132,8 @@
         "December 28 evening · 33 review records. Fifteen units have one approval, four have two, and three have three. The maintainer confirmed the PDF copying defect at 2:36 p.m. New York.",
         "December 29 evening · Counted 36 public records. Eighteen units have one approval, four have two and three have three. This reviews parts of the exposition.",
         "December 29 night · Compared text extracted from versions 1 and 1a. A separate rule allows another independent specialist to assess a repair after 14 days without a reply from the reporter.",
-        "December 30 morning · Counted approval records by target in reviews.json, including issues 40 through 45. Twenty-four units have one approval, four have two, three have three."
+        "December 30 morning · Counted approval records by target in reviews.json, including issues 40 through 45. Twenty-four units have one approval, four have two, three have three.",
+        "December 30 afternoon · Counted the public records by target. Issue 46 is a second approval for the quadratic twist note. Issue 47 adds a new upper-bound unit."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
@@ -9136,7 +9185,9 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/42",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/43",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/44",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/45"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/45",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/46",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/47"
       ]
     },
     "factorial-families": {
@@ -14647,14 +14698,15 @@
         "ai-research"
       ],
       "format": "Discussion · December 29",
-      "summary": "Baez agrees that Lean is stricter about correctness. He also wants peer review to help make the mathematics understandable and enjoyable.",
+      "summary": "Baez shares two videos on the anonymous Langlands work and explains why each new problem starts from an existing Millennium problem.",
       "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228554",
       "published": "2026-12-30",
       "dateLabel": "Comment (UTC)",
       "evidence": [
         "Checked the December 29 comment thread on the December 25 post. The two manuscripts concern different fields. Baez says his first problem remains open by his criteria.",
         "December 29 night · Read three further replies by Baez, the latest at 6:57 p.m. Eastern. A later comment questioning his criteria came from a reader.",
-        "December 30 morning · Read his 10:38 a.m. New York reply to a reader on the first proposal. He also discussed compressibility on problem 5 and revised problem 6."
+        "December 30 morning · Read his 10:38 a.m. New York reply to a reader on the first proposal. He also discussed compressibility on problem 5 and revised problem 6.",
+        "December 30 afternoon · Matched both embedded video IDs to his 12:07 p.m. Eastern comment. MIT’s log begins about 27 hours before GitHub records the repository’s creation."
       ],
       "tags": [
         "Langlands",
@@ -14674,7 +14726,14 @@
         "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/#comment-228557",
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228581",
         "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/#comment-228571",
-        "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/#comment-228570"
+        "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/#comment-228570",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228586",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228588",
+        "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/#comment-228585",
+        "https://math.mit.edu/~drew/gln/record/build-gln3/final/timeline.txt",
+        "https://api.github.com/repos/constantterm/gln",
+        "https://www.youtube.com/watch?v=wppnMmDReNc",
+        "https://www.youtube.com/watch?v=V0d_8sPp4ZA"
       ]
     },
     "baez-p0": {
@@ -15012,12 +15071,13 @@
         "ai-research"
       ],
       "format": "Preprint",
-      "summary": "The proposed answer is no, for any finite number of colours. With three colours, all three sides could have different colours. The paper tackles the resulting three-way correlation.",
-      "url": "https://hexagonmath.org/2612.11841v2",
+      "summary": "Version 3 retains the claim that every finite colouring admits a same-colour Pythagorean triple. Leng revised sections 11 and 18.",
+      "url": "https://hexagonmath.org/2612.11841v3",
       "published": "2026-12-30",
       "dateLabel": "Version date (UTC)",
       "evidence": [
-        "Read the theorem, motivation and AI disclosure in version 2. Leng credits GPT-6.3 Astra in Codex. Hexagon reports no part understood by a human. Independent review is still needed."
+        "Read the theorem, motivation and AI disclosure in version 2. Leng credits GPT-6.3 Astra in Codex. Hexagon reports no part understood by a human. Independent review is still needed.",
+        "December 30 afternoon · Compared the two PDFs. The edits concern a finite set outside a small exceptional set and independence of fields. Version 3 reports no human understanding."
       ],
       "tags": [
         "Pythagorean triples",
@@ -15026,7 +15086,9 @@
       ],
       "related": [
         "https://hexagonmath.org/pdf/2612.11841v2",
-        "https://arxiv.org/abs/2609.34676"
+        "https://arxiv.org/abs/2609.34676",
+        "https://hexagonmath.org/2612.11841v2",
+        "https://hexagonmath.org/pdf/2612.11841v3"
       ]
     },
     "stable-nine": {
@@ -15589,6 +15651,188 @@
       "related": [
         "https://hexagonmath.org/pdf/2612.11600v1"
       ]
+    },
+    "raum-gln": {
+      "title": "Does the anonymous Lean challenge really ask for the Riemann hypothesis?",
+      "creator": "Martin Raum · MathInery",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Yes. Section 2.4 identifies the standard Mathlib statement inside one of the 29 main targets. Other translations from the formal statements to classical mathematics require more care.",
+      "url": "https://hexagonmath.org/2612.12112v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked the target at lines 37,634–37,637 in MIT’s Challenge.lean and the repeated Ramanujan statement at line 37,730. Raum discloses that the 131-page note was generated by MathInery using GPT-6.3 Astra. No human verification reported."
+      ],
+      "tags": [
+        "constantterm",
+        "Langlands",
+        "Lean",
+        "Riemann hypothesis"
+      ],
+      "related": [
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L37634-L37637",
+        "https://math.mit.edu/~drew/gln/challenge/Challenge.lean",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    },
+    "wu-gln": {
+      "title": "A proposed application of constantterm’s weight-one theorem",
+      "creator": "Minfeng Wu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Wu uses a theorem from the GLₙ repository to associate abelian varieties to weight-two automorphic forms over number fields. The proposal would extend the Eichler–Shimura correspondence.",
+      "url": "https://hexagonmath.org/2612.12506v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read Theorem 1 and the dependency statement. The existence step relies on the anonymous result and on its interpretation. No human understanding reported."
+      ],
+      "tags": [
+        "Eichler–Shimura",
+        "Langlands",
+        "abelian varieties"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12506v1",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    },
+    "packing-11": {
+      "title": "How small a square can hold eleven smaller ones?",
+      "creator": "Matthew Badger",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Technical report",
+      "summary": "For 9, 10 and 11 squares of prescribed sizes with parallel edges, Badger reports that the shortest complete lists of packing strategies contain 150, 1,116 and 8,218 entries.",
+      "url": "https://hexagonmath.org/2612.12495v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Converted catalogue 0.2.0 into a calculator. All 9,484 supplied examples picked their intended strategy uniquely and fit without overlaps. This checks individual examples. The general proof of minimality requires more."
+      ],
+      "tags": [
+        "square packing",
+        "geometry",
+        "computer-assisted proof"
+      ],
+      "related": [
+        "https://github.com/matthew-badger/square-packing-catalog",
+        "https://doi.org/10.5281/zenodo.25615943",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_packing.js"
+      ]
+    },
+    "gu-witten": {
+      "title": "Two ways to measure smooth four-dimensional spaces",
+      "creator": "Qiyuan Gu",
+      "categories": [
+        "mathematics",
+        "physics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed proof of Witten’s formula relates Donaldson and Seiberg–Witten invariants for a class of four-manifolds. This is one way of comparing spaces that have the same coarse topological data.",
+      "url": "https://hexagonmath.org/2612.12505v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The statement assumes closed oriented four-manifolds with first Betti number zero and odd positive index at least three. No human understanding is reported. This would not classify all smooth structures."
+      ],
+      "tags": [
+        "four-manifolds",
+        "gauge theory",
+        "Witten"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12505v1",
+        "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/"
+      ]
+    },
+    "hwang-positive": {
+      "title": "When a positive expression becomes impossible",
+      "creator": "Byung-Hak Hwang",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "An eight-symbol permutation, 16723458, gives a proposed counterexample to a Fomin–Kirillov positivity conjecture. The claim rules out even nonnegative rational coefficients.",
+      "url": "https://hexagonmath.org/2612.12460v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read Theorem 1.2 and the description of the separating linear functional. The contributor reports understanding all parts. I have not independently verified the proof."
+      ],
+      "tags": [
+        "Schubert polynomials",
+        "combinatorics",
+        "positivity"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12460v1"
+      ]
+    },
+    "alscn-tin": {
+      "title": "Growing AlScN at 100 °C on a four-inch wafer",
+      "creator": "Semiconductor Today · X. Wang and colleagues",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Research coverage",
+      "summary": "A titanium nitride layer lowered the minimum aluminium scandium nitride growth temperature from 200 °C to 100 °C on sapphire. The team first deposited the buffer at 300 °C.",
+      "url": "https://www.semiconductor-today.com/news_items/2026/dec/ningbo-301226.shtml",
+      "published": "2026-12-30",
+      "dateLabel": "Coverage date",
+      "evidence": [
+        "The December 30 report covers a September 23 paper. Checked the layer temperatures against the methods and diffraction results. The material could be useful for radio-frequency components, sensors and memory."
+      ],
+      "tags": [
+        "AlScN",
+        "titanium nitride",
+        "sapphire",
+        "epitaxy"
+      ],
+      "related": [
+        "https://doi.org/10.1007/s44275-026-00051-w"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "hbm4e-32": {
+      "title": "SK hynix begins production of eight-layer HBM4E",
+      "creator": "SK hynix",
+      "categories": [
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Production announcement",
+      "summary": "Eight 32-gigabit DRAM dies give 32 gigabytes per stack. The company reports over 16 gigabits per second per pin.",
+      "url": "https://news.skhynix.com/en/mass-production-hbm4e/",
+      "published": "2026-12-27",
+      "dateLabel": "Manufacturer announcement",
+      "evidence": [
+        "Checked the December 27 manufacturer announcement behind this afternoon’s EDN headline. Volume production is distinct from consumer retail availability. Performance figures are vendor claims."
+      ],
+      "tags": [
+        "HBM4E",
+        "stacked memory",
+        "DRAM"
+      ],
+      "related": [
+        "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production/"
+      ],
+      "stage": "product"
     }
   },
   "undated": [

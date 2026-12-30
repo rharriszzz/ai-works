@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How small a box? · Research calendar</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:936px;margin:auto;padding:20px 18px 36px;background:#f5f2e9;color:#173637;font:1rem/1.49 system-ui,sans-serif}
+a{color:#076359;text-underline-offset:3px}
+nav,footer,.bar{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+nav,footer,small{font-size:.92rem}
+h1{font:normal clamp(2.35rem,6vw,3.7rem)/1.1 Georgia,serif;letter-spacing:-.035em;margin:22px 0 8px}
+p{max-width:78ch;margin:8px 0 17px}
+section{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:26px;padding:23px;background:#fffef9;border:1px solid #bdcec6;border-radius:16px}
+#view{display:block;max-width:100%;width:100%;aspect-ratio:1;background:#f4f2ec;outline:2px solid #213f40}
+#view text{fill:white;text-anchor:middle;dominant-baseline:central;font-weight:600;font-variant-numeric:tabular-nums}
+#view rect{stroke:#fffefa;stroke-width:1.6;vector-effect:non-scaling-stroke}
+select,input,button{border:1px solid #91aba4;background:white;border-radius:8px;padding:9px 10px;color:#133c39;font:600 .96rem system-ui}
+button,select{cursor:pointer}
+button:hover{background:#e7f0ea}
+:focus-visible{outline:3px solid #bd5d1f;outline-offset:3px}
+button:disabled{opacity:.5;cursor:default}
+#lengths{font:1rem/1.55 system-ui;width:100%;margin:4px 0 9px}
+#solve{background:#0a645b;color:white;border:0;padding:10px 13px}
+#solve:hover{background:#104c4a}
+#readout{border-top:1px solid #d1dcd5;margin-top:18px;padding-top:13px}
+#size{font:normal 2.6rem Georgia,serif;margin:3px 0 6px;line-height:1.1;color:#123f39}
+#fill{display:block;font-size:.95rem}
+#layout{font-size:.9rem}
+#notice{color:#993208;font-weight:600}
+#notice:empty{display:none}
+#options{margin-top:13px}
+#caption{display:block;margin-top:12px;color:#486360;font-size:.88rem}
+form label{font-weight:600}
+.details{margin:17px 0}summary{cursor:pointer;font-weight:650}
+#math{font-variant-numeric:tabular-nums}
+@media(max-width:715px){section{grid-template-columns:100%;gap:17px;padding:15px}figure{max-width:400px;width:100%;margin:auto}body{padding:17px 11px}h1{margin-top:15px}#size{font-size:2.15rem}#caption{margin-top:7px}.bar{gap:6px}button{padding:9px 8px}}
+figure{margin:0 auto;width:100%}
+</style>
+<nav><a href="../index.html#entry=packing-11">← Research calendar</a><a href="https://hexagonmath.org/2612.12495v1">Badger’s paper ↗</a></nav>
+<h1>How small a box?</h1>
+<p>Fit nine, ten or eleven squares into the smallest square box. All edges stay parallel to the box. Try changing one side length and see how the whole arrangement changes.</p>
+<section>
+<figure><svg id="view" role="img" aria-label="Packing of eleven squares"></svg><figcaption id="caption"></figcaption></figure>
+<div>
+<form id="form">
+<div class="bar"><label for="n">Squares</label><select id="n"><option>9</option><option>10</option><option selected>11</option></select></div>
+<label for="lengths">Side lengths</label>
+<input id="lengths" autocomplete="off" spellcheck="false" aria-describedby="help">
+<div class="bar"><button id="solve">Pack</button><button type="button" id="equal">All equal</button><button type="button" id="example">Example</button><button type="button" id="random">Random</button></div>
+<p id="notice" role="alert"></p>
+<div id="readout" aria-live="polite">
+<small>Smallest box in the catalogue</small><div id="size"></div><span id="fill"></span>
+<div id="options" class="bar"><span id="layout"></span><button type="button" id="other">Next layout</button></div>
+</div>
+</form>
+</div>
+</section>
+<p id="help">Enter whole numbers from 1 to 999, separated by spaces or commas, then press <b>Pack</b>. Each number on the diagram is a side length. The pale background is unused space.</p>
+<details class="details"><summary>How close does area alone get?</summary><p id="math"></p>
+<p>Try nine equal squares of side 10. The area calculation gives 30, and three rows of three fit exactly. Change to ten equal squares. Although the area calculation gives about 31.62, the smallest box now has side 40.</p></details>
+<details class="details"><summary>What is being checked?</summary>
+<p>Each strategy says which squares go beside or above which others. A chain of neighbours needs room for the sum of its side lengths. The longest required span sets the cost. This page compares all the costs and builds a placement by moving the squares as far left and down as the chosen ordering allows.</p>
+<p>Matthew Badger’s preprint reports that these lists suffice for every choice of lengths. We checked that the layouts fit and that every supplied example has a unique winner in its list. The general completeness and minimality proofs are separate.</p>
+<p>Adapted from <a href="https://github.com/matthew-badger/square-packing-catalog/tree/main/formulas">Matthew Badger’s square-packing-catalog 0.2.0</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. We compacted the constraints and calculated fresh coordinates. Example lengths are from strategies 9.41, 10.1086 and 11.1734.</p>
+</details>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/test_packing.js">Check the data</a><a href="../index.html">Calendar</a></footer>
+<script src="catalog.js"></script>
+<script src="solve.js"></script>
+<script>
+const el=id=>document.getElementById(id);
+const presets={9:40,10:1085,11:1733};
+const colors=['#175655','#a2482a','#406881','#357670','#84546c','#836524','#365765','#6c4931','#2d6c85','#80604e','#476744'];
+let sides,sideLength,winners,active;
+const format=x=>x.toLocaleString('en-US');
+function draw(){
+  const id=winners[active], n=sides.length, L=sideLength;
+  const boxes=place(sides,id);
+  const view=el('view');
+  view.setAttribute('viewBox','0 0 '+L+' '+L);
+  view.setAttribute('aria-label','Box of side '+L+' packed with sides '+sides.join(', '));
+  view.innerHTML=boxes.map(([x,y,s],i)=>{
+    const top=L-y-s, size=Math.min(.047*L,s/(String(s).length*.68+1));
+    return '<g><title>Side '+s+' at ('+x+', '+y+')</title><rect x="'+x+'" y="'+top+'" width="'+s+'" height="'+s+'" fill="'+colors[i]+'"/><text x="'+(x+s/2)+'" y="'+(top+s/2)+'" font-size="'+size+'">'+s+'</text></g>';
+  }).join('');
+  const area=sides.reduce((a,v)=>a+v*v,0);
+  el('size').textContent=format(L)+' × '+format(L);
+  el('fill').textContent=(100*area/(L*L)).toFixed(2)+'% filled · '+format(L*L-area)+' square units free';
+  el('layout').textContent=winners.length===1?'One winning strategy':'Winner '+(active+1)+' of '+format(winners.length);
+  el('other').hidden=winners.length<2;
+  el('caption').textContent='Strategy '+n+'.'+(id+1)+' · '+format(catalog[n].length)+' strategies tested';
+  el('math').textContent='The squares cover '+format(area)+' square units. Even with no gaps, the box would need a side of at least √'+format(area)+' ≈ '+Math.sqrt(area).toFixed(2)+'. The best arrangement in this list needs '+format(L)+'.';
+}
+function pack(){
+  const n=+el('n').value;
+  const parts=el('lengths').value.trim().split(/[\s,]+/);
+  if(parts.length!==n||!parts.every(x=>/^\d{1,3}$/.test(x)&&Number(x)>0)){
+    el('notice').textContent='Enter '+n+' whole numbers between 1 and 999. The diagram still shows your previous result.';
+    return;
+  }
+  el('notice').textContent='';
+  sides=parts.map(Number).sort((a,b)=>b-a);
+  const result=costs(sides);
+  sideLength=Math.min(...result);
+  winners=result.flatMap((v,i)=>v===sideLength?[i]:[]);
+  active=0; draw();
+}
+function setLengths(nums){el('lengths').value=nums.join(' ');pack()}
+function example(){const n=+el('n').value;setLengths(catalog[n][presets[n]][2])}
+el('form').onsubmit=e=>{e.preventDefault();pack()};
+el('n').onchange=el('example').onclick=example;
+el('random').onclick=()=>setLengths(Array.from({length:+el('n').value},()=>Math.floor(Math.random()*46)+10));
+el('equal').onclick=()=>setLengths(Array(+el('n').value).fill(10));
+el('other').onclick=()=>{active=(active+1)%winners.length;draw()};
+example();
+</script>
+</html>

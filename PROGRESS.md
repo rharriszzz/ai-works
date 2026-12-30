@@ -1,5 +1,7 @@
 # AI Works progress
 
+**[December 30 afternoon · What the Langlands files say and how to pack eleven squares](reports/afternoon-2026-12-30.md)** · [Pack squares](https://rharriszzz.github.io/ai-works/packing/) · [Check the layouts](tools/test_packing.js)
+
 **[December 30 morning · Six Langlands checks, Baez’s sixth problem and the ninth point](reports/morning-2026-12-30.md)** · [Pick nine points](https://rharriszzz.github.io/ai-works/triangles/) · [Check the count](tools/triangle17.py)
 
 **[December 29 night · Three colours, nine couples and two new Fermat records](reports/night-2026-12-29.md)** · [Try a swap](https://rharriszzz.github.io/ai-works/matching/) · [Count the stable matchings](tools/stable_nine.py)
@@ -122,7 +124,7 @@
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 30, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 943 distinct entries. Of these, 840 come from 57 documented days, including 250 explicit selections. The other 103 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 30, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 955 distinct entries. Of these, 852 come from 57 documented days, including 253 explicit selections. The other 103 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 

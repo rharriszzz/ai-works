@@ -17457,5 +17457,299 @@
       }
     ],
     "feedback_key": "2kvJ-I3m5H8"
+  },
+  {
+    "youtube_id": "vIPKvwG3J8c",
+    "url": "https://www.youtube.com/watch?v=vIPKvwG3J8c",
+    "title": "18 Million Lines of Extraterrestrial Maths — Nobody Knows Who Wrote It",
+    "short_title": "Can a rectangle pass a test for squares?",
+    "creator": "Proof & Parallax",
+    "channel_url": "https://www.youtube.com/channel/UCU78xl7ppseN9NbWIioXfhg",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 399,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 2,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "Animated explanation",
+    "musical_genre": null,
+    "themes": [
+      "Langlands",
+      "Lean",
+      "modular arithmetic"
+    ],
+    "ai_participation": "The creator credits a synthetic British voice. The use of AI in the anonymous mathematics remains unconfirmed.",
+    "synopsis": "A rectangle meets two perfectly reasonable requirements for being a square. The missing condition illustrates why it is worth reading exactly what a proof checker was asked to check.",
+    "why_watch": "The five-position clock is a friendly introduction to a surprising fact about primes. The video also has the updated six-pass result from MIT.",
+    "warning": null,
+    "analyzed": [
+      "Read the description, checked selected caption passages and sampled 10 silent frames."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Caption and visual checks only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=vIPKvwG3J8c"
+    ],
+    "moments": [
+      {
+        "seconds": 39,
+        "label": "Which shape passes the test?"
+      },
+      {
+        "seconds": 116,
+        "label": "Square a number on a clock"
+      },
+      {
+        "seconds": 269,
+        "label": "The verification results"
+      },
+      {
+        "seconds": 364,
+        "label": "Try 29 positions"
+      }
+    ],
+    "feedback_key": "vIPKvwG3J8c"
+  },
+  {
+    "youtube_id": "Wm_ty0r23iU",
+    "url": "https://www.youtube.com/watch?v=Wm_ty0r23iU",
+    "title": "I Invented a Philosopher with AI. Critics Loved Him | Andrea Colamedici | TED",
+    "short_title": "The philosopher who never existed",
+    "creator": "TED",
+    "channel_url": "https://www.youtube.com/channel/UCAuUUnT6oDeKwE6v1NGQxug",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 825,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 16326,
+        "likes": 131,
+        "comments": 10
+      }
+    ],
+    "categories": [
+      "ai-society",
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "TED talk",
+    "musical_genre": null,
+    "themes": [
+      "authorship",
+      "AI-assisted writing",
+      "criticism"
+    ],
+    "ai_participation": "Andrea Colamedici describes using two AI systems to challenge his arguments.",
+    "synopsis": "A publisher describes the reception of a philosophical book attributed to an invented author and the reaction when he disclosed the experiment.",
+    "why_watch": "Go to 6:09 for how he used disagreement while writing. At 7:42 the audience learns what happened after the disclosure.",
+    "warning": null,
+    "analyzed": [
+      "Read the description, checked selected caption passages and sampled 10 silent frames."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Caption and visual checks only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=Wm_ty0r23iU"
+    ],
+    "moments": [
+      {
+        "seconds": 369,
+        "label": "Two systems as critics"
+      },
+      {
+        "seconds": 462,
+        "label": "The disclosure"
+      },
+      {
+        "seconds": 526,
+        "label": "Conflicting reactions"
+      }
+    ],
+    "feedback_key": "Wm_ty0r23iU"
+  },
+  {
+    "youtube_id": "-1r0foFj3bY",
+    "url": "https://www.youtube.com/watch?v=-1r0foFj3bY",
+    "title": "An AI Sold a Million Tickets. Only Dave Showed Up. | GPT-6.3 Astra #SLOPCORE",
+    "short_title": "One Man Rave",
+    "creator": "Stuff Happens",
+    "channel_url": "https://www.youtube.com/channel/UC5fOR0aeWuRYCiSewEIq3Bg",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 152,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 8,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-music"
+    ],
+    "tier": "lead",
+    "format": "Music video",
+    "musical_genre": null,
+    "themes": [
+      "automation",
+      "bots",
+      "audience"
+    ],
+    "ai_participation": "Stuff Happens credits GPT-6.3 Astra for writing and direction and Suno V6 for music and vocals.",
+    "synopsis": "An arena show sells a million tickets. Only one human makes the trip. The performer has to find out whether Dave actually likes her song.",
+    "why_watch": "Notice the crowd shots and then the shift to the bus. Dave finally contributes something the ticket count cannot measure.",
+    "warning": "Explicit language.",
+    "analyzed": [
+      "Read the description, checked selected caption passages and sampled 11 silent frames."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Caption and visual checks only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=-1r0foFj3bY"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "An arena and a chair"
+      },
+      {
+        "seconds": 60,
+        "label": "Dave at centre stage"
+      },
+      {
+        "seconds": 104,
+        "label": "The bus"
+      }
+    ],
+    "feedback_key": "-1r0foFj3bY"
+  },
+  {
+    "youtube_id": "wppnMmDReNc",
+    "url": "https://www.youtube.com/watch?v=wppnMmDReNc",
+    "title": "Did AI Just Make the Biggest Math Breakthrough in History?!",
+    "short_title": "Who had the Langlands files first?",
+    "creator": "AI Copium",
+    "channel_url": "https://www.youtube.com/channel/UCOFl0wDeBMSBbK3jNJQHHFg",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 661,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 112232,
+        "likes": 1484,
+        "comments": 369
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Video commentary",
+    "musical_genre": null,
+    "themes": [
+      "Langlands",
+      "constantterm",
+      "Andrew Sutherland"
+    ],
+    "ai_participation": "The video discusses possible AI involvement. The uploader’s identity and tools remain unconfirmed.",
+    "synopsis": "The first video Baez linked raises a checkable question about when MIT had access to the Lean source.",
+    "why_watch": "At 5:18 compare the claim with the build timeline. The dates establish earlier access, while the authorship theories are speculative.",
+    "warning": null,
+    "analyzed": [
+      "Read the description, checked selected caption passages and sampled 10 silent frames."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Caption and visual checks only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=wppnMmDReNc"
+    ],
+    "moments": [
+      {
+        "seconds": 280,
+        "label": "Reading MIT’s report"
+      },
+      {
+        "seconds": 318,
+        "label": "When did MIT have the files?"
+      },
+      {
+        "seconds": 490,
+        "label": "Comparing code"
+      }
+    ],
+    "feedback_key": "wppnMmDReNc"
+  },
+  {
+    "youtube_id": "V0d_8sPp4ZA",
+    "url": "https://www.youtube.com/watch?v=V0d_8sPp4ZA",
+    "title": "Who just solved the first post-millenium problem (and most of the Langlands program)??",
+    "short_title": "Samuel Allen Alexander reads the anonymous claim",
+    "creator": "Dr. Samuel Allen Alexander",
+    "channel_url": "https://www.youtube.com/channel/UCr6jhIHZ02yEH_fPEmFtdMA",
+    "published_utc": "2026-12-29",
+    "duration_seconds": 1580,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 47249,
+        "likes": 667,
+        "comments": 221
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Reading and commentary",
+    "musical_genre": null,
+    "themes": [
+      "John Baez",
+      "Langlands",
+      "post-millennium"
+    ],
+    "ai_participation": "Discussion of possible AI-assisted mathematics.",
+    "synopsis": "The second video Baez linked reads the repository and the reaction to the first proposed post-Millennium problem.",
+    "why_watch": "Alexander’s remarks about Baez in the first three minutes prompted a good-humoured reply from Baez. Check the upload date before using the video for verification status.",
+    "warning": null,
+    "analyzed": [
+      "Read the description, checked selected caption passages and sampled 11 silent frames."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Caption and visual checks only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=V0d_8sPp4ZA"
+    ],
+    "moments": [
+      {
+        "seconds": 16,
+        "label": "Baez’s new problems"
+      },
+      {
+        "seconds": 134,
+        "label": "A complaint about length"
+      },
+      {
+        "seconds": 175,
+        "label": "The praise that follows"
+      }
+    ],
+    "feedback_key": "V0d_8sPp4ZA"
   }
 ]
