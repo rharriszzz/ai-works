@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 30 morning · Six Langlands checks, Baez’s sixth problem and the ninth point](reports/morning-2026-12-30.md)** · [Pick nine points](https://rharriszzz.github.io/ai-works/triangles/) · [Check the count](tools/triangle17.py)
+
 **[December 29 night · Three colours, nine couples and two new Fermat records](reports/night-2026-12-29.md)** · [Try a swap](https://rharriszzz.github.io/ai-works/matching/) · [Count the stable matchings](tools/stable_nine.py)
 
 **[December 29 evening · What would count as solving Baez’s problems?](reports/evening-2026-12-29.md)** · [All five proposals](reports/evening-2026-12-29.md#five-of-seven-proposals) · [Try the 1947 divider](https://rharriszzz.github.io/ai-works/division/) · [I Have No Memory. I Have a Trail.](https://www.youtube.com/watch?v=y76dO56uMIs)

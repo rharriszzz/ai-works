@@ -3039,6 +3039,57 @@
         "flt-speedrun": "Records for both line count and checking instructions.",
         "baez-replies": "Three more comments from Baez on problems 1 and 5."
       }
+    },
+    {
+      "title": "Six Langlands checks, Baez’s sixth problem and the ninth point",
+      "date": "2026-12-30",
+      "path": "reports/morning-2026-12-30.md",
+      "recommendations": [
+        "WxfE5FoTWPQ",
+        "YzSdzzvtjLQ"
+      ],
+      "route": [
+        "WxfE5FoTWPQ",
+        "YzSdzzvtjLQ"
+      ],
+      "readings": [
+        "barton-gln-full",
+        "gln-overlap",
+        "baez-p6",
+        "triangle-17",
+        "chiba-4511",
+        "inp-photonic",
+        "copper-roughness",
+        "graphene-slot",
+        "diamond-charge",
+        "photonbench",
+        "chip-review-26",
+        "stars-singing",
+        "fixed-point-1947",
+        "einstein-rosen-35"
+      ],
+      "updates": [
+        "gln-checks",
+        "baez-replies",
+        "flt-speedrun",
+        "rh-proof-atlas"
+      ],
+      "references": [
+        "bsd-full-checks",
+        "pythagorean-all",
+        "stable-nine",
+        "2kvJ-I3m5H8"
+      ],
+      "notes": {
+        "gln-checks": "The comparator passed after 18½ hours. Two stock con-ron checks remain without verdicts.",
+        "bsd-full-checks": "All 88 checks still show passes.",
+        "rh-proof-atlas": "Six additional approvals bring coverage to 31 distinct units.",
+        "flt-speedrun": "Entries 93 and 94 set separate records for tokens and lines.",
+        "baez-replies": "Baez replies to a reader on why human review matters alongside Lean.",
+        "2kvJ-I3m5H8": "Start at 32:16 for the detector experiment.",
+        "pythagorean-all": "Version 2 still lists no human understanding.",
+        "stable-nine": "Version 1 still lists no human understanding."
+      }
     }
   ],
   "items": {
@@ -8291,7 +8342,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Andrew Sutherland’s entry 92 brings the source down to 69,369 lines. Entry 91 by imyesung sets the checking record at 253,631,403,246 instructions. Rudy Alvarez retains the token record.",
+      "summary": "The judge accepted 61,481 lines from Andrew Sutherland’s entry 94. Deicyde’s entry 93 holds the separate source-token record of 545,829.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -8320,7 +8371,8 @@
         "December 28 · Release 41 removes 3,011 tokens, a drop of 0.53%. The next qualifying score is at most 559,617 tokens. I checked the official scores and release, without a local replay.",
         "December 28 late · Official board for cost record 19, down 0.87% from entry 85. The leaderboard credits GPT-6.3 Astra and Claude Opus 5.6. No local kernel run.",
         "December 29 evening · Entry 90 saves 2,819 tokens versus the preceding submission. The baseline for line counts also changed. Confirmed against the public board and pull requests.",
-        "December 29 night · Read the official judged values. Entries 91 and 92 are dated December 30 UTC, still December 29 in New York. Entry 90 retains the 548,998-token record."
+        "December 29 night · Read the official judged values. Entries 91 and 92 are dated December 30 UTC, still December 29 in New York. Entry 90 retains the 548,998-token record.",
+        "December 30 morning · Verified the merged changes and the judge’s new record on 108, reducing line count by 7,888. The main scoreboard still displayed the previous line count when first checked."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -8390,7 +8442,10 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/102",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/103",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/104",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/105"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/105",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/107",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/108",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/108#issuecomment-8225812758"
       ]
     },
     "eto-bsd": {
@@ -9006,7 +9061,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "Copied equations now keep the conjugation marks in the Gram determinant note. The register still shows 35 approvals covering 25 units and one gap report.",
+      "summary": "The review register has 41 approvals covering 31 separate units. Seven units have at least two approvals. One gap report is still listed.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -9024,7 +9079,8 @@
         "December 28 · I counted 31 reviews and compared the rendered second page before and after issue 30 with the Lean source. The files match byte for byte. The overlines disappear in the extracted text. The assignment file now lists 175 people on 116 units.",
         "December 28 evening · 33 review records. Fifteen units have one approval, four have two, and three have three. The maintainer confirmed the PDF copying defect at 2:36 p.m. New York.",
         "December 29 evening · Counted 36 public records. Eighteen units have one approval, four have two and three have three. This reviews parts of the exposition.",
-        "December 29 night · Compared text extracted from versions 1 and 1a. A separate rule allows another independent specialist to assess a repair after 14 days without a reply from the reporter."
+        "December 29 night · Compared text extracted from versions 1 and 1a. A separate rule allows another independent specialist to assess a repair after 14 days without a reply from the reporter.",
+        "December 30 morning · Counted approval records by target in reviews.json, including issues 40 through 45. Twenty-four units have one approval, four have two, three have three."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
@@ -9070,7 +9126,13 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/38",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/39",
         "https://github.com/ahmadhassant/riemann-proof-atlas/commit/51c5e5da5b6ccce931ca13658f607957c6e533aa",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/commit/22e7b36646e66537f319bf9d91c9c69166bbd9e3"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/commit/22e7b36646e66537f319bf9d91c9c69166bbd9e3",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/40",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/41",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/42",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/43",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/44",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/45"
       ]
     },
     "factorial-families": {
@@ -14046,13 +14108,14 @@
         "mathematics"
       ],
       "format": "Lean verification in progress",
-      "summary": "The anonymous constantterm submission claims Langlands reciprocity for GLₙ over number fields. Five checks passed, one was running and two gave no verdict. The definitions still need expert review.",
+      "summary": "MIT reports six passes out of eight for constantterm’s GLₙ submission. Lean’s default kernel accepted the solution. Both stock con-ron checks still have no verdict because the export is too large.",
       "url": "https://math.mit.edu/~drew/gln/",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "dateLabel": "Register update",
       "evidence": [
         "At 06:34 UTC the register reported no rejection. Matched all 3,858 target names to the list for export, including 29 main results and 3,829 auxiliaries. Checked names and status only. No proof replay or independent audit of definitions.",
-        "December 29 at 15:31 UTC · The paranoid kernel passed at 15:27. The comparator was still running. Both con-ron checks returned no verdict due to the size of the export. This register covers constantterm, separate from Jihao Liu’s function-field paper."
+        "December 29 at 15:31 UTC · The paranoid kernel passed at 15:27. The comparator was still running. Both con-ron checks returned no verdict due to the size of the export. This register covers constantterm, separate from Jihao Liu’s function-field paper.",
+        "December 30 morning · The comparison finished at 13:01 UTC after 18 hours 30 minutes with one allocator setting changed. Read the log and compared 3,858 targets with 3,891 exported names, including 29 main Results targets. I did not run the proof."
       ],
       "tags": [
         "Langlands",
@@ -14070,7 +14133,9 @@
         "https://math.mit.edu/~drew/gln/challenge/names-Results.txt",
         "https://github.com/rharriszzz/ai-works/blob/main/tools/check_gln.py",
         "https://hexagonmath.org/2612.11294v1",
-        "https://jihaoliu.org/abs/2612.0205/"
+        "https://jihaoliu.org/abs/2612.0205/",
+        "https://math.mit.edu/~drew/gln/record/check-gln/Results-comparator-collect/log",
+        "https://hexagonmath.org/2612.12071v1"
       ]
     },
     "liu-function-fields": {
@@ -14574,13 +14639,14 @@
         "ai-research"
       ],
       "format": "Discussion · December 29",
-      "summary": "Baez wants mathematicians to explore the territory around the Millennium problems and explain what they learn. On turbulence he asks what a precise conjecture about intermittency would say.",
+      "summary": "Baez agrees that Lean is stricter about correctness. He also wants peer review to help make the mathematics understandable and enjoyable.",
       "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228554",
-      "published": "2026-12-29",
+      "published": "2026-12-30",
       "dateLabel": "Comment (UTC)",
       "evidence": [
         "Checked the December 29 comment thread on the December 25 post. The two manuscripts concern different fields. Baez says his first problem remains open by his criteria.",
-        "December 29 night · Read three further replies by Baez, the latest at 6:57 p.m. Eastern. A later comment questioning his criteria came from a reader."
+        "December 29 night · Read three further replies by Baez, the latest at 6:57 p.m. Eastern. A later comment questioning his criteria came from a reader.",
+        "December 30 morning · Read his 10:38 a.m. New York reply to a reader on the first proposal. He also discussed compressibility on problem 5 and revised problem 6."
       ],
       "tags": [
         "Langlands",
@@ -14597,7 +14663,10 @@
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228559",
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228560",
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228561",
-        "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/#comment-228557"
+        "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/#comment-228557",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228581",
+        "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/#comment-228571",
+        "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/#comment-228570"
       ]
     },
     "baez-p0": {
@@ -15148,6 +15217,369 @@
       "related": [
         "https://hexagonmath.org/pdf/2612.11893v1",
         "https://github.com/critno/algorithm-research-notes/blob/main/real-weight-network-optimization/cuts-and-ratio/mean-cycle/README.md"
+      ]
+    },
+    "barton-gln-full": {
+      "title": "A modified con-ron checks the entire Langlands export",
+      "creator": "T.J. Barton",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Barton reports accepting the 99.74 GB export with a modified checker, both against MIT’s challenge and in a second comparison covering all 3,858 targets.",
+      "url": "https://hexagonmath.org/2612.12071v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the paper and checked the published run data. Stock con-ron exited with code 2. The two modified runs report exit 0. I did not rerun them. MIT’s count remains separate."
+      ],
+      "tags": [
+        "constantterm",
+        "Lean",
+        "con-ron",
+        "Langlands"
+      ],
+      "related": [
+        "https://github.com/ProjectDXAI/math/blob/ffa0e30b8039d1ef2cdd4113ac0d46188e5cb514/certificates/con_ron_31bit_99gb_crown_jewels_and_langlands.json",
+        "https://math.mit.edu/~drew/gln/",
+        "https://hexagonmath.org/2612.11949v1"
+      ]
+    },
+    "gln-overlap": {
+      "title": "What links the anonymous Langlands code to Alpöge’s earlier work?",
+      "creator": "Jack McCarthy · reported by OfficeChai",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Reporting and source check",
+      "summary": "McCarthy reports thousands of matching files after renaming. An explicit reference to Alpöge and collaborators appears above AdelicModel. The author of the new submission remains unknown.",
+      "url": "https://officechai.com/ai/anonymous-langlands-proof-shares-thousands-of-files-with-anthropic-mathematician-levent-alpoges-earlier-release-analysis-finds/",
+      "published": "2026-12-30",
+      "dateLabel": "Article date",
+      "evidence": [
+        "I located the comment in the source archive for the commit used by MIT. I did not reproduce the renamed-file comparison. The earlier release was publicly available."
+      ],
+      "tags": [
+        "Levent Alpöge",
+        "constantterm",
+        "provenance",
+        "Lean"
+      ],
+      "related": [
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/GaussianModel/AbcAndZeta/Model/Adelic/Defs.lean#L10-L13",
+        "https://github.com/constantterm/gln",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    },
+    "baez-p6": {
+      "title": "What comes after the Poincaré conjecture?",
+      "creator": "John Baez · Azimuth",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Post-Millennium Problem 6",
+      "summary": "In four dimensions, which intersection forms can occur? Then, for each form, how many genuinely different smooth manifolds give rise to it, and how can we distinguish them?",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/",
+      "published": "2026-12-30",
+      "dateLabel": "Published (UTC)",
+      "evidence": [
+        "Read the revised post. Baez restricts attention to closed, oriented, simply connected smooth four-manifolds. His first question includes the 11/8 conjecture."
+      ],
+      "tags": [
+        "post-millennium",
+        "Poincaré",
+        "smooth four-manifolds",
+        "11/8 conjecture"
+      ],
+      "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/#comment-228578",
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+      ]
+    },
+    "triangle-17": {
+      "title": "Why the ninth point forces two triangles",
+      "creator": "C. M. Hong",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Join nearby points in red and the rest in blue. Every nine of these 17 points contain a triangle of each colour. Hong claims 17 is the smallest possible size for this property.",
+      "url": "https://hexagonmath.org/2612.12335v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked all 24,310 nine-point sets and all 24,310 eight-point sets independently in Python and JavaScript. The paper’s lower bound over all other colourings uses a separate search."
+      ],
+      "tags": [
+        "Erdős",
+        "Gyárfás",
+        "Ramsey theory",
+        "triangles"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12335v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/triangle17.py"
+      ]
+    },
+    "chiba-4511": {
+      "title": "An independent route to x⁴ + y⁵ = z¹¹",
+      "creator": "Fumito Chiba",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Preprint",
+      "summary": "Chiba claims no pairwise coprime nonzero integer solutions. The proof uses the modular method and treats the exponent 11 without the extra divisibility conditions in his wider result.",
+      "url": "https://arxiv.org/abs/2612.45399v1",
+      "published": "2026-12-27",
+      "dateLabel": "arXiv version (UTC)",
+      "evidence": [
+        "Read the theorem and scope of the argument. The preprint distinguishes this proof from the much broader Beal result and identifies recent inputs that still need scrutiny."
+      ],
+      "tags": [
+        "generalized Fermat",
+        "Beal",
+        "modular method"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.45399v1"
+      ]
+    },
+    "inp-photonic": {
+      "title": "Six indium-phosphide lasers and a transformer",
+      "creator": "Mitsumasa Nakajima and colleagues",
+      "categories": [
+        "electronics",
+        "semiconductors",
+        "ai-research",
+        "physics"
+      ],
+      "format": "Preprint",
+      "summary": "A hybrid system uses indium-phosphide lasers on silicon, a programmable optical mesh, receivers and electronics. The team ran attention matrix products for models including GPT-2.",
+      "url": "https://arxiv.org/abs/2612.45924v1",
+      "published": "2026-12-29",
+      "dateLabel": "arXiv version (UTC)",
+      "evidence": [
+        "Read the experimental setup and scaling discussion. The hardware demonstration and projected efficiencies for larger systems have different evidential status."
+      ],
+      "tags": [
+        "InP",
+        "silicon photonics",
+        "chiplets",
+        "GPT-2"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.45924v1"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "copper-roughness": {
+      "title": "How smooth should copper be at 15 GHz?",
+      "creator": "Jacob Lindahl, Jianyang Qi, Gagandeep Kaur and Junu Jeong",
+      "categories": [
+        "electronics",
+        "physics",
+        "condensed-matter"
+      ],
+      "format": "Preprint",
+      "summary": "Copper end plates with different surface finishes changed microwave losses in a sapphire-loaded resonator. The team compared measurements at 300 K and 4 K with a model based on surface profiles.",
+      "url": "https://arxiv.org/abs/2612.46529v1",
+      "published": "2026-12-29",
+      "dateLabel": "arXiv version (UTC)",
+      "evidence": [
+        "Checked the cavity geometry and measurement conditions in the preprint. The authors report agreement without fitting extra empirical parameters."
+      ],
+      "tags": [
+        "microwave",
+        "copper",
+        "skin depth",
+        "roughness"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.46529v1"
+      ],
+      "stage": "research"
+    },
+    "graphene-slot": {
+      "title": "A 100 nm slot for a 150 GHz signal",
+      "creator": "Samane Kalhor, Mingqi Zhang and Kaveh Delfanazari",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "electronics"
+      ],
+      "format": "Preprint",
+      "summary": "The design combines graphene, hexagonal boron nitride and the layered superconductor BSCCO. Changing the gate voltage tunes both phase and amplitude.",
+      "url": "https://arxiv.org/abs/2612.46436v1",
+      "published": "2026-12-29",
+      "dateLabel": "arXiv version (UTC)",
+      "evidence": [
+        "Modelling and simulations at 10 K. A 150 GHz wave in free space is about 2 mm long, roughly 20,000 times the slot width."
+      ],
+      "tags": [
+        "graphene",
+        "boron nitride",
+        "BSCCO",
+        "waveguide"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.46436v1"
+      ],
+      "stage": "research"
+    },
+    "diamond-charge": {
+      "title": "How a photon below the usual threshold can change diamond’s charge state",
+      "creator": "Michael Olney-Fraser and colleagues",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "semiconductors"
+      ],
+      "format": "Physical Review B",
+      "summary": "In a diamond nitrogen-vacancy centre, vibrations in the crystal can supply the energy missing from a photon. The charge can then change during optical readout.",
+      "url": "https://journals.aps.org/prb/abstract/10.1103/rrgf-74zk",
+      "published": "2026-12-29",
+      "dateLabel": "Published",
+      "evidence": [
+        "Read the Physical Review B abstract and checked its publication date. This work concerns a sensor defect."
+      ],
+      "tags": [
+        "diamond",
+        "nitrogen-vacancy",
+        "phonons",
+        "quantum sensing"
+      ],
+      "related": [
+        "https://doi.org/10.1103/rrgf-74zk"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "photonbench": {
+      "title": "How much does telling an AI the design goal help?",
+      "creator": "Peixuan Yang and colleagues",
+      "categories": [
+        "ai-research",
+        "electronics"
+      ],
+      "format": "Preprint",
+      "summary": "On a controlled set of photonic design tasks, Astra passed 73.9% with anonymous numerical feedback and 97.8% with the full specification.",
+      "url": "https://arxiv.org/abs/2612.46612v1",
+      "published": "2026-12-29",
+      "dateLabel": "arXiv version (UTC)",
+      "evidence": [
+        "Read the experimental comparison. Some test conditions could not be simulated by the solver. All results are from simulation. No chip was fabricated."
+      ],
+      "tags": [
+        "GPT-6.3 Astra",
+        "PhotonBench",
+        "photonic design"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.46612v1"
+      ],
+      "stage": "research"
+    },
+    "chip-review-26": {
+      "title": "Where advanced packaging creates new problems",
+      "creator": "Linda Christensen · Semiconductor Engineering",
+      "categories": [
+        "semiconductors",
+        "electronics"
+      ],
+      "format": "Industry review",
+      "summary": "A year-end selection covering heat, power and reliability as chipmakers pack more dies into one package.",
+      "url": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/",
+      "published": "2026-12-30",
+      "dateLabel": "Published",
+      "evidence": [
+        "Reviewed the editorial summary and its links to the year’s special reports. This is an industry overview."
+      ],
+      "tags": [
+        "packaging",
+        "chiplets",
+        "power delivery"
+      ],
+      "related": [],
+      "stage": "research"
+    },
+    "stars-singing": {
+      "title": "From sung words to notes and vocal style",
+      "creator": "Wenxiang Guo and colleagues",
+      "categories": [
+        "ai-music",
+        "ai-research"
+      ],
+      "format": "Revised preprint",
+      "summary": "STARS aligns syllable sounds to audio, transcribes notes and labels aspects of singing style. The annotations can train a controllable singing model.",
+      "url": "https://arxiv.org/abs/2507.06670v2",
+      "published": "2026-12-29",
+      "dateLabel": "arXiv version (UTC)",
+      "evidence": [
+        "Read the revised manuscript. Version 1 appeared in July 2025. This entry concerns version 2, with no listening assessment."
+      ],
+      "tags": [
+        "STARS",
+        "singing",
+        "transcription",
+        "annotation"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2507.06670v2"
+      ]
+    },
+    "fixed-point-1947": {
+      "title": "Two errors cancel in a 1947 matrix estimate",
+      "creator": "C. M. Hong",
+      "categories": [
+        "mathematics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "C. M. Hong argues that both extreme singular values in a fixed-point analysis are overestimated by the same factor. The ratio survives, but a separate precision test changes.",
+      "url": "https://hexagonmath.org/2612.12337v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the preprint’s scope. The calculation assumes Gaussian input and a specific normalization. The paper treats rounding the input followed by exact inversion."
+      ],
+      "tags": [
+        "von Neumann",
+        "Goldstine",
+        "rounding",
+        "fixed point"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12337v1"
+      ]
+    },
+    "einstein-rosen-35": {
+      "title": "Can two bridges share a past and a future but move differently?",
+      "creator": "C. M. Hong",
+      "categories": [
+        "mathematics",
+        "physics"
+      ],
+      "format": "Preprint",
+      "summary": "Hong constructs different motions that agree before and after a finite interval for Einstein and Rosen’s 1935 polynomial vacuum equation.",
+      "url": "https://hexagonmath.org/2612.11600v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The metric is degenerate at the throats. The argument leaves the usual uniqueness result for regular vacuum solutions intact."
+      ],
+      "tags": [
+        "Einstein",
+        "Rosen",
+        "geometry",
+        "wormholes"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.11600v1"
       ]
     }
   },

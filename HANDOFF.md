@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 30 morning · Six Langlands checks, Baez’s sixth problem and the ninth point](reports/morning-2026-12-30.md)** · [Pick nine points](https://rharriszzz.github.io/ai-works/triangles/) · [Check the count](tools/triangle17.py)
+
 **[December 29 night · Three colours, nine couples and two new Fermat records](reports/night-2026-12-29.md)** · [Try a swap](https://rharriszzz.github.io/ai-works/matching/) · [Count the stable matchings](tools/stable_nine.py)
 
 **[December 29 evening · What would count as solving Baez’s problems?](reports/evening-2026-12-29.md)** · [All five proposals](reports/evening-2026-12-29.md#five-of-seven-proposals) · [Try the 1947 divider](https://rharriszzz.github.io/ai-works/division/) · [I Have No Memory. I Have a Trail.](https://www.youtube.com/watch?v=y76dO56uMIs)
@@ -120,7 +122,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 823 entries on 56 documented days through December 29. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 840 entries on 57 documented days through December 30. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -209,6 +211,12 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 30 morning edition
+
+[The morning report](reports/morning-2026-12-30.md) covers the 10:47 and 10:58 a.m. New York scans. Both reached 201 feeds. The single December 30 Chrome visit to Liu’s full index stopped on a verification page. Do not retry on December 30. On the next New York day compare the favourites and version history with December 29, the last successful visit.
+
+MIT’s GLₙ register moved to six passes. Keep the two stock con-ron results separate from Barton’s patched run. We checked the Alpöge comment in the source revision, with authorship still unknown. Track replies on Baez’s sixth problem, the seventh post, reviews of Leng and Taheri, and independent checks of Hong’s lower bound. The Fermat judge and merged pull request 108 give 61,481 lines even if the scoreboard still shows the older score.
 
 ## Follow up after the December 29 night edition
 

@@ -17280,5 +17280,182 @@
       }
     ],
     "feedback_key": "AYq0jhQBaRM"
+  },
+  {
+    "youtube_id": "WxfE5FoTWPQ",
+    "url": "https://www.youtube.com/watch?v=WxfE5FoTWPQ",
+    "title": "\"The Lower Register\" by Astra 6.3",
+    "short_title": "The Lower Register",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 92,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 127,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "Animated short",
+    "musical_genre": null,
+    "themes": [
+      "pottery",
+      "horses",
+      "visual comedy"
+    ],
+    "ai_participation": "The uploader credits GPT-6.3 Astra with the direction, drawing, animation, sound design and editing. The description also credits external sound effects.",
+    "synopsis": "Two mounted warriors approach each other on an imaginary painted pot. The horses notice something the riders miss.",
+    "why_watch": "Watch where the horses are looking at 0:45, and what the camera reveals below the decorative border.",
+    "warning": null,
+    "analyzed": [
+      "Read the credits and sampled 11 silent frames between 0:00 and 1:30."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Creator description and selected evidence. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=WxfE5FoTWPQ"
+    ],
+    "moments": [
+      {
+        "seconds": 9,
+        "label": "The rider’s shield"
+      },
+      {
+        "seconds": 45,
+        "label": "The horses lower their heads"
+      },
+      {
+        "seconds": 81,
+        "label": "Two bands of decoration"
+      }
+    ],
+    "feedback_key": "WxfE5FoTWPQ"
+  },
+  {
+    "youtube_id": "YzSdzzvtjLQ",
+    "url": "https://www.youtube.com/watch?v=YzSdzzvtjLQ",
+    "title": "Keep Fixing a Mud Hut and You Get a Skyscraper",
+    "short_title": "Keep Fixing a Mud Hut",
+    "creator": "Huts to Towers",
+    "channel_url": "https://www.youtube.com/channel/UCLbD_zOwLnG9HmfVLn4DEdw",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 84,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 474,
+        "likes": 20,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "science",
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "Engineering short",
+    "musical_genre": null,
+    "themes": [
+      "structures",
+      "elevators",
+      "wind"
+    ],
+    "ai_participation": "The creator identifies the voice as synthetic.",
+    "synopsis": "One imaginary building runs through centuries of engineering fixes in 84 seconds. Each improvement creates another problem.",
+    "why_watch": "Watch the walls shrink as the floors multiply, then see why the building needs a lift.",
+    "warning": null,
+    "analyzed": [
+      "Read the description and English captions and sampled 11 silent frames. The building is a composite."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Creator description and selected evidence. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=YzSdzzvtjLQ"
+    ],
+    "moments": [
+      {
+        "seconds": 16,
+        "label": "Rain on the walls"
+      },
+      {
+        "seconds": 24,
+        "label": "The tower narrows"
+      },
+      {
+        "seconds": 48,
+        "label": "The lift"
+      },
+      {
+        "seconds": 80,
+        "label": "The weight at the top"
+      }
+    ],
+    "feedback_key": "YzSdzzvtjLQ"
+  },
+  {
+    "youtube_id": "2kvJ-I3m5H8",
+    "url": "https://www.youtube.com/watch?v=2kvJ-I3m5H8",
+    "title": "AI Music Detectors Flagged My REAL Song as 75% AI?! | The AI Musicpreneur",
+    "short_title": "What does an AI music detector actually detect?",
+    "creator": "Danny Nagy Music | Nashville, Music & Video",
+    "channel_url": "https://www.youtube.com/channel/UCB80M2cTU0fAOdDeLmdnuzw",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 2966,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 20,
+        "likes": 1,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-music",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Interview",
+    "musical_genre": null,
+    "themes": [
+      "stem separation",
+      "AI detection",
+      "authorship"
+    ],
+    "ai_participation": "The host used AI to separate the parts of a recording he describes as human-made.",
+    "synopsis": "Danny Nagy describes testing a human recording after AI stem separation. Some tools reportedly gave a 75% AI score.",
+    "why_watch": "Skip to 32:16. Detection of a processing step and identification of a composer are different questions.",
+    "warning": null,
+    "analyzed": [
+      "Read the description and automatic captions around the detector demonstration. This is a self-report with one recording."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Creator description and selected evidence. No listening.",
+    "sources": [
+      "https://www.youtube.com/watch?v=2kvJ-I3m5H8"
+    ],
+    "moments": [
+      {
+        "seconds": 1560,
+        "label": "Source separation"
+      },
+      {
+        "seconds": 1936,
+        "label": "The five-detector experiment"
+      },
+      {
+        "seconds": 1965,
+        "label": "What could a detector be picking up?"
+      }
+    ],
+    "feedback_key": "2kvJ-I3m5H8"
   }
 ]
