@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 30 evening · The Riemann proof map and the price of one more cut](reports/evening-2026-12-30.md)** · [Check the imports](tools/gln_imports.py) · [Count the splits](tools/necklace.py) · [Segura a pose in 1:12](https://www.youtube.com/watch?v=AGUNt9GJRos)
+
 **[December 30 afternoon · What the Langlands files say and how to pack eleven squares](reports/afternoon-2026-12-30.md)** · [Pack squares](https://rharriszzz.github.io/ai-works/packing/) · [Check the layouts](tools/test_packing.js)
 
 **[December 30 morning · Six Langlands checks, Baez’s sixth problem and the ninth point](reports/morning-2026-12-30.md)** · [Pick nine points](https://rharriszzz.github.io/ai-works/triangles/) · [Check the count](tools/triangle17.py)
@@ -213,6 +215,12 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 30 evening edition
+
+[The evening report](reports/evening-2026-12-30.md) checks Conway’s file count at constantterm commit 9924a353. All 649 import lists matched the source. Find out whether later accounts include the top file in the reduced count. Track the two con-ron checks, Baez’s seventh post and reviews of the E₆ preprint. Keep Liu’s next index visit for December 31 in New York.
+
+Run `python3 tools/gln_imports.py` for published data or add `--source PATH` for the full local comparison with the GaussianModel/Foundations directory under PATH. The imports cannot establish proof dependencies. Run `python3 tools/necklace.py` for the 36-bead example. The latest video was sampled visually.
 
 ## Follow up after the December 30 afternoon edition
 

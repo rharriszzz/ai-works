@@ -3142,6 +3142,45 @@
         "pythagorean-all": "Version 3 revises sections 11 and 18.",
         "stable-nine": "Still version 1."
       }
+    },
+    {
+      "title": "The Riemann proof map and the price of one more cut",
+      "date": "2026-12-30",
+      "path": "reports/evening-2026-12-30.md",
+      "recommendations": [
+        "AGUNt9GJRos"
+      ],
+      "route": [
+        "AGUNt9GJRos"
+      ],
+      "readings": [
+        "conway-gln",
+        "twin-e6",
+        "necklace-36",
+        "marshall-heptagons",
+        "jin-kelvin",
+        "hexagonal-30ghz"
+      ],
+      "updates": [
+        "baez-replies",
+        "baez-p3"
+      ],
+      "references": [
+        "gln-checks",
+        "barton-rh-subset",
+        "bsd-full-checks",
+        "rh-proof-atlas",
+        "flt-speedrun",
+        "packing-11"
+      ],
+      "notes": {
+        "gln-checks": "MIT still lists six passes. Both checks in Conway’s summary repeat successful methods.",
+        "barton-rh-subset": "Barton counted declarations in an extracted proof. Conway’s map counts files.",
+        "bsd-full-checks": "All 88 checks still show passes.",
+        "rh-proof-atlas": "Still 43 approvals and one gap.",
+        "flt-speedrun": "Entry 94 remains first at 61,481 lines.",
+        "packing-11": "Compare the square calculator with Marshall’s regular heptagons."
+      }
     }
   ],
   "items": {
@@ -14698,7 +14737,7 @@
         "ai-research"
       ],
       "format": "Discussion · December 29",
-      "summary": "Baez shares two videos on the anonymous Langlands work and explains why each new problem starts from an existing Millennium problem.",
+      "summary": "Baez links two videos on the anonymous Langlands work and later considers what readers could gain from different approaches to the Riemann hypothesis.",
       "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228554",
       "published": "2026-12-30",
       "dateLabel": "Comment (UTC)",
@@ -14706,7 +14745,8 @@
         "Checked the December 29 comment thread on the December 25 post. The two manuscripts concern different fields. Baez says his first problem remains open by his criteria.",
         "December 29 night · Read three further replies by Baez, the latest at 6:57 p.m. Eastern. A later comment questioning his criteria came from a reader.",
         "December 30 morning · Read his 10:38 a.m. New York reply to a reader on the first proposal. He also discussed compressibility on problem 5 and revised problem 6.",
-        "December 30 afternoon · Matched both embedded video IDs to his 12:07 p.m. Eastern comment. MIT’s log begins about 27 hours before GitHub records the repository’s creation."
+        "December 30 afternoon · Matched both embedded video IDs to his 12:07 p.m. Eastern comment. MIT’s log begins about 27 hours before GitHub records the repository’s creation.",
+        "December 30 evening · Baez hopes different approaches to the Riemann hypothesis will shed light on one another. He also responded to a suggestion about finite projective planes."
       ],
       "tags": [
         "Langlands",
@@ -14733,7 +14773,9 @@
         "https://math.mit.edu/~drew/gln/record/build-gln3/final/timeline.txt",
         "https://api.github.com/repos/constantterm/gln",
         "https://www.youtube.com/watch?v=wppnMmDReNc",
-        "https://www.youtube.com/watch?v=V0d_8sPp4ZA"
+        "https://www.youtube.com/watch?v=V0d_8sPp4ZA",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228594",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228592"
       ]
     },
     "baez-p0": {
@@ -14833,7 +14875,8 @@
       "published": "2026-12-27",
       "dateLabel": "Published (UTC)",
       "evidence": [
-        "Read the author’s proposal. Personal selection in a seven-part series. No new prize or certification of proof."
+        "Read the author’s proposal. Personal selection in a seven-part series. No new prize or certification of proof.",
+        "December 30 evening · A reader linked Scholze’s notes. On page 11 he asks whether algebraic varieties might be too restrictive a source of geometric objects. Baez expresses particular doubt about Tate. Neither supplies a counterexample."
       ],
       "tags": [
         "John Baez",
@@ -14845,7 +14888,9 @@
         "Tate"
       ],
       "related": [
-        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+        "https://johncarlosbaez.wordpress.com/2026/12/27/post-millennium-problem-3/#comment-228593",
+        "https://people.mpim-bonn.mpg.de/scholze/Jugendtraum.pdf#page=11"
       ]
     },
     "baez-p4": {
@@ -15833,6 +15878,169 @@
         "https://www.edn.com/sk-hynix-ramps-up-32-gb-hbm4e-production/"
       ],
       "stage": "product"
+    },
+    "conway-gln": {
+      "title": "Which files lead to the Riemann hypothesis?",
+      "creator": "Clayton Conway",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and Lean source map",
+      "summary": "Conway reports repeating two successful checks on the full Langlands submission. His map leads from 649 files to 586. Removing one more import leaves 564 by my count. The paper gives 565.",
+      "url": "https://hexagonmath.org/2612.12649v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Matched every recorded import list to the 649 source files. Removing the example also drops Statement.Category. Adding back the top file gives 565. These are import counts. I compared the recorded export hashes with MIT’s and hashed the challenge locally. I did not rerun the proof checkers."
+      ],
+      "tags": [
+        "Riemann hypothesis",
+        "constantterm",
+        "Lean",
+        "Langlands",
+        "Weil positivity",
+        "Zilber–Pink"
+      ],
+      "related": [
+        "https://github.com/claytonconway/gln-verification/blob/f0801cdce15f385a3d8c4c39f15632b6de19b967/track2-rh-blueprint/RH_BLUEPRINT.md",
+        "https://github.com/claytonconway/gln-verification/blob/f0801cdce15f385a3d8c4c39f15632b6de19b967/verification/README.md",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/gln_imports.py",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    },
+    "necklace-36": {
+      "title": "One point short with six cuts",
+      "creator": "Joshua Wicoff",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and exhaustive check",
+      "summary": "Give three people six red and six blue beads each. After removing the costliest bead from any share, the remainder must fit within the smallest original total. A new example needs seven cuts.",
+      "url": "https://hexagonmath.org/2612.12615v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked every labelled division of the 36 beads meeting the colour quotas with at most seven cuts. All 7,656 divisions with six or fewer fail the value test. Exactly 858 with seven cuts pass. This checks Figure 1’s instance. The contributor reports no human verification of the general proof."
+      ],
+      "tags": [
+        "fair division",
+        "necklace splitting",
+        "envy-free up to one good",
+        "EF1"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12615v1#page=1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/necklace.py",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_evening_30.py"
+      ]
+    },
+    "marshall-heptagons": {
+      "title": "How tightly can regular heptagons pack?",
+      "creator": "Lee Marshall",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Computer-assisted preprint",
+      "summary": "The proposed upper bound of 89.2691% matches the known double-lattice packing. The claim covers arbitrary arrangements of congruent regular heptagons.",
+      "url": "https://hexagonmath.org/2612.12638v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "December 30 Hexagon posting of earlier work. The author dates the certificate release to December 28. Checked the density expression and release history. An outside rerun covered an earlier version. I did not replay the certificate."
+      ],
+      "tags": [
+        "packing",
+        "heptagons",
+        "Kuperberg",
+        "geometry"
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.24451167",
+        "https://hexagonmath.org/pdf/2612.12638v1"
+      ]
+    },
+    "jin-kelvin": {
+      "title": "A foam with six flat faces and eight curved ones",
+      "creator": "Kaiwen Jin",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "physics"
+      ],
+      "format": "Preprint · AIM 084",
+      "summary": "For partitions of space made by translating a single unit-volume cell on a lattice, Jin proposes a least-area solution on the body-centred cubic lattice. Allowing multiple kinds of cells changes the question.",
+      "url": "https://hexagonmath.org/2612.12634v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked the single-cell condition and the scope of the stated claim. Hexagon dates the record December 30. The author’s note says December 31. The contributor reports partial human understanding. I have not verified the proof."
+      ],
+      "tags": [
+        "foam",
+        "Kelvin problem",
+        "lattice",
+        "geometry"
+      ],
+      "related": [
+        "https://github.com/MColbrook/AIM/blob/b2ec0fac559f532fc0ed04fce81deea0ce07c68b/problems/084-kelvin-lattice-foam.md",
+        "https://hexagonmath.org/pdf/2612.12634v1"
+      ]
+    },
+    "hexagonal-30ghz": {
+      "title": "Three microwave cavities in a 50 mm bore",
+      "creator": "J. M. García-Barceló, Jose R. Navarro-Madrid and Alejandro Díaz-Morcillo",
+      "categories": [
+        "physics",
+        "electronics"
+      ],
+      "format": "Physical Review D · numerical study",
+      "summary": "Near 30 GHz, coupling three cavities improves the simulated figure of merit by a factor of 3.15. Extra resonances make it harder to follow the desired mode while tuning an axion detector.",
+      "url": "https://journals.aps.org/prd/abstract/10.1103/68c3-3wnr",
+      "published": "2026-12-30",
+      "dateLabel": "Journal publication",
+      "evidence": [
+        "Checked the publication date, 25 mm outer radius and simulated tuning limits in the paper. The authors give a conservative tracking range of 29.74–30.07 GHz. The sensitivity estimates assume particular hardware."
+      ],
+      "tags": [
+        "microwaves",
+        "axions",
+        "haloscope",
+        "RF",
+        "ReBCO"
+      ],
+      "related": [
+        "https://journals.aps.org/prd/pdf/10.1103/68c3-3wnr"
+      ],
+      "stage": "research"
+    },
+    "twin-e6": {
+      "title": "Nine integers and a family of E₆ reciprocity claims",
+      "creator": "twinheterodox with Codex",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint · December 30",
+      "summary": "Counting by rows and by columns introduces a proposed reciprocity result for a particular infinite family for the exceptional group E₆ over the rationals.",
+      "url": "https://hexagonmath.org/2612.12663v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the introduction, Theorems 1 and 2 and the numerical conditions in Appendix A. Checked that 647,429 is prime and its residues modulo 3, 19, 37 and 247 agree. These arithmetic checks leave the reciprocity argument unverified. Human understanding is reported for part of the paper."
+      ],
+      "tags": [
+        "Langlands",
+        "exceptional groups",
+        "E6",
+        "automorphic forms"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12663v1",
+        "https://github.com/twinheterodox/number-fields-and-arithmetic-geometry/tree/main/e6-reciprocity"
+      ]
     }
   },
   "undated": [

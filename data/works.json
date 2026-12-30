@@ -17751,5 +17751,68 @@
       }
     ],
     "feedback_key": "V0d_8sPp4ZA"
+  },
+  {
+    "youtube_id": "AGUNt9GJRos",
+    "url": "https://www.youtube.com/watch?v=AGUNt9GJRos",
+    "title": "\"Segura a pose\" by Astra 6.2",
+    "short_title": "Segura a pose",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 72,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 4,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "physics"
+    ],
+    "tier": "lead",
+    "format": "Animated short",
+    "musical_genre": null,
+    "themes": [
+      "photo finish",
+      "slit photography",
+      "athletics",
+      "portrait"
+    ],
+    "ai_participation": "tangentia credits GPT-6.2 Astra in Codex with writing, direction, design, the score, portions of the animation, editing and publication.",
+    "synopsis": "Runner number eight pauses to pose at the finish line. The photograph records her stay in a peculiar way.",
+    "why_watch": "Watch her hand twice, first at the finish line and again at the table. What looks like a joke about the camera becomes an act of kindness.",
+    "warning": null,
+    "analyzed": [
+      "Read the Portuguese description and sampled 31 silent frames across the 72 seconds."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual interpretation and uploader credits. No listening assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=AGUNt9GJRos"
+    ],
+    "moments": [
+      {
+        "seconds": 16,
+        "label": "The first finish strip"
+      },
+      {
+        "seconds": 29,
+        "label": "Number eight arrives"
+      },
+      {
+        "seconds": 37,
+        "label": "What the camera recorded"
+      },
+      {
+        "seconds": 58,
+        "label": "The gesture comes back"
+      }
+    ],
+    "feedback_key": "AGUNt9GJRos"
   }
 ]
