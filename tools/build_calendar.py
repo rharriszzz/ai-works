@@ -172,7 +172,7 @@ if __name__ == '__main__':
     html = build()
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding='utf-8')
-    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division'):
+    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division', 'matching'):
         target = dest.parent / page / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
         source = (ROOT / 'calendar' / page / 'index.html').read_text(encoding='utf-8')

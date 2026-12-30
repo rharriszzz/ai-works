@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 29 night · Three colours, nine couples and two new Fermat records](reports/night-2026-12-29.md)** · [Try a swap](https://rharriszzz.github.io/ai-works/matching/) · [Count the stable matchings](tools/stable_nine.py)
+
 **[December 29 evening · What would count as solving Baez’s problems?](reports/evening-2026-12-29.md)** · [All five proposals](reports/evening-2026-12-29.md#five-of-seven-proposals) · [Try the 1947 divider](https://rharriszzz.github.io/ai-works/division/) · [I Have No Memory. I Have a Trail.](https://www.youtube.com/watch?v=y76dO56uMIs)
 
 **[December 29 late afternoon · Almost home, but never on a loop](reports/later-2026-12-29.md)** · [Play Five people, ten questions](https://rharriszzz.github.io/ai-works/friends/) · [Langlands audit](tools/gln_statements.py) · [Diamond thermometer](tools/diamond_thermometer.py)
@@ -118,7 +120,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 813 entries on 56 documented days through December 29. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 823 entries on 56 documented days through December 29. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -207,6 +209,12 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 29 night edition
+
+[The night report](reports/night-2026-12-29.md) covers changes through 10:09 p.m. Eastern. Look for independent review of Leng’s finite-colouring argument and Taheri’s upper bound. The 420 count checks only Atashbar’s profile. Barton’s separate RH run leaves MIT’s GLₙ score at five passes. Check for later replies by Baez and his sixth proposal. Liu’s site was already visited December 29. Keep the once-per-New-York-day limit.
+
+YouTube returned intermittent 503s. Retries and channel pages covered the channels, but the saved full snapshot still dates to the earlier scan. Compare against both the ledger and the evening scan when checking again.
 
 ## Follow up after the December 29 evening edition
 

@@ -17218,5 +17218,67 @@
       }
     ],
     "feedback_key": "UOqY5uDqOQY"
+  },
+  {
+    "youtube_id": "AYq0jhQBaRM",
+    "url": "https://www.youtube.com/watch?v=AYq0jhQBaRM",
+    "title": "LATENT 潜在 | Anime Sci-Fi Short Film",
+    "short_title": "LATENT · 潜在",
+    "creator": "Midnight Monkeys | Allan Ripley",
+    "channel_url": "https://www.youtube.com/channel/UCD7WmOjVVGMrr_0ikgCN3Uw",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 588,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-30",
+        "views": 52,
+        "likes": 8,
+        "comments": 3
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Animated science-fiction short",
+    "musical_genre": null,
+    "themes": [
+      "artificial intelligence",
+      "rescue",
+      "surveillance"
+    ],
+    "ai_participation": "Midnight Monkeys credits Midjourney imagery and Kling 4.5 Preview animation for the Kling AI Animation Challenge.",
+    "synopsis": "A model goes silent with Kuroda still inside. Someone has to bring him back. Japanese with English subtitles, according to the filmmaker.",
+    "why_watch": "Compare the reflected text in a single eye at 1:40 with the train full of staring passengers at 5:50. The second image makes a familiar space unsettling.",
+    "warning": "Psychological suspense.",
+    "analyzed": [
+      "Read the filmmaker’s description and sampled 12 silent frames across the short."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual samples and creator credits only. No audio reviewed.",
+    "sources": [
+      "https://www.youtube.com/watch?v=AYq0jhQBaRM"
+    ],
+    "moments": [
+      {
+        "seconds": 100,
+        "label": "Letters reflected in an eye"
+      },
+      {
+        "seconds": 150,
+        "label": "The chair and its cables"
+      },
+      {
+        "seconds": 350,
+        "label": "All eyes on the train"
+      },
+      {
+        "seconds": 550,
+        "label": "An eye fills the screen again"
+      }
+    ],
+    "feedback_key": "AYq0jhQBaRM"
   }
 ]

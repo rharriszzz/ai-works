@@ -3001,6 +3001,44 @@
         "rh-proof-atlas": "Three additional unit reviews since the previous count.",
         "flt-speedrun": "New source record of 548,998 tokens."
       }
+    },
+    {
+      "title": "Three colours, nine couples and two new Fermat records",
+      "date": "2026-12-29",
+      "path": "reports/night-2026-12-29.md",
+      "recommendations": [
+        "AYq0jhQBaRM"
+      ],
+      "route": [
+        "AYq0jhQBaRM"
+      ],
+      "readings": [
+        "pythagorean-all",
+        "stable-nine",
+        "barton-rh-subset",
+        "billiard-times",
+        "ising-contracts",
+        "domino-second-layer",
+        "layered-pauli",
+        "chen-real-flow",
+        "chen-ratio-cycles"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "rh-proof-atlas",
+        "baez-replies"
+      ],
+      "references": [
+        "gln-checks",
+        "bsd-full-checks"
+      ],
+      "notes": {
+        "gln-checks": "Still five of eight passes. Barton tested a smaller statement separately.",
+        "bsd-full-checks": "All 88 checks still show passes.",
+        "rh-proof-atlas": "Text extraction fixed in the Gram determinant note.",
+        "flt-speedrun": "Records for both line count and checking instructions.",
+        "baez-replies": "Three more comments from Baez on problems 1 and 5."
+      }
     }
   ],
   "items": {
@@ -8253,7 +8291,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Rudy Alvarez’s entry 90 leads the source-token board with 548,998 tokens. Entry 87 still holds the checking-cost record.",
+      "summary": "Andrew Sutherland’s entry 92 brings the source down to 69,369 lines. Entry 91 by imyesung sets the checking record at 253,631,403,246 instructions. Rudy Alvarez retains the token record.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -8281,7 +8319,8 @@
         "December 27 late · Compared releases 17 and 18 for checking cost and 40 for tokens with the published scores. The three releases appeared on December 28 UTC. No local replay.",
         "December 28 · Release 41 removes 3,011 tokens, a drop of 0.53%. The next qualifying score is at most 559,617 tokens. I checked the official scores and release, without a local replay.",
         "December 28 late · Official board for cost record 19, down 0.87% from entry 85. The leaderboard credits GPT-6.3 Astra and Claude Opus 5.6. No local kernel run.",
-        "December 29 evening · Entry 90 saves 2,819 tokens versus the preceding submission. The baseline for line counts also changed. Confirmed against the public board and pull requests."
+        "December 29 evening · Entry 90 saves 2,819 tokens versus the preceding submission. The baseline for line counts also changed. Confirmed against the public board and pull requests.",
+        "December 29 night · Read the official judged values. Entries 91 and 92 are dated December 30 UTC, still December 29 in New York. Entry 90 retains the 548,998-token record."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -8349,7 +8388,9 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0019",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/99",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/102",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/103"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/103",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/104",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/105"
       ]
     },
     "eto-bsd": {
@@ -8965,7 +9006,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "35 approvals cover 25 units. The latest notes concern prime sums, Gaussian integrals and crystalline representations. One gap report remains listed.",
+      "summary": "Copied equations now keep the conjugation marks in the Gram determinant note. The register still shows 35 approvals covering 25 units and one gap report.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -8982,7 +9023,8 @@
         "December 27 evening · I counted the 24 review records through issue 27. The correction in issue 24 concerns the comment after Lemma 2. I checked version 1.1.",
         "December 28 · I counted 31 reviews and compared the rendered second page before and after issue 30 with the Lean source. The files match byte for byte. The overlines disappear in the extracted text. The assignment file now lists 175 people on 116 units.",
         "December 28 evening · 33 review records. Fifteen units have one approval, four have two, and three have three. The maintainer confirmed the PDF copying defect at 2:36 p.m. New York.",
-        "December 29 evening · Counted 36 public records. Eighteen units have one approval, four have two and three have three. This reviews parts of the exposition."
+        "December 29 evening · Counted 36 public records. Eighteen units have one approval, four have two and three have three. This reviews parts of the exposition.",
+        "December 29 night · Compared text extracted from versions 1 and 1a. A separate rule allows another independent specialist to assess a repair after 14 days without a reply from the reporter."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
@@ -9026,7 +9068,9 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/tree/76b5939baf5b69e696a4825703d611bc4c0800c3/reviews",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/37",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/38",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/39"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/39",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/commit/51c5e5da5b6ccce931ca13658f607957c6e533aa",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/commit/22e7b36646e66537f319bf9d91c9c69166bbd9e3"
       ]
     },
     "factorial-families": {
@@ -14530,12 +14574,13 @@
         "ai-research"
       ],
       "format": "Discussion · December 29",
-      "summary": "Baez discusses the anonymous Langlands submission and links the function-field claim. He wants clear papers, expert acceptance and a separate exposition.",
+      "summary": "Baez wants mathematicians to explore the territory around the Millennium problems and explain what they learn. On turbulence he asks what a precise conjecture about intermittency would say.",
       "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228554",
       "published": "2026-12-29",
       "dateLabel": "Comment (UTC)",
       "evidence": [
-        "Checked the December 29 comment thread on the December 25 post. The two manuscripts concern different fields. Baez says his first problem remains open by his criteria."
+        "Checked the December 29 comment thread on the December 25 post. The two manuscripts concern different fields. Baez says his first problem remains open by his criteria.",
+        "December 29 night · Read three further replies by Baez, the latest at 6:57 p.m. Eastern. A later comment questioning his criteria came from a reader."
       ],
       "tags": [
         "Langlands",
@@ -14548,7 +14593,11 @@
       "related": [
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228553",
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228556",
-        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/#comment-228552"
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/#comment-228552",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228559",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228560",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228561",
+        "https://johncarlosbaez.wordpress.com/2026/12/29/post-millennium-problem-5/#comment-228557"
       ]
     },
     "baez-p0": {
@@ -14877,6 +14926,229 @@
       ],
       "related": [],
       "stage": "product"
+    },
+    "pythagorean-all": {
+      "title": "Can a finite colouring avoid same-colour Pythagorean triples?",
+      "creator": "James Leng",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The proposed answer is no, for any finite number of colours. With three colours, all three sides could have different colours. The paper tackles the resulting three-way correlation.",
+      "url": "https://hexagonmath.org/2612.11841v2",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the theorem, motivation and AI disclosure in version 2. Leng credits GPT-6.3 Astra in Codex. Hexagon reports no part understood by a human. Independent review is still needed."
+      ],
+      "tags": [
+        "Pythagorean triples",
+        "partition regularity",
+        "ergodic theory"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.11841v2",
+        "https://arxiv.org/abs/2609.34676"
+      ]
+    },
+    "stable-nine": {
+      "title": "Can nine couples have 421 stable matchings?",
+      "creator": "Adam Taheri · rankings by T. Atashbar",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Atashbar’s rankings give exactly 420 stable assignments. Taheri claims that no complete, strictly ranked lists of size nine can do better.",
+      "url": "https://hexagonmath.org/2612.11846v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Independently enumerated all 362,880 assignments. The 420 survivors contain 76 distinct pairs. The upper bound relies on a separate computer search, with some reductions checked in Lean. Hexagon reports no human understanding for this version."
+      ],
+      "tags": [
+        "stable marriage",
+        "enumeration",
+        "Lean"
+      ],
+      "related": [
+        "https://hexagonmath.org/2612.00383v1",
+        "https://hexagonmath.org/pdf/2612.11846v1#page=2",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/stable_nine.py"
+      ]
+    },
+    "barton-rh-subset": {
+      "title": "The Riemann hypothesis inside constantterm’s Langlands submission",
+      "creator": "T.J. Barton",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Repository paper · XLV",
+      "summary": "Barton reports that two checkers accepted a 109,505-declaration subset targeting Mathlib’s Riemann hypothesis, without the bespoke definitions in Challenge.lean.",
+      "url": "https://github.com/ProjectDXAI/math/blob/c5c9b3c8178d461493b1add8f8ebc8aa3ab93845/papers/45_gln_rh_cone_decompilation_and_con_ron_arena_capacity/main.pdf",
+      "published": "2026-12-30",
+      "dateLabel": "Repository date (UTC)",
+      "evidence": [
+        "The paper and its published certificate agree on the target, count and reported checking times. I did not rerun the checks. MIT’s full verification dashboard still shows five passes."
+      ],
+      "tags": [
+        "constantterm",
+        "Lean",
+        "Riemann hypothesis"
+      ],
+      "related": [
+        "https://github.com/ProjectDXAI/math/blob/c5c9b3c8178d461493b1add8f8ebc8aa3ab93845/certificates/gln_99gb_export_census_and_rh_cone.json",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    },
+    "billiard-times": {
+      "title": "Can you recover the table just from the times of the bounces?",
+      "creator": "Eren Ercan",
+      "categories": [
+        "mathematics",
+        "physics"
+      ],
+      "format": "Preprint",
+      "summary": "For a noncircular analytic table with positive curvature, Ercan claims four nonzero timing readings per run suffice over many increasingly precise experiments, even with unknown starting positions and angles.",
+      "url": "https://hexagonmath.org/2612.11793v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the statement and sampling assumptions. Three interior indices must vary richly between runs. The contributor reports understanding the full argument. Independent review remains open."
+      ],
+      "tags": [
+        "inverse problems",
+        "billiards",
+        "geometry"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.11793v1"
+      ]
+    },
+    "ising-contracts": {
+      "title": "Two simulation checks can agree and still give the wrong physics",
+      "creator": "Yan Ru Pei",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "On a four-site loop, changing one cutoff leaves two implementations in agreement while moving the predicted mean energy from −1.20 to about −1.35.",
+      "url": "https://hexagonmath.org/2612.11728v1",
+      "published": "2026-12-30",
+      "dateLabel": "Hexagon posting (UTC)",
+      "evidence": [
+        "Read the preprint and scope of its compiler checks. The contracts cover experimental programs. They do not establish general equilibrium sampling or verify the production Rust simulator."
+      ],
+      "tags": [
+        "Ising model",
+        "Monte Carlo",
+        "formal verification"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.11728v1",
+        "https://doi.org/10.5281/zenodo.25581885"
+      ]
+    },
+    "domino-second-layer": {
+      "title": "A second layer changes the difficulty of counting domino tilings",
+      "creator": "Igor Pak",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A staircase with selected extra cells and a top rectangle just two cells wide already gives a hard exact counting problem, according to this preprint. Deciding if even one tiling exists stays efficient.",
+      "url": "https://hexagonmath.org/2612.11818v1",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the construction’s stated restrictions and the distinction between finding and counting. The preprint labels the counting problem #P-complete. No human understanding reported on Hexagon."
+      ],
+      "tags": [
+        "dominoes",
+        "Young diagrams",
+        "perfect matching"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.11818v1"
+      ]
+    },
+    "layered-pauli": {
+      "title": "A bulk superconductor exceeds eight times its estimated Pauli limit",
+      "creator": "Ingrid Fadelli · research by Junfa Lin and colleagues",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science"
+      ],
+      "format": "Research feature",
+      "summary": "Ba₆Ta₁₁S₂₈ remains superconducting in unusually strong fields parallel to its layers. The team interprets the low-temperature rise in the critical field as evidence for pairing with finite momentum.",
+      "url": "https://phys.org/news/2026-12-layered-superconductor-extreme-magnetic-fields.html",
+      "published": "2026-12-29",
+      "dateLabel": "Feature date",
+      "evidence": [
+        "Checked against the Physical Review Letters abstract published December 4. Today’s item is an interview about that experiment. The Pauli limit is a theoretical comparison for this material."
+      ],
+      "tags": [
+        "superconductivity",
+        "Ba₆Ta₁₁S₂₈",
+        "magnetic fields"
+      ],
+      "related": [
+        "https://doi.org/10.1103/qtf9-lpgg"
+      ]
+    },
+    "chen-real-flow": {
+      "title": "Routing a flow at minimum cost with arbitrary real inputs",
+      "creator": "Xiangle Chen",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Xiangle Chen claims a deterministic algorithm with a subquadratic operation count even when costs, capacities and supplies are arbitrary real numbers.",
+      "url": "https://hexagonmath.org/2612.11890v1",
+      "published": "2026-12-30",
+      "dateLabel": "Hexagon posting (UTC)",
+      "evidence": [
+        "The paper improves its first exponent from 9/5 to 34/19, each plus an arbitrarily small positive term. It counts exact arithmetic and comparisons, and relies on extensions of earlier subroutines. No human understanding reported for this version."
+      ],
+      "tags": [
+        "graph algorithms",
+        "minimum-cost flow"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.11890v1",
+        "https://github.com/critno/algorithm-research-notes/blob/main/real-weight-network-optimization/real-cost-flow/subquadratic-all-real/README.md"
+      ]
+    },
+    "chen-ratio-cycles": {
+      "title": "Which circuit has the lowest cost per unit of travel time?",
+      "creator": "Xiangle Chen",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed filter keeps the best positive-time cycles while eliminating alternatives. Chen claims an almost-linear operation count for nonnegative transit times.",
+      "url": "https://hexagonmath.org/2612.11893v1",
+      "published": "2026-12-30",
+      "dateLabel": "Hexagon posting (UTC)",
+      "evidence": [
+        "Read the scope and dependency statement. The time bound uses decomposition and fitting results developed separately in companion notes. No human understanding reported for this version."
+      ],
+      "tags": [
+        "graph algorithms",
+        "minimum ratio cycle"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.11893v1",
+        "https://github.com/critno/algorithm-research-notes/blob/main/real-weight-network-optimization/cuts-and-ratio/mean-cycle/README.md"
+      ]
     }
   },
   "undated": [

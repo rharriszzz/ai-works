@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Who would switch? · Research calendar</title>
+<style>
+*{box-sizing:border-box}
+body{max-width:850px;margin:auto;padding:22px 16px;background:#f6f3ea;color:#173336;font:1rem/1.45 system-ui,sans-serif}
+a{color:#10665f;text-underline-offset:3px}
+nav,footer,.bar,.choices{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+nav,footer,.bar{justify-content:space-between}
+nav,footer,small{font-size:.9rem}
+h1{font:normal clamp(2.4rem,6vw,3.7rem)/1 Georgia,serif;letter-spacing:-.035em;margin:25px 0 10px}
+p{margin:9px 0 15px;max-width:72ch}
+section{background:#fffefa;border:1px solid #b9ccc2;border-radius:15px;padding:clamp(11px,2.5vw,20px)}
+button,select{font:600 .96rem system-ui;color:#163f40;background:#fff;border:1px solid #8fa9a5;border-radius:8px;cursor:pointer;padding:8px 11px}
+button:hover{background:#e8f3ee}
+:focus-visible{outline:3px solid #bc5118;outline-offset:2px}
+#swap{background:#10665f;color:#fff;border-color:#10665f}
+#status{padding:10px 14px;background:#e2f3ea;border-radius:8px;margin:14px 0 8px;min-height:4.3em}
+#status.bad{background:#fff0d8;color:#733914}
+table{width:100%;border-collapse:collapse;text-align:center;font-variant-numeric:tabular-nums}
+th,td{padding:5px;border-bottom:1px solid #e2e6de}
+thead{color:#425d5e;font-size:.88rem}
+tbody th{font-weight:650}
+.moved{background:#ebf4f6}
+.hot{background:#ffe1ae;color:#622900;font-weight:bold}
+.meter{display:inline-block;width:50%;margin-left:10px;text-align:left;vertical-align:middle;background:#e8ece5;border-radius:4px}
+.meter i{display:block;height:7px;background:#39867b;border-radius:4px}
+details{margin:17px 0}
+summary{cursor:pointer;font-weight:bold}
+#ranks{font-family:monospace;letter-spacing:.1em;white-space:pre;line-height:1.6}
+@media(max-width:530px){body{padding:15px 9px}.choices{gap:6px}select,button{padding:8px}th,td{padding:5px 2px}.meter{width:37%;margin-left:5px}thead{font-size:.8rem}#ranks{letter-spacing:0}}
+</style>
+<nav><a href="../index.html#entry=stable-nine">← Research calendar</a><a href="https://hexagonmath.org/2612.11846v1">Taheri’s paper ↗</a></nav>
+<h1>Who would switch?</h1>
+<p>Nine people named A to I each rank nine others numbered 1 to 9. The second group ranks the first, too. A matching is stable if no two people would both prefer each other to their current partners.</p>
+<section>
+<div class="bar">
+<label>Stable match <select id="index" aria-label="Stable matching"></select> of <b id="total"></b></label>
+<div class="choices"><button id="next">Next →</button><button id="reset">Restore</button></div>
+</div>
+<p>Try swapping A and B in match 1. Then restore it and try A and D.</p>
+<div class="choices">
+<label>Swap <select id="first" aria-label="First person"></select></label>
+<label>with <select id="second" aria-label="Second person"></select></label>
+<button id="swap">Trade partners</button>
+</div>
+<div role="status" id="status"></div>
+<table>
+<thead><tr><th scope="col">Pair</th><th scope="col">Letter’s rank</th><th scope="col">Number’s rank</th></tr></thead>
+<tbody id="pairs"></tbody>
+</table>
+<small>Rank 1 is a first choice. Shaded rank cells identify the two people who would switch in the example above.</small>
+</section>
+<details><summary>See all 18 preference lists</summary>
+<p>Read each list from best to worst.</p><div id="ranks"></div></details>
+<p>This page tests every one of the 362,880 assignments in your browser. For these rankings, 420 survive. Adam Taheri’s proposed upper bound over <em>all</em> rankings involves a separate computer search.</p>
+<p><small>Rankings © 2026 <a href="https://hexagonmath.org/2612.00383v1">T. Atashbar</a> via <a href="https://hexagonmath.org/pdf/2612.11846v1#page=2">Taheri, page 2</a>. Relabelled under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</small></p>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/stable_nine.py">Independent Python count</a><a href="../index.html">Calendar</a></footer>
+<script>
+'use strict';
+const left=['031845276','180327654','275164803','308154672','462703185','572648130','645723081','754618032','813072564'];
+const right=['576481302','645723081','308164527','754618032','123057648','418032675','813275460','031846257','246750318'];
+const names='ABCDEFGHI', ids=Array.from(names,(_,i)=>i);
+const ranks=orders=>orders.map(order=>ids.map(i=>order.indexOf(String(i))+1));
+const L=ranks(left), R=ranks(right);
+function objection(p){
+  // For two different rows, would the letter in row i and number in row j leave together?
+  for(let i=0;i<9;i++)for(let j=0;j<9;j++){
+    if(L[i][p[j]]<L[i][p[i]] && R[p[j]][i]<R[p[j]][j])return [i,j];
+  }
+  return null;
+}
+const stable=[];
+function visit(p,used){
+  if(p.length===9){
+    if(!objection(p))stable.push(p.slice());
+    return;
+  }
+  for(let i=0;i<9;i++)if(!(used&(1<<i))){
+    p.push(i);
+    visit(p,used|(1<<i));
+    p.pop();
+  }
+}
+visit([],0);
+const el=id=>document.getElementById(id);
+function rankCell(n,hit){
+  return '<td class="'+(hit?'hot':'')+'">'+n+'<span class="meter"><i style="width:'+((10-n)*100/9)+'%"></i></span></td>';
+}
+let current;
+function show(){
+  const p=current, block=objection(p);
+  const state=el('status');
+  state.classList.toggle('bad',!!block);
+  if(block){
+    const [i,j]=block, a=names[i], b=p[j]+1;
+    state.textContent='Unstable. '+a+' prefers '+b+' (rank '+L[i][p[j]]+') to '+(p[i]+1)+' (rank '+L[i][p[i]]+'). '+b+' also prefers '+a+' (rank '+R[p[j]][i]+') to '+names[j]+' (rank '+R[p[j]][j]+').';
+  }else{
+    const number=stable.findIndex(q=>q.every((v,i)=>v===p[i]))+1;
+    state.textContent='Stable · Match '+number+'. None of the 72 unmatched pairs would both choose to switch.';
+  }
+  const original=stable[+el('index').value];
+  el('pairs').innerHTML=p.map((n,i)=>'<tr class="'+(n===original[i]?'':'moved')+'"><th scope="row">'+names[i]+' — '+(n+1)+'</th>'+rankCell(L[i][n],block?.[0]===i)+rankCell(R[n][i],block?.[1]===i)+'</tr>').join('');
+}
+function restore(){current=stable[+el('index').value].slice();show()}
+el('ranks').textContent=ids.map(i=>names[i]+'  '+Array.from(left[i],x=>+x+1).join('')+'     '+(i+1)+'  '+Array.from(right[i],x=>names[x]).join('')).join('\n');
+el('total').textContent=stable.length;
+stable.forEach((_,i)=>el('index').add(new Option(i+1,i)));
+for(let id of ['first','second']){
+  ids.forEach(i=>el(id).add(new Option(names[i],i)));
+  el(id).onchange=()=>{
+    if(el('first').value===el('second').value)el(id==='first'?'second':'first').value=(+el(id).value+1)%9;
+  };
+}
+el('second').value=1;
+el('index').onchange=el('reset').onclick=restore;
+el('next').onclick=()=>{el('index').value=(+el('index').value+1)%stable.length;restore()};
+el('swap').onclick=()=>{
+  const i=+el('first').value, j=+el('second').value;
+  [current[i],current[j]]=[current[j],current[i]];
+  show();
+};
+restore();
+</script>
+</html>

@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 29 night · Three colours, nine couples and two new Fermat records](reports/night-2026-12-29.md)** · [Try a swap](https://rharriszzz.github.io/ai-works/matching/) · [Count the stable matchings](tools/stable_nine.py)
+
 **[December 29 evening · What would count as solving Baez’s problems?](reports/evening-2026-12-29.md)** · [All five proposals](reports/evening-2026-12-29.md#five-of-seven-proposals) · [Try the 1947 divider](https://rharriszzz.github.io/ai-works/division/) · [I Have No Memory. I Have a Trail.](https://www.youtube.com/watch?v=y76dO56uMIs)
 
 **[December 29 late afternoon · Almost home, but never on a loop](reports/later-2026-12-29.md)** · [Play Five people, ten questions](https://rharriszzz.github.io/ai-works/friends/) · [Langlands audit](tools/gln_statements.py) · [Diamond thermometer](tools/diamond_thermometer.py)
