@@ -3078,7 +3078,9 @@
         "bsd-full-checks",
         "pythagorean-all",
         "stable-nine",
-        "2kvJ-I3m5H8"
+        "2kvJ-I3m5H8",
+        "liu-function-fields",
+        "liu-hypersurfaces"
       ],
       "notes": {
         "gln-checks": "The comparator passed after 18½ hours. Two stock con-ron checks remain without verdicts.",
@@ -3088,7 +3090,9 @@
         "baez-replies": "Baez replies to a reader on why human review matters alongside Lean.",
         "2kvJ-I3m5H8": "Start at 32:16 for the detector experiment.",
         "pythagorean-all": "Version 2 still lists no human understanding.",
-        "stable-nine": "Version 1 still lists no human understanding."
+        "stable-nine": "Version 1 still lists no human understanding.",
+        "liu-function-fields": "Index rechecked at 11:17 a.m. Eastern. Still three stars and 396 pages. Liu still reports no human verification.",
+        "liu-hypersurfaces": "Index rechecked at 11:17 a.m. Eastern. Still three stars and 31 pages. Liu still reports no human verification."
       }
     }
   ],
@@ -14151,7 +14155,8 @@
       "published": "2026-12-29",
       "dateLabel": "Version 2 (UTC)",
       "evidence": [
-        "The author’s version history confirms the 396-page rewrite of December 29 at 09:11 UTC. Three stars mark a favourite. The listing reports machine verification and no human verification. Barton checked dependencies. A full proof review remains open."
+        "The author’s version history confirms the 396-page rewrite of December 29 at 09:11 UTC. Three stars mark a favourite. The listing reports machine verification and no human verification. Barton checked dependencies. A full proof review remains open.",
+        "December 30 at 11:17 a.m. Eastern · Liu’s full index still shows three stars, 396 pages, internal AI checks and no human verification. The index had 341 entries and 22 three-star favourites. No December 30 listings were visible."
       ],
       "tags": [
         "Langlands",
@@ -14170,7 +14175,8 @@
         "https://hexagonmath.org/pdf/2612.10710v2#page=11",
         "https://yavchn.com/story/hn/51088637",
         "https://www.laurentlafforgue.org/math/fulltext.pdf#page=1",
-        "https://jihaoliu.org/liuxiv.html?stars=3&show=all"
+        "https://jihaoliu.org/liuxiv.html?stars=3&show=all",
+        "https://jihaoliu.org/liuxiv.html?show=all"
       ]
     },
     "liu-barton": {
@@ -14371,7 +14377,8 @@
       "published": "2026-12-27",
       "dateLabel": "Posted (UTC)",
       "evidence": [
-        "Read the author’s abstract and status. Three stars mark a personal favourite. Machine verification is listed and human verification remains open."
+        "Read the author’s abstract and status. Three stars mark a personal favourite. Machine verification is listed and human verification remains open.",
+        "December 30 at 11:17 a.m. Eastern · Liu’s full index still shows three stars, 31 pages, internal AI checks and no human verification. The index had 341 entries and 22 three-star favourites. No December 30 listings were visible."
       ],
       "tags": [
         "Jihao Liu",
@@ -14383,7 +14390,8 @@
         "GPT-6.3 Astra"
       ],
       "related": [
-        "https://jihaoliu.org/liuxiv.html?stars=3&show=all"
+        "https://jihaoliu.org/liuxiv.html?stars=3&show=all",
+        "https://jihaoliu.org/liuxiv.html?show=all"
       ]
     },
     "chen-closing": {

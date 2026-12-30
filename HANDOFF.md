@@ -214,7 +214,7 @@ Use the [field guide](semiconductors/README.md) for durable explanations and the
 
 ## Follow up after the December 30 morning edition
 
-[The morning report](reports/morning-2026-12-30.md) covers the 10:47 and 10:58 a.m. New York scans. Both reached 201 feeds. The single December 30 Chrome visit to Liu’s full index stopped on a verification page. Do not retry on December 30. On the next New York day compare the favourites and version history with December 29, the last successful visit.
+[The morning report](reports/morning-2026-12-30.md) covers the 10:47 and 10:58 a.m. New York scans. Both reached 201 feeds. The December 30 liuxiv check succeeded in regular Chrome at 11:17 a.m. Eastern after an earlier verification screen. Skip further site visits for December 30. The index had 341 entries, 22 three-star favourites and no December 30 group. The newest ID was 2612.0266, and 2612.0205 and 2612.0157 remained the latest three-star entries. The full index does not establish whether every version history stayed unchanged. Use [the daily check instructions](METHOD.md#checking-for-new-work) on the next New York day.
 
 MIT’s GLₙ register moved to six passes. Keep the two stock con-ron results separate from Barton’s patched run. We checked the Alpöge comment in the source revision, with authorship still unknown. Track replies on Baez’s sixth problem, the seventh post, reviews of Leng and Taheri, and independent checks of Hong’s lower bound. The Fermat judge and merged pull request 108 give 61,481 lines even if the scoreboard still shows the older score.
 
