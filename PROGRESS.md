@@ -1,5 +1,9 @@
 # AI Works progress
 
+**[December 31 morning · The 35th shift, the 47th cube and Baez’s seventh question](reports/morning-2026-12-31.md)** · [Cover 34 shifts](https://rharriszzz.github.io/ai-works/pinwheel/) · [Cut through a cube](https://rharriszzz.github.io/ai-works/cubes/) · [Check the Big Bang proof](reports/big-bang-check-2026-12-31.md)
+
+The morning edition adds fourteen readings, two recommended shorts and two other video leads. Seven earlier entries have updates. The pinwheel solver found all eight longest rosters. Lean and Nanoda accepted the ten formal statements from the revised cosmology paper. The transistor revision has conflicting frequencies on page 4.
+
 **[December 30 night · A sharp Fourier bound and two ways to get −2](reports/night-2026-12-30.md)** · [Count both ways](https://rharriszzz.github.io/ai-works/curve/) · [Check the Fourier records](tools/dft_receipts.py) · [Rebuild the graph](tools/forest267.py)
 
 The night edition adds twelve readings, one video recommendation and a short film lead. Both Fourier statements match their archived records. The graph calculation gives an exact maximum of 133. [The other numerical checks](tools/night_numbers.py) cover the small approximation examples, two cosmological limits, the orbit comparison and the simulated quantum dot. Human review of the general proofs remains open.
@@ -130,7 +134,7 @@ The night edition adds twelve readings, one video recommendation and a short fil
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 30, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 976 distinct entries. Of these, 873 come from 57 documented days, including 255 explicit selections. The other 103 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+December 31, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 994 distinct entries. Of these, 891 come from 58 documented days, including 257 explicit selections. The other 103 are retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 

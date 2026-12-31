@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 31 morning · The 35th shift, the 47th cube and Baez’s seventh question](reports/morning-2026-12-31.md)** · [Cover 34 shifts](https://rharriszzz.github.io/ai-works/pinwheel/) · [Cut through a cube](https://rharriszzz.github.io/ai-works/cubes/) · [Check the Big Bang proof](reports/big-bang-check-2026-12-31.md)
+
 **[December 30 night · A sharp Fourier bound and two ways to get −2](reports/night-2026-12-30.md)** · [Count both ways](https://rharriszzz.github.io/ai-works/curve/) · [Check the Fourier records](tools/dft_receipts.py) · [Rebuild the graph](tools/forest267.py)
 
 **[December 30 evening · The Riemann proof map and the price of one more cut](reports/evening-2026-12-30.md)** · [Check the imports](tools/gln_imports.py) · [Count the splits](tools/necklace.py) · [Segura a pose in 1:12](https://www.youtube.com/watch?v=AGUNt9GJRos)
@@ -128,7 +130,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 873 entries on 57 documented days through December 30. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Keep both report and publication dates in the details for provenance. Check the latest main branch and consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 891 entries on 58 documented days through December 31. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Keep both report and publication dates in the details for provenance. Check the latest main branch and consult the Markdown reports even if the site is inaccessible.
 
 **Publish this project’s calendar only to [GitHub Pages](https://rharriszzz.github.io/ai-works/).** The former private address redirects there and needs no updates.
 
@@ -219,6 +221,12 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 31 morning edition
+
+[The morning report](reports/morning-2026-12-31.md) completes Baez’s seven proposals. Check further comments on the earlier posts. Watch for independent reviews of the geometric reduction for 47 cubes and the translation of the FLRW definitions. The [local Lean and Nanoda check](reports/big-bang-check-2026-12-31.md) covers the second version of the first Big Bang paper only. The two later papers have separate assumptions. Follow the two stock con-ron runs, the question on reflections in the Langlands definitions, the Atlas gap and Fermat entries after 99. Check whether a revision of the Cornell transistor paper resolves the conflict between Figure 5 and the paragraph below it.
+
+Liu’s December 31 index visit is complete. Next eligible day is January 1, 2027 in New York. Run `python3 tools/pinwheel.py`, `node tools/test_pinwheel.js` and `node tools/test_cubes.js` for the two interactive pieces. [The ant calculation](tools/ant_highway.py) accepts the authors’ zip and [the face check](tools/cube_faces.py) accepts the pinned cube47-proof directory. Video evidence is limited to descriptions and silent previews.
 
 ## Follow up after the December 30 night edition
 

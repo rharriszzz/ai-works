@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>From 48 cubes onward · Research calendar</title>
+<style>
+*{box-sizing:border-box}body{background:#f7f4ec;color:#182e3d;margin:0;font:16px/1.48 system-ui,sans-serif}
+main{max-width:940px;width:94%;margin:auto;padding:20px 0 40px}
+nav,footer,.row{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+nav,footer{font-size:.88rem;border-bottom:1px solid #8b999a;padding-bottom:13px}
+a{color:#09685c;text-underline-offset:3px;font-weight:600}
+h1{font:normal clamp(2rem,6vw,3.7rem)/1.1 Georgia,serif;letter-spacing:-.035em;margin:22px 0 8px}
+p{max-width:48em;margin:8px 0}
+article{margin:20px 0;padding:clamp(11px,2vw,20px);border:1px solid #cdd2cb;background:#fffef9;border-radius:14px}
+button{font:inherit;font-weight:650;border:1px solid #b9c4c0;color:#173246;background:transparent;padding:10px;cursor:pointer;border-radius:8px}
+button[aria-pressed=true],button.primary{background:#173246;color:#fff;border-color:#173246}
+button:disabled{background:#eff1ed;color:#646f76;border-color:#cdd2cb;cursor:auto}
+button:enabled:hover{background:#06685b;color:white}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b95520;outline-offset:3px}
+#sizes{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+#caption{margin:16px 0 0}
+.views{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:5%;margin:16px 0;text-align:center}
+h2{font:normal 1.44rem/1.25 Georgia,serif;margin:0 0 9px}
+svg{display:block;width:100%;overflow:visible}
+#slice{width:84%;margin:auto}
+#solid{max-width:348px;margin:auto}
+#slice{max-width:296px}
+details{padding:14px 0;border-top:1px solid #cdd2cb;margin-top:16px}
+summary{cursor:pointer;color:#09685c;font-weight:700}
+.example{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;text-align:center;margin:15px 0}
+.example svg{background:#fff;border:1px solid #183342;margin-bottom:5px}
+
+@media(max-width:560px){.example{grid-template-columns:1fr 1fr;gap:12px}.example>div:last-child{grid-column:1/-1;width:56%;margin:auto}}
+#count{font-size:1.45rem}
+#legend{display:flex;gap:8px 24px;flex-wrap:wrap;font-variant-numeric:tabular-nums;margin:10px 0}
+#legend span{display:flex;align-items:center;gap:7px}
+i{display:inline-block;width:16px;height:16px;border-radius:4px;border:1px solid #18314055}
+.steps{border-top:1px solid #d9dbd3;padding-top:13px}
+.controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+input{flex:1;accent-color:#07675b;min-width:94px;height:38px;cursor:pointer}
+#meter{min-width:6.5em;font-variant-numeric:tabular-nums}
+.small{font-size:.9rem;color:#4e626b}
+footer{border-top:1px solid #8b999a;border-bottom:none;padding-top:14px;margin-top:20px}
+@media(max-width:600px){.views{gap:6px}h2{font-size:1.1rem}#sizes{gap:3px}#sizes button{padding:10px 0}
+#caption{font-size:.93rem}.controls button{font-size:.9rem}.row{gap:6px}#legend{gap:7px 14px}#legend span{font-size:.86rem}
+#meter{font-size:.9rem}.small{font-size:.85rem}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../#search=Meier">← Research calendar</a><span>31 December 2026</span></nav>
+<h1>From 48 cubes onward</h1>
+<p>A cube can be cut into 48 smaller cubes. Can it be cut into 49? Try each starting count and slide the top down to see how the pieces fit. The pieces needn’t be the same size.</p>
+<article aria-label="Cube dissection explorer">
+  <div id="sizes" role="group" aria-label="Starting count"></div>
+  <p id="caption"></p>
+  <div class="views">
+    <div><h2>Below the cut</h2><svg role="img" aria-label="Side view of the remaining solid" id="solid" viewBox="-1.8 -2.06 3.6 4.12"></svg></div>
+    <div><h2>Looking down</h2><svg role="img" aria-label="Square tiles crossing the slice" id="slice"></svg></div>
+  </div>
+  <div class="controls">
+    <label for="height" id="meter"></label>
+    <input id="height" type="range" min="1" step="1" aria-label="Cut height">
+    <button id="top">Full height</button>
+  </div>
+  <p id="layer" class="small" aria-live="polite"></p>
+  <div class="row steps">
+    <strong id="count" role="status"></strong>
+    <div class="controls"><button id="undo">Undo</button><button id="split" class="primary">Split one · +7</button></div>
+  </div>
+  <div id="legend" aria-label="Whole cube inventory by side length"></div>
+  <p class="small">Colours show the side lengths of the pieces before the cut. The inventory includes the pieces above it. Lengths use the grid shown on the slider.</p>
+</article>
+<h2>Why seven examples suffice</h2>
+<p>Bisect a piece in all three directions. Eight pieces take the place of one, a gain of seven. Start with any count from 48 to 54 and repeat. This covers every integer from 48 onward. The viewer lets you try seven splits on each example.</p>
+<p>The harder question is whether exactly 47 pieces could work. <a href="https://hexagonmath.org/2612.13402v1">Jinqi Tang and Weixu Yi</a> report a computer-assisted exclusion. The seven complete layouts follow their <a href="https://hexagonmath.org/pdf/2612.13402v1#page=5">Appendix A</a>.</p>
+<details id="candidate">
+  <summary>What was left to test for 47?</summary>
+  <p>Here is the first of the authors’ <a href="https://github.com/JinqiSMS/vibemathing/blob/54f15729705b1e5b9772ad89b071350102328c6c/cube47-proof/cube47-proof/logs/last240.txt#L1">last 240 cases</a>, on a cube of side eight. Imagine folding the first two squares together along their bottom edges. The three gold pieces are the same cubes in both views.</p>
+  <div class="example">
+    <div><svg id="baseface" role="img" aria-label="Base with ten squares" viewBox="0 0 8 8"></svg><b>Base · 10</b></div>
+    <div><svg id="sideface" role="img" aria-label="Side with thirteen squares" viewBox="0 0 8 8"></svg><b>Side · 13</b></div>
+    <div><svg id="layerface" role="img" aria-label="Horizontal slice showing unfilled space in white" viewBox="0 0 8 8"></svg><b>Horizontal slice</b></div>
+  </div>
+  <div class="controls">
+    <label id="trial-label" for="trial"></label>
+    <input type="range" id="trial" min="1" max="8" value="3" step="1" aria-label="Layer of the partial layout">
+  </div>
+  <p id="gap" role="status"></p>
+  <p>These faces fix 10 + 13 − 3 = <b>20 cubes</b>. The empty volume is 212 out of 512. Can the remaining space take exactly 27 cubes? Even fractional side lengths are allowed. The authors’ search rules out this case. The picture shows the starting position.</p>
+</details>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2026-12-31.md">Morning report</a><a href="../pinwheel/">The 35th shift →</a></footer>
+</main>
+<script>
+'use strict';
+const captions=[
+  'Merge a two-by-two-by-two corner of a 3 × 3 × 3 grid. That leaves 20 pieces. Split four of the remaining small cubes into eight each.',
+  'Stack four large cubes in the lower half and nine medium cubes above them. Fill the top with 36 unit cubes.',
+  'Divide the cube into eight octants. Leave two intact and split each of the other six into eight.',
+  'Fit a fifth large cube above the four in the bottom half. Five medium cubes nest around it. The remaining space takes 41 unit cubes.',
+  'Merge a three-by-three-by-three corner of a 4 × 4 × 4 grid. That leaves 38 pieces. Split two of the remaining small cubes into eight each.',
+  'Make a 3 × 3 × 3 grid. Replace one of its 27 cubes with another grid of 27.',
+  'Keep six octants intact. In the other two, fit two cubes of side three, four of side two and 42 unit cubes.'
+];
+function grid(n,side,x=0,y=0,z=0){
+  const out=[];
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++)for(let k=0;k<n;k++)
+    out.push([x+side*i,y+side*j,z+side*k,side]);
+  return out;
+}
+function divide(pieces,i,n=2){
+  const [x,y,z,s]=pieces[i];
+  return [...pieces.slice(0,i),...pieces.slice(i+1),...grid(n,s/n,x,y,z)];
+}
+function make(total){
+  let n=6,c=[];
+  if(total===48||total===52){
+    n=total===48?6:8;
+    c=grid(n/2,2).filter(([x,y,z])=>Math.max(x,y,z)>=n-2);
+    c.push([0,0,0,n-2]);
+    while(c.length<total)c=divide(c,0);
+  }else if(total===50){
+    n=4;c=grid(2,2);
+    for(let i=0;i<6;i++)c=divide(c,0);
+  }else if(total===53){
+    n=9;c=divide(grid(3,3),7,3);
+  }else{
+    if(total===54){
+      n=8;
+      c=grid(2,4).filter(([,y,z])=>y===4||z===0);
+      c.push([0,0,4,3],[3,0,4,3]);
+      for(const y of [0,2])for(const z of [4,6])c.push([6,y,z,2]);
+    }else if(total===49||total===51){
+      c=grid(2,3).filter(([, ,z])=>z===0);
+      if(total===51)c.push([0,0,3,3]);
+      for(const x of [0,2,4])for(const y of [0,2,4])
+        if(total===49||x===4||y===4)c.push([x,y,3,2]);
+    }else throw Error('Choose a count from 48 to 54');
+    const free=grid(n,1).filter(pt=>!c.some(b=>[0,1,2].every(i=>pt[i]>=b[i]&&pt[i]<b[i]+b[3])));
+    c.push(...free);
+  }
+  return {n,c};
+}
+function split({n,c}){
+  const s=Math.max(...c.map(p=>p[3]));
+  const i=c.findIndex(p=>p[3]===s);
+  const k=s%2?2:1;
+  return {n:n*k,c:divide(c.map(p=>p.map(x=>x*k)),i)};
+}
+// Appendix I.1, record (35,5,86,11,16,27,8). All lengths scaled to side 8.
+const bottom=[[0,0,2],[0,2,4],[0,6,1],[0,7,1],[1,6,1],[1,7,1],[2,0,2],[2,6,2],[4,0,4],[4,4,4]];
+const side=[[0,0,2],[0,2,2],[0,4,2],[0,6,2],[2,0,2],[2,2,2],[2,4,2],[2,6,2],[4,0,4],[4,4,2],[4,6,2],[6,4,2],[6,6,2]];
+const fixed=[...bottom.map(([x,y,s])=>[x,y,0,s]),
+  ...side.filter(([,z])=>z>0).map(([x,z,s])=>[x,0,z,s])];
+function trialSlice(h){
+  return fixed.filter(([x,y,z,s])=>z<h&&h<=z+s).map(([x,y,z,s])=>[x,y,s,!y&&!z]);
+}
+const $=id=>document.getElementById(id);
+const palette=['#f3ce76','#69bdb0','#749cce','#ed926d','#c596c7','#b5c37a'];
+let base,states;
+function draw(){
+  const {n,c}=states.at(-1),h=Number($('height').value);
+  const sizes=[...new Set(c.map(p=>p[3]))].sort((a,b)=>a-b);
+  const colour=s=>palette[sizes.indexOf(s)];
+  const project=([x,y,z])=>[(x-y)*1.732/n,(x+y-2*z)/n].join(',');
+  const face=(v,s,shade=0)=>{
+    const poly='<polygon points="'+v.map(project).join(' ')+'" ';
+    return poly+'fill="'+colour(s)+'" stroke="#183342" stroke-width=".009" stroke-linejoin="round"/>'+
+      (shade?poly+'fill="#162e40" opacity="'+shade+'"/>':'');
+  };
+  let solid='',slice='',cross=0;
+  for(const [x,y,z,s] of c){
+    if(z>=h)continue;
+    const u=x+s,v=y+s,w=Math.min(h,z+s);
+    if(u===n)solid+=face([[u,y,z],[u,v,z],[u,v,w],[u,y,w]],s,.13);
+    if(v===n)solid+=face([[x,v,z],[u,v,z],[u,v,w],[x,v,w]],s,.28);
+    if(w===h){
+      solid+=face([[x,y,w],[u,y,w],[u,v,w],[x,v,w]],s);
+      slice+='<rect x="'+x+'" y="'+y+'" width="'+s+'" height="'+s+'" fill="'+colour(s)+'" stroke="#183342" stroke-width="'+n/300+'"/>';
+      cross++;
+    }
+  }
+  $('solid').innerHTML=solid;
+  $('slice').setAttribute('viewBox','0 0 '+n+' '+n);
+  $('slice').innerHTML=slice;
+  $('meter').textContent='Layer '+h+' of '+n;
+  $('layer').textContent=cross+' pieces cross this layer. The top face in the left view matches the square on the right.';
+  $('top').disabled=h===n;
+  $('count').textContent=c.length+' cubes';
+  $('legend').innerHTML=sizes.map(s=>'<span><i style="background:'+colour(s)+'"></i>'+c.filter(p=>p[3]===s).length+' of side '+s+'</span>').join('');
+  $('undo').disabled=states.length===1;
+  $('split').disabled=states.length===8;
+  $('caption').textContent=captions[base-48]+(states.length>1?' Then split a largest cube '+(states.length===2?'once.':(states.length-1)+' times.'):'');
+}
+function full(){
+  $('height').max=states.at(-1).n;
+  $('height').value=states.at(-1).n;
+  draw();
+}
+function pick(n){
+  base=n;states=[make(n)];
+  for(const button of $('sizes').children)button.setAttribute('aria-pressed',String(Number(button.textContent)===n));
+  full();
+}
+for(let n=48;n<=54;n++){
+  const b=document.createElement('button');
+  b.textContent=n;b.onclick=()=>pick(n);$('sizes').append(b);
+}
+$('height').oninput=draw;
+$('top').onclick=full;
+$('split').onclick=()=>{states.push(split(states.at(-1)));full()};
+$('undo').onclick=()=>{states.pop();full()};
+pick(51);
+function squares(tiles){
+  return tiles.map(([x,y,s,shared=y===0])=>'<rect x="'+x+'" y="'+(8-y-s)+'" width="'+s+'" height="'+s+'" fill="'+(shared?'#f3ce76':'#69bdb0')+'" stroke="#183342" stroke-width=".04"/>').join('');
+}
+$('baseface').innerHTML=squares(bottom);
+$('sideface').innerHTML=squares(side);
+function trialLayer(){
+  const h=Number($('trial').value), tiles=trialSlice(h);
+  $('layerface').innerHTML=squares(tiles);
+  $('trial-label').textContent='Layer '+h+' of 8';
+  const blank=64-tiles.reduce((a,[x,y,s])=>a+s*s,0);
+  $('gap').textContent=blank?'The white region has area '+blank+' out of 64.':'This layer is completely filled.';
+}
+$('trial').oninput=trialLayer;
+trialLayer();
+function openCase(){
+  if(location.hash==='#candidate'){
+    $('candidate').open=true;
+    $('candidate').scrollIntoView();
+  }
+}
+window.addEventListener('hashchange',openCase);
+openCase();
+</script>
+</body>
+</html>

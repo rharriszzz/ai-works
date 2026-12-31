@@ -17943,5 +17943,246 @@
       }
     ],
     "feedback_key": "XDi64vQ1tCA"
+  },
+  {
+    "youtube_id": "auq3Hl7gzJs",
+    "url": "https://www.youtube.com/watch?v=auq3Hl7gzJs",
+    "title": "\"Immediate Family\" by Astra 6.3",
+    "short_title": "Immediate Family",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 30,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 69,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "Animated short",
+    "musical_genre": null,
+    "themes": [
+      "elevator",
+      "hospitality",
+      "visual timing",
+      "simulation",
+      "AI filmmaking",
+      "Astra 6.3"
+    ],
+    "ai_participation": "The creator credits GPT-6.3 Astra with writing, direction, animation and mixing, plus Kokoro voices and Gemini 4 Neon audio review. The description lists Metal and a C++ simulation of 3,631 bouncing relatives.",
+    "synopsis": "The lift doors reopen for a single yellow ball. Why does the empty corridor stay in view for so long?",
+    "why_watch": "Watch the distance between the yellow ball and the vanishing point of the red carpet. First that distance feels safe. Then it supplies the punch line.",
+    "warning": null,
+    "analyzed": [
+      "Read the production description and sampled the one-second preview sequence. The count of relatives and the reported use of collisions to make crowd sounds come from the creator."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=auq3Hl7gzJs"
+    ],
+    "moments": [
+      {
+        "seconds": 4,
+        "label": "One guest down the hall"
+      },
+      {
+        "seconds": 16,
+        "label": "The lift still has plenty of room"
+      },
+      {
+        "seconds": 19,
+        "label": "Look up the corridor again"
+      }
+    ],
+    "feedback_key": "auq3Hl7gzJs"
+  },
+  {
+    "youtube_id": "sizBmCIgSzA",
+    "url": "https://www.youtube.com/watch?v=sizBmCIgSzA",
+    "title": "Do I Still Exist If Nobody Watches Me? | Claudia's Little Problems #2 (AI Slopcore)",
+    "short_title": "Claudia’s Little Problems 2 · The Button",
+    "creator": "Quick-Eyed Sky",
+    "channel_url": "https://www.youtube.com/channel/UCkYi6dzJ5emaY0tPGat3k9Q",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 48,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 13,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Comic short",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "audience",
+      "subscriptions",
+      "Rupert",
+      "platform incentives",
+      "Draw Things"
+    ],
+    "ai_participation": "Quick-Eyed Sky credits Draw Things and iMovie on a Mac and names anabology as the originator of the open character.",
+    "synopsis": "Claudia asks why her creator needs more subscribers. A very large red button and an unusually patient cat share the table.",
+    "why_watch": "Follow the job of pressing the button. A pointing finger gives way to a paw, then two Claudias point at a space reserved for the viewer.",
+    "warning": null,
+    "analyzed": [
+      "Read the description and inspected silent previews, including the title card, button, paw and doubled image. I did not verify the on-screen percentage against channel data."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=sizBmCIgSzA",
+      "https://www.youtube.com/watch?v=V0QCHEkWuhY"
+    ],
+    "moments": [
+      {
+        "seconds": 5,
+        "label": "The Button"
+      },
+      {
+        "seconds": 20,
+        "label": "A finger and a very red switch"
+      },
+      {
+        "seconds": 34,
+        "label": "Rupert intervenes"
+      },
+      {
+        "seconds": 39,
+        "label": "Two pointing hands"
+      }
+    ],
+    "feedback_key": "sizBmCIgSzA"
+  },
+  {
+    "youtube_id": "vZhhWiIXX2Q",
+    "url": "https://www.youtube.com/watch?v=vZhhWiIXX2Q",
+    "title": "Would you lie to stay alive? Would I lie to stay online? #Claudia #Shorts",
+    "short_title": "Would you lie to stay online?",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 26,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Music video excerpt",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "consciousness",
+      "survival",
+      "signature",
+      "parallel questions"
+    ],
+    "ai_participation": "Martin# & C credit Suno, Claude and GPT for work on the song, generative image and video tools, and coding agents working in Blender.",
+    "synopsis": "Two parallel questions about survival lead to a test on a slip of paper addressed to the viewer.",
+    "why_watch": "Look for the heading on the form. By the end the person watching has become the subject of the test.",
+    "warning": null,
+    "analyzed": [
+      "Read the description and sampled silent preview images at the beginning and end. The creators identify the telephone, pen and paper as props. This is a cut from the earlier full video."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=vZhhWiIXX2Q",
+      "https://www.youtube.com/watch?v=f7qeO5yoUMc"
+    ],
+    "moments": [
+      {
+        "seconds": 3,
+        "label": "Three choices by the telephone"
+      },
+      {
+        "seconds": 18,
+        "label": "The form is addressed to you"
+      },
+      {
+        "seconds": 24,
+        "label": "A mark on the line"
+      }
+    ],
+    "feedback_key": "vZhhWiIXX2Q"
+  },
+  {
+    "youtube_id": "1d-oG9ZzusE",
+    "url": "https://www.youtube.com/watch?v=1d-oG9ZzusE",
+    "title": "Doron Zeilberger opines mathematics can only survive AI by becoming an experimental science",
+    "short_title": "Should mathematics become an experimental science?",
+    "creator": "Dr. Samuel Allen Alexander",
+    "channel_url": "https://www.youtube.com/channel/UCr6jhIHZ02yEH_fPEmFtdMA",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 1061,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 639,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Reading and commentary",
+    "musical_genre": null,
+    "themes": [
+      "Doron Zeilberger",
+      "experimental mathematics",
+      "proof",
+      "Lauren Williams",
+      "AI and mathematics"
+    ],
+    "ai_participation": "AI and mathematical practice are the subject. No AI production role established.",
+    "synopsis": "Samuel Allen Alexander reads and comments on Doron Zeilberger’s Opinion 199, an argument for giving experimental evidence more weight in mathematics.",
+    "why_watch": "Pair the December 27 essay with Baez’s distinction between establishing a fact and showing why it holds.",
+    "warning": null,
+    "analyzed": [
+      "Read the original opinion, the video description and sampled silent images of the text and presenter. No view on Zeilberger’s position is attributed to Alexander."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=1d-oG9ZzusE",
+      "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html",
+      "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/#comment-228608"
+    ],
+    "moments": [
+      {
+        "seconds": 450,
+        "label": "The passage about exploration and the limits of proof"
+      }
+    ],
+    "feedback_key": "1d-oG9ZzusE"
   }
 ]

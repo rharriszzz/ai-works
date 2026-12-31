@@ -3238,6 +3238,78 @@
         "powerful": "The new account of the consecutive case is by Xiru An.",
         "beal": "The statement on three powerful numbers was outside this MIT check."
       }
+    },
+    {
+      "title": "The 35th shift, the 47th cube and Baez’s seventh question",
+      "date": "2026-12-31",
+      "path": "reports/morning-2026-12-31.md",
+      "recommendations": [
+        "auq3Hl7gzJs",
+        "sizBmCIgSzA"
+      ],
+      "route": [
+        "auq3Hl7gzJs",
+        "sizBmCIgSzA"
+      ],
+      "readings": [
+        "pinwheel-34",
+        "cube-47",
+        "baez-p7",
+        "abc-gln-282",
+        "hyper-ant",
+        "conformal-bang",
+        "kasner-bang",
+        "chem-scientist",
+        "water-moire",
+        "colloid-speed",
+        "cubanite",
+        "nickelate-plasma",
+        "rigetti-cdac",
+        "groovamusic"
+      ],
+      "leads": [
+        "1d-oG9ZzusE",
+        "vZhhWiIXX2Q"
+      ],
+      "updates": [
+        "big-bang-diamonds",
+        "flt-speedrun",
+        "rh-proof-atlas",
+        "gan-three-channels",
+        "baez-replies",
+        "baez-p6",
+        "gln-checks"
+      ],
+      "references": [
+        "baez-p0",
+        "baez-p1",
+        "conway-gln",
+        "bsd-full-checks",
+        "liu-function-fields",
+        "liu-barton",
+        "ant-18",
+        "alman-dft",
+        "forest-267",
+        "after42-four",
+        "twin-e6",
+        "pythagorean-all",
+        "f7qeO5yoUMc"
+      ],
+      "notes": {
+        "baez-p0": "The series is complete. The seventh post appeared at 7 a.m. Eastern.",
+        "baez-p1": "See the new abc report and the latest six-of-eight count on the distinct Langlands challenge.",
+        "conway-gln": "The import analysis remains on version 1.",
+        "bsd-full-checks": "All 88 passes remain listed by MIT.",
+        "liu-function-fields": "The December 31 index has 341 entries, with 22 favourites and 16 explicit human checks. The newest group is December 29.",
+        "liu-barton": "Hexagon still lists the dependency reduction as version 2.",
+        "ant-18": "The square-grid experiment starts with 18 marks. Today’s hyperbolic ant starts on white squares.",
+        "alman-dft": "Version 1 remains current for the speedrun result.",
+        "forest-267": "No new version at the morning check.",
+        "after42-four": "The four proposed resolutions remain on version 1.",
+        "twin-e6": "Version 1 remains current.",
+        "pythagorean-all": "Leng remains on version 3.",
+        "f7qeO5yoUMc": "A new 26-second edit of the full film puts two parallel questions side by side."
+      }
     }
   ],
   "items": {
@@ -8490,7 +8562,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Andrew Sutherland’s entry 97 holds the line record at 56,878. On the separate token board, Rudy Alvarez reduced the score to 543,070 and Deicyde’s entry 96 lowered it again to 540,338.",
+      "summary": "Deicyde’s entry 98 took the source-token record at 537,605. Entry 99 by imyesung lowered checking cost to 238,135,866,555 processor instructions. Andrew Sutherland’s line record remained 56,878.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -8521,7 +8593,8 @@
         "December 29 evening · Entry 90 saves 2,819 tokens versus the preceding submission. The baseline for line counts also changed. Confirmed against the public board and pull requests.",
         "December 29 night · Read the official judged values. Entries 91 and 92 are dated December 30 UTC, still December 29 in New York. Entry 90 retains the 548,998-token record.",
         "December 30 morning · Verified the merged changes and the judge’s new record on 108, reducing line count by 7,888. The main scoreboard still displayed the previous line count when first checked.",
-        "December 30 night · Read the verdicts for entries 95, 96 and 97. The first two token improvements predate the evening report. Entry 97 cut 4,603 lines under the judge’s formatting rules at 6:41 p.m. New York time. Recalculated the 7.49% saving."
+        "December 30 night · Read the verdicts for entries 95, 96 and 97. The first two token improvements predate the evening report. Entry 97 cut 4,603 lines under the judge’s formatting rules at 6:41 p.m. New York time. Recalculated the 7.49% saving.",
+        "December 31 morning · Read both verdicts and recomputed the savings of 2,733 tokens and 15,495,536,691 instructions. These are different contests. Checking cost includes the library and core."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -8597,7 +8670,9 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/108#issuecomment-8225812758",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/109#issuecomment-8234092121",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/110#issuecomment-8236721454",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/111#issuecomment-8238303581"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/111#issuecomment-8238303581",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/112#issuecomment-8246725393",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/113#issuecomment-8246834629"
       ]
     },
     "eto-bsd": {
@@ -9213,7 +9288,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "The register has 43 approvals across 32 separate units. Eight units have at least two approvals. One gap report is still listed.",
+      "summary": "The register has 47 approvals across 36 targets. Eight have two or more approvals. One gap report remains open.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -9233,7 +9308,8 @@
         "December 29 evening · Counted 36 public records. Eighteen units have one approval, four have two and three have three. This reviews parts of the exposition.",
         "December 29 night · Compared text extracted from versions 1 and 1a. A separate rule allows another independent specialist to assess a repair after 14 days without a reply from the reporter.",
         "December 30 morning · Counted approval records by target in reviews.json, including issues 40 through 45. Twenty-four units have one approval, four have two, three have three.",
-        "December 30 afternoon · Counted the public records by target. Issue 46 is a second approval for the quadratic twist note. Issue 47 adds a new upper-bound unit."
+        "December 30 afternoon · Counted the public records by target. Issue 46 is a second approval for the quadratic twist note. Issue 47 adds a new upper-bound unit.",
+        "December 31 morning · Counted issues 48 through 51. Each adds a first approval for a different target. The unresolved report on the Gram determinant concerns this separate review project."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
@@ -14070,12 +14146,13 @@
         "science"
       ],
       "format": "Measured prototype",
-      "summary": "Three stacked AlScN/GaN channels give 3.83 A/mm using the effective conducting width or 0.88 A/mm using gate width. Both imply about 44 mA. Measured current-gain cutoff is 33.4 GHz.",
+      "summary": "Two normalizations still give about 44 mA. Version 2 reports conflicting cutoff frequencies of 31.2 and 33.4 GHz on the same page. Maximum oscillation frequency remains 17.7 GHz.",
       "url": "https://arxiv.org/abs/2612.43656v1",
       "published": "2026-06-11",
       "dateLabel": "Submitted (UTC)",
       "evidence": [
-        "Compared 11.5 µm and 50 µm widths in the paper. Small-signal maximum oscillation frequency was 17.7 GHz. June submission surfaced in the December 29 listings."
+        "Compared 11.5 µm and 50 µm widths in the paper. Small-signal maximum oscillation frequency was 17.7 GHz. June submission surfaced in the December 29 listings.",
+        "December 31 morning · Compared both versions. The December 30 revision lists Aias Asteris first and credits both first authors equally. Its abstract, Figure 5 and conclusion give 31.2 GHz. The adjacent paragraph retains 33.4 GHz and the gate bias labels differ."
       ],
       "tags": [
         "AlScN",
@@ -14089,7 +14166,9 @@
       "stage": "prototype",
       "beyondSilicon": true,
       "related": [
-        "https://arxiv.org/pdf/2612.43656v1#page=2"
+        "https://arxiv.org/pdf/2612.43656v1#page=2",
+        "https://arxiv.org/abs/2612.43656v2",
+        "https://arxiv.org/pdf/2612.43656v2#page=4"
       ]
     },
     "diamond-lead": {
@@ -14270,7 +14349,8 @@
       "evidence": [
         "At 06:34 UTC the register reported no rejection. Matched all 3,858 target names to the list for export, including 29 main results and 3,829 auxiliaries. Checked names and status only. No proof replay or independent audit of definitions.",
         "December 29 at 15:31 UTC · The paranoid kernel passed at 15:27. The comparator was still running. Both con-ron checks returned no verdict due to the size of the export. This register covers constantterm, separate from Jihao Liu’s function-field paper.",
-        "December 30 morning · The comparison finished at 13:01 UTC after 18 hours 30 minutes with one allocator setting changed. Read the log and compared 3,858 targets with 3,891 exported names, including 29 main Results targets. I did not run the proof."
+        "December 30 morning · The comparison finished at 13:01 UTC after 18 hours 30 minutes with one allocator setting changed. Read the log and compared 3,858 targets with 3,891 exported names, including 29 main Results targets. I did not run the proof.",
+        "December 31 morning · MIT still lists six passes. Compare the separate report for abc and the tests of the rank-one definitions. The difference between invariance under rotations and under reflections is an open interpretation question."
       ],
       "tags": [
         "Langlands",
@@ -14290,7 +14370,11 @@
         "https://hexagonmath.org/2612.11294v1",
         "https://jihaoliu.org/abs/2612.0205/",
         "https://math.mit.edu/~drew/gln/record/check-gln/Results-comparator-collect/log",
-        "https://hexagonmath.org/2612.12071v1"
+        "https://hexagonmath.org/2612.12071v1",
+        "https://github.com/constantterm/gln/issues/281",
+        "https://github.com/constantterm/gln/issues/282",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L4166-L4173",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L4249"
       ]
     },
     "liu-function-fields": {
@@ -14808,7 +14892,8 @@
         "December 30 morning · Read his 10:38 a.m. New York reply to a reader on the first proposal. He also discussed compressibility on problem 5 and revised problem 6.",
         "December 30 afternoon · Matched both embedded video IDs to his 12:07 p.m. Eastern comment. MIT’s log begins about 27 hours before GitHub records the repository’s creation.",
         "December 30 evening · Baez hopes different approaches to the Riemann hypothesis will shed light on one another. He also responded to a suggestion about finite projective planes.",
-        "December 30 night · At 6:40 p.m. Eastern, Baez linked Adem B10 on what the definitions in a checked argument can mean. Compared the video’s 28½ hours with MIT’s operator and build logs."
+        "December 30 night · At 6:40 p.m. Eastern, Baez linked Adem B10 on what the definitions in a checked argument can mean. Compared the video’s 28½ hours with MIT’s operator and build logs.",
+        "December 31 morning · In the introductory discussion Baez distinguishes a first proof, which may establish a fact, from one that lets us see why it holds. Pair it with Zeilberger’s contrasting view of proof and experiment."
       ],
       "tags": [
         "Langlands",
@@ -14839,7 +14924,10 @@
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228594",
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228592",
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228600",
-        "https://www.youtube.com/watch?v=llrxFyNHKkw"
+        "https://www.youtube.com/watch?v=llrxFyNHKkw",
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/#comment-228608",
+        "https://sites.math.rutgers.edu/~zeilberg/Opinion199.html",
+        "https://www.youtube.com/watch?v=1d-oG9ZzusE"
       ]
     },
     "baez-p0": {
@@ -15466,7 +15554,8 @@
       "dateLabel": "Published (UTC)",
       "evidence": [
         "Read the revised post. Baez restricts attention to closed, oriented, simply connected smooth four-manifolds. His first question includes the 11/8 conjecture.",
-        "December 30 night · At 6:43 p.m. Eastern, Baez said he had considered the reader’s guess for number seven and chosen something more ambitious. The seventh proposal was still unpublished."
+        "December 30 night · At 6:43 p.m. Eastern, Baez said he had considered the reader’s guess for number seven and chosen something more ambitious. The seventh proposal was still unpublished.",
+        "December 31 morning · The seventh post resolves yesterday’s guessing game. Baez chose the five computational worlds."
       ],
       "tags": [
         "post-millennium",
@@ -15477,7 +15566,9 @@
       "related": [
         "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/#comment-228578",
         "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
-        "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/#comment-228601"
+        "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/#comment-228601",
+        "https://johncarlosbaez.wordpress.com/2026/12/31/post-millennium-problem-7/",
+        "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/#comment-228609"
       ]
     },
     "triangle-17": {
@@ -16184,12 +16275,13 @@
         "ai-research"
       ],
       "format": "Preprint · December 31 UTC",
-      "summary": "An argument comparing shrinking causal diamonds rules out a continuous extension into the past for a class of ideal FLRW cosmologies, if the proof holds.",
+      "summary": "A power-law Big Bang blocks continuous extension into the past for three ideal geometries in two or more spatial dimensions. The revised Lean proof uses time separations. The printed proof compares volumes.",
       "url": "https://hexagonmath.org/2612.12810v1",
       "published": "2026-12-31",
       "dateLabel": "Version date (UTC)",
       "evidence": [
-        "Reran both accompanying programs. All eight rows of Table 1 matched, including lower bounds 1.250458 for radiation and 1.236061 for dust relative to flat space. Checked the separate null limits 9/7 and 15/11. The general argument awaits human expert review."
+        "Reran both accompanying programs. All eight rows of Table 1 matched, including lower bounds 1.250458 for radiation and 1.236061 for dust relative to flat space. Checked the separate null limits 9/7 and 15/11. The general argument awaits human expert review.",
+        "December 31 morning · Rebuilt v2 with Lean 4.36.0 using pinned libraries. All 60 project modules in the check replayed separately. Nanoda checked 48,240 declarations for ten theorems using only three standard axioms. Both numerical programs matched all eight rows. Human review of the translation remains open."
       ],
       "tags": [
         "Big Bang",
@@ -16204,7 +16296,12 @@
       "related": [
         "https://hexagonmath.org/pdf/2612.12810v1",
         "https://hexagonmath.org/src/2612.12810v1/files",
-        "https://github.com/rharriszzz/ai-works/blob/main/tools/night_numbers.py"
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/night_numbers.py",
+        "https://hexagonmath.org/2612.12810v2",
+        "https://hexagonmath.org/src/2612.12810v2",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/big-bang-check-2026-12-31.md",
+        "https://hexagonmath.org/2612.12931v1",
+        "https://hexagonmath.org/2612.13116v1"
       ]
     },
     "after42-four": {
@@ -16477,6 +16574,413 @@
       ],
       "related": [
         "https://hexagonmath.org/pdf/2612.12727v1"
+      ]
+    },
+    "pinwheel-34": {
+      "title": "Why five workers run out on the 35th shift",
+      "creator": "Daniel Cahill · following Aarav Jalan",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A worker labelled 3 can take shifts 1 and 4. With minimum distances 3, 4, 5, 6 and 7, the maximum rates add up to more than one full shift. Yet the best team can fill only 34 consecutive slots.",
+      "url": "https://hexagonmath.org/2612.13336v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Rebuilt the Lean 4.19 proof and audit at trust level zero. Checked the 82 rows and 162 transitions separately. Direct enumeration found 216 schedules of length 33, eight of length 34 and none of length 35. The eight differ by three independent swaps."
+      ],
+      "tags": [
+        "pinwheel covering",
+        "scheduling",
+        "Jalan",
+        "cooldowns",
+        "Lean",
+        "interactive",
+        "formal verification"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13336v1",
+        "https://rharriszzz.github.io/ai-works/pinwheel/",
+        "https://arxiv.org/abs/2612.45509v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/pinwheel.py",
+        "https://hexagonmath.org/src/2612.13336v1"
+      ]
+    },
+    "cube-47": {
+      "title": "Can you cut a cube into exactly 47 smaller cubes?",
+      "creator": "Jinqi Tang and Weixu Yi",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A computer-assisted argument claims that 47 pieces are impossible even if rotations are allowed. Seven layouts and one operation produce every count from 48 onward. Try lowering the cut through a 51-piece cube.",
+      "url": "https://hexagonmath.org/2612.13402v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked all 56 constructions in the viewer for exact coverage with no overlaps. Reproduced the authors’ computation, including all 240 final exclusions and 54,635,961 recursive calls. A separate geometry check verified 62,682 face layouts and reconstructed the final starting positions. The geometric reductions still need independent mathematical review."
+      ],
+      "tags": [
+        "Meier",
+        "Erdős 769",
+        "dissections",
+        "tilings",
+        "3D",
+        "interactive",
+        "cube dissection threshold"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13402v1",
+        "https://rharriszzz.github.io/ai-works/cubes/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_cubes.js",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/cube_faces.py",
+        "https://github.com/JinqiSMS/vibemathing/tree/54f15729705b1e5b9772ad89b071350102328c6c/cube47-proof/cube47-proof",
+        "https://www.erdosproblems.com/769"
+      ]
+    },
+    "baez-p7": {
+      "title": "Which computational universe do we live in?",
+      "creator": "John Baez",
+      "categories": [
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Essay · seventh of seven",
+      "summary": "Baez completes his list with Impagliazzo’s five worlds. P versus NP asks a worst-case question. Baez also wants to know what happens on typical inputs. Showing P ≠ NP would leave four worlds open.",
+      "url": "https://johncarlosbaez.wordpress.com/2026/12/31/post-millennium-problem-7/",
+      "published": "2026-12-31",
+      "dateLabel": "Published",
+      "evidence": [
+        "Read the December 31 proposal and Baez’s reply on the introductory post. The formulation allows classical randomness, excludes quantum computing and leaves room to refine what counts as a typical input."
+      ],
+      "tags": [
+        "Post-Millennium Problems",
+        "P versus NP",
+        "Russell Impagliazzo",
+        "five worlds",
+        "complexity",
+        "proof and explanation"
+      ],
+      "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/#comment-228608",
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+      ]
+    },
+    "abc-gln-282": {
+      "title": "An abc check outside the Langlands challenge",
+      "creator": "n-stampfli",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Rebuild report",
+      "summary": "A contributor reports rebuilding the effective abc files and deriving a separately written elementary statement. The two named abc theorems sit outside MIT’s list of Langlands targets.",
+      "url": "https://github.com/constantterm/gln/issues/282",
+      "published": "2026-12-31",
+      "dateLabel": "Report posted",
+      "evidence": [
+        "Matched MIT’s Challenge.lean to revision 2e2c0bf. Read the effective statement and bridge and searched the challenge and comparator. The reported kernel replay is the contributor’s own, using cached Mathlib."
+      ],
+      "tags": [
+        "abc conjecture",
+        "Lean",
+        "constantterm",
+        "Langlands",
+        "statement check",
+        "AbcNumberFields"
+      ],
+      "related": [
+        "https://github.com/constantterm/gln/issues/236",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/AbcConjecture/NumberFields/Effective/Main.lean#L28-L35",
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/AbcConjecture/NumberFields/Foundations/Statement.lean#L10-L17",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    },
+    "hyper-ant": {
+      "title": "An ant whose turns start repeating before its last return",
+      "creator": "T. daesaka",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "On an all-white hyperbolic grid with at least seven squares meeting at each vertex, the paper reports exactly eleven returns home and eventual escape. At seven the colour sequence starts its periodic tail at step 8,593,243. The last return is at 69,928,733.",
+      "url": "https://hexagonmath.org/2612.12949v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked 861 archived hashes. Evaluated the period formula against 528 logs and the complete list of visit times against 58 logs. I did not rerun the compressed dynamics or establish the reduction to finitely many tests."
+      ],
+      "tags": [
+        "Langton’s ant",
+        "hyperbolic geometry",
+        "terminal highway",
+        "period",
+        "tiling"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12949v1",
+        "https://github.com/daesaka/langton-terminal-highway-verification/tree/8cf4746118cb0bac3fde7e62fd5442e592d119ac",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/ant_highway.py",
+        "https://rharriszzz.github.io/ai-works/ant/"
+      ]
+    },
+    "conformal-bang": {
+      "title": "What survives when the Big Bang varies from place to place?",
+      "creator": "Sai Vemprala",
+      "categories": [
+        "physics",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The author extends the proposed past boundary obstruction to an inhomogeneous class. A regular underlying spatial geometry can evolve while the positive leading factor of the power law varies across space.",
+      "url": "https://hexagonmath.org/2612.12931v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked the hypotheses including completeness and control of the spatial metric. The paper reports AI checks. It has no human expert review or formalization and lies outside the separate v2 Lean build."
+      ],
+      "tags": [
+        "cosmology",
+        "Big Bang",
+        "inhomogeneous",
+        "general relativity",
+        "continuous metric"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12931v1",
+        "https://hexagonmath.org/2612.12810v2",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/big-bang-check-2026-12-31.md"
+      ]
+    },
+    "kasner-bang": {
+      "title": "When different directions shrink at different rates",
+      "creator": "Sai Vemprala",
+      "categories": [
+        "physics",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A second extension claim allows direction-dependent exponents under a focusing condition. The example with just one contracting direction illustrates why a condition is needed.",
+      "url": "https://hexagonmath.org/2612.13116v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the scope and counterexample discussion. The assumptions include a controlled foliation and positive Ricci curvature in each null direction of the limiting Kasner model. No formal check or human review is claimed for this paper."
+      ],
+      "tags": [
+        "Kasner",
+        "anisotropy",
+        "Big Bang",
+        "cosmology",
+        "general relativity"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13116v1",
+        "https://hexagonmath.org/2612.12931v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/big-bang-check-2026-12-31.md"
+      ]
+    },
+    "chem-scientist": {
+      "title": "Every calculation finished. How good was the science?",
+      "creator": "Fangyuan Li and colleagues",
+      "categories": [
+        "ai-research",
+        "science",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "In 38 research runs every computational job finished normally. Scores for the conclusions still ranged from 2.91 to 99.50 out of 100. A reference research plan helped six agents by an average of 9.21 points.",
+      "url": "https://arxiv.org/abs/2612.48285v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Read the 40-task, 14-agent comparison and judge validation. The reported rank correlation between job success and scientific score was 0.22. A three-model panel was compared with experts on 40 reports from eight tasks. No independent rerun."
+      ],
+      "tags": [
+        "Researcher evaluations",
+        "ChemScientistBench",
+        "computational chemistry",
+        "agents",
+        "research methods",
+        "automated judges"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.48285v1",
+        "https://github.com/lfy-123/ChemScientistBench"
+      ]
+    },
+    "water-moire": {
+      "title": "A third pattern steadies a knot of water waves",
+      "creator": "Zhiyuan Che, Julian Schwab and colleagues",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Laboratory experiment",
+      "summary": "At 8.02 Hz, a ring of 32 drivers overlays twisted wave patterns in one tank. Under strong disturbance the more intricate pattern kept its two target counts in 34.6% of frames with three patterns, versus 23.3% with two.",
+      "url": "https://doi.org/10.1103/1bwq-hlfm",
+      "published": "2026-12-31",
+      "dateLabel": "Published",
+      "evidence": [
+        "Compared Figures 2–4 and the perturbation protocol. The experiment used selected angles for each configuration. For a simpler unit charge, both arrangements scored more than 99%."
+      ],
+      "tags": [
+        "moiré",
+        "surface waves",
+        "skyrmions",
+        "topology",
+        "water tank",
+        "robustness"
+      ],
+      "related": [
+        "https://journals.aps.org/prresearch/pdf/10.1103/1bwq-hlfm#page=4"
+      ]
+    },
+    "colloid-speed": {
+      "title": "A speed limit that looks tighter after averaging",
+      "creator": "Gabriel Amaro and colleagues",
+      "categories": [
+        "physics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "Researchers tracked an optically trapped particle as the surrounding water chamber moved. In two time windows the ensemble came within about one percent of its information-speed bound. A single journey could be much further away.",
+      "url": "https://arxiv.org/abs/2612.49077v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Read the acquisition protocol and Figure 3. The analysis kept 9,797 one-period trajectories. The top 1% by stochastic action accounted for 11.9% and 11.0% of the two totals."
+      ],
+      "tags": [
+        "Brownian motion",
+        "Fisher information",
+        "optical tweezers",
+        "speed limits",
+        "stochastic thermodynamics"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.49077v1"
+      ]
+    },
+    "cubanite": {
+      "title": "Why a magnetic splitting can hide along an entire plot",
+      "creator": "Tomas Rojas and Ruhi Thorat",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A conventional path through the band structure of cubanite stays on planes where symmetry suppresses spin splitting in the simplest model. Leaving those planes reveals a predicted splitting of 190 meV in one calculation.",
+      "url": "https://arxiv.org/abs/2612.47669v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Compared the same point using a hybrid functional, which gives 165 meV. Magnetic order at room temperature was already known. The proposed altermagnetic splitting needs measurement."
+      ],
+      "tags": [
+        "CuFe₂S₃",
+        "altermagnetism",
+        "cubanite",
+        "magnetism",
+        "DFT",
+        "spin splitting"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.47669v1"
+      ]
+    },
+    "nickelate-plasma": {
+      "title": "Introducing hydrogen into an oxide film without a catalyst",
+      "creator": "Siddharth Kumar and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "condensed-matter",
+        "physics",
+        "science"
+      ],
+      "format": "Materials experiment",
+      "summary": "A low-temperature plasma introduced hydrogen into neodymium nickelate films. Electrical sweeps from 300 K down to 20 K explored when protons begin to move in an electric field.",
+      "url": "https://doi.org/10.1103/9t7m-s8cc",
+      "published": "2026-12-30",
+      "dateLabel": "Published",
+      "evidence": [
+        "Read the Physical Review Applied abstract. This is a measured film and transport study. A wafer-scale process and a qualified memory device remain to be demonstrated."
+      ],
+      "tags": [
+        "beyond silicon",
+        "NdNiO₃",
+        "nickelate",
+        "oxide electronics",
+        "hydrogen doping",
+        "proton drift"
+      ],
+      "related": [],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "rigetti-cdac": {
+      "title": "C-DAC accepts a 108-qubit machine in Bengaluru",
+      "creator": "Rigetti Computing",
+      "categories": [
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Customer installation",
+      "summary": "Rigetti announced that India’s Centre for Development of Advanced Computing accepted a modular superconducting Cepheus-class computer at its own facility.",
+      "url": "https://investors.rigetti.com/news-releases/news-release-details/rigetti-deploys-indias-largest-operational-quantum-computer-108",
+      "published": "2026-12-29",
+      "dateLabel": "Announced",
+      "evidence": [
+        "December 29 company announcement, found on December 31. Acceptance establishes delivery. I found no independent benchmark of this installation in the release."
+      ],
+      "tags": [
+        "Rigetti",
+        "C-DAC",
+        "India",
+        "quantum computing",
+        "superconducting qubits",
+        "chiplets"
+      ],
+      "related": [],
+      "stage": "product"
+    },
+    "groovamusic": {
+      "title": "A music generator that checks the score before singing",
+      "creator": "Zhiyu Cui and colleagues",
+      "categories": [
+        "ai-music",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "GroovaMusic accepts ABC notation and checks bar lengths, the alignment of voices and the fit of syllables to notes. The authors also tested whether revising the intermediate score improves delivery.",
+      "url": "https://arxiv.org/abs/2612.48515v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Phoneme error fell from 13.72% to 12.99% with a revised score, while two SongBench metrics fell slightly. The report covers Chinese and English vocals. No listening or independent generation test."
+      ],
+      "tags": [
+        "ABC notation",
+        "lyrics",
+        "syllable alignment",
+        "Chinese",
+        "English",
+        "GroovaMusic",
+        "melodic control"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.48515v1"
       ]
     }
   },

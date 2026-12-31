@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 31 morning · The 35th shift, the 47th cube and Baez’s seventh question](reports/morning-2026-12-31.md)** · [Cover 34 shifts](https://rharriszzz.github.io/ai-works/pinwheel/) · [Cut through a cube](https://rharriszzz.github.io/ai-works/cubes/) · [Check the Big Bang proof](reports/big-bang-check-2026-12-31.md)
+
 **[December 30 night · A sharp Fourier bound and two ways to get −2](reports/night-2026-12-30.md)** · [Count both ways](https://rharriszzz.github.io/ai-works/curve/) · [Check the Fourier records](tools/dft_receipts.py) · [Rebuild the graph](tools/forest267.py)
 
 **[December 30 evening · The Riemann proof map and the price of one more cut](reports/evening-2026-12-30.md)** · [Check the imports](tools/gln_imports.py) · [Count the splits](tools/necklace.py) · [Segura a pose in 1:12](https://www.youtube.com/watch?v=AGUNt9GJRos)

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The 35th shift · Research calendar</title>
+<meta name="description" content="Assign five workers with different rest times and try to cover 34 shifts. Explore an exact result in pinwheel covering.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172f40;--muted:#52636a;--paper:#f8f5eb;--line:#c9d0c9;--teal:#056858;--yellow:#ffdd83;--red:#903d2a}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.48 system-ui,sans-serif}
+main{width:min(880px,94%);margin:0 auto;padding:18px 0 44px}
+nav,header,.bar,.actions,footer{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--ink);padding-bottom:12px;font-size:.87rem;font-weight:650}
+nav span,.eyebrow{font-size:.71rem;letter-spacing:.11em;text-transform:uppercase;font-weight:750;color:var(--muted)}
+a{color:var(--teal);text-underline-offset:3px}
+h1,h2,p{margin:0}
+h1{font:normal clamp(2.45rem,7vw,4.3rem)/1 Georgia,serif;letter-spacing:-.045em}
+header{margin:22px auto 10px;justify-content:flex-start;gap:16px}
+svg{width:62px;flex:none}
+.intro{max-width:46em;font-size:1.04rem}
+.game{background:#fffef9;border:1px solid var(--line);border-radius:16px;padding:clamp(12px,3vw,24px);margin:20px 0 12px;box-shadow:0 5px 0 #122d3d09}
+h2{font:normal 1.65rem/1.2 Georgia,serif}
+.bar{margin-bottom:12px}
+#score{color:var(--teal);font-weight:700;font-variant-numeric:tabular-nums}
+button{cursor:pointer;color:inherit;background:transparent;font:inherit;font-weight:650;border-radius:8px;border:1px solid var(--line);padding:9px 14px;touch-action:manipulation}
+button:disabled{cursor:default;color:#687276;background:#f2f3ee}
+button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #b95520;outline-offset:3px}
+button:enabled:hover{background:#e3f2ee;border-color:var(--teal)}
+#workers{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.worker{padding:9px 0 10px;line-height:1.2;min-height:76px}
+.worker:enabled{background:var(--ink);color:#fff;border-color:var(--ink)}
+.worker:enabled:hover,.worker.suggested{background:var(--teal);color:white}
+.worker.suggested{box-shadow:inset 0 -5px 0 var(--yellow)}
+.worker strong{display:block;font: bold 2rem/1.1 Georgia,serif}
+.worker span{display:block;font-size:.85rem;margin-top:4px}
+.actions{justify-content:flex-start;gap:8px;margin-top:14px}
+#help{margin-left:auto}
+#help[aria-pressed=true]{background:#f9ebc4;border-color:#b69850}
+[hidden]{display:none!important}
+.hint{background:#ecf6f2;border-left:3px solid var(--teal);padding:12px;margin-top:16px;border-radius:0 8px 8px 0}
+.hint button{margin-top:10px;background:white}
+#board{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:20px 0 12px;list-style:none;padding:0;font-variant-numeric:tabular-nums}
+.cell{position:relative;border:1px solid #d6dbd5;color:#5f6e71;background:#f7f8f4;border-radius:7px;height:clamp(46px,6vw,57px);display:grid;place-content:center}
+.cell small{position:absolute;font-size:.7rem;line-height:1;top:5px;left:6px}
+.cell b{font: bold 1.56rem Georgia,serif}
+.cell.filled{background:#dbece6;color:#124a43;border-color:#b4d4cb}
+.cell.current{background:var(--yellow);border-color:#976e0c;color:var(--ink)}
+.cell.stuck{background:#fae2d9;color:var(--red);border-color:#c9836f}
+.cell.varies{background:#dbe6fa;color:#253f75;border-color:#9eb7de}
+#status{font-weight:640}
+#status.end{color:var(--red)}
+.small,footer{font-size:.9rem;color:var(--muted)}
+details{padding:14px 4px;border-bottom:1px solid var(--line)}
+summary{cursor:pointer;color:var(--teal);font-weight:670}
+details p{margin-top:10px;max-width:47em}
+#swaps{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+footer{margin:20px 4px}
+@media(max-width:570px){
+main{padding-top:10px}nav{font-size:.8rem}nav span{font-size:.61rem}
+header{gap:10px;margin-top:16px}svg{width:41px}
+.intro{font-size:.95rem}.game{margin-top:14px}h2{font-size:1.35rem}
+#workers,.actions,#board{gap:4px}.worker{min-height:62px}.worker strong{font-size:1.65rem}
+.worker span{font-size:.73rem}.actions button{font-size:.85rem;padding:10px 9px}
+#board{margin-top:13px}.cell small{font-size:.6rem;left:3px;top:3px}.cell b{font-size:1.22rem;padding-top:8px}
+#score{font-size:.85rem}.small{font-size:.81rem}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../#search=pinwheel">← Research calendar</a><span>31 December 2026</span></nav>
+<header>
+  <svg viewBox="0 0 72 72" aria-hidden="true">
+    <g fill="#056858" id="blade"><path d="M36 36 30 6 50 4Z"/><path fill="#134336" d="M36 36 50 4 55 20Z"/></g>
+    <use href="#blade" transform="rotate(72 36 36)"/><use href="#blade" transform="rotate(144 36 36)"/>
+    <use href="#blade" transform="rotate(216 36 36)"/><use href="#blade" transform="rotate(288 36 36)"/>
+    <circle cx="36" cy="36" r="5" fill="#ffdd83"/>
+  </svg>
+  <h1>The 35th shift</h1>
+</header>
+<p class="intro">Five workers. One person per shift. No gaps. Each number is the minimum distance between that worker’s shifts. If <strong>3</strong> works shift 1, they can return on shift 4. <strong>Can you fill 34?</strong></p>
+<section class="game" aria-label="Schedule">
+  <div class="bar"><h2 id="next">Choose a worker</h2><span id="score"></span></div>
+  <div id="workers" role="group" aria-label="Workers"></div>
+  <div class="actions">
+    <button id="undo">Undo</button><button id="reset">Restart</button>
+    <button id="help" aria-pressed="false">Show hint</button>
+  </div>
+  <div class="hint" id="hint" hidden>
+    <p id="advice" aria-live="polite"></p>
+    <button id="rewind" hidden></button>
+  </div>
+  <ol id="board" aria-label="Shift assignments from 1 to 35"></ol>
+  <p id="status" role="status"></p>
+  <p class="small">Small numbers mark shifts. Use keys 3–7 to assign a worker and Backspace to undo.</p>
+</section>
+<details id="solutions">
+  <summary>Explore the eight solutions</summary>
+  <p>Every longest schedule has worker 3 on every third shift, starting at 1. The six blue cells are the only places where the schedules differ. Each of three pairs can be reversed independently. That gives 2 × 2 × 2 = 8.</p>
+  <div id="swaps">
+    <button id="show">Load a solution</button>
+    <button data-pair="2">Swap 2–3</button>
+    <button data-pair="17">Swap 17–18</button>
+    <button data-pair="32">Swap 32–33</button>
+  </div>
+  <p class="small">Loading replaces your attempt. Undo lets you play from the end of the solution.</p>
+</details>
+<details>
+  <summary>Why is shift 35 out of reach?</summary>
+  <p>The workers’ maximum average rates add up to 1/3 + 1/4 + 1/5 + 1/6 + 1/7 = 153/140. That sounds like enough capacity. The trouble is that rest periods overlap. At shift 35 of every best schedule, all five are resting.</p>
+  <p>To rule out every alternative, write down how many shifts each person still needs to rest. Choose anyone at zero. Reduce every other positive number by one and set the chosen worker’s wait to their number minus one. Starting with five zeros gives 222 reachable lists of waits and 325 legal moves between them.</p>
+  <p>The solver tries each move and remembers the longest continuation from each list. There is no loop. At the start it finds 34 shifts. A separate <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/pinwheel.py">count by direct enumeration</a> finds 216 schedules of length 33, eight of length 34 and none of length 35.</p>
+  <p><a href="https://arxiv.org/abs/2612.45509v1">Aarav Jalan</a> gave one solution. <a href="https://hexagonmath.org/2612.13336v1">Daniel Cahill</a> proved the upper bound with a smaller table. It lets workers return early in carefully chosen cases. Even with that extra freedom, a counter starting at 34 drops on every move.</p>
+</details>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2026-12-31.md">Read the morning report</a><span>Pinwheel covering · 3, 4, 5, 6, 7</span></footer>
+<noscript>Enable JavaScript to play. The explanation and the linked proofs are available without it.</noscript>
+</main>
+<script>
+'use strict';
+const periods=[3,4,5,6,7];
+const start=periods.map(()=>0);
+const memo=new Map();
+function advance(state,p){
+  if(state[p-3]!==0)throw Error('Worker unavailable');
+  return state.map((wait,i)=>i===p-3?p-1:Math.max(0,wait-1));
+}
+function solve(state){
+  const key=state.join(',');
+  if(memo.has(key))return memo.get(key);
+  let length=0, count=1, best=[];
+  for(const p of periods){
+    if(state[p-3])continue;
+    const tail=solve(advance(state,p));
+    if(tail.length+1>length){
+      length=tail.length+1;
+      count=0;
+      best=[];
+    }
+    if(tail.length+1===length){
+      best.push(p);
+      count+=tail.count;
+    }
+  }
+  const result={length,count,best};
+  memo.set(key,result);
+  return result;
+}
+const goal=solve(start).length;
+function trace(word){
+  let state=start, fork=-1;
+  word.forEach((p,i)=>{
+    if(fork<0&&!solve(state).best.includes(p))fork=i;
+    state=advance(state,p);
+  });
+  return {state,fork,...solve(state)};
+}
+function solution(){
+  const word=[];
+  let state=start;
+  while(solve(state).length){
+    const p=solve(state).best[0];
+    word.push(p);
+    state=advance(state,p);
+  }
+  return word;
+}
+function swap(word,i){
+  const next=word.slice();
+  [next[i-1],next[i]]=[word[i],word[i-1]];
+  return next;
+}
+const $=id=>document.getElementById(id);
+let word=[], hints=false;
+const workers=periods.map(p=>{
+  const b=document.createElement('button');
+  b.className='worker';
+  b.innerHTML='<strong>'+p+'</strong><span></span>';
+  b.onclick=()=>play(p);
+  $('workers').append(b);
+  return b;
+});
+const cells=Array.from({length:goal+1},(_,i)=>{
+  const li=document.createElement('li');
+  li.innerHTML='<small>'+(i+1)+'</small><b></b>';
+  $('board').append(li);
+  return li;
+});
+const pairs=[...document.querySelectorAll('[data-pair]')];
+function render(){
+  const {state,fork,length,count,best}=trace(word);
+  const n=word.length, won=n===goal, end=length===0;
+  $('next').textContent=won?'All 34 covered':end?'No worker ready':'Fill shift '+(n+1);
+  $('score').textContent=n+' / '+goal+' shifts';
+  workers.forEach((b,i)=>{
+    const wait=state[i], p=periods[i];
+    b.disabled=wait>0;
+    b.classList.toggle('suggested',hints&&best.includes(p));
+    b.lastChild.textContent=wait?'At '+(n+wait+1):'Ready';
+    b.setAttribute('aria-label','Worker '+p+(wait?', available at shift '+(n+wait+1):', ready'));
+  });
+  $('undo').disabled=$('reset').disabled=!n;
+  $('hint').hidden=!hints;
+  $('help').setAttribute('aria-pressed',String(hints));
+  $('help').textContent=hints?'Hide hint':'Show hint';
+  $('rewind').hidden=fork<0;
+  if(fork>=0)$('rewind').textContent='Try shift '+(fork+1)+' again';
+  const prefix=fork<0?'':'Shift '+(fork+1)+' was the first choice that ruled out 34. ';
+  const ways=count===1?'One way':count+' ways';
+  $('advice').textContent=end?(won?'Try swapping the three pairs below.':prefix+'No one can take shift '+(n+1)+'.'):
+    prefix+ways+' to reach '+(n+length)+' from here. Choose '+best.join(' or ')+' next.';
+  cells.forEach((li,i)=>{
+    const filled=i<n, active=n===i;
+    const varies=won&&[2,3,17,18,32,33].includes(i+1);
+    li.className='cell'+(filled?' filled':'')+(active?(end?' stuck':' current'):'')+(varies?' varies':'');
+    li.lastChild.textContent=filled?word[i]:active?(end?'×':'?'):'';
+    li.setAttribute('aria-label','Shift '+(i+1)+', '+(filled?'worker '+word[i]:active?(end?'blocked':'next'):'empty'));
+  });
+  $('status').className=end&&!won?'end':'';
+  $('status').textContent=won?'Perfect. All five are resting on shift 35. Try the three swaps below.':
+    end?'Stuck at '+n+'. Undo a move or use the hint to find the first detour.':
+    n?'Worker '+word[n-1]+' took shift '+n+'. Choose a ready worker for '+(n+1)+'.':'Everyone is ready for shift 1.';
+  pairs.forEach(b=>b.disabled=!won);
+}
+function play(p){
+  if(!workers[p-3].disabled){word.push(p);render()}
+}
+$('undo').onclick=()=>{word.pop();render()};
+$('reset').onclick=()=>{word=[];hints=false;render()};
+$('help').onclick=()=>{hints=!hints;render()};
+$('rewind').onclick=()=>{
+  const {fork}=trace(word);
+  if(fork>=0){word=word.slice(0,fork);render()}
+};
+$('show').onclick=()=>{word=solution();hints=false;render()};
+pairs.forEach(b=>b.onclick=()=>{word=swap(word,Number(b.dataset.pair));render()});
+document.addEventListener('keydown',e=>{
+  if(e.metaKey||e.ctrlKey||e.altKey||e.shiftKey||e.repeat)return;
+  if(/^[3-7]$/.test(e.key))play(Number(e.key));
+  else if(e.key==='Backspace'){e.preventDefault();$('undo').click()}
+});
+render();
+</script>
+</body>
+</html>
