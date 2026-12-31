@@ -167,9 +167,9 @@ git diff --check
 
 Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files, the SVG tab icon and the three calendar templates. The [builder](../tools/build_calendar.py) lists the standalone pages to copy, including [Two ways to get −2](curve/index.html). The builder also copies the standalone semiconductor guide and dated PDF from `semiconductors/`. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
 
-The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar, the essay under `hold-still/`, the interactive pages and the semiconductor guide. Check the deployment and compare the live file with the local build. The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
+**GitHub Pages is the only publishing destination for this project.** The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar, the essay under `hold-still/`, the interactive pages and the semiconductor guide. Check the deployment and compare the [live calendar](https://rharriszzz.github.io/ai-works/) with the local build. Research remains on demand.
 
-The [owner-only Sites mirror](https://research-calendar-rh26.rharriszzz.chatgpt.site) is a separate snapshot. Use the Sites skill to refresh the same project while preserving its audience. Bookmarks belong to the browser and site origin. They do not transfer between the mirror and GitHub Pages. Research remains on demand.
+The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
 
 ## Square packing
 

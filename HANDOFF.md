@@ -128,7 +128,9 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 873 entries on 57 documented days through December 30. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 873 entries on 57 documented days through December 30. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Keep both report and publication dates in the details for provenance. Check the latest main branch and consult the Markdown reports even if the site is inaccessible.
+
+**Publish this project’s calendar only to [GitHub Pages](https://rharriszzz.github.io/ai-works/).** The former private address redirects there and needs no updates.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 

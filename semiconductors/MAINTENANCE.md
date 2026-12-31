@@ -25,4 +25,4 @@ python3 semiconductors/render.py --bookmark "$work/print.pdf" "$work/bookmarked.
 
 The bookmark step requires PyMuPDF. It verifies chapter starts and checks for local file links. Review the output before copying it to its new dated filename. Inspect a few links and check all pages for clipping. Delete the temporary working directory after review.
 
-Run the calendar checks in [the calendar instructions](../calendar/README.md) and build with `python3 tools/build_calendar.py`. The public site and the owner’s private copy use the same static files.
+Follow the [calendar build and publishing instructions](../calendar/README.md#build-and-publish). GitHub Pages publishes the guide with the calendar.
