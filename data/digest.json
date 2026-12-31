@@ -3181,6 +3181,63 @@
         "flt-speedrun": "Entry 94 remains first at 61,481 lines.",
         "packing-11": "Compare the square calculator with Marshall’s regular heptagons."
       }
+    },
+    {
+      "title": "A sharp Fourier bound and two ways to get −2",
+      "date": "2026-12-30",
+      "path": "reports/night-2026-12-30.md",
+      "recommendations": [
+        "llrxFyNHKkw"
+      ],
+      "route": [
+        "llrxFyNHKkw"
+      ],
+      "readings": [
+        "alman-dft",
+        "forest-267",
+        "big-bang-diamonds",
+        "after42-four",
+        "tide-svc",
+        "fermi-orbits",
+        "perovskite-dot",
+        "minimax-bernstein",
+        "tau-depth-one",
+        "powerful-lean",
+        "hadamard-pairs",
+        "patch-conductivity"
+      ],
+      "leads": [
+        "XDi64vQ1tCA"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "baez-replies",
+        "baez-p6"
+      ],
+      "references": [
+        "math-109",
+        "gln-checks",
+        "bsd-full-checks",
+        "rh-proof-atlas",
+        "pythagorean-all",
+        "conway-gln",
+        "twin-e6",
+        "hadamard-7924",
+        "powerful",
+        "beal"
+      ],
+      "notes": {
+        "math-109": "The earlier OpenAI Fourier lower bound is the benchmark on the closed board.",
+        "gln-checks": "Six passes and two runs without a verdict. The operator copy and the source inventory start different clocks.",
+        "bsd-full-checks": "MIT still lists 88 passes.",
+        "rh-proof-atlas": "43 approvals cover 32 distinct targets. One gap remains.",
+        "pythagorean-all": "Leng remains on version 3.",
+        "conway-gln": "Version 1 and repository commit f0801cdc remain current.",
+        "twin-e6": "Still version 1.",
+        "hadamard-7924": "7,924 is four times an odd integer. Farrell explains why a method for multiples of eight cannot cover it.",
+        "powerful": "The new account of the consecutive case is by Xiru An.",
+        "beal": "The statement on three powerful numbers was outside this MIT check."
+      }
     }
   ],
   "items": {
@@ -8433,7 +8490,7 @@
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "The judge accepted 61,481 lines from Andrew Sutherland’s entry 94. Deicyde’s entry 93 holds the separate source-token record of 545,829.",
+      "summary": "Andrew Sutherland’s entry 97 holds the line record at 56,878. On the separate token board, Rudy Alvarez reduced the score to 543,070 and Deicyde’s entry 96 lowered it again to 540,338.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -8463,7 +8520,8 @@
         "December 28 late · Official board for cost record 19, down 0.87% from entry 85. The leaderboard credits GPT-6.3 Astra and Claude Opus 5.6. No local kernel run.",
         "December 29 evening · Entry 90 saves 2,819 tokens versus the preceding submission. The baseline for line counts also changed. Confirmed against the public board and pull requests.",
         "December 29 night · Read the official judged values. Entries 91 and 92 are dated December 30 UTC, still December 29 in New York. Entry 90 retains the 548,998-token record.",
-        "December 30 morning · Verified the merged changes and the judge’s new record on 108, reducing line count by 7,888. The main scoreboard still displayed the previous line count when first checked."
+        "December 30 morning · Verified the merged changes and the judge’s new record on 108, reducing line count by 7,888. The main scoreboard still displayed the previous line count when first checked.",
+        "December 30 night · Read the verdicts for entries 95, 96 and 97. The first two token improvements predate the evening report. Entry 97 cut 4,603 lines under the judge’s formatting rules at 6:41 p.m. New York time. Recalculated the 7.49% saving."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -8536,7 +8594,10 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/105",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/107",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/108",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/108#issuecomment-8225812758"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/108#issuecomment-8225812758",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/109#issuecomment-8234092121",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/110#issuecomment-8236721454",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/111#issuecomment-8238303581"
       ]
     },
     "eto-bsd": {
@@ -14737,7 +14798,7 @@
         "ai-research"
       ],
       "format": "Discussion · December 29",
-      "summary": "Baez links two videos on the anonymous Langlands work and later considers what readers could gain from different approaches to the Riemann hypothesis.",
+      "summary": "Baez discusses the anonymous Langlands claim and the Riemann hypothesis. His latest video recommendation uses an elliptic curve and a garden shed to explain what a formal check can establish.",
       "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228554",
       "published": "2026-12-30",
       "dateLabel": "Comment (UTC)",
@@ -14746,7 +14807,8 @@
         "December 29 night · Read three further replies by Baez, the latest at 6:57 p.m. Eastern. A later comment questioning his criteria came from a reader.",
         "December 30 morning · Read his 10:38 a.m. New York reply to a reader on the first proposal. He also discussed compressibility on problem 5 and revised problem 6.",
         "December 30 afternoon · Matched both embedded video IDs to his 12:07 p.m. Eastern comment. MIT’s log begins about 27 hours before GitHub records the repository’s creation.",
-        "December 30 evening · Baez hopes different approaches to the Riemann hypothesis will shed light on one another. He also responded to a suggestion about finite projective planes."
+        "December 30 evening · Baez hopes different approaches to the Riemann hypothesis will shed light on one another. He also responded to a suggestion about finite projective planes.",
+        "December 30 night · At 6:40 p.m. Eastern, Baez linked Adem B10 on what the definitions in a checked argument can mean. Compared the video’s 28½ hours with MIT’s operator and build logs."
       ],
       "tags": [
         "Langlands",
@@ -14775,7 +14837,9 @@
         "https://www.youtube.com/watch?v=wppnMmDReNc",
         "https://www.youtube.com/watch?v=V0d_8sPp4ZA",
         "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228594",
-        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228592"
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228592",
+        "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228600",
+        "https://www.youtube.com/watch?v=llrxFyNHKkw"
       ]
     },
     "baez-p0": {
@@ -15401,7 +15465,8 @@
       "published": "2026-12-30",
       "dateLabel": "Published (UTC)",
       "evidence": [
-        "Read the revised post. Baez restricts attention to closed, oriented, simply connected smooth four-manifolds. His first question includes the 11/8 conjecture."
+        "Read the revised post. Baez restricts attention to closed, oriented, simply connected smooth four-manifolds. His first question includes the 11/8 conjecture.",
+        "December 30 night · At 6:43 p.m. Eastern, Baez said he had considered the reader’s guess for number seven and chosen something more ambitious. The seventh proposal was still unpublished."
       ],
       "tags": [
         "post-millennium",
@@ -15411,7 +15476,8 @@
       ],
       "related": [
         "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/#comment-228578",
-        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+        "https://johncarlosbaez.wordpress.com/2026/12/30/post-millennium-problem-6/#comment-228601"
       ]
     },
     "triangle-17": {
@@ -16040,6 +16106,377 @@
       "related": [
         "https://hexagonmath.org/pdf/2612.12663v1",
         "https://github.com/twinheterodox/number-fields-and-arithmetic-geometry/tree/main/e6-reciprocity"
+      ]
+    },
+    "alman-dft": {
+      "title": "An exact Fourier transform reaches the lower bound",
+      "creator": "Josh Alman · Columbia University",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Contest result and preprint · December 31 UTC",
+      "summary": "The exact Fourier race closed at O(n√log n) for every positive length. Four hours after Kartal’s entry, Alman removed the last growing factor. His paper covers linear circuits on all finite abelian groups.",
+      "url": "https://hexagonmath.org/2612.12732v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Rebuilt both target statements, matched the challenge and archive hashes and checked all 92 listed files per entry, including Lean and nanoda acceptance logs. No local kernel replay. The arithmetic model allows unrestricted exact coefficients. Floating-point speed and stability are separate questions."
+      ],
+      "tags": [
+        "Researcher evaluations",
+        "Big O Speedrun",
+        "FFT",
+        "DFT",
+        "Walsh–Hadamard",
+        "ChatGPT 6.3 Astra",
+        "Halit Ziya Kartal",
+        "linear circuits"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12732v1",
+        "https://bigospeedrun.com/exact-dft",
+        "https://bigospeedrun.com/receipts/direct-pr-454-52873279155-1-final",
+        "https://bigospeedrun.com/receipts/direct-pr-453-52831822433-1-final",
+        "https://github.com/bigospeedrun/verifier/blob/76cb19c486ebc5dcc5cb2686f52b2cd33b1ff16d/submissions/dft/jalman-sharp/Submission.lean#L26-L29",
+        "https://github.com/openai/math/blob/92b516ef8e2abf66c3db7aa31438d3010bc7956f/lean/OAI/LinearAlgebra/FiniteFourier/Main.lean#L17",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/dft_receipts.py"
+      ]
+    },
+    "forest-267": {
+      "title": "A planar graph where any 134 of 267 vertices force a cycle",
+      "creator": "Adam Taheri with Codex",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint · December 31 UTC",
+      "summary": "Keep every edge joining selected vertices. You can keep 133 vertices without a cycle, even though the graph stays connected after any four vertex deletions. This answers the stronger question left in August.",
+      "url": "https://hexagonmath.org/2612.12782v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Reconstructed all 795 edges and the 133-vertex witness. Checked planarity, five disjoint paths from each of five roots to every other vertex, and the upper bound using 84 rim patterns. All 12,172 acyclic pairs with both poles chosen connect those poles. Separate calculation without a Lean replay."
+      ],
+      "tags": [
+        "Albertson–Berman",
+        "induced forest",
+        "planarity",
+        "five-connected",
+        "triangulation",
+        "Problem 5.2"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12782v1",
+        "https://arxiv.org/pdf/2608.23260v1#page=9",
+        "https://github.com/adamtaheri/math/tree/6787c151da8f5b2b543b501e53021c968896bcb7/five-connected-induced-forests/verification",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/forest267.py"
+      ]
+    },
+    "big-bang-diamonds": {
+      "title": "Can spacetime continue through a power-law Big Bang?",
+      "creator": "Sai Vemprala",
+      "categories": [
+        "physics",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint · December 31 UTC",
+      "summary": "An argument comparing shrinking causal diamonds rules out a continuous extension into the past for a class of ideal FLRW cosmologies, if the proof holds.",
+      "url": "https://hexagonmath.org/2612.12810v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Reran both accompanying programs. All eight rows of Table 1 matched, including lower bounds 1.250458 for radiation and 1.236061 for dust relative to flat space. Checked the separate null limits 9/7 and 15/11. The general argument awaits human expert review."
+      ],
+      "tags": [
+        "Big Bang",
+        "cosmology",
+        "general relativity",
+        "FLRW",
+        "causal diamonds",
+        "continuous extension",
+        "radiation",
+        "dust"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12810v1",
+        "https://hexagonmath.org/src/2612.12810v1/files",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/night_numbers.py"
+      ]
+    },
+    "after42-four": {
+      "title": "Which four questions would two models choose?",
+      "creator": "Chris Ozols",
+      "categories": [
+        "ai-research",
+        "ai-society",
+        "mathematics"
+      ],
+      "format": "Preprint · December 31 UTC",
+      "summary": "Two models separately rated 37 After42 questions. Ozols ranked by the lower estimate and took the top four. One asks how often a scheduler must compare jobs of unknown length.",
+      "url": "https://hexagonmath.org/2612.12700v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked the 37 cards and the four open labels, the selection rule and the Lean scheduling statement. The paper gives 5,298n/ε² comparisons. The formal proof uses 20,000n/ε². The statistics answer covers an existence question. No general success rate or independent Lean replay."
+      ],
+      "tags": [
+        "Researcher evaluations",
+        "After42",
+        "GPT-6.3 Astra",
+        "Claude Opus 5.6",
+        "scheduling",
+        "moving bottleneck",
+        "percolation",
+        "trusted scores"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12700v1",
+        "https://after42.org/questions.html",
+        "https://after42.org/data/questions_data.js",
+        "https://github.com/cozuya/coldharvest-lean-proofs/blob/46153b5ba668b7b14454063d6905b9893cb83106/NearOptimalComparisons.lean#L2834-L2843"
+      ]
+    },
+    "tide-svc": {
+      "title": "How long before you hear the converted singing voice?",
+      "creator": "Yingzhe Ma and colleagues",
+      "categories": [
+        "ai-music",
+        "ai-research"
+      ],
+      "format": "Preprint · December 29",
+      "summary": "TideSVC uses one model for Mandarin and English singing. On an RTX 4090, computation to the first frame took 10.1 ms. The mean first-frame wait including buffering and setup was 450.3 ms.",
+      "url": "https://arxiv.org/abs/2612.45736",
+      "published": "2026-12-29",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Checked Tables 4 and 5 and the demo layout. The 16-listener study gave the offline version 3.793 for naturalness and the streaming version 3.543. No direct listening or local timing test."
+      ],
+      "tags": [
+        "TideSVC",
+        "singing voice conversion",
+        "latency",
+        "streaming",
+        "pitch",
+        "Mandarin",
+        "English"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.45736v1",
+        "https://ablingss.github.io/TideSvc-Demo/"
+      ]
+    },
+    "fermi-orbits": {
+      "title": "Three missing orbits in a map of 39,966 metals",
+      "creator": "Seojun Kwon and Kamal Choudhary",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint · December 26",
+      "summary": "FermisurfDB gives 123,214 calculated Fermi surfaces by band. The authors report a median frequency error of 5.2% over 43 matched magnetic oscillation orbits.",
+      "url": "https://arxiv.org/abs/2612.45395",
+      "published": "2026-12-26",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Recalculated the 6.62% median absolute relative error of 13 matched compound orbits in Table 1. Three more measured orbits had no calculated counterpart. Checked the code repository. The database app was inaccessible here."
+      ],
+      "tags": [
+        "Fermisurf",
+        "Fermi surface",
+        "density functional theory",
+        "de Haas–van Alphen",
+        "metals",
+        "machine learning",
+        "PtTe₂",
+        "CoSi"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.45395v1",
+        "https://github.com/atomgptlab/fermisurf",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/night_numbers.py"
+      ]
+    },
+    "perovskite-dot": {
+      "title": "Can one quantum dot keep the second photon out?",
+      "creator": "Amir Rahmani, Jakub Sęk, Maciej Dems and Michał Matuszewski",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "semiconductors",
+        "science"
+      ],
+      "format": "Simulation · December 28",
+      "summary": "A simulated CsPbBr₃ dot in a dielectric micropillar gives a zero-delay pair correlation near 0.3 under weak driving. Exciton coherence and drift could limit the effect.",
+      "url": "https://arxiv.org/abs/2612.45523",
+      "published": "2026-12-28",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Read Table 2, Figure 3 and the conclusion. Converted the two wavelengths into a mode spacing of about 132 microelectronvolts, around 6.7 times the lower linewidth. The calculation assumes a 1.2 meV interaction for the correlation plot. No fabricated source or measured photon counts."
+      ],
+      "tags": [
+        "CsPbBr3",
+        "cesium lead bromide",
+        "perovskite",
+        "polariton blockade",
+        "quantum dot",
+        "quantum optics",
+        "micropillar"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.45523v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/night_numbers.py"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "minimax-bernstein": {
+      "title": "How closely can a polynomial trace a V?",
+      "creator": "Eren Ercan",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint · December 31 UTC",
+      "summary": "The best quadratic approximation to |x| on [−1, 1] misses by 1/8. Ercan claims the Varga–Carpenter conjecture on alternating corrections and 370 decimal places of Bernstein’s constant.",
+      "url": "https://hexagonmath.org/2612.12876v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Matched alternating errors for the quadratic and quartic. The first extrapolation gives 0.27731146 against the paper’s limiting 0.28016950. The general proof and 370 digits remain unchecked here."
+      ],
+      "tags": [
+        "Bernstein constant",
+        "Varga–Carpenter",
+        "minimax approximation",
+        "Richardson extrapolation",
+        "absolute value",
+        "Codex"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12876v1",
+        "https://hexagonmath.org/pdf/2612.12876v1#page=27",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/night_numbers.py"
+      ]
+    },
+    "tau-depth-one": {
+      "title": "A single equation with addition and divisor counts",
+      "creator": "David R. Jones",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint · December 31 UTC",
+      "summary": "A proposed undecidability result uses only addition, natural constants and nonnested divisor counts. A first observation is that positive squares have an odd number of divisors.",
+      "url": "https://hexagonmath.org/2612.12819v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Checked the convention τ(0) = 0 and the formalization notes. The Green–Tao hypothesis applies to a separate result involving the sum of divisors and the totient. Read CheckAxioms.lean without running Lean."
+      ],
+      "tags": [
+        "undecidability",
+        "divisor count",
+        "τ",
+        "computably enumerable",
+        "Claude",
+        "Codex",
+        "Lean"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12819v1",
+        "https://github.com/davidrjones77/tau-depth-one-undecidable/blob/v1.0/CheckAxioms.lean"
+      ]
+    },
+    "powerful-lean": {
+      "title": "Three consecutive powerful numbers get a separate Lean check",
+      "creator": "Xiru An with Codex",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint · December 31 UTC",
+      "summary": "A new account of the formalization excluding three consecutive powerful numbers. Two can be neighbours, as 8 and 9 show. The December 16 rebuild came from the submitting project.",
+      "url": "https://hexagonmath.org/2612.12791v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Compared the pinned theorem, the independently written predicate in the same project, and its statement and axiom logs. This claim falls outside MIT’s Beal check. No independent rebuild here."
+      ],
+      "tags": [
+        "Erdős–Mollin–Walsh",
+        "Erdős 364",
+        "powerful numbers",
+        "OpenAI",
+        "formal verification",
+        "Lean"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12791v1",
+        "https://github.com/dawncx0825/JSP-000300-Lean/blob/d1344db5b7ea267daa381975388b9969ba17aa5e/relative/Solution.lean",
+        "https://github.com/dawncx0825/JSP-000300-Lean/blob/d1344db5b7ea267daa381975388b9969ba17aa5e/tests/Statement.lean",
+        "https://github.com/dawncx0825/JSP-000300-Lean/tree/8909a710da802aa70ac41721fdd973920f645469/verification"
+      ]
+    },
+    "hadamard-pairs": {
+      "title": "Why the method for multiples of eight skips 7,924",
+      "creator": "Patrick Farrell",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Survey v3 · December 30",
+      "summary": "Pair columns of signs, then take half their sum and half their difference. With width two, this last step can always be reversed. The intermediate construction already contains the desired Hadamard matrix.",
+      "url": "https://hexagonmath.org/2612.12670v3",
+      "published": "2026-12-30",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read version 3 and the companion construction. Checked all four pairs of signs and 7,924 = 4 × 1,981. A result for almost all multiples of eight leaves possible exceptions and says nothing about four times an odd number."
+      ],
+      "tags": [
+        "Hadamard matrices",
+        "weighing matrices",
+        "packet construction",
+        "Young",
+        "Kolpakov",
+        "7924"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12670v3",
+        "https://hexagonmath.org/2612.12647v2",
+        "https://hexagonmath.org/2612.10589v1"
+      ]
+    },
+    "patch-conductivity": {
+      "title": "How much can you learn through one small patch?",
+      "creator": "Bastian Harrach",
+      "categories": [
+        "mathematics",
+        "science",
+        "physics",
+        "ai-research"
+      ],
+      "format": "Preprint · December 31 UTC",
+      "summary": "Apply currents and measure voltages on the same arbitrarily small open boundary patch. The paper claims complete local data determine a Lipschitz conductivity throughout a bounded Lipschitz domain in dimension two or higher.",
+      "url": "https://hexagonmath.org/2612.12727v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Read the assumptions and main statements. Uniqueness with ideal data leaves practical stability and finite sampling open. The author credits Codex and Claude with proof development and checking."
+      ],
+      "tags": [
+        "Calderón problem",
+        "conductivity",
+        "inverse problems",
+        "impedance tomography",
+        "partial boundary data"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12727v1"
       ]
     }
   },

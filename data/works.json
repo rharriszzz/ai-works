@@ -17814,5 +17814,134 @@
       }
     ],
     "feedback_key": "AGUNt9GJRos"
+  },
+  {
+    "youtube_id": "llrxFyNHKkw",
+    "url": "https://www.youtube.com/watch?v=llrxFyNHKkw",
+    "title": "An Unsigned Riemann Proof Is Passing MIT's Checks. Is It Real?",
+    "short_title": "Two ways to get −2 and the question a proof checker leaves open",
+    "creator": "Adem B10",
+    "channel_url": "https://www.youtube.com/channel/UCfkLto1yEQsM1Vk43ypbu5A",
+    "published_utc": "2026-12-30",
+    "duration_seconds": 599,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 6195,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Mathematical explainer",
+    "musical_genre": null,
+    "themes": [
+      "Langlands",
+      "Grand Riemann hypothesis",
+      "John Baez",
+      "elliptic curve 11.a2",
+      "modular form",
+      "Lean",
+      "constantterm"
+    ],
+    "ai_participation": "The anonymous proof’s authorship and the extent of AI involvement remain unconfirmed.",
+    "synopsis": "Nine dots in a seven-by-seven grid and the coefficient of q⁷ give the same answer. A garden shed illustrates how a checked definition could miss its intended meaning.",
+    "why_watch": "Start at 1:18. Try a different prime in the companion calculator, then go to 6:50 for the shed. MIT now reports six passes and two checks without a verdict.",
+    "warning": null,
+    "analyzed": [
+      "Read the description and sampled 81 silent preview frames with gaps. Verified the arithmetic for all 25 primes through 97 and checked the two start times in MIT’s logs. The example illustrates a known case. It cannot validate the wider GLₙ claim."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=llrxFyNHKkw",
+      "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/#comment-228600",
+      "https://www.lmfdb.org/EllipticCurve/Q/11/a/2",
+      "https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/11/2/a/a/",
+      "https://math.mit.edu/~drew/gln/",
+      "https://math.mit.edu/~drew/gln/record/operator/operator-vm-log.txt",
+      "https://math.mit.edu/~drew/gln/record/build-gln3/final/timeline.txt"
+    ],
+    "moments": [
+      {
+        "seconds": 78,
+        "label": "A curve on a grid"
+      },
+      {
+        "seconds": 145,
+        "label": "A second way to get −2"
+      },
+      {
+        "seconds": 410,
+        "label": "The garden shed and the definition of a house"
+      },
+      {
+        "seconds": 475,
+        "label": "Which log starts the clock?"
+      }
+    ],
+    "feedback_key": "llrxFyNHKkw"
+  },
+  {
+    "youtube_id": "XDi64vQ1tCA",
+    "url": "https://www.youtube.com/watch?v=XDi64vQ1tCA",
+    "title": "Two skaters who only meet at midnight | Minuit en Roller",
+    "short_title": "Minuit en Roller · The two hands at midnight",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 40,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 1,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "Animated short",
+    "musical_genre": null,
+    "themes": [
+      "Paris",
+      "roller skating",
+      "clock",
+      "creative coding",
+      "kinetic typography",
+      "French house"
+    ],
+    "ai_participation": "The full video credits code-drawn animation and describes audio alignment. The creator rules out generative imagery. Specific AI contributions to this work remain unconfirmed.",
+    "synopsis": "Two skaters are the hands of a clock. At midnight the gold skater sets off along a Paris boulevard.",
+    "why_watch": "Watch the moon turn into a title at about eight seconds. Compare the space around the lone skater with the reunion at 2:45 in the December 5 full version.",
+    "warning": "The creator describes a bright flash at about 2:03 in the linked full version.",
+    "analyzed": [
+      "Read both descriptions and sampled silent preview frames across the short and the last stretch of the full video. The short appeared at 10 p.m. New York time on December 30."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=XDi64vQ1tCA",
+      "https://www.youtube.com/watch?v=92ZF47k3jdo&t=165s"
+    ],
+    "moments": [
+      {
+        "seconds": 7,
+        "label": "The clock reaches midnight"
+      },
+      {
+        "seconds": 31,
+        "label": "Rings of light on the boulevard"
+      }
+    ],
+    "feedback_key": "XDi64vQ1tCA"
   }
 ]

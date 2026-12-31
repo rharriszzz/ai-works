@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 30 night · A sharp Fourier bound and two ways to get −2](reports/night-2026-12-30.md)** · [Count both ways](https://rharriszzz.github.io/ai-works/curve/) · [Check the Fourier records](tools/dft_receipts.py) · [Rebuild the graph](tools/forest267.py)
+
 **[December 30 evening · The Riemann proof map and the price of one more cut](reports/evening-2026-12-30.md)** · [Check the imports](tools/gln_imports.py) · [Count the splits](tools/necklace.py) · [Segura a pose in 1:12](https://www.youtube.com/watch?v=AGUNt9GJRos)
 
 **[December 30 afternoon · What the Langlands files say and how to pack eleven squares](reports/afternoon-2026-12-30.md)** · [Pack squares](https://rharriszzz.github.io/ai-works/packing/) · [Check the layouts](tools/test_packing.js)

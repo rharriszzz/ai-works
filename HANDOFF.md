@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 30 night · A sharp Fourier bound and two ways to get −2](reports/night-2026-12-30.md)** · [Count both ways](https://rharriszzz.github.io/ai-works/curve/) · [Check the Fourier records](tools/dft_receipts.py) · [Rebuild the graph](tools/forest267.py)
+
 **[December 30 evening · The Riemann proof map and the price of one more cut](reports/evening-2026-12-30.md)** · [Check the imports](tools/gln_imports.py) · [Count the splits](tools/necklace.py) · [Segura a pose in 1:12](https://www.youtube.com/watch?v=AGUNt9GJRos)
 
 **[December 30 afternoon · What the Langlands files say and how to pack eleven squares](reports/afternoon-2026-12-30.md)** · [Pack squares](https://rharriszzz.github.io/ai-works/packing/) · [Check the layouts](tools/test_packing.js)
@@ -126,7 +128,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 852 entries on 57 documented days through December 30. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 873 entries on 57 documented days through December 30. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Richard prefers one calendar. Keep both report and publication dates in the details for provenance. Check the latest main branch for changes since the hosted snapshot. Consult the Markdown reports even if the site is inaccessible.
 
 The December 16 essay was a single close reading. Distinguish LateHolocene’s Keats adaptation from Nick Johnson’s surgical drama. The three aging videos are linked in order under Reports. Only Part III received a full listen. The next comparison worth checking is who controls the retelling of the dance in Part II.
 
@@ -215,6 +217,12 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 30 night edition
+
+[The night report](reports/night-2026-12-30.md) compares exact Fourier entries 453 and 454. Watch for Alman’s promised exposition, independent checks of the lower bound and evidence about coefficient sizes. The cyclic contest and the circuit result for all finite abelian groups have different scopes. Check for a human assessment of Taheri’s graph, the FLRW argument and the four After42 answers. Track Baez’s seventh post, the two con-ron verdicts and Fermat entries after 97. Use December 31 in New York for the next Liu visit.
+
+Run `python3 tools/dft_receipts.py` for the two online archives, `python3 tools/forest267.py` for the independent graph calculation, `python3 tools/night_numbers.py` for the short numerical checks and `node tools/test_curve.js` for the [curve experiment](https://rharriszzz.github.io/ai-works/curve/). The videos were checked visually. The full version of Minuit en Roller has a reported flash around 2:03.
 
 ## Follow up after the December 30 evening edition
 

@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two ways to get −2 · Research calendar</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#16373a;--green:#07695e;--sand:#f6f3eb;--rule:#c2d1c9;--gold:#ab550d;--paper:#fffefa}
+body{margin:0 auto;max-width:1050px;padding:24px clamp(14px,4vw,40px) 36px;font:1rem/1.5 system-ui,sans-serif;background:var(--sand);color:var(--ink);font-variant-numeric:tabular-nums}
+nav,footer,.row,.inputs,.result{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+a{color:var(--green);text-underline-offset:3px}a:hover{color:var(--gold)}
+nav,footer,.small{font-size:.93rem}
+h1,h2,.formula,.number{font-family:Georgia,"Times New Roman",serif;font-weight:normal}
+h1{font-size:clamp(2.45rem,6vw,4rem);letter-spacing:-.042em;line-height:1.03;margin:27px 0 12px}
+p{margin:8px 0 14px}.lead{max-width:72ch;margin-bottom:19px;font-size:1.08rem}
+h2{font-size:clamp(1.55rem,3.5vw,1.92rem);line-height:1.15;margin:2px 0 8px;letter-spacing:-.02em}
+button,select{font:600 1rem system-ui;cursor:pointer;color:var(--ink);background:var(--paper);padding:8px 12px;min-height:42px;border:1px solid #89a9a1;border-radius:8px}
+button:hover,select:hover{background:#e3f3eb}button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid #dc7614;outline-offset:3px}
+.inputs{gap:6px}.inputs label{font-weight:600;margin-right:3px}
+#summary{font-weight:620}#summary b{color:#fbe39e}
+.result{color:white;background:var(--ink);padding:12px 17px;border-radius:14px 14px 0 0}
+.spread{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);background:var(--paper);border:1px solid var(--rule);border-radius:0 0 14px 14px}
+section{padding:20px clamp(15px,3vw,30px) 22px}
+section+section{border-left:1px solid var(--rule)}
+.kicker{font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--green);font-size:.875rem}
+.number{font-size:2.8rem;color:var(--green);line-height:1.1;margin-left:auto}
+.formula{font-size:clamp(1.02rem,2.3vw,1.28rem);text-align:center;background:#eff5f0;padding:8px 5px;border-radius:6px;margin:12px 0;min-height:48px}
+sup,sub{font-size:.72em;line-height:0}
+svg{display:block;max-width:100%;margin:auto;overflow:visible}
+#grid{width:min(100%,322px);touch-action:manipulation;cursor:crosshair}
+#bars{width:min(100%,372px);margin:12px auto}
+#pick,#progress{border-top:1px solid var(--rule);padding-top:12px;margin-top:12px}
+input[type=range]{display:block;width:100%;margin:0;height:36px;accent-color:var(--green);cursor:ew-resize}
+#detail{margin-bottom:0} #detail strong{color:var(--green)}
+#math{min-height:3em}#caution{color:#7f420c}
+details{margin:18px 0}summary{cursor:pointer;font-weight:650;color:var(--green);padding:6px 0}
+table{border-collapse:collapse;width:100%;margin:12px auto;max-width:650px;text-align:right}
+th,td{padding:6px 4px;border-bottom:1px solid var(--rule)}
+th{font-size:.9rem}tr.current{background:#d4e9df}
+footer{border-top:1px solid var(--rule);padding-top:14px}
+@media(max-width:760px){.spread{grid-template-columns:1fr}section+section{border-left:0;border-top:1px solid var(--rule)}.result{gap:8px}.inputs{width:100%;justify-content:flex-start}.number{font-size:2.35rem}}
+@media(max-width:430px){button,select{padding:7px 8px}.inputs label{margin-right:auto}.result{padding:12px}.row{gap:5px}th,td{font-size:.87rem}nav{gap:4px 12px}}
+</style>
+</head>
+<body>
+<nav><a href="../index.html">Research calendar</a><a href="https://www.youtube.com/watch?v=llrxFyNHKkw&amp;t=78s">Watch Adem B10 at 1:18</a></nav>
+<main>
+<h1>Two ways to get −2</h1>
+<p class="lead">One calculation counts dots on a grid. The other multiplies polynomials. Try a different prime and see how the answers change together.</p>
+<div class="result">
+<div class="inputs"><label for="prime">Prime <i>p</i></label><button id="prev" aria-label="Previous prime">−</button><select id="prime"></select><button id="next" aria-label="Next prime">+</button><button id="reset">Reset</button></div>
+<div id="summary" role="status"></div>
+</div>
+<div class="spread">
+<section aria-labelledby="left">
+<div class="row"><div><div class="kicker">01 &nbsp; Elliptic curve</div><h2 id="left">Count the points</h2></div><span class="number" id="trace"></span></div>
+<div class="formula"><i>y</i>² + <i>y</i> ≡ <i>x</i>³ − <i>x</i>² − 10<i>x</i> − 20</div>
+<p id="count"></p>
+<svg viewBox="0 0 320 310" id="grid" tabindex="0" role="group" aria-label="Grid of remainders. Use the arrow keys to select a pair." aria-describedby="detail"></svg>
+<div id="pick" class="row"><span class="small">Tap a spot or use arrow keys.</span><button id="hit">Next solution</button></div>
+<p id="detail" role="status"></p>
+</section>
+<section aria-labelledby="right">
+<div class="row"><div><div class="kicker">02 &nbsp; Modular form</div><h2 id="right">Find the coefficient</h2></div><span class="number" id="coefficient"></span></div>
+<div class="formula"><i>q</i> ∏<sub>k ≥ 1</sub> (1 − <i>q</i><sup>k</sup>)² (1 − <i>q</i><sup>11k</sup>)²</div>
+<p id="series"></p>
+<svg viewBox="0 0 350 206" id="bars" role="img"></svg>
+<div id="progress">
+<div class="row"><label for="step">Include factors through <b id="power"></b></label><button id="finish">Finish</button></div>
+<input type="range" min="0" id="step">
+<p id="math" aria-live="polite"></p>
+</div>
+<p class="small">Start with <i>q</i>. At step <i>k</i>, multiply by both squared factors in the product. Drop powers above <i>p</i>. They can never contribute to the term we want.</p>
+</section>
+</div>
+<p id="caution" hidden>At 11, the curve has a singular point. The count includes it. This is the one prime of bad reduction, with split multiplicative reduction and coefficient +1.</p>
+<details>
+<summary id="all"></summary>
+<table><thead><tr><th scope="col">Prime</th><th scope="col">Grid points</th><th scope="col">Difference</th><th scope="col">Coefficient</th></tr></thead><tbody id="rows"></tbody></table>
+</details>
+<h2>Why subtract from the prime?</h2>
+<p>The curve has one more point at infinity. If the grid has nine solutions, the full count is ten. The number to compare at 7 is 7 + 1 − 10. The two extra ones cancel, leaving 7 − 9.</p>
+<p>These are the matching numbers for <a href="https://www.lmfdb.org/EllipticCurve/Q/11/a/2">curve 11.a2</a> and <a href="https://www.lmfdb.org/ModularForm/GL2/Q/holomorphic/11/2/a/a/">form 11.2.a.a</a>. Their agreement is a known case of modularity. A finite table can illustrate it. The much wider claim in the video needs its own proof.</p>
+</main>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/night-2026-12-30.md">Read the December 30 night report</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/test_curve.js">Check the arithmetic</a></footer>
+<script>
+'use strict';
+const primes=Array.from({length:96},(_,i)=>i+2).filter(n=>{
+  for(let d=2;d*d<=n;d++)if(n%d===0)return false;
+  return true;
+});
+const residue=(n,p)=>((n%p)+p)%p;
+const lhs=y=>y*y+y, rhs=x=>x*x*x-x*x-10*x-20;
+function solutions(p){
+  const points=[];
+  for(let x=0;x<p;x++)for(let y=0;y<p;y++){
+    if(residue(lhs(y)-rhs(x),p)===0)points.push([x,y]);
+  }
+  return points;
+}
+function product(p,stop=p-1){
+  const a=Array(p+1).fill(0);
+  a[1]=1;
+  for(let k=1;k<=stop;k++){
+    for(const d of [k,k,11*k,11*k]){
+      for(let j=p;j>=d;j--)a[j]-=a[j-d];
+    }
+  }
+  return a;
+}
+const results=primes.map(p=>({p,points:solutions(p),coeff:product(p)[p]}));
+const $=id=>document.getElementById(id);
+const show=n=>String(n).replace('-','−');
+const q=n=>n===1?'q':'q<sup>'+n+'</sup>';
+let p,x,y,points;
+const unit=266; // Width and height of the square plotting area.
+function centre(v){return (v+.5)*unit/p}
+function drawGrid(){
+  const size=unit/p;
+  const radius=Math.min(11,Math.max(1.65,size*.26));
+  let svg='<rect x="32" y="10" width="266" height="266" rx="4" fill="#f0f4ef"/>';
+  const ticks=p<=11?1:Math.ceil(p/7);
+  for(let i=0;i<p;i+=ticks){
+    const a=32+centre(i),b=276-centre(i);
+    svg+='<path stroke="#d2dfd8" d="M'+a+' 10v266 M32 '+b+'h266"/>'+
+      '<g fill="#466360" font-size="14"><text text-anchor="middle" x="'+a+'" y="295">'+i+'</text><text text-anchor="end" x="24" y="'+(b+5)+'">'+i+'</text></g>';
+  }
+  if(p<=17)for(let i=0;i<p;i++)for(let j=0;j<p;j++){
+    svg+='<circle cx="'+(32+centre(i))+'" cy="'+(276-centre(j))+'" r="2" fill="#92ada5"/>';
+  }
+  for(const [i,j] of points)svg+='<circle cx="'+(32+centre(i))+'" cy="'+(276-centre(j))+'" r="'+radius+'" fill="#07695e"/>';
+  $('grid').innerHTML=svg+'<g font-size="17" font-style="italic" fill="#16373a"><text x="306" y="295">x</text><text x="11" y="11">y</text></g><circle id="ring" r="'+Math.max(5,radius+4)+'" fill="none" stroke="#b55e15" stroke-width="2.5"/>';
+  selectPoint(x,y);
+}
+function selectPoint(a,b){
+  x=residue(a,p);y=residue(b,p);
+  $('ring').setAttribute('cx',32+centre(x));
+  $('ring').setAttribute('cy',276-centre(y));
+  const l=residue(lhs(y),p),r=residue(rhs(x),p);
+  $('detail').innerHTML='<strong>('+x+', '+y+') '+(l===r?'works.':'misses.')+'</strong> Left side '+show(lhs(y))+' ≡ '+l+'. Right side '+show(rhs(x))+' ≡ '+r+' (mod '+p+').';
+}
+function updateSeries(){
+  const k=Number($('step').value),a=product(p,k),done=k===p-1;
+  $('power').textContent='k = '+k;
+  $('finish').disabled=done;
+  $('coefficient').textContent=show(a[p]);
+  const from=Math.max(1,p-6),width=322/(p-from+1);
+  const scale=58/Math.max(1,...a.slice(from).map(Math.abs));
+  let bars='<path stroke="#789b91" d="M10 91H340"/>';
+  const label=[];
+  for(let i=from;i<=p;i++){
+    const mid=14+width*(i-from+.5),v=a[i],h=Math.abs(v)*scale;
+    const color=i===p?'#a95110':'#07695e';
+    bars+='<rect fill="'+color+'" x="'+(mid-14)+'" y="'+(v>0?91-h:91)+'" width="28" height="'+h+'" rx="3"/>'+
+      '<g text-anchor="middle" font-size="16" font-weight="600" fill="'+color+'"><text x="'+mid+'" y="'+(v>=0?83-h:111+h)+'">'+show(v)+'</text>'+
+      '<text x="'+mid+'" y="193">q'+(i===1?'':'<tspan dy="-6" font-size="12">'+i+'</tspan>')+'</text></g>';
+    label.push('power '+i+', coefficient '+v);
+  }
+  $('bars').innerHTML=bars;
+  $('bars').setAttribute('aria-label',label.join('. '));
+  $('series').innerHTML='Read the number multiplying <b>'+q(p)+'</b> in the product. '+(from===1?'The last bar shows that coefficient.':'The chart ends at '+q(p)+' and shows seven powers.');
+  $('math').innerHTML=(done?'All relevant factors included. ':k?'More factors can still change this term. ':'Only the initial q is present. ')+
+    'The coefficient of '+q(p)+' is <b>'+show(a[p])+'</b>.';
+  $('summary').innerHTML=done?(p-points.length===a[p]?'Both give <b>'+show(a[p])+'</b> at '+p:'The values differ'):'Partial product · '+k+' of '+(p-1)+' steps';
+}
+function choose(n){
+  p=n;
+  $('prime').value=p;
+  points=results.find(r=>r.p===p).points;
+  [x,y]=p===7?[5,1]:(points[0]||[0,0]);
+  $('hit').disabled=points.length===0;
+  $('prev').disabled=p===primes[0];
+  $('next').disabled=p===primes.at(-1);
+  $('step').max=p-1;$('step').value=p-1;
+  $('trace').textContent=show(p-points.length);
+  $('count').innerHTML='Of '+(p*p).toLocaleString('en-US')+' pairs, <b>'+points.length+'</b> give equal remainders modulo '+p+'. Count the green dots to get <b style="white-space:nowrap">'+p+' − '+points.length+' = '+show(p-points.length)+'</b>.';
+  $('caution').hidden=p!==11;
+  for(const row of $('rows').children)row.classList.toggle('current',row.dataset.p===String(p));
+  drawGrid();updateSeries();
+}
+$('prime').innerHTML=primes.map(n=>'<option>'+n+'</option>').join('');
+$('prime').onchange=e=>choose(Number(e.target.value));
+$('prev').onclick=()=>choose(primes[primes.indexOf(p)-1]);
+$('next').onclick=()=>choose(primes[primes.indexOf(p)+1]);
+$('reset').onclick=()=>choose(7);
+$('step').oninput=updateSeries;
+$('finish').onclick=()=>{$('step').value=p-1;updateSeries()};
+$('grid').onclick=e=>{
+  const at=new DOMPoint(e.clientX,e.clientY).matrixTransform($('grid').getScreenCTM().inverse());
+  const clamp=v=>Math.max(0,Math.min(p-1,Math.floor(v*p/unit)));
+  selectPoint(clamp(at.x-32),clamp(276-at.y));
+};
+$('grid').onkeydown=e=>{
+  const delta={ArrowUp:[0,1],ArrowDown:[0,-1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];
+  if(delta){e.preventDefault();selectPoint(x+delta[0],y+delta[1])}
+};
+$('hit').onclick=()=>{
+  const i=points.findIndex(([a,b])=>a>x||(a===x&&b>y));
+  selectPoint(...points[Math.max(i,0)]);
+};
+const agree=results.filter(r=>r.p-r.points.length===r.coeff).length;
+$('all').textContent='Compare the finished calculations · '+agree+' of '+results.length+' agree';
+$('rows').innerHTML=results.map(r=>'<tr data-p="'+r.p+'"><th scope="row">'+r.p+'</th><td>'+r.points.length+'</td><td>'+show(r.p-r.points.length)+'</td><td>'+show(r.coeff)+'</td></tr>').join('');
+choose(7);
+</script>
+</body>
+</html>

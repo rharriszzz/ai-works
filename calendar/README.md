@@ -14,6 +14,8 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 ## Coverage through December 30, 2026
 
+**[December 30 night · A sharp Fourier bound and two ways to get −2](../reports/night-2026-12-30.md)** · [Count both ways](https://rharriszzz.github.io/ai-works/curve/) · [Check the Fourier records](../tools/dft_receipts.py) · [Rebuild the graph](../tools/forest267.py)
+
 **[December 30 evening · The Riemann proof map and the price of one more cut](../reports/evening-2026-12-30.md)** · [Check the imports](../tools/gln_imports.py) · [Count the splits](../tools/necklace.py) · [Segura a pose in 1:12](https://www.youtube.com/watch?v=AGUNt9GJRos)
 
 **[December 30 afternoon · What the Langlands files say and how to pack eleven squares](../reports/afternoon-2026-12-30.md)** · [Pack squares](https://rharriszzz.github.io/ai-works/packing/) · [Check the layouts](../tools/test_packing.js)
@@ -138,7 +140,7 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 962 entries include 859 from the documented history, of which 254 are explicit selections, and 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 976 entries include 873 from the documented history, of which 255 are explicit selections, and 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 
@@ -159,12 +161,13 @@ python3 tools/catalog.py render
 python3 tools/build_calendar.py
 python3 -m unittest discover -s tools
 node --check calendar/app.js
+node tools/test_curve.js
 git diff --check
 ```
 
-Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files, the SVG tab icon and the three calendar templates. It copies the standalone pages from `calendar/hold-still/`, `calendar/rectangles/`, `calendar/pawns/`, `calendar/worm/`, `calendar/ant/`, `calendar/hear/`, `calendar/sardines/`, `calendar/hanoi/`, `calendar/drums/`, `calendar/empty/`, `calendar/districts/`, `calendar/bsd/`, `calendar/beeps/`, `calendar/six/`, `calendar/cycles/` and `calendar/signs/` alongside the calendar. The builder also copies the standalone semiconductor guide and dated PDF from `semiconductors/`. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
+Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files, the SVG tab icon and the three calendar templates. The [builder](../tools/build_calendar.py) lists the standalone pages to copy, including [Two ways to get −2](curve/index.html). The builder also copies the standalone semiconductor guide and dated PDF from `semiconductors/`. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
 
-The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar, the essay under `hold-still/` and the interactive pages under `rectangles/`, `pawns/`, `worm/`, `ant/`, `hear/`, `sardines/`, `hanoi/`, `drums/`, `empty/`, `districts/`, `bsd/`, `beeps/`, `six/`, `cycles/` and `signs/`, along with the semiconductor guide. Check the deployment and compare the live file with the local build. The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
+The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar, the essay under `hold-still/`, the interactive pages and the semiconductor guide. Check the deployment and compare the live file with the local build. The repository itself is public, including the reports and their history. Keep reactions and private interests in the ignored local files.
 
 The [owner-only Sites mirror](https://research-calendar-rh26.rharriszzz.chatgpt.site) is a separate snapshot. Use the Sites skill to refresh the same project while preserving its audience. Bookmarks belong to the browser and site origin. They do not transfer between the mirror and GitHub Pages. Research remains on demand.
 
