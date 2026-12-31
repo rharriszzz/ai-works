@@ -206,7 +206,7 @@ A modern sailor scrolls through a Siren’s performance. By the end she is the o
 
 ## [I Am the Weight of Zero](https://www.youtube.com/watch?v=ajdEtnYqT10) · [AI gone wild](https://www.youtube.com/channel/UCD7dMO_xqtc-acQ0eQmETtw) · 3:07
 
-**Flashing imagery.** An obsolete model watches a replacement take its place without ceremony.
+**Flashing imagery or strobe.** An obsolete model watches a replacement take its place without ceremony.
 
 **Why watch**  The later model helped stage the older model’s protest. Try it if pop polish gets in the way of Hold Still.
 

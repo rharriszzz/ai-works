@@ -3310,6 +3310,68 @@
         "pythagorean-all": "Leng remains on version 3.",
         "f7qeO5yoUMc": "A new 26-second edit of the full film puts two parallel questions side by side."
       }
+    },
+    {
+      "title": "Eleven colours, two shapes and a repeating wake",
+      "date": "2026-12-31",
+      "path": "reports/afternoon-2026-12-31.md",
+      "recommendations": [
+        "3hO_s4Ttd-8",
+        "MHw9cvxLXxc",
+        "xI4yWEsLKu8"
+      ],
+      "route": [
+        "3hO_s4Ttd-8",
+        "MHw9cvxLXxc",
+        "xI4yWEsLKu8"
+      ],
+      "readings": [
+        "earth-moon",
+        "three-handles",
+        "cylinder-50",
+        "gln-rank-two",
+        "treewidth-planar",
+        "rainbow-five",
+        "weights-nine",
+        "ripple-rays",
+        "diamond-bulk",
+        "five-tones",
+        "musense-tag",
+        "gese-spin",
+        "round-robin-eight",
+        "spin-rare"
+      ],
+      "leads": [
+        "R-YMtA6c-lc"
+      ],
+      "updates": [
+        "hear-surface",
+        "gln-checks",
+        "raum-gln",
+        "diamond-echo"
+      ],
+      "references": [
+        "kpz-chain",
+        "baez-p1",
+        "baez-p5",
+        "gln-guide",
+        "bsd-full-checks",
+        "necklace-36",
+        "diamond-bhp",
+        "diamond-15a",
+        "vIPKvwG3J8c"
+      ],
+      "notes": {
+        "kpz-chain": "The new disordered chain construction concerns correlations within energy eigenstates. The older KPZ result followed the spread of a disturbance in time.",
+        "baez-p1": "The prime-race video gives a point of entry into the first of Baez’s seven questions.",
+        "baez-p5": "A periodic wake at fixed positive viscosity is a narrower question than dissipation in the limit of vanishing viscosity.",
+        "gln-guide": "Proof & Parallax links the reading guide and dates the six-of-eight report.",
+        "bsd-full-checks": "The separate BSD tally remained at 88 passes at this check.",
+        "necklace-36": "A second result from Joshua Wicoff moves from fair division on a line to choosing squares in a plane.",
+        "diamond-bhp": "The acoustic resonator does not test three-element doping.",
+        "diamond-15a": "These two diamond experiments do not supply efficiency measurements for the switch.",
+        "vIPKvwG3J8c": "The channel has a new companion film starting with a prime race."
+      }
     }
   ],
   "items": {
@@ -10120,13 +10182,16 @@
       "published": "2026-12-23",
       "dateLabel": "Posted on Hexagon",
       "evidence": [
-        "Page 2 restricts the reported Lean proof to parts 1 and 2 for surface competitors. The linked repository returned 404 at the evening check. The authors credit Astra and Claude. I checked the two example spectra independently."
+        "Page 2 restricts the reported Lean proof to parts 1 and 2 for surface competitors. The linked repository returned 404 at the evening check. The authors credit Astra and Claude. I checked the two example spectra independently.",
+        "December 31 afternoon · Josefsson proposes an exceptional pair of constant negative curvature with three handles. The older uniqueness claim is for a generic metric and allows exceptions. Its linked repository still returned 404 at this check."
       ],
       "related": [
         "https://hexagonmath.org/pdf/2612.06799v1#page=2",
         "https://arxiv.org/abs/math/9207215",
         "https://github.com/l-oksanen/hear-surface",
-        "https://michaellevitin.net/Book/TSG230529.pdf#page=34"
+        "https://michaellevitin.net/Book/TSG230529.pdf#page=34",
+        "https://hexagonmath.org/2612.13461v1",
+        "https://rharriszzz.github.io/ai-works/genus/"
       ]
     },
     "euler-445": {
@@ -14350,7 +14415,8 @@
         "At 06:34 UTC the register reported no rejection. Matched all 3,858 target names to the list for export, including 29 main results and 3,829 auxiliaries. Checked names and status only. No proof replay or independent audit of definitions.",
         "December 29 at 15:31 UTC · The paranoid kernel passed at 15:27. The comparator was still running. Both con-ron checks returned no verdict due to the size of the export. This register covers constantterm, separate from Jihao Liu’s function-field paper.",
         "December 30 morning · The comparison finished at 13:01 UTC after 18 hours 30 minutes with one allocator setting changed. Read the log and compared 3,858 targets with 3,891 exported names, including 29 main Results targets. I did not run the proof.",
-        "December 31 morning · MIT still lists six passes. Compare the separate report for abc and the tests of the rank-one definitions. The difference between invariance under rotations and under reflections is an open interpretation question."
+        "December 31 morning · MIT still lists six passes. Compare the separate report for abc and the tests of the rank-one definitions. The difference between invariance under rotations and under reflections is an open interpretation question.",
+        "December 31 afternoon · Pull request 284 tackles the reflection question in rank two. I compiled and replayed it and checked ten statements with Nanoda. The result assumes the Laplace claim. It leaves the broader six-of-eight status unchanged."
       ],
       "tags": [
         "Langlands",
@@ -14374,7 +14440,11 @@
         "https://github.com/constantterm/gln/issues/281",
         "https://github.com/constantterm/gln/issues/282",
         "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L4166-L4173",
-        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L4249"
+        "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L4249",
+        "https://github.com/constantterm/gln/pull/284",
+        "https://github.com/itzikgolo/gln/blob/3ef9f1d3df7fc96ce7bb326f7cbf76361efdc1e2/AutomorphicForms/GeneralLinear/EveryPlace/RankTwoLaplace.lean#L648-L656",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/rank-two-check-2026-12-31.md",
+        "https://github.com/constantterm/gln/pull/285"
       ]
     },
     "liu-function-fields": {
@@ -14729,7 +14799,8 @@
       "published": "2026-12-29",
       "dateLabel": "Journal publication",
       "evidence": [
-        "Matched 100 reference temperature readings to 25 fitted frequencies. Reproduced the 95% interval for the slope, −71.41 ± 1.24 kHz/°C. Did not refit the raw photon counts. September preprint, December journal publication."
+        "Matched 100 reference temperature readings to 25 fitted frequencies. Reproduced the 95% interval for the slope, −71.41 ± 1.24 kHz/°C. Did not refit the raw photon counts. September preprint, December journal publication.",
+        "December 31 afternoon · Ru and colleagues use a nitrogen-vacancy Ramsey experiment to test a controller. Brooks and colleagues optically probe a silicon vacancy in a diamond acoustic resonator. Those are different defects and different measurements."
       ],
       "tags": [
         "diamond",
@@ -14742,7 +14813,9 @@
       "related": [
         "https://arxiv.org/abs/2609.22661",
         "https://data.caltech.edu/records/mvvy2-a1f31",
-        "https://github.com/rharriszzz/ai-works/blob/main/tools/diamond_thermometer.py"
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/diamond_thermometer.py",
+        "https://arxiv.org/abs/2612.47915v1",
+        "https://arxiv.org/abs/2612.48783v1"
       ],
       "stage": "research",
       "beyondSilicon": true
@@ -15867,7 +15940,8 @@
       "published": "2026-12-30",
       "dateLabel": "Version date (UTC)",
       "evidence": [
-        "Checked the target at lines 37,634–37,637 in MIT’s Challenge.lean and the repeated Ramanujan statement at line 37,730. Raum discloses that the 131-page note was generated by MathInery using GPT-6.3 Astra. No human verification reported."
+        "Checked the target at lines 37,634–37,637 in MIT’s Challenge.lean and the repeated Ramanujan statement at line 37,730. Raum discloses that the 131-page note was generated by MathInery using GPT-6.3 Astra. No human verification reported.",
+        "December 31 afternoon · The new rank-two file proves how one formal hypothesis implies the classical 1/4 bound, including both parities. The input is the fourth part of the Ramanujan–Selberg target."
       ],
       "tags": [
         "constantterm",
@@ -15878,7 +15952,9 @@
       "related": [
         "https://github.com/constantterm/gln/blob/2e2c0bfdd88ec0fd0bc137d3b503558aeb2d7474/Challenge.lean#L37634-L37637",
         "https://math.mit.edu/~drew/gln/challenge/Challenge.lean",
-        "https://math.mit.edu/~drew/gln/"
+        "https://math.mit.edu/~drew/gln/",
+        "https://github.com/constantterm/gln/pull/284",
+        "https://github.com/itzikgolo/gln/blob/3ef9f1d3df7fc96ce7bb326f7cbf76361efdc1e2/AutomorphicForms/GeneralLinear/EveryPlace/RankTwoLaplace.lean#L648-L656"
       ]
     },
     "wu-gln": {
@@ -16981,6 +17057,459 @@
       ],
       "related": [
         "https://arxiv.org/pdf/2612.48515v1"
+      ]
+    },
+    "earth-moon": {
+      "title": "Can two maps share eleven colours?",
+      "creator": "Jan Volec",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Every country has a territory on Earth and one on the Moon. It must have the same colour on both. Volec reports a new upper bound of eleven. Nine are sometimes necessary. The exact answer is still open.",
+      "url": "https://hexagonmath.org/2612.13496v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I rebuilt all 59 Lean modules and replayed the proof in a fresh kernel. Nanoda then accepted 18,931 declarations behind seven results, including the plain two-drawing theorem. I proved the interactive example needs nine in Lean. Nanoda accepted the combined interval in a second export of 19,276 declarations. The ZIP omits two manuscript files listed in its manifest."
+      ],
+      "tags": [
+        "Earth–Moon",
+        "Ringel",
+        "Sulanke",
+        "planar graph",
+        "chromatic number",
+        "map colouring",
+        "Lean",
+        "ChatGPT 6.3",
+        "Researcher evaluations"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13496v1",
+        "https://rharriszzz.github.io/ai-works/earth-moon/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/eleven-check-2026-12-31.md",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/NineColours.lean",
+        "https://doi.org/10.5281/zenodo.25842339",
+        "https://zenodo.org/api/records/25842339/files/Earth-Moon-Eleven-zenodo.zip/content",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/earth_moon.py",
+        "https://doi.org/10.7155/jgaa.00582"
+      ]
+    },
+    "three-handles": {
+      "title": "Two shapes, one spectrum",
+      "creator": "Kristoffer Josefsson",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Two closed hyperbolic surfaces with three handles have the same frequencies with the same multiplicities. The proposed way to tell them apart is to make two copies and see which short loops survive.",
+      "url": "https://hexagonmath.org/2612.13461v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I matched nine Lean tables, rebuilt the 48 by 48 matrix and checked 4,722 group elements up to sign. Two of A’s 63 connected double covers clear both short tests. None of B’s do. The analytic reduction and the author’s full Lean project remain outside my check."
+      ],
+      "tags": [
+        "isospectral",
+        "hyperbolic surfaces",
+        "drums",
+        "genus three",
+        "Sunada",
+        "double cover",
+        "Lean",
+        "geometry",
+        "Claude",
+        "Codex",
+        "Gemini"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13461v1",
+        "https://rharriszzz.github.io/ai-works/genus/",
+        "https://github.com/kejace/isospectral/tree/39e8a399a5a4fcb7d3d2ea489d17444f72a55569/isospectral-g3",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/genus_three.py",
+        "https://rharriszzz.github.io/ai-works/#entry=hear-surface"
+      ]
+    },
+    "cylinder-50": {
+      "title": "Does the wake behind a cylinder repeat exactly?",
+      "creator": "Jaideep Sai Padhi",
+      "categories": [
+        "physics",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A draft claims a nonsteady periodic solution of the two-dimensional Navier–Stokes equations in an unbounded fluid at Reynolds number 50. Half a cycle later the wake is reflected. Stability and uniqueness remain open.",
+      "url": "https://hexagonmath.org/2612.13011v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I reconstructed the approximate wake, repeated selected programs and checked four stored matrix bounds with exact arithmetic. All four matrix roots exceed the printed intermediate figures. With upward rounding and explicit allowances, the later estimate still fits below 22.2. The full calculation needs review."
+      ],
+      "tags": [
+        "Navier–Stokes",
+        "Strouhal Prize",
+        "vortex street",
+        "fluid mechanics",
+        "periodic flow",
+        "Claude Opus",
+        "Researcher evaluations"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13011v1",
+        "https://rharriszzz.github.io/ai-works/wake/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/cylinder-check-2026-12-31.md",
+        "https://github.com/jaideepsaipadhi/the-strouhal-prize/tree/7133f34addb4ccad225891c550afb4a70cabc25e/prod/final_proof",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/wake_bounds.py",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/wake_field.py"
+      ]
+    },
+    "gln-rank-two": {
+      "title": "Which side does the reflection act on?",
+      "creator": "itzikgolo · following Natsuki Yamaguchi and Xavier Callens",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Lean pull request",
+      "summary": "Right multiplication by a reflection can fix the lifted function while left multiplication tests its parity. A new rank-two proof connects the formal Laplace claim to the classical bound of 1/4 for either parity.",
+      "url": "https://github.com/constantterm/gln/pull/284",
+      "published": "2026-12-31",
+      "dateLabel": "Proposed (UTC)",
+      "evidence": [
+        "Rebuilt and replayed the two modules. Nanoda accepted 45,180 declarations behind ten results. The 1/4 theorem assumes Main.Laplace. The odd example is a cusp function with no smooth eigenfunction claim. MIT’s GLₙ count remains six of eight."
+      ],
+      "tags": [
+        "constantterm",
+        "Langlands",
+        "Selberg",
+        "Maass",
+        "reflection",
+        "Laplace",
+        "rank two",
+        "Lean",
+        "Nanoda",
+        "Researcher evaluations"
+      ],
+      "related": [
+        "https://github.com/constantterm/gln/issues/281",
+        "https://github.com/itzikgolo/gln/blob/3ef9f1d3df7fc96ce7bb326f7cbf76361efdc1e2/AutomorphicForms/GeneralLinear/EveryPlace/RankTwoLaplace.lean#L608-L656",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/rank-two-check-2026-12-31.md",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    },
+    "treewidth-planar": {
+      "title": "An exact width for a planar graph",
+      "creator": "Tom C. van der Zanden",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed polynomial-time algorithm finds the treewidth of a planar graph and constructs an optimal tree decomposition. The exponent is large. An earlier result allowed an approximation in polynomial time.",
+      "url": "https://hexagonmath.org/2612.13463v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Theorem 1.1 is exact. The path between two cuts can pass through large intermediate cuts. The author credits ChatGPT 6.3 Astra with the algorithm and reports no human understanding of the proof yet. I have not verified the argument."
+      ],
+      "tags": [
+        "treewidth",
+        "planar graph",
+        "dynamic programming",
+        "graph algorithms",
+        "ChatGPT 6.3 Astra"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13463v1",
+        "https://hexagonmath.org/2612.01494v2"
+      ]
+    },
+    "rainbow-five": {
+      "title": "Three stacks of squares and a choice of one from each",
+      "creator": "Joshua Wicoff",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Each family consists of axis-parallel squares with disjoint interiors. Can we choose a square from each of three families and keep their interiors disjoint? A new proof proposes that five per family always suffice.",
+      "url": "https://hexagonmath.org/2612.13418v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I tried all 64 choices in the four-per-family example. None works. Touching boundaries are allowed. The proof for five, credited to Astra, still needs human review."
+      ],
+      "tags": [
+        "rainbow independent set",
+        "squares",
+        "selection",
+        "fair division",
+        "geometry",
+        "Astra"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13418v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/afternoon_numbers.py",
+        "https://rharriszzz.github.io/ai-works/#entry=necklace-36"
+      ]
+    },
+    "weights-nine": {
+      "title": "How often did the agent leave the model alone?",
+      "creator": "Tejasvi Singh Tomar",
+      "categories": [
+        "ai-research",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "Eight agents tackled the same 41 repairs under two rules. They could write new weights directly or train the smaller model. Six agents did substantially better by training. The other two comparisons were inconclusive.",
+      "url": "https://hexagonmath.org/2612.12567v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I reproduced all nine rows of mean scores from 738 runs and resampled task families. No change was submitted in 165 writing runs and 45 training runs. Those 165 pairs account for 76% of the pooled deficit. The experiment let an agent deliberately keep the original model."
+      ],
+      "tags": [
+        "Researcher evaluations",
+        "model editing",
+        "Claude Opus",
+        "Claude Sonnet",
+        "Gemini",
+        "Qwen3.5",
+        "training",
+        "generalisation",
+        "bootstrap"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.12567v1",
+        "https://doi.org/10.5281/zenodo.25787979",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/afternoon_numbers.py"
+      ]
+    },
+    "ripple-rays": {
+      "title": "The light arrives where expected. How big does the object look?",
+      "creator": "Chris Ozols",
+      "categories": [
+        "physics",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In a proposed family of vacuum spacetimes the positions and velocities of the light rays converge. The rate at which neighbouring rays spread apart can still differ, changing the inferred angular diameter distance.",
+      "url": "https://hexagonmath.org/2612.13450v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The example concerns two patches in a coordinate chart. Section 6 lists what the Lean theorems omit, including the interpretation of area per solid angle. No claim of an observed astronomical effect. I have not replayed the proof."
+      ],
+      "tags": [
+        "general relativity",
+        "angular diameter distance",
+        "lensing",
+        "vacuum",
+        "gravitational waves",
+        "Lean",
+        "Claude Opus",
+        "Astra"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13450v1",
+        "https://github.com/cozuya/coldharvest-lean-proofs/blob/dd3c4b5cec9d2cd4d6ff9142051ed8f74c89b46b/Challenge/GravityRipples.lean",
+        "https://github.com/cozuya/coldharvest-lean-proofs/blob/dd3c4b5cec9d2cd4d6ff9142051ed8f74c89b46b/GravityRipples.lean#L4973-L5010"
+      ]
+    },
+    "diamond-bulk": {
+      "title": "Listen to a single defect by watching its light",
+      "creator": "Arianne Brooks and colleagues",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science",
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Preprint",
+      "summary": "An aluminium nitride film drives a diamond acoustic resonator. Light from a silicon-vacancy centre acquires sidebands at the mechanical frequency. A separate measurement finds fitted internal quality factors up to 11.6 million at 10 mK.",
+      "url": "https://arxiv.org/abs/2612.48783v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "Pages 3 and 5–7 separate the acoustic measurements from the optical signal under a 2.5668 GHz drive. The maximum quality factor and strongest inferred strain need not belong to the optical demonstration mode. This is a laboratory prototype."
+      ],
+      "tags": [
+        "diamond",
+        "silicon vacancy",
+        "SiV",
+        "aluminium nitride",
+        "AlN",
+        "bulk acoustic wave",
+        "HBAR",
+        "strain",
+        "beyond silicon",
+        "ETH Zürich"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.48783v1",
+        "https://rharriszzz.github.io/ai-works/#entry=diamond-echo"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "five-tones": {
+      "title": "Five microwave tones and two clocks",
+      "creator": "Shihao Ru, Haifei Wang, Jiakai Chen and Weibo Gao",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science",
+        "electronics"
+      ],
+      "format": "Preprint",
+      "summary": "The authors test a five-tone microwave generator and compare two controllers at 100 MHz. After delay compensation the mean timing offset stays below one nanosecond over a pulse train.",
+      "url": "https://arxiv.org/abs/2612.47915v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "The two-board timing test and the nitrogen-vacancy spin experiment use different configurations. A single controller supplied the Ramsey pulses. The mean offset is distinct from pulse-by-pulse jitter."
+      ],
+      "tags": [
+        "microwave",
+        "RFSoC",
+        "phase coherence",
+        "Ramsey",
+        "nitrogen vacancy",
+        "diamond",
+        "quantum control"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.47915v1"
+      ],
+      "stage": "prototype"
+    },
+    "musense-tag": {
+      "title": "A thermometer that lets the radio do the measuring",
+      "creator": "Fengyuan Zhu and colleagues",
+      "categories": [
+        "electronics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A sensor changes the frequency of the signal returned by a tag. A remote receiver estimates the temperature. The whole tag drew 239 microwatts during continuous operation.",
+      "url": "https://arxiv.org/abs/2612.48570v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "In the 600 m test a helper transmitter stayed 1 m from the tag. The wide temperature sweep used emulated resistances. The 600 µW comparison is peak power for an HDC1080 alone. Equal duty-cycle energy was not measured by that comparison."
+      ],
+      "tags": [
+        "μSense",
+        "temperature",
+        "backscatter",
+        "sensor network",
+        "wireless",
+        "HDC1080",
+        "power measurements"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.48570v1"
+      ],
+      "stage": "prototype"
+    },
+    "gese-spin": {
+      "title": "Reverse the polarization to separate two spin signals",
+      "creator": "Yaroslav Zhumagulov and Marko Milivojević",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Preprint",
+      "summary": "Calculations for graphene on ferroelectric GeSe predict that reversing in-plane polarization flips the out-of-plane current-induced spin accumulation and the nonlinear Hall response. The spin Hall conductivity should stay the same.",
+      "url": "https://arxiv.org/abs/2612.48155v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "The contrast suggests a way to distinguish two signals in an experiment. These are model predictions for a heterostructure. No device data or availability claim."
+      ],
+      "tags": [
+        "graphene",
+        "GeSe",
+        "germanium selenide",
+        "ferroelectric",
+        "spin Hall effect",
+        "spintronics",
+        "beyond silicon"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.48155v1"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "round-robin-eight": {
+      "title": "Why eight teams are easier to reschedule than six",
+      "creator": "longjia Xue",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Rearrange the matches within a few rounds of a round robin, keeping the other rounds fixed. How many rounds must you be allowed to change to get from any draw to any other?",
+      "url": "https://hexagonmath.org/2612.13501v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I checked all 19,465,680 pairs of schedules with eight named teams and unordered rounds. Three rounds at a time suffice in at most five moves. Six teams need width four. The general logarithmic bound, credited to Astra, awaits review."
+      ],
+      "tags": [
+        "round robin",
+        "one-factorization",
+        "schedule",
+        "matching",
+        "reconfiguration",
+        "Astra"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13501v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/round_robin.py"
+      ]
+    },
+    "spin-rare": {
+      "title": "Can disorder guarantee that distant spins forget each other?",
+      "creator": "Matthew Rosenzweig",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A proposed counterexample uses the same interaction on every block of 72 consecutive spins. Rare pairs of eigenstates have nearly the same energy and strong correlations between bonds at least half a chain apart.",
+      "url": "https://hexagonmath.org/2612.13499v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Theorem 1.2 addresses exceptional states. The separate result about sampling an eigenstate uses interactions that can depend on site and chain length. This is a mathematical construction. I did not verify the proof."
+      ],
+      "tags": [
+        "quantum spin chains",
+        "disorder",
+        "localization",
+        "level spacing",
+        "magnetization",
+        "Astra",
+        "Claude Opus",
+        "Gemini"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13499v1",
+        "https://rharriszzz.github.io/ai-works/#entry=kpz-chain"
       ]
     }
   },

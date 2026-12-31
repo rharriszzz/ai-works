@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[December 31 afternoon · Eleven colours, two shapes and a repeating wake](reports/afternoon-2026-12-31.md)** · [Colour both maps](https://rharriszzz.github.io/ai-works/earth-moon/) · [Compare the surfaces](https://rharriszzz.github.io/ai-works/genus/) · [Explore the wake](https://rharriszzz.github.io/ai-works/wake/)
+
 **[December 31 morning · The 35th shift, the 47th cube and Baez’s seventh question](reports/morning-2026-12-31.md)** · [Cover 34 shifts](https://rharriszzz.github.io/ai-works/pinwheel/) · [Cut through a cube](https://rharriszzz.github.io/ai-works/cubes/) · [Check the Big Bang proof](reports/big-bang-check-2026-12-31.md)
 
 **[December 30 night · A sharp Fourier bound and two ways to get −2](reports/night-2026-12-30.md)** · [Count both ways](https://rharriszzz.github.io/ai-works/curve/) · [Check the Fourier records](tools/dft_receipts.py) · [Rebuild the graph](tools/forest267.py)

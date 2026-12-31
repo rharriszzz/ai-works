@@ -99,7 +99,10 @@ def generate(rows):
             ident = w['youtube_id']
             m = w['engagement'][-1]
             nums = [f'{m[k]:,}' if m[k] is not None else '—' for k in ('views','likes','comments')]
-            warning = '**Flashing imagery.** ' if w['warning'] else ''
+            message = (w.get('warning') or '').strip()
+            if message and message[-1] not in '.!?':
+                message += '.'
+            warning = f'**{message}** ' if message else ''
             cols = [label(w), w['published_utc'], *nums, m['as_of_utc'], warning+w['synopsis']+' '+w['why_watch']]
             index[-1] += '\n| ' + ' | '.join(c.replace('|','&#124;') for c in cols) + ' |'
             if group != 'study':

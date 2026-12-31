@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Two shapes, one spectrum · Research calendar</title>
+<meta name="description" content="Try two walks on two hyperbolic surfaces. Explore all 63 ways of connecting two copies of each and see which short loops return.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#102f37;--teal:#07695e;--ivory:#f7f5ed;--rust:#a6351b;--line:#bdcbc6;--soft:#435c61;--gold:#fdd477}
+body{margin:0;background:var(--ivory);font:16px/1.5 system-ui,sans-serif;color:var(--ink)}
+main{max-width:1040px;margin:auto;padding:20px 30px 42px}
+h1,h2,h3,p{margin:0}a{color:var(--teal);text-underline-offset:3px}
+nav,.controls,.pair,.leg,.choices,.coverline,.steps{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+nav,.controls,.coverline{justify-content:space-between}
+nav{border-bottom:1px solid var(--line);padding-bottom:14px;font-size:14px}
+nav a{text-decoration:none;font-weight:650}
+.tag,.label{font:700 12px/1.4 system-ui;text-transform:uppercase;letter-spacing:.1em}
+header{margin:20px 0 16px}
+h1,h2{font:normal clamp(35px,5vw,56px)/1.12 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:29px}header p{max-width:830px;color:var(--soft);margin-top:8px;font-size:17px}
+.controls{margin:13px 0}
+.steps,.choices{gap:6px}
+button,select{color:var(--ink);background:#fffefa;padding:9px 13px;font:650 14px/1.3 system-ui;border:1px solid #8ca3a3;min-height:40px;border-radius:22px;cursor:pointer}
+button[aria-pressed=true],#next{background:var(--ink);border-color:var(--ink);color:white}
+#next{min-width:109px}
+button:hover{box-shadow:inset 0 0 0 2px #629c92}
+:focus-visible{outline:3px solid #a44317;outline-offset:3px}
+.letters{display:flex;align-items:center;gap:3px}
+.letters span{display:inline-block;text-align:center;width:20px;border-radius:4px;color:#50656a;font:bold 19px/1.37 Georgia,serif}
+.letters .done{background:#d0e7df;color:#0e594f}.letters .now{background:var(--gold);color:var(--ink)}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.panel{background:#fffcf6;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.map{background:radial-gradient(ellipse at top,#1d4a53,#0e2a38);color:white;position:relative;overflow:hidden}
+h3{font:normal 23px/1.25 Georgia,serif}
+.map h3{position:absolute;top:13px;left:16px;font-size:19px}
+.map .number{position:absolute;right:14px;top:17px;font-size:13px;color:#fce2ae}
+svg{display:block;width:100%;max-height:325px;margin:auto}
+.readout{font-size:14px;color:#ecf4ee;text-align:center;min-height:33px;padding:0 8px 10px}
+.meta{padding:13px 16px 15px}
+.stat{font-size:16px;font-weight:680;letter-spacing:-.015em}
+.sub{font-size:14px;min-height:43px;color:var(--soft);margin:3px 0 6px}
+.coverline{gap:5px;flex-wrap:nowrap;margin-top:6px}
+.coverline label{font-weight:700}
+select{padding:6px 8px}
+input{accent-color:var(--teal);width:100%;min-width:0}
+.grid{margin-top:10px;display:grid;grid-template-columns:repeat(21,minmax(0,1fr));gap:5px}
+.grid button{border:none;padding:0;margin:0;min-height:12px;aspect-ratio:1;border-radius:50%;width:100%;background:#90aaa9}
+.grid .medium{border-radius:4px;background:#d68240}.grid .clear{transform:scale(.82) rotate(45deg);border-radius:2px;background:#056457}
+.grid [aria-pressed=true]{outline:2px solid var(--ink);outline-offset:2px}
+.leg{font-size:14px;justify-content:center;gap:5px 18px;margin:12px 0}
+.leg span::before{content:"";display:inline-block;width:12px;height:12px;background:#90aaa9;border-radius:50%;margin-right:7px}
+.leg span:nth-child(2)::before{background:#d68240;border-radius:3px}
+.leg span:nth-child(3)::before{background:#056457;transform:rotate(45deg);border-radius:2px}
+#reason{color:var(--soft);margin-bottom:12px;font-size:15px}
+aside{display:flex;gap:15px;align-items:center;justify-content:space-between;padding:13px 16px;background:#e5efe8;border-radius:10px}
+aside p{max-width:690px}
+aside button{flex-shrink:0}
+article{max-width:840px;margin:25px 0 16px}
+article p,details p{margin-top:10px}
+details,footer{padding:14px 0;border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:700}
+footer{font-size:14px}
+code{font-family:monospace;letter-spacing:.04em}
+@media(max-width:740px){
+main{padding:14px 12px 34px}.tag{font-size:10px}nav{font-size:13px}header{margin:16px 0 12px}header p{font-size:16px}
+.pair{gap:8px}.meta{padding:9px}.stat{font-size:14px}.sub{min-height:62px;font-size:13px}
+.coverline{flex-wrap:wrap}.coverline label{font-size:13px}.grid{grid-template-columns:repeat(9,minmax(0,1fr));gap:6px}
+.map h3{font-size:17px;top:7px;left:9px}.map .number{font-size:12px;right:8px;top:10px}
+svg{margin-top:26px}.readout{font-size:13px;min-height:47px}
+.controls{gap:7px}.letters{order:3;justify-content:center;width:100%}
+.choices,.steps{flex:1 0 auto;justify-content:space-between}
+button{padding:8px 11px}aside{flex-wrap:wrap}.leg{justify-content:flex-start}
+}
+@media(max-width:490px){
+.map h3{font-size:15px}.map .number{font-size:11px}.sub{min-height:81px}.coverline label{display:none}
+.grid{gap:5px}.grid button{min-height:9px}.map .number{top:9px}
+.coverline{display:grid;grid-template-columns:1fr;gap:5px}.coverline select{width:100%;font-size:13px;min-height:36px}
+.stat{min-height:44px}.choices,.steps{flex-basis:100%}.choices button,.steps button{flex-grow:1}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html#entry=three-handles">← Research calendar</a><span class="tag">Geometry · 31 Dec 2026</span></nav>
+<header><h1>Two shapes, one spectrum</h1>
+<p>These surfaces each have three handles and the same natural frequencies, including every repetition. How can we tell them apart? Make two copies of each. At a gold seam you cross to the other copy. Can you keep every short loop from closing?</p></header>
+<div class="controls">
+<div class="choices" role="group" aria-label="Choose a walk"><button id="short" aria-pressed="false">Short walk</button><button id="long" aria-pressed="true">Longer walk</button></div>
+<div id="letters" class="letters" aria-label="Sequence of instructions"></div>
+<div class="steps"><button id="reset">Restart</button><button id="next">Next step</button><button id="finish">Finish</button></div>
+</div>
+<p id="reason">Each disc unfolds 12 hyperbolic squares. At <b>x</b> cross a side. At <b>y</b> turn to the next side of the same square. The white ring marks the start. Follow the yellow dot.</p>
+<div class="pair" id="panels"></div>
+<div class="leg"><span>Short loop remains</span><span>Only the longer test closes</span><span>Both tests clear</span></div>
+<aside><p id="note" aria-live="polite"></p><button id="example">Show the other success</button></aside>
+<article>
+<h2>Why the sounds agree</h2>
+<p>Each square has four marked sectors, so there are 48 starting points. Both walking rules return to exactly the same <em>number</em> of starting points on the original surfaces. Eight starts work for the short walk, four for the longer one. Kristoffer Josefsson’s <a href="https://hexagonmath.org/pdf/2612.13461v1#page=6">matrix argument</a> proves this for every possible sequence of turns and crossings. Sunada’s theorem then gives matching frequencies.</p>
+<p>Every surface here has 12 faces, 24 edges and 8 vertices after gluing. That gives Euler characteristic −4, hence three handles. The squares all have angles of 60°. They look smaller near the edge because this is the Poincaré disc.</p>
+<h2 style="margin-top:21px">What the extra copy reveals</h2>
+<p>There are 63 ways to connect two copies over each fixed surface, up to relabelling. Each symbol above is one of those choices. Try the two green diamonds on A. The short and longer walks both end in the other copy whenever they return to their starting sector.</p>
+<p>On B the two walks cannot both be eliminated. The <a href="https://hexagonmath.org/pdf/2612.13461v1#page=10">paper’s proof</a> uses three short loops. The third is the first followed by the second. If the first two each change copies then the third changes twice and closes. This makes B different from A even though you cannot hear the difference.</p>
+</article>
+<details><summary>What do the dots and the lengths measure?</summary>
+<p>Only one of the two copies is drawn. Each outer side is paired with another side. Crossing it can make the dot jump across the picture. The current copy is shown above each map. The dots mark visited sectors. The page chooses a closing start when there is one. The corresponding geodesic need not go through those exact dots.</p>
+<p>Using curvature −1, the short and longer tests have lengths 2 arcosh(√3) ≈ 2.29 and 2 arcosh(4) ≈ 4.13. The aim is to remove all closed geodesics shorter than 2 arcosh(5) ≈ 4.58. Going twice around the first loop always closes, so 4.58 is attainable.</p>
+<p>We first joined the 12 squares along a tree with 11 edges. We tried all 8,192 choices on the remaining 13 seams and kept those that switch copies an even number of times around each vertex. Removing the disconnected choice leaves 63. The numbers refer to this page’s ordering on each surface separately.</p>
+<p>These two walking rules give the same shortest lengths for all 126 covers as an <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/genus_three.py">integer search</a>. The claim that the finite search suffices for all lengths below the threshold uses the reduction in Section 5. That reduction and the full Lean project have not been independently rechecked here.</p>
+</details>
+<footer><a href="https://hexagonmath.org/2612.13461v1">Preprint</a> · <a href="https://github.com/kejace/isospectral/tree/39e8a399a5a4fcb7d3d2ea489d17444f72a55569/isospectral-g3">Author’s Lean files</a> · <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/afternoon-2026-12-31.md">Afternoon report</a></footer>
+</main>
+<script>
+'use strict';
+const tables=[[[1,0,4,6,2,8,3,11,5,14,15,7,18,19,9,10,22,23,12,13,27,29,16,17,31,33,30,20,37,21,26,24,41,25,42,38,43,28,35,46,47,32,34,36,45,44,39,40],[2,3,5,7,6,9,10,12,13,0,16,17,1,20,19,21,4,24,25,26,28,30,31,18,32,34,35,36,8,38,39,40,11,27,23,14,44,41,45,15,46,47,29,37,33,42,22,43]],[[1,0,4,6,2,8,3,11,5,14,15,7,18,19,9,10,22,23,12,13,24,28,16,17,20,31,33,35,21,37,39,25,41,26,36,27,34,29,45,30,46,32,43,42,47,38,40,44],[2,3,5,7,6,9,10,12,13,0,16,17,1,20,19,21,4,24,25,26,27,29,28,18,30,32,34,8,36,38,11,40,23,42,14,37,43,44,15,35,33,46,31,22,39,41,47,45]]];
+const walks=['xyxyxyyy','xyxyyxyyyxyy'];
+function parity(n){let b=0;while(n){b^=1;n&=n-1}return b}
+// For each connected cover, count the original starts that still close.
+function analyse([x,y],root){
+ const faces=[],face=[],vertices=[];
+ for(let i=0;i<48;i++)if(face[i]===undefined){
+   const f=[];let j=i;
+   do{face[j]=faces.length;f.push(j);j=y[j]}while(j!==i);
+   faces.push(f);
+ }
+ const chart=new Map([[face[root],'']]),tree=new Set();
+ for(const [f,word] of chart){
+   faces[f].forEach((i,k)=>{
+     const j=x[i],g=face[j];
+     if(!chart.has(g)){
+       tree.add(Math.min(i,j));
+       chart.set(g,word+'y'.repeat(k)+'x'+'y'.repeat((4-faces[g].indexOf(j))%4));
+     }
+   });
+ }
+ const bits=Array(48).fill(0);
+ let count=0;
+ for(let i=0;i<48;i++)if(i<x[i]&&!tree.has(i))bits[i]=bits[x[i]]=1<<count++;
+ function visit(start,word){
+   let pos=start,mask=0;
+   const trail=[{pos,mask}];
+   for(const c of word){
+     if(c==='x'){mask^=bits[pos];pos=x[pos]}else pos=y[pos];
+     trail.push({pos,mask});
+   }
+   return trail;
+ }
+ for(let i=0;i<48;i++)vertices.push(visit(i,'xy'.repeat(6)).at(-1).mask);
+ const routes=walks.map(word=>x.map((_,i)=>visit(i,word)).filter(v=>v.at(-1).pos===v[0].pos));
+ const covers=[];
+ for(let k=1;k<1<<count;k++)if(vertices.every(v=>!parity(k&v))){
+   const hits=routes.map(group=>group.filter(v=>!parity(v.at(-1).mask&k)).length);
+   covers.push({k,hits,kind:hits[0]?'short':hits[1]?'medium':'clear'});
+ }
+ return {x,y,faces,chart,bits,routes,covers};
+}
+// The square centred at the origin has corners (±s,±s). Its sides are arcs
+// of the circles orthogonal to the boundary. A chart word is a disc isometry.
+function place([a,b],word){
+ for(let i=word.length-1;i>=0;i--){
+   if(word[i]==='y'){[a,b]=[-b,a];continue}
+   const t=1/Math.sqrt(3),den=(1+t*a)**2+(t*b)**2;
+   [a,b]=[-((a+t)*(1+t*a)+t*b*b)/den,-b*(1-t*t)/den];
+ }
+ return [177*a,-177*b];
+}
+function layout(s){
+ const sectors=[],seams=[],spots=[],plates=[];
+ const arc=Math.PI/12;
+ for(const [f,word] of s.chart){
+   const centre=place([0,0],word),border=[];
+   s.faces[f].forEach((id,k)=>{
+     const turn=word+'y'.repeat(k);
+     const side=Array.from({length:17},(_,i)=>{
+        const a=arc*(1-i/8);
+        return place([-Math.sqrt(3)+Math.SQRT2*Math.cos(a),Math.SQRT2*Math.sin(a)],turn);
+     });
+     border.push(...side);
+     const p=place([-.216,0],turn);
+     spots[id]=p;
+     sectors.push('<path d="M'+centre+' L'+side.join(' L')+' Z" fill="'+((f+k)%2?'#39777d':'#2e656e')+'" stroke="#95c4bc" stroke-width=".55"/>');
+     if(s.bits[id])seams.push({id,path:'M'+side.join(' L')});
+   });
+   plates.push('<path d="M'+border.join(' L')+' Z" stroke="#c3ddd6" stroke-width="1.1" fill="none"/>');
+ }
+ return {spots,seams,polygons:sectors.join('')+plates.join('')};
+}
+const surfaces=[analyse(tables[0],0),analyse(tables[1],22)];
+// DOM
+const $=id=>document.getElementById(id);
+let test=1,step=walks[test].length;
+const positions=[13,41];
+function makePanel(s,k){
+ const l=k?'B':'A';
+ s.map=layout(s);
+ const p=document.createElement('section');p.className='panel';
+ p.innerHTML='<div class="map"><h3>Surface '+l+'</h3><span class="number"></span><svg viewBox="-182 -182 364 364" role="img" aria-label="Twelve hyperbolic squares and the visited sectors on surface '+l+'"></svg><p class="readout"></p></div>'+
+  '<div class="meta"><div class="stat"></div><div class="sub"></div><div class="coverline"><label for="pick'+k+'">Double cover</label><select id="pick'+k+'" aria-label="Choose a double cover on '+l+'"></select></div><div class="grid" aria-label="Outcomes on '+l+'"></div></div>';
+ s.panel=p;$('panels').append(p);
+ const select=p.querySelector('select'),grid=p.querySelector('.grid');
+ select.onchange=()=>{positions[k]=+select.value;render()};
+ s.covers.forEach(({kind},n)=>{
+   const opt=new Option('No. '+(n+1)+' of 63',n+1);select.add(opt);
+   const b=document.createElement('button');b.className=kind;b.tabIndex=-1;
+   b.title=l+' · '+(n+1)+' · '+({short:'Short loop',medium:'Longer loop',clear:'Both tests clear'})[kind];
+   b.setAttribute('aria-label',b.title);
+   b.onclick=()=>{positions[k]=n+1;render()};grid.append(b);
+ });
+}
+function render(){
+ const word=walks[test];
+ $('letters').innerHTML=[...word].map((c,j)=>'<span class="'+(j<step?'done':j===step?'now':'')+'">'+c+'</span>').join('');
+ $('short').setAttribute('aria-pressed',test===0);$('long').setAttribute('aria-pressed',test===1);
+ $('next').textContent=step<word.length?'Next · '+word[step]:'Walk again';
+ let states=[];
+ surfaces.forEach((s,k)=>{
+   const cover=s.covers[positions[k]-1];
+   const routes=s.routes[test],trail=routes.find(r=>!parity(r.at(-1).mask&cover.k))||routes[0];
+   const start=trail[0].pos,here=trail[step],copy=parity(here.mask&cover.k);
+   const p=s.panel,el=q=>p.querySelector(q);
+   el('select').value=positions[k];states.push(cover.kind);
+   [...p.querySelectorAll('.grid button')].forEach((b,j)=>b.setAttribute('aria-pressed',j+1===positions[k]));
+   el('.number').textContent='Copy '+(1+copy);
+   el('.readout').textContent=step===word.length?(copy?'Other copy · loop broken':'Same copy · loop closed'):'Step '+step+' of '+word.length+' · sector '+here.pos;
+   el('.stat').textContent=({short:'Shortest loop 2.29',medium:'Shortest loop 4.13',clear:'Shortest loop 4.58'})[cover.kind];
+   el('.sub').textContent=cover.hits[0]+' of 8 short starts and '+cover.hits[1]+' of 4 longer starts still close.';
+   const {polygons,seams,spots}=s.map;
+   let drawing='<circle r="176" fill="#0b2431" stroke="#659095"/>'+polygons;
+   for(const {id,path} of seams)if(s.bits[id]&cover.k)drawing+='<path d="'+path+'" stroke="#ffca65" stroke-linecap="round" stroke-width="3.8" fill="none"/>';
+   const dot=(i,r,fill,stroke,sw)=>'<circle cx="'+spots[i][0]+'" cy="'+spots[i][1]+'" r="'+r+'" fill="'+fill+'" stroke="'+stroke+'" stroke-width="'+sw+'"/>';
+   for(const point of trail.slice(0,step))drawing+=dot(point.pos,2.8,'#deeeeb','#153541',.6);
+   drawing+=dot(start,9,'none','white',2.1)+dot(here.pos,5.7,'#ffc450','#142d37',1.5);
+   el('svg').innerHTML=drawing;
+ });
+ $('note').textContent=(states[0]==='clear'?'A clears both tests. ':'A still has a short loop. ')+(states[1]==='short'?'B has a loop of length 2.29.':'B escapes the first test, but fails the second.')+' Two of A’s 63 choices reach 4.58. None of B’s do.';
+ $('example').textContent=states[0]==='clear'?'Other success on A':'Find a success on A';
+}
+surfaces.forEach(makePanel);
+$('reset').onclick=()=>{step=0;render()};
+$('finish').onclick=()=>{step=walks[test].length;render()};
+$('next').onclick=()=>{step=step===walks[test].length?0:step+1;render()};
+$('example').onclick=()=>{positions[0]=positions[0]===13?30:13;positions[1]=41;test=1;step=12;render()};
+for(const [k,id] of ['short','long'].entries())$(id).onclick=()=>{test=k;step=walks[test].length;render()};
+render();
+</script>
+</body>
+</html>

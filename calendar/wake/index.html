@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One cycle in a cylinder wake · Research calendar</title>
+<meta name="description" content="Explore a periodic wake at Reynolds number 50. Compare the two halves of a vortex shedding cycle with data from Padhi’s December 31 preprint.">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--paper:#f6f5ed;--ink:#122d3b;--muted:#4f6369;--blue:#005a84;--line:#becbc9;--rust:#a33a1d}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.52 system-ui,sans-serif}
+main{max-width:1080px;margin:auto;padding:22px 32px 54px}
+a{color:var(--blue);text-underline-offset:3px}
+nav,.bar,.caption,.stats,.buttons,.legend,.phase{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px}
+nav,.caption,.bar{justify-content:space-between}
+nav{font-size:14px;padding-bottom:14px;border-bottom:1px solid var(--line)}
+nav a{font-weight:650;text-decoration:none}
+header{margin:24px 0 18px}
+h1,h2,p,figure{margin:0}
+h1,h2{font:normal clamp(35px,5vw,59px)/1.06 Georgia,serif;letter-spacing:-.035em}
+h2{font-size:29px;margin-bottom:9px}
+header p{max-width:780px;color:#435760;margin-top:10px}
+.tag{letter-spacing:.11em;text-transform:uppercase;font-size:12px;font-weight:750}
+canvas{display:block;width:100%;height:auto;aspect-ratio:20/7;background:#f0f3eb;cursor:crosshair}
+.chart{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;isolation:isolate}
+.arrow,.clock{position:absolute;top:4%;border-radius:6px;background:#f5f6eff0;padding:3px 8px;font-size:13px;pointer-events:none}
+.arrow{left:1.5%}.clock{right:1.5%;font-variant-numeric:tabular-nums}
+.mark{position:absolute;pointer-events:none;width:14px;height:14px;transform:translate(-50%,-50%);border:2px solid white;box-shadow:0 0 0 1.5px var(--ink);border-radius:50%}
+[hidden]{display:none!important}
+.caption{color:var(--muted);font-size:14px;padding:8px 0}
+.legend{gap:6px;font-size:13px;color:var(--ink)}
+.legend b{display:block;width:88px;height:9px;background:linear-gradient(90deg,#07396d,#43a6c0,#f1f4ed,#ef9660,#ac2c1a);border-radius:8px}
+#probe{font-variant-numeric:tabular-nums}
+#other{margin-top:5px}
+.bar{margin:6px 0 15px;padding:12px 0 16px;border-block:1px solid var(--line)}
+.buttons{gap:7px}
+button{cursor:pointer;border-radius:22px;background:transparent;color:var(--ink);border:1px solid #92a6a9;padding:10px 14px;font:650 14px/1.2 system-ui;min-height:42px}
+button:hover{background:#e6efed}
+button:disabled{cursor:wait;opacity:.6}
+button[aria-pressed=true],#play{background:var(--ink);color:white;border-color:var(--ink)}
+#play{min-width:89px}
+:focus-visible{outline:3px solid #ad5810;outline-offset:3px}
+.phase{flex:1;min-width:240px;gap:10px;flex-wrap:nowrap;font-size:15px}
+input{accent-color:var(--blue);min-width:0;flex:1;cursor:pointer;height:32px}
+output{width:4ch;font-variant-numeric:tabular-nums}
+#hint{color:var(--muted);font-size:15px}
+.stats{align-items:start;gap:18px;margin:18px 0 23px}
+.stats>div{flex:1;min-width:130px;font-size:14px;color:var(--muted)}
+.stats strong{display:block;font:normal 31px/1.2 Georgia,serif;color:var(--ink);font-variant-numeric:tabular-nums}
+article p{max-width:825px;margin:.6em 0}
+details{border-top:1px solid var(--line);margin-top:18px;padding:14px 0;font-size:16px}
+summary{font-weight:650;cursor:pointer}
+footer{border-top:1px solid var(--line);padding-top:17px;color:var(--muted);font-size:14px}
+@media(max-width:700px){
+ main{padding:14px 14px 34px}body{font-size:16px}nav{font-size:13px}header{margin:18px 0 14px}header p{margin-top:7px}
+ .tag{font-size:10px}.bar{gap:6px}.buttons{width:100%;gap:5px}button,#play{padding:8px 10px;min-width:0;font-size:13px;flex:1 0 auto}
+ .phase{order:-1}.legend{font-size:12px}.stats{gap:12px}.stats>div{min-width:70px;font-size:12px}.stats strong{font-size:24px}
+ .clock,.arrow{top:2%;font-size:11px;padding:1px 4px}.caption{font-size:13px;gap:6px}.mark{width:10px;height:10px}
+}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html#entry=cylinder-50">← Research calendar</a><span class="tag">Fluid mechanics · 31 Dec 2026</span></nav>
+<header><h1>One cycle in a cylinder wake</h1>
+<p>A viscous fluid flows past the dark circle from left to right. Follow a patch of colour downstream. Advance half a cycle and the pattern flips across the centre line, with the colours reversed.</p></header>
+<figure>
+<div class="chart">
+<canvas width="640" height="224" id="flow" aria-label="Vorticity behind a circular cylinder. Red and blue patches alternate above and below the centre line."></canvas>
+<span class="arrow">Flow ⟶</span><span class="clock" id="current">Phase 0°</span><span class="mark" hidden></span>
+</div>
+<div id="other" class="chart" hidden><canvas width="640" height="224" id="twin" aria-label="Same flow half a cycle later. The spin reverses at reflected points."></canvas><span class="arrow">Half a cycle later</span><span id="later" class="clock"></span><span class="mark" hidden></span></div>
+<figcaption class="caption"><div class="legend"><span>Clockwise</span><b></b><span>Counterclockwise</span></div><span id="probe">Loading the calculated field…</span></figcaption>
+</figure>
+<div class="bar">
+<div class="buttons"><button id="play" disabled>▶ Play</button><button id="step" disabled>+½ cycle</button><button id="compare" disabled aria-pressed="false">Compare</button></div>
+<label class="phase" for="phase">Phase <input disabled id="phase" type="range" min="0" max="359" value="0"><output for="phase" id="angle">0°</output></label>
+</div>
+<p id="hint">The colour measures local spin, or vorticity. Choose a point on the chart to sample it. Use Compare to follow the reflected point in the second panel.</p>
+<div class="stats">
+<div><strong>50</strong>Reynolds number</div><div><strong>16.40</strong>time units per cycle</div><div><strong>0.12196</strong>Strouhal number</div>
+</div>
+<article>
+<h2>What would a proof add?</h2>
+<p>A movie can show a wake repeating for a while. Jaideep Sai Padhi’s <a href="https://hexagonmath.org/2612.13011v1">December 31 draft</a> claims that the two-dimensional Navier–Stokes equations have an exactly periodic solution outside a cylinder in an unbounded fluid. A small disturbance could still change the pattern. Stability and uniqueness remain open.</p>
+<p>The proposed proof starts with a calculated flow and bounds the correction needed to reach an exact solution. Its last inequality needs a number below one. The rounded inputs give 4 × 877,000 × 0.000000204 = <b>0.715632</b>. That calculation depends on the estimates earlier in the paper.</p>
+<details><summary>How the picture was made</summary>
+<p>This is the author’s numerical approximation. It represents a model of a viscous fluid with radius and incoming speed both set to one. The plotted window runs from −3 to 29 radii along the flow and 5.6 radii on either side. The animation plays one period in eight seconds.</p>
+<p>I evaluated all 17 time harmonics from the <a href="https://github.com/jaideepsaipadhi/the-strouhal-prize/tree/7133f34addb4ccad225891c550afb4a70cabc25e/prod/final_proof">spline data</a>. Vorticity is minus the Laplacian of the stream function. The browser sums the rounded coefficients, reconstructing the lower half from the symmetry in the model. This display illustrates that symmetry. It cannot independently confirm it.</p>
+<p>Values are in units of incoming speed divided by radius. The colour scale saturates at ±0.6 to show weak vortices downstream. The sample reads the underlying grid even where colour saturates. The smallest harmonics disappear at display precision.</p>
+</details>
+</article>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/afternoon-2026-12-31.md">Afternoon report</a> · <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/cylinder-check-2026-12-31.md">What was checked</a> · <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/wake_field.py">Calculate the field</a></footer>
+</main>
+<script src="field.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {width:w,half:h,scale}=wakeField;
+const n=w*h;
+let coeff=[],sample=null,angle=0,playing=false,comparing=false,frame,started,last;
+const panes=['flow','twin'].map(id=>{
+  const ctx=$(id).getContext('2d',{alpha:false});
+  return {ctx,pixels:ctx.createImageData(w,2*h),mark:$(id).parentElement.querySelector('.mark')};
+});
+function colour(t){
+  const ramp=t<0?[[241,244,237],[67,166,192],[7,57,109]]:[[241,244,237],[239,150,96],[172,44,26]];
+  const strength=Math.min(2,2*Math.asinh(Math.abs(t)*6)/Math.asinh(3.6));
+  const i=Math.min(1,Math.floor(strength)),p=strength-i;
+  return ramp[i].map((a,j)=>Math.round(a*(1-p)+ramp[i+1][j]*p));
+}
+const ramp=Array.from({length:2401},(_,i)=>colour((i-1200)*.0005));
+const upperField=new Float32Array(n),bottom=new Float32Array(n);
+function values(a){
+  upperField.set(coeff[0]);
+  for(let i=0;i<n;i++)bottom[i]=-coeff[0][i];
+  for(let j=1;j<coeff.length;j++){
+    const k=(j+1)>>1,t=k*a*Math.PI/180,c=coeff[j],amp=j%2?Math.cos(t):Math.sin(t);
+    const sign=k%2?1:-1;
+    for(let i=0;i<n;i++){const v=amp*c[i];upperField[i]+=v;bottom[i]+=sign*v}
+  }
+}
+function paint(p,reverse){
+  const bytes=p.pixels.data;
+  for(let j=0;j<2*h;j++){
+    const row=((j<h?h-1-j:j-h)*w),v=(j<h)!==reverse?upperField:bottom;
+    for(let i=0;i<w;i++){
+      const val=v[row+i]*(reverse?-1:1),col=ramp[Math.max(0,Math.min(2400,1200+Math.round(val*2000)))];
+      const k=(j*w+i)*4;
+      bytes[k]=col[0];bytes[k+1]=col[1];bytes[k+2]=col[2];bytes[k+3]=255;
+    }
+  }
+  p.ctx.putImageData(p.pixels,0,0);
+  p.ctx.fillStyle='#122d3b';p.ctx.beginPath();p.ctx.arc(60,h,20.2,0,Math.PI*2);p.ctx.fill();
+  p.ctx.lineWidth=1;p.ctx.strokeStyle='#ffffff';p.ctx.stroke();
+  p.mark.hidden=!sample;
+  if(sample){
+    p.mark.style.left=(sample.x+.5)/w*100+'%';
+    p.mark.style.top=(reverse?2*h-sample.y-.5:sample.y+.5)/(2*h)*100+'%';
+  }
+}
+function show(a){
+  angle=(Math.round(a)%360+360)%360;
+  $('phase').value=angle;
+  $('angle').textContent=angle+'°';$('current').textContent='Phase '+angle+'°';$('later').textContent='Phase '+((angle+180)%360)+'°';
+  values(angle);paint(panes[0],false);if(comparing)paint(panes[1],true);
+  if(sample){
+    const {x,y}=sample,v=y<h?upperField[(h-y-1)*w+x]:bottom[(y-h)*w+x];
+    $('probe').textContent='Vorticity '+v.toFixed(3)+(comparing?'   /   '+(-v).toFixed(3):'')+'   ·   '+((x+.5)/20-3).toFixed(1)+' radii from centre along x';
+  }else $('probe').textContent='Cylinder radius 1  ·  incoming speed 1';
+}
+function tick(time){
+  if(!playing)return;
+  if(time-last>33){show((time-started)*.045);last=time}
+  frame=requestAnimationFrame(tick);
+}
+function stop(){
+  playing=false;cancelAnimationFrame(frame);$('play').textContent='▶ Play';
+}
+$('play').onclick=()=>{
+  if(playing)return stop();
+  playing=true;started=performance.now()-angle/.045;last=0;
+  $('play').textContent='Ⅱ Pause';frame=requestAnimationFrame(tick);
+};
+$('phase').oninput=e=>{stop();show(+e.target.value)};
+$('step').onclick=()=>{stop();show(angle+180)};
+$('compare').onclick=()=>{
+  comparing=!comparing;$('compare').setAttribute('aria-pressed',String(comparing));
+  $('other').hidden=!comparing;show(angle);
+};
+document.addEventListener('visibilitychange',()=>{if(document.hidden)stop()});
+for(const [j,id] of ['flow','twin'].entries())$(id).onclick=e=>{
+  if(!coeff.length)return;
+  const r=$(id).getBoundingClientRect();
+  const x=Math.min(w-1,Math.max(0,Math.floor((e.clientX-r.left)/r.width*w)));
+  const b=Math.min(2*h-1,Math.max(0,Math.floor((e.clientY-r.top)/r.height*2*h)));
+  const y=j?2*h-1-b:b;
+  sample=(x-59.5)**2+(y-h+.5)**2<400?null:{x,y};
+  show(angle);
+};
+async function ready(){
+  const packed=Uint8Array.from(atob(wakeField.data),c=>c.charCodeAt(0));
+  const packedStream=new Blob([packed]).stream().pipeThrough(new DecompressionStream('deflate'));
+  const raw=new DataView(await new Response(packedStream).arrayBuffer());
+  if(raw.byteLength!==n*35*2)throw Error('incomplete field');
+  for(let k=0;k<35;k++)coeff.push(Float32Array.from({length:n},(_,i)=>raw.getInt16(2*(k*n+i),true)/scale));
+  while(coeff.length>1&&!coeff.at(-1).some(x=>x))coeff.pop();
+  for(const id of ['play','step','compare','phase'])$(id).disabled=false;
+  show(0);
+}
+ready().catch(()=>{$('probe').textContent='Field unavailable. Reload with a current browser.'});
+</script>
+</body>
+</html>

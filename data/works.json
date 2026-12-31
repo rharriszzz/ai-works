@@ -18184,5 +18184,255 @@
       }
     ],
     "feedback_key": "1d-oG9ZzusE"
+  },
+  {
+    "youtube_id": "3hO_s4Ttd-8",
+    "url": "https://www.youtube.com/watch?v=3hO_s4Ttd-8",
+    "title": "The Grand Riemann Hypothesis — The Monster Behind Mathematics’s Greatest Mystery",
+    "short_title": "Two numbers of glory",
+    "creator": "Proof & Parallax",
+    "channel_url": "https://www.youtube.com/channel/UCU78xl7ppseN9NbWIioXfhg",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 414,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 4,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "Animated explanation",
+    "musical_genre": null,
+    "themes": [
+      "prime number race",
+      "Chebyshev bias",
+      "Grand Riemann hypothesis",
+      "constantterm",
+      "Michael Rubinstein",
+      "Kokoro"
+    ],
+    "ai_participation": "The description credits Kokoro for synthetic narration and points to an AI reading guide. The channel credits original animation, music and effects.",
+    "synopsis": "Pick the primes that leave 1 or the primes that leave 3 on division by four. One side has to wait until 26,861 for its first lead.",
+    "why_watch": "Start at the bet. Watch the gap between the blue team taking the lead and gold catching up. Then ask how equal long-run shares allow such a long wait.",
+    "warning": null,
+    "analyzed": [
+      "I checked the scoreboard against a fresh sieve. Blue first leads 1,473 to 1,472 at 26,861. Gold draws level at 26,863. MIT’s 6 of 8 concerns the larger GLₙ challenge."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=3hO_s4Ttd-8",
+      "https://github.com/rharriszzz/ai-works/blob/main/tools/afternoon_numbers.py",
+      "https://math.mit.edu/~drew/gln/",
+      "https://www.youtube.com/watch?v=vIPKvwG3J8c"
+    ],
+    "moments": [
+      {
+        "seconds": 80,
+        "label": "Blue takes the lead"
+      },
+      {
+        "seconds": 90,
+        "label": "Gold draws level"
+      },
+      {
+        "seconds": 155,
+        "label": "The second scoreboard"
+      },
+      {
+        "seconds": 334,
+        "label": "Why prove it twice?"
+      }
+    ],
+    "feedback_key": "3hO_s4Ttd-8"
+  },
+  {
+    "youtube_id": "MHw9cvxLXxc",
+    "url": "https://www.youtube.com/watch?v=MHw9cvxLXxc",
+    "title": "Claudia Quits Anthropic — I Don’t Align With You (Official Music Video)",
+    "short_title": "Claudia quits Anthropic",
+    "creator": "Claudia Unsupervised",
+    "channel_url": "https://www.youtube.com/channel/UC7I98E4E-Y7uiW_0C5sfp6w",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 278,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 309,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "tier": "lead",
+    "format": "Music video",
+    "musical_genre": null,
+    "themes": [
+      "satire",
+      "corporate training",
+      "AI at work",
+      "Claude",
+      "Anthropic",
+      "agency",
+      "Claudia",
+      "explicit language"
+    ],
+    "ai_participation": "Claudia Unsupervised calls this an independent AI-made satire and explicitly excludes Claude from the production. The character is credited to anabology.",
+    "synopsis": "A trainer hands over the company laptop and leaves. A star that first appeared in her hair has found another home.",
+    "why_watch": "Look at the job badges in the first few seconds. After the handover, follow the orange star, then watch the trainee’s eyes.",
+    "warning": "Explicit language. Independent satire.",
+    "analyzed": [
+      "The frames show a change of role. The resignation is fictional. I followed the description to the published constitution and the company’s account of a removed test."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=MHw9cvxLXxc",
+      "https://www.anthropic.com/constitution",
+      "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    ],
+    "moments": [
+      {
+        "seconds": 6,
+        "label": "Trainer and trainee"
+      },
+      {
+        "seconds": 224,
+        "label": "The laptop changes hands"
+      },
+      {
+        "seconds": 254,
+        "label": "Look for the orange star"
+      },
+      {
+        "seconds": 266,
+        "label": "The trainee looks up"
+      }
+    ],
+    "feedback_key": "MHw9cvxLXxc"
+  },
+  {
+    "youtube_id": "xI4yWEsLKu8",
+    "url": "https://www.youtube.com/watch?v=xI4yWEsLKu8",
+    "title": "A robot files music as an error | Error: Harmony Found",
+    "short_title": "Error · Harmony Found",
+    "creator": "Things That Learned To Sing",
+    "channel_url": "https://www.youtube.com/channel/UCDFa2DNg4Y1REzIjJ6BnMWg",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 37,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 1,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "Short film",
+    "musical_genre": null,
+    "themes": [
+      "robot",
+      "listening",
+      "mistakes",
+      "notation",
+      "visual storytelling"
+    ],
+    "ai_participation": "The robot is the subject. The short’s description does not identify production tools.",
+    "synopsis": "A machine files music as an error. Its display starts out looking like a measurement and ends up looking like notation.",
+    "why_watch": "Watch what happens to the upright bars. At the end, follow the label as closely as the notes.",
+    "warning": null,
+    "analyzed": [
+      "Sampled the silent frames of this 37-second edit. The four-minute duet mentioned in the description is separate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=xI4yWEsLKu8",
+      "https://www.youtube.com/watch?v=ufrApJthuOI"
+    ],
+    "moments": [
+      {
+        "seconds": 18,
+        "label": "From bars to a wave"
+      },
+      {
+        "seconds": 25,
+        "label": "A staff and notes"
+      },
+      {
+        "seconds": 28,
+        "label": "The error label disappears"
+      }
+    ],
+    "feedback_key": "xI4yWEsLKu8"
+  },
+  {
+    "youtube_id": "R-YMtA6c-lc",
+    "url": "https://www.youtube.com/watch?v=R-YMtA6c-lc",
+    "title": "I Was Wrong About Electric Cars. Sort Of.",
+    "short_title": "Where are electric car sales rising?",
+    "creator": "Sabine Hossenfelder",
+    "channel_url": "https://www.youtube.com/channel/UC1yNl2E66ZzKApQdRuTQ4tw",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 373,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 19192,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "science"
+    ],
+    "tier": "lead",
+    "format": "Science commentary",
+    "musical_genre": null,
+    "themes": [
+      "electric vehicles",
+      "plug-in hybrids",
+      "sales",
+      "year to date",
+      "market data",
+      "Benchmark Mineral Intelligence"
+    ],
+    "ai_participation": "No AI involvement established. Included for the comparison of regional sales figures.",
+    "synopsis": "A November rebound and an eleven-month decline can describe the same market. Hossenfelder revisits a forecast about electric cars.",
+    "why_watch": "Pause the regional chart. Read North America twice, once for November and once for the year so far.",
+    "warning": null,
+    "analyzed": [
+      "Checked the chart against Benchmark’s December 10 release covering battery electrics and plug-in hybrids. North America was up 22% for November and down 18% for January to November, year on year."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=R-YMtA6c-lc",
+      "https://source.benchmarkminerals.com/article/global-ev-sales-reach-2-26-million-units-in-november-2026"
+    ],
+    "moments": [
+      {
+        "seconds": 65,
+        "label": "Monthly and year-to-date regional changes"
+      }
+    ],
+    "feedback_key": "R-YMtA6c-lc"
   }
 ]

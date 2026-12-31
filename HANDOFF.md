@@ -1,5 +1,7 @@
 # Resume Richard’s research digest
 
+**[December 31 afternoon · Eleven colours, two shapes and a repeating wake](reports/afternoon-2026-12-31.md)** · [Colour both maps](https://rharriszzz.github.io/ai-works/earth-moon/) · [Compare the surfaces](https://rharriszzz.github.io/ai-works/genus/) · [Explore the wake](https://rharriszzz.github.io/ai-works/wake/)
+
 **[December 31 morning · The 35th shift, the 47th cube and Baez’s seventh question](reports/morning-2026-12-31.md)** · [Cover 34 shifts](https://rharriszzz.github.io/ai-works/pinwheel/) · [Cut through a cube](https://rharriszzz.github.io/ai-works/cubes/) · [Check the Big Bang proof](reports/big-bang-check-2026-12-31.md)
 
 **[December 30 night · A sharp Fourier bound and two ways to get −2](reports/night-2026-12-30.md)** · [Count both ways](https://rharriszzz.github.io/ai-works/curve/) · [Check the Fourier records](tools/dft_receipts.py) · [Rebuild the graph](tools/forest267.py)
@@ -130,7 +132,7 @@
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 891 entries on 58 documented days through December 31. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Keep both report and publication dates in the details for provenance. Check the latest main branch and consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 911 entries on 58 documented days through December 31, including two diamond entries also in the retrospective selections. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Keep both report and publication dates in the details for provenance. Check the latest main branch and consult the Markdown reports even if the site is inaccessible.
 
 **Publish this project’s calendar only to [GitHub Pages](https://rharriszzz.github.io/ai-works/).** The former private address redirects there and needs no updates.
 
@@ -221,6 +223,12 @@ ChatGPT is Richard’s main interface for discovery and discussion. Codex can in
 ## Keep the semiconductor guide current
 
 Use the [field guide](semiconductors/README.md) for durable explanations and the calendar for dated changes. Check [Applied Science](reports/applied-science-2026-12-28.md) for materials, fabrication and measurement methods. Follow [The Signal Path](https://thesignalpath.com/) for unfamiliar devices in real instruments. Trace each stage and verify material assignments against the maker’s diagram or data sheet. In particular, separate the driver from the load, and the active layer from the substrate. See [edition instructions](semiconductors/MAINTENANCE.md).
+
+## Follow up after the December 31 afternoon edition
+
+[Start with the afternoon report](reports/afternoon-2026-12-31.md). Volec’s archive is now accessible. The main theorem passed fresh replay, the three supplements passed, and Nanoda accepted both the archive targets and [the combined 9 to 11 interval](reports/eleven-check-2026-12-31.md). Look for an explanation of the density argument, a narrower interval or a corrected archive manifest. For the surfaces, check independent review of section 5 and the original geometry. [The rank-two check](reports/rank-two-check-2026-12-31.md) concerns the implication from Main.Laplace. Follow proposals 284 and 285 separately and check the MIT register.
+
+[The wake check](reports/cylinder-check-2026-12-31.md) found four ceilings on page 57 below the values computed from the stored matrices. Look for a revision, independent review of the estimates for jumps and a replay of condition (A) and the quadratic forms. Check the distinction between emulated and field temperatures for μSense and look for a demonstration of quantum state transfer with the diamond resonator. Liu’s December 31 index check was done in the morning.
 
 ## Follow up after the December 31 morning edition
 

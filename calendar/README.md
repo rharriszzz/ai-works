@@ -14,6 +14,8 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 ## Coverage through December 31, 2026
 
+**[December 31 afternoon · Eleven colours, two shapes and a repeating wake](../reports/afternoon-2026-12-31.md)** · [Colour both maps](https://rharriszzz.github.io/ai-works/earth-moon/) · [Compare the surfaces](https://rharriszzz.github.io/ai-works/genus/) · [Explore the wake](https://rharriszzz.github.io/ai-works/wake/)
+
 **[December 31 morning · The 35th shift, the 47th cube and Baez’s seventh question](../reports/morning-2026-12-31.md)** · [Cover 34 shifts](https://rharriszzz.github.io/ai-works/pinwheel/) · [Cut through a cube](https://rharriszzz.github.io/ai-works/cubes/) · [Check the Big Bang proof](../reports/big-bang-check-2026-12-31.md)
 
 **[December 30 night · A sharp Fourier bound and two ways to get −2](../reports/night-2026-12-30.md)** · [Count both ways](https://rharriszzz.github.io/ai-works/curve/) · [Check the Fourier records](../tools/dft_receipts.py) · [Rebuild the graph](../tools/forest267.py)
@@ -142,7 +144,7 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 994 entries include 891 from the documented history, of which 257 are explicit selections, and 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 1,012 entries include 911 from the documented history, of which 260 are explicit selections. Two diamond entries also appear among the 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 
@@ -166,10 +168,11 @@ node --check calendar/app.js
 node tools/test_curve.js
 node tools/test_pinwheel.js
 node tools/test_cubes.js
+node tools/test_afternoon_31.js
 git diff --check
 ```
 
-Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files, the SVG tab icon and the three calendar templates. The [builder](../tools/build_calendar.py) lists the standalone pages to copy, including [Two ways to get −2](curve/index.html). The builder also copies the standalone semiconductor guide and dated PDF from `semiconductors/`. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
+Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files, the SVG tab icon and the three calendar templates. The [builder](../tools/build_calendar.py) lists the standalone pages to copy, including [Two ways to get −2](curve/index.html), [Two shapes, one spectrum](genus/index.html), [the Earth–Moon puzzle](earth-moon/index.html) and [the cylinder wake](wake/index.html). Keep the wake’s local field.js beside its page. The builder also copies the standalone semiconductor guide and dated PDF from `semiconductors/`. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
 
 **GitHub Pages is the only publishing destination for this project.** The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar, the essay under `hold-still/`, the interactive pages and the semiconductor guide. Check the deployment and compare the [live calendar](https://rharriszzz.github.io/ai-works/) with the local build. Research remains on demand.
 
