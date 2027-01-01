@@ -1,7 +1,7 @@
-"""Export and independently check the three December 31 theorem sets.
+"""Export and independently check the December 31 theorem sets.
 
-Run inside the relevant Lean 4.34.1 project after compiling the modules.
-Use lake env with lean4export and nanoda_bin on PATH. See the reports for pins.
+Run inside the relevant project after compiling the modules. Use lake env with
+nanoda_bin and the matching Lean exporter on PATH. See the reports for pins.
 Use a separate, new output directory for each run.
 """
 from argparse import ArgumentParser
@@ -12,6 +12,24 @@ from subprocess import run
 
 RANK = 'GeneralLinearForms.ClassicalForms.RankTwo.'
 CHECKS = {
+    'burnett': (['Burnett.Check1', 'Burnett.Check2', 'Burnett.Check3'],
+                ['check_'+t for t in ('ineq1', 'ineq2', 'algebra', 'calib_minkowski',
+                                      'calib_negativePressure', 'calib_energyViolation',
+                                      'curvature', 'target_S3', 'target_S1xS2')]),
+    'skills': (['VC.Final'],
+               ['VC.'+t for t in ('main', 'correct', 'uncalled', 'silence', 'no_call',
+                                  'later_installations', 'removal_any', 'install_step',
+                                  'removal_last', 'removal_last_fixed', 'silence_public')]),
+    'daley': (['MG1ConvVar'],
+              ['Daley.MG1.'+t for t in ('stat_mean', 'daley_mg1', 'variance_of_exponential',
+                                        'daley_mg1_iff', 'variance_expMeasure')]),
+    'gyro': (['Challenge'],
+             ['Challenge.finite_singular_settings', 'Challenge.angles_constant', 'Challenge.kurokawa',
+              'Gyro.hasDerivAt_momentum', 'Gyro.parallel_axes_infinite', 'Gyro.pyramid_independent']),
+    'eisenstein': (['Examples.EisensteinCM'],
+                   ['EisensteinCM.'+t for t in ('ideal_ideles', 'cast_unitary', 'cast_values',
+                                                'split_cubes', 'cast_local', 'cast_polynomials',
+                                                'inert_local', 'cast_factors')]),
     'eleven': (['EarthMoon', 'audit.Plain', 'audit.Sparse', 'audit.Pentagon'],
                ['EM.chi₂_le_eleven', 'EM.earth_moon_drawing', 'EM.minor_bound',
                 'plane_union_eleven', 'sparse_eleven', 'density_witness', 'EM.Pentagon.contractions']),
@@ -26,11 +44,12 @@ AXIOMS = ['propext', 'Classical.choice', 'Quot.sound']
 
 def check(which, folder):
     modules, targets = CHECKS[which]
+    exporter = 'leanexport' if which in ('burnett', 'skills') else 'lean4export'
     folder = folder.resolve()
     folder.mkdir(parents=True, exist_ok=False)
     data, types, settings = (folder/name for name in ('targets.ndjson', 'types.txt', 'settings.json'))
     with data.open('wb') as output:
-        run(['lean4export', *modules, '--', *targets], stdout=output, check=True)
+        run([exporter, *modules, '--', *targets], stdout=output, check=True)
     with data.open('rb') as output:
         print(data.stat().st_size, 'bytes, SHA-256', sha256_file(output), flush=True)
     types.touch()
@@ -41,7 +60,7 @@ def check(which, folder):
     settings.write_text(json.dumps(config, indent=2, ensure_ascii=False))
     run(['nanoda_bin', str(settings)], check=True)
     lines = types.read_text().splitlines()
-    names = [s.split()[1] for s in lines if s.startswith('theorem ')]
+    names = [s.split()[1].split('.{')[0] for s in lines if s.startswith('theorem ')]
     axioms = [s.split()[1].split('.{')[0] for s in lines if s.startswith('axiom ')]
     if sorted(names) != sorted(targets) or sorted(axioms) != sorted(AXIOMS):
         raise ValueError('inspect the printed types and axiom names')

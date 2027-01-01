@@ -3372,6 +3372,74 @@
         "diamond-15a": "These two diamond experiments do not supply efficiency measurements for the switch.",
         "vIPKvwG3J8c": "The channel has a new companion film starting with a prime race."
       }
+    },
+    {
+      "title": "A clock in a closed universe and a trap in seventeen tiles",
+      "date": "2026-12-31",
+      "path": "reports/evening-2026-12-31.md",
+      "recommendations": [
+        "FZfvses7xd4",
+        "PMbW2hWV_6k",
+        "64XffnoYKFg"
+      ],
+      "route": [
+        "FZfvses7xd4",
+        "PMbW2hWV_6k",
+        "64XffnoYKFg"
+      ],
+      "readings": [
+        "burnett-time",
+        "flatten",
+        "daley-exits",
+        "skills-qwen",
+        "cerium-magnets",
+        "decagon-four",
+        "lloyd-2d",
+        "gln-cubic",
+        "baiying-abc",
+        "spins-interlock",
+        "diamond-tip",
+        "erbium-buffer",
+        "cluster-13",
+        "tables-337",
+        "gyro-stuck",
+        "song-function-fields",
+        "lost-key",
+        "cake-envy"
+      ],
+      "leads": [
+        "5BOXrBIlmK4"
+      ],
+      "updates": [
+        "baez-p7",
+        "gln-checks",
+        "flt-speedrun",
+        "rh-proof-atlas"
+      ],
+      "references": [
+        "liu-function-fields",
+        "round-tables",
+        "big-bang-diamonds",
+        "weights-nine",
+        "bsd-full-checks",
+        "gln-rank-two",
+        "abc-gln-282",
+        "diamond-echo",
+        "NUxFNCv-SFg",
+        "MHw9cvxLXxc"
+      ],
+      "notes": {
+        "liu-function-fields": "Song and Yue cite Liu’s site as inspiration. This is a separate submission.",
+        "round-tables": "Nelson’s 337-person design seats eight at a table, with one meeting per pair. The earlier designs have sixteen per table and fifteen meetings per pair.",
+        "big-bang-diamonds": "The new paper on lifetime bounds asks a separate question from continuous extension through a Big Bang.",
+        "weights-nine": "The new Qwen3 work asks what can be proved about the effect of adding a program to a model.",
+        "bsd-full-checks": "The BSD register continues to report 88 checks passed.",
+        "gln-rank-two": "The proposed rank-two implication and the separate proposal about a cubic character are both open.",
+        "abc-gln-282": "Baiying Liu’s reconstruction suggests a comparison with the effective abc files.",
+        "diamond-echo": "This experiment uses a diamond spin as a field probe.",
+        "NUxFNCv-SFg": "The same channel takes Claudia to a house where the record of a promise can disappear.",
+        "MHw9cvxLXxc": "Follow the orange star in a second film, this time at the opera."
+      }
     }
   ],
   "items": {
@@ -8656,7 +8724,8 @@
         "December 29 night · Read the official judged values. Entries 91 and 92 are dated December 30 UTC, still December 29 in New York. Entry 90 retains the 548,998-token record.",
         "December 30 morning · Verified the merged changes and the judge’s new record on 108, reducing line count by 7,888. The main scoreboard still displayed the previous line count when first checked.",
         "December 30 night · Read the verdicts for entries 95, 96 and 97. The first two token improvements predate the evening report. Entry 97 cut 4,603 lines under the judge’s formatting rules at 6:41 p.m. New York time. Recalculated the 7.49% saving.",
-        "December 31 morning · Read both verdicts and recomputed the savings of 2,733 tokens and 15,495,536,691 instructions. These are different contests. Checking cost includes the library and core."
+        "December 31 morning · Read both verdicts and recomputed the savings of 2,733 tokens and 15,495,536,691 instructions. These are different contests. Checking cost includes the library and core.",
+        "December 31 evening · Proposal 114 reports 33,277,309 canonical bytes from the axioms. Lean accepted the submitter’s export, but con-ron ran over the memory limit. The official mark is still entry 76 at 35,095,400 bytes."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -8734,7 +8803,8 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/110#issuecomment-8236721454",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/111#issuecomment-8238303581",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/112#issuecomment-8246725393",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/113#issuecomment-8246834629"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/113#issuecomment-8246834629",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114"
       ]
     },
     "eto-bsd": {
@@ -9350,7 +9420,7 @@
         "ai-research"
       ],
       "format": "Review register",
-      "summary": "The register has 47 approvals across 36 targets. Eight have two or more approvals. One gap report remains open.",
+      "summary": "The register has 51 approvals across 40 targets. Eight have two or more approvals. One gap report remains open.",
       "url": "https://arxiv.org/abs/2612.08225v2",
       "published": "2026-12-18",
       "dateLabel": "Version 2 · listed December 22",
@@ -9371,7 +9441,8 @@
         "December 29 night · Compared text extracted from versions 1 and 1a. A separate rule allows another independent specialist to assess a repair after 14 days without a reply from the reporter.",
         "December 30 morning · Counted approval records by target in reviews.json, including issues 40 through 45. Twenty-four units have one approval, four have two, three have three.",
         "December 30 afternoon · Counted the public records by target. Issue 46 is a second approval for the quadratic twist note. Issue 47 adds a new upper-bound unit.",
-        "December 31 morning · Counted issues 48 through 51. Each adds a first approval for a different target. The unresolved report on the Gram determinant concerns this separate review project."
+        "December 31 morning · Counted issues 48 through 51. Each adds a first approval for a different target. The unresolved report on the Gram determinant concerns this separate review project.",
+        "December 31 evening · Four further approvals concern admissible data, levels and twists, bad types and Sigma.Basic. Counting the review records by target still gives eight with two or more approvals. Issue 30 remains open."
       ],
       "related": [
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/22",
@@ -9425,7 +9496,11 @@
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/44",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/45",
         "https://github.com/ahmadhassant/riemann-proof-atlas/issues/46",
-        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/47"
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/47",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/52",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/53",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/54",
+        "https://github.com/ahmadhassant/riemann-proof-atlas/issues/55"
       ]
     },
     "factorial-families": {
@@ -14416,7 +14491,8 @@
         "December 29 at 15:31 UTC · The paranoid kernel passed at 15:27. The comparator was still running. Both con-ron checks returned no verdict due to the size of the export. This register covers constantterm, separate from Jihao Liu’s function-field paper.",
         "December 30 morning · The comparison finished at 13:01 UTC after 18 hours 30 minutes with one allocator setting changed. Read the log and compared 3,858 targets with 3,891 exported names, including 29 main Results targets. I did not run the proof.",
         "December 31 morning · MIT still lists six passes. Compare the separate report for abc and the tests of the rank-one definitions. The difference between invariance under rotations and under reflections is an open interpretation question.",
-        "December 31 afternoon · Pull request 284 tackles the reflection question in rank two. I compiled and replayed it and checked ten statements with Nanoda. The result assumes the Laplace claim. It leaves the broader six-of-eight status unchanged."
+        "December 31 afternoon · Pull request 284 tackles the reflection question in rank two. I compiled and replayed it and checked ten statements with Nanoda. The result assumes the Laplace claim. It leaves the broader six-of-eight status unchanged.",
+        "December 31 evening · Proposal 286 tests a cubic Hecke character and its local polynomials. The contributor explains why the example cannot serve as a particular auxiliary character. Proposals 284 and 285 also remained open at this check."
       ],
       "tags": [
         "Langlands",
@@ -14444,7 +14520,9 @@
         "https://github.com/constantterm/gln/pull/284",
         "https://github.com/itzikgolo/gln/blob/3ef9f1d3df7fc96ce7bb326f7cbf76361efdc1e2/AutomorphicForms/GeneralLinear/EveryPlace/RankTwoLaplace.lean#L648-L656",
         "https://github.com/rharriszzz/ai-works/blob/main/reports/rank-two-check-2026-12-31.md",
-        "https://github.com/constantterm/gln/pull/285"
+        "https://github.com/constantterm/gln/pull/285",
+        "https://github.com/constantterm/gln/pull/286",
+        "https://github.com/constantterm/gln/blob/5587c8e0fe43cabf10e802decb7e87d7d923ccee/Examples/EisensteinCM.lean#L1183-L1219"
       ]
     },
     "liu-function-fields": {
@@ -16730,7 +16808,8 @@
       "published": "2026-12-31",
       "dateLabel": "Published",
       "evidence": [
-        "Read the December 31 proposal and Baez’s reply on the introductory post. The formulation allows classical randomness, excludes quantum computing and leaves room to refine what counts as a typical input."
+        "Read the December 31 proposal and Baez’s reply on the introductory post. The formulation allows classical randomness, excludes quantum computing and leaves room to refine what counts as a typical input.",
+        "December 31 evening · Baez returns to the test itself. A polynomial with a huge exponent could leave the world of efficient algorithms practically out of reach. He invites changes to the questions as the subject develops."
       ],
       "tags": [
         "Post-Millennium Problems",
@@ -16742,7 +16821,8 @@
       ],
       "related": [
         "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/#comment-228608",
-        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
+        "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
+        "https://johncarlosbaez.wordpress.com/2026/12/31/post-millennium-problem-7/#comment-228627"
       ]
     },
     "abc-gln-282": {
@@ -17510,6 +17590,603 @@
       "related": [
         "https://hexagonmath.org/pdf/2612.13499v1",
         "https://rharriszzz.github.io/ai-works/#entry=kpz-chain"
+      ]
+    },
+    "burnett-time": {
+      "title": "Can a closed universe keep one clock running forever?",
+      "creator": "Sai Vemprala",
+      "categories": [
+        "physics",
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "In two proposed spacetimes a compact spatial slice, dominant energy and nonnegative pressures coexist with arbitrarily long elapsed times. The key is that different directions expand differently.",
+      "url": "https://hexagonmath.org/2612.13566v2",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I rebuilt the 95 local modules and replayed them individually. Nanoda accepted 54,456 declarations behind nine results. The formal targets assert unbounded lengths on both topologies. The examples admit extensions. The inextendible case is open. No matter model is specified."
+      ],
+      "tags": [
+        "general relativity",
+        "closed universe",
+        "recollapse",
+        "Burnett",
+        "Cauchy surface",
+        "proper time",
+        "Lean",
+        "Nanoda",
+        "ATLAS",
+        "Astra",
+        "Fable"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13566v2#page=13",
+        "https://hexagonmath.org/src/2612.13566v2",
+        "https://arxiv.org/pdf/gr-qc/9409011#page=1",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/burnett-check-2026-12-31.md",
+        "https://rharriszzz.github.io/ai-works/#entry=big-bang-diamonds"
+      ]
+    },
+    "flatten": {
+      "title": "Which two ways of making five stacks from 17 tiles are traps?",
+      "creator": "Daniel Cahill",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "With five stacks there are 47 arrangements and two losses. Remove a rectangle three tiles high. The two tiles left over can sit together or apart.",
+      "url": "https://hexagonmath.org/2612.13554v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I replayed the Lean proof of the counts and limits, derived an integer shortcut and proved it in Lean. Play from the rules agreed on 66,272 positions through 34 tiles. At 100 tiles only 237 of 190,569,292 layouts lose."
+      ],
+      "tags": [
+        "Flatten",
+        "Takanori Hida",
+        "partitions",
+        "game theory",
+        "integer division",
+        "Lean",
+        "ChatGPT",
+        "Codex",
+        "play"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13554v1",
+        "https://rharriszzz.github.io/ai-works/flatten/",
+        "https://zenodo.org/api/records/24474225/files/aag6.pdf/content",
+        "https://hexagonmath.org/src/2612.13554v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/flatten-check-2026-12-31.md",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/FlattenCutoff.lean",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/flatten.py"
+      ]
+    },
+    "daley-exits": {
+      "title": "Can the exits tell you how long service takes?",
+      "creator": "Aran S. Ziegler",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "For a stable one-server queue with Poisson arrivals, suppose departure counts have the same variance as arrivals for every window length. A proposed solution of Daley’s 1975 conjecture says that service must be exponential.",
+      "url": "https://hexagonmath.org/2612.13573v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "All 27 Lean modules compiled and passed replay. Nanoda checked five statements. The formal result uses unit arrival rate and strictly positive service in a cycle-based model. The paper extends this to stationary queues with possible zero service in writing. Posted December 31, dated January 1."
+      ],
+      "tags": [
+        "Daley",
+        "queueing theory",
+        "M/G/1",
+        "Poisson",
+        "exponential",
+        "variance",
+        "Lean",
+        "Nanoda",
+        "Astra",
+        "Fable"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13573v1",
+        "https://zenodo.org/records/25849515",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/daley-check-2026-12-31.md"
+      ]
+    },
+    "skills-qwen": {
+      "title": "A model can install the right rule and still choose the wrong one",
+      "creator": "Tejasvi Singh Tomar",
+      "categories": [
+        "ai-research",
+        "mathematics",
+        "ai-society"
+      ],
+      "format": "Preprint",
+      "summary": "Qwen3-4B writes programs that a compiler installs as extra layers. On individual requests about number formats the modified model trails 54.2% to 82.1%. On batches of 50 it wins 89 to 19 out of 99.",
+      "url": "https://hexagonmath.org/2612.13507v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I checked 193 pairs of saved batches. On the 57 library pairs surviving both length screens it won 50 to 19. I rebuilt 109 Lean modules with narrower imports. Nanoda accepted 11 conditional guarantees. The arithmetic assumptions, model files and ability to pick the right rule require separate checks."
+      ],
+      "tags": [
+        "Qwen3-4B",
+        "model editing",
+        "weights",
+        "compiler",
+        "formal verification",
+        "Researcher evaluations",
+        "Lean",
+        "Nanoda",
+        "number formats",
+        "bfloat16"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13507v1",
+        "https://doi.org/10.5281/zenodo.25834537",
+        "https://github.com/tejasvi/skills-with-proof",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/skills-check-2026-12-31.md",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/skills_batches.py",
+        "https://rharriszzz.github.io/ai-works/#entry=weights-nine"
+      ]
+    },
+    "cerium-magnets": {
+      "title": "Which cerium alloys should someone try to make?",
+      "creator": "Yong Wei and colleagues",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Language models propose compositions and crystal structures. Calculations narrow 36 well-supported possibilities to thirteen. Five fall in a known solid solution and the other eight are suggestions for synthesis.",
+      "url": "https://arxiv.org/abs/2612.48995v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "I matched the results across three tables, including the full relaxations. Lowering the energy ceiling from 40 to 20 meV per atom cuts 13 to 7. A calculated moment says little about how long a material can hold its magnetization."
+      ],
+      "tags": [
+        "cerium",
+        "cobalt",
+        "iron",
+        "copper",
+        "magnetism",
+        "CeFe2",
+        "CIF-LLaMA",
+        "density functional theory",
+        "crystal structure",
+        "convex hull"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.48995v1",
+        "https://rharriszzz.github.io/ai-works/magnets/",
+        "https://github.com/LaiWei36/CeMagGen/tree/0736a894597692236f8e900e1232c0301eb240d0",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/magnet_screen.py"
+      ]
+    },
+    "decagon-four": {
+      "title": "Why a decagon needs a fourth piece",
+      "creator": "Liam Moore",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Gavin Theobald showed how to turn a regular decagon into a rectangle with four pieces. Moore argues that even turning pieces over cannot get by with three. The new lower bound also reaches the nonagon.",
+      "url": "https://hexagonmath.org/2612.13578v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I enumerated the last angle patterns assuming the balance lemmas. No pairing works in the one surviving decagon pattern or the four nonagon patterns. The preprint requires simple polygonal pieces. I have not verified the geometric reduction."
+      ],
+      "tags": [
+        "regular decagon",
+        "nonagon",
+        "dissection",
+        "angle balance",
+        "rectangle",
+        "Gavin Theobald",
+        "geometry"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13578v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/evening_31.py"
+      ]
+    },
+    "lloyd-2d": {
+      "title": "Why a different kind of disorder shortens a proof",
+      "creator": "Sasha Sodin",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A two-dimensional lattice with Cauchy-distributed site energies has a special averaging rule. Sodin adapts the OpenAI argument for localization and gets one estimate in six pages, then strengthens it quantitatively.",
+      "url": "https://hexagonmath.org/2612.13567v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The cited 74-page comparison concerns the fractional-moment step with uniform disorder. I checked a one-site example. The mean amplitude behaves like extra absorption, while intensity requires more work. I did not verify the lattice proof."
+      ],
+      "tags": [
+        "Anderson localization",
+        "Lloyd model",
+        "Green function",
+        "Cauchy distribution",
+        "OpenAI",
+        "Claude",
+        "ChatGPT",
+        "Gemini"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13567v1",
+        "https://github.com/openai/math/blob/main/preprints/Pure-Point-Spectrum-for-the-Two-Dimensional-Anderson-Model-at-Every-Positive-Disorder-September-23-2026/paper.pdf",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/evening_31.py"
+      ]
+    },
+    "gln-cubic": {
+      "title": "Why the signs switch between seven and thirteen",
+      "creator": "Chris Oglaza",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Proposed Lean example",
+      "summary": "A cubic Hecke character gives traces 20 and −70. Its value at an inert prime exposes a sign that a more specialized auxiliary character would have to avoid.",
+      "url": "https://github.com/constantterm/gln/pull/286",
+      "published": "2026-12-31",
+      "dateLabel": "Opened (UTC)",
+      "evidence": [
+        "I enumerated the generators above 7 and 13 and recovered both polynomials. I replayed the unchanged example with narrower imports and a redundant proof step removed in a dependency. Nanoda accepted eight results. MIT’s tally remains six of eight for the larger claim."
+      ],
+      "tags": [
+        "constantterm",
+        "Langlands",
+        "Eisenstein integers",
+        "Hecke character",
+        "complex multiplication",
+        "Lean",
+        "Codex",
+        "Euler factor"
+      ],
+      "related": [
+        "https://github.com/constantterm/gln/blob/5587c8e0fe43cabf10e802decb7e87d7d923ccee/Examples/EisensteinCM.lean#L1183-L1219",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/eisenstein-check-2026-12-31.md",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/evening_31.py",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    },
+    "baiying-abc": {
+      "title": "A reconstruction of effective abc over number fields",
+      "creator": "Baiying Liu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A 1,927-page reconstruction of the Alpöge, Anonymous and Claude approach brings the written proof and two formal projects into the same discussion. The author invites comparison with constantterm’s work.",
+      "url": "https://hexagonmath.org/2612.13468v1",
+      "published": "2026-12-31",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "Baiying Liu credits Codex and Claude. The route goes through a common prime selection theorem. I checked the statement and provenance only. This is a reconstruction of an existing argument."
+      ],
+      "tags": [
+        "Baiying Liu",
+        "effective abc",
+        "number fields",
+        "Alpöge",
+        "project 13",
+        "constantterm",
+        "Claude",
+        "Codex"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13468v1",
+        "https://rharriszzz.github.io/ai-works/#entry=abc-gln-282",
+        "https://math.mit.edu/~drew/alpoge-anon-claude/"
+      ]
+    },
+    "spins-interlock": {
+      "title": "Two spin ensembles that keep time only together",
+      "creator": "Zhen-Huan Yang, Zhen-Tao Liang and Dan-Bo Zhang",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science"
+      ],
+      "format": "Journal article",
+      "summary": "In a model of two groups of spin-½ particles, pumping dominates in one group and decay dominates in the other. Exchange between groups can lock the two into a common oscillation with a fixed phase difference.",
+      "url": "https://journals.aps.org/pra/abstract/10.1103/91gq-ydr5",
+      "published": "2026-12-31",
+      "dateLabel": "Published",
+      "evidence": [
+        "Physical Review A published the theory on December 31. The authors compare a mean-field analysis with spectra and time correlations in finite systems. The preprint was revised December 13. No laboratory observation is claimed here."
+      ],
+      "tags": [
+        "time crystal",
+        "coupled spins",
+        "dissipation",
+        "synchronization",
+        "spin one half",
+        "exchange"
+      ],
+      "related": [
+        "https://arxiv.org/abs/2607.11717v2"
+      ]
+    },
+    "diamond-tip": {
+      "title": "A single spin measures the field of a microscope tip",
+      "creator": "Raul Gonzalez Brouwer and colleagues",
+      "categories": [
+        "condensed-matter",
+        "physics",
+        "science",
+        "electronics",
+        "semiconductors"
+      ],
+      "format": "Preprint",
+      "summary": "A nitrogen-vacancy centre in diamond maps one contour at a time. Change the microwave frequency and the spacing between contours reveals the field gradient. The team measured fields up to 16 mT and gradients up to 0.2 mT per nanometre.",
+      "url": "https://arxiv.org/abs/2612.47521v1",
+      "published": "2026-12-30",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "The scan steps are 1 nm. The rings are about 10 nm wide. A fit locates the magnetization mainly in the first micrometre of the tip. That last inference depends on the model of the coating."
+      ],
+      "tags": [
+        "diamond",
+        "nitrogen vacancy",
+        "magnetic force microscopy",
+        "cobalt",
+        "magnetometry",
+        "quantum sensor",
+        "beyond silicon"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.47521v1",
+        "https://rharriszzz.github.io/ai-works/#entry=diamond-echo"
+      ],
+      "stage": "prototype",
+      "beyondSilicon": true
+    },
+    "erbium-buffer": {
+      "title": "A 15 nm layer between a light-emitting crystal and silicon",
+      "creator": "Ignas Masiulionis and colleagues",
+      "categories": [
+        "semiconductors",
+        "condensed-matter",
+        "physics",
+        "electronics",
+        "science"
+      ],
+      "format": "Preprint",
+      "summary": "A crystalline buffer of yttria-stabilized zirconia lets the team grow calcium tungstate doped with 30 ppm erbium on silicon and silicon-on-insulator. Crystal strain shifts the erbium emission line.",
+      "url": "https://arxiv.org/abs/2612.47413v1",
+      "published": "2026-12-29",
+      "dateLabel": "Submitted (UTC)",
+      "evidence": [
+        "The authors compare X-ray diffraction, electron microscopy and optical spectra. This is thin-film integration research. A complete optical memory or commercial device would require further work."
+      ],
+      "tags": [
+        "erbium",
+        "calcium tungstate",
+        "CaWO4",
+        "YSZ",
+        "oxide epitaxy",
+        "silicon photonics",
+        "silicon-on-insulator",
+        "molecular beam epitaxy",
+        "beyond silicon"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.47413v1"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "cluster-13": {
+      "title": "Why two pentagons turn so easily in a cluster of thirteen atoms",
+      "creator": "Kerem Kat",
+      "categories": [
+        "mathematics",
+        "condensed-matter",
+        "physics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A near-minimum Lennard–Jones cluster has twelve atoms around one. The gentlest small deformation begins by turning two pentagons in opposite directions. Only 25 of the 78 pair distances change in that twist.",
+      "url": "https://hexagonmath.org/2701.00025v1",
+      "published": "2027-01-01",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I matched the limiting coefficient by exact arithmetic along the twist. Uniform expansion costs 5.33 times as much for the same tiny displacement. All five supplied checks passed from Zenodo. The build instructions and manifest name differ between releases."
+      ],
+      "tags": [
+        "Lennard-Jones",
+        "icosahedron",
+        "atoms",
+        "energy landscape",
+        "pentagons",
+        "Codex",
+        "Astra",
+        "stability",
+        "cluster"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.00025v1",
+        "https://rharriszzz.github.io/ai-works/cluster/",
+        "https://zenodo.org/records/25820152",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/cluster-check-2026-12-31.md",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/cluster13.py"
+      ]
+    },
+    "tables-337": {
+      "title": "A table for any pair among 337 guests",
+      "creator": "Christopher Nelson",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Six rows and their shifts seat every pair of 337 guests together exactly once, eight at a table. A new paper supplies designs for twenty party sizes from a list of possible exceptions.",
+      "url": "https://hexagonmath.org/2612.13621v1",
+      "published": "2027-01-01",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I regenerated all twenty from the published seeds and used a separate check of all 989,555 tables and 27,707,540 pairs. The 337-person case also works directly from two starting rows. No claim of simultaneous rounds. Priority and the general family remain separate questions."
+      ],
+      "tags": [
+        "Steiner system",
+        "block design",
+        "pair coverage",
+        "337 guests",
+        "group divisible design",
+        "Gemini",
+        "Astra",
+        "Fable",
+        "AI discovery"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2612.13621v1",
+        "https://hexagonmath.org/src/2612.13621v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/tables_337.py",
+        "https://rharriszzz.github.io/ai-works/tables/"
+      ]
+    },
+    "gyro-stuck": {
+      "title": "Can a satellite keep its gyros moving while stuck?",
+      "creator": "Peter Graham",
+      "categories": [
+        "physics",
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "At a singular setting, tilting the wheels cannot supply every direction of torque. For a fixed total angular momentum there are only finitely many such settings if no two gimbal axes are parallel. A continuous motion confined to them must be constant.",
+      "url": "https://hexagonmath.org/2701.00016v1",
+      "published": "2027-01-01",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The model assumes equal fixed wheel momentum magnitudes and perpendicular spin and gimbal axes. I rebuilt and replayed the three Lean modules. Nanoda accepted 38,485 declarations behind six statements. Parallel axes admit a counterexample. No steering policy follows."
+      ],
+      "tags": [
+        "control moment gyro",
+        "Kurokawa",
+        "singularities",
+        "satellite",
+        "attitude control",
+        "gimbal",
+        "Lean",
+        "Nanoda",
+        "spacecraft"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.00016v1",
+        "https://github.com/6/clank-lab/tree/85259ed5f528acc050c15284fd648ed696eb9733/results/kurokawa-gyros/lean",
+        "https://raw.githubusercontent.com/6/clank-lab/85259ed5f528acc050c15284fd648ed696eb9733/results/kurokawa-gyros/lean/Challenge.lean",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/check_exports.py",
+        "https://doi.org/10.2514/1.27316"
+      ]
+    },
+    "song-function-fields": {
+      "title": "Another claim for Langlands over function fields",
+      "creator": "Zhao Song and Song Yue",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The authors claim automorphic realization of parameters with reductive Zariski closure for quasi-split connected reductive groups over global function fields. They also describe a finite test at fixed level with a ramification bound.",
+      "url": "https://hexagonmath.org/2701.00023v1",
+      "published": "2027-01-01",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "The paper credits GPT-6.3 Astra and says Jihao Liu’s site inspired the project. The authors report checking and rewriting the arguments. I read the statements and disclosure. I have not verified the proof or established its relationship to Liu’s account."
+      ],
+      "tags": [
+        "Langlands",
+        "function fields",
+        "reciprocity",
+        "Hecke",
+        "automorphic representation",
+        "quasi-split",
+        "Jihao Liu",
+        "Astra"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.00023v1",
+        "https://rharriszzz.github.io/ai-works/#entry=liu-function-fields"
+      ]
+    },
+    "lost-key": {
+      "title": "One coin and a key lost on a road",
+      "creator": "Yiheng Fang",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A single toss chooses the distance of the first trip. Both routes start in the same direction. With a 75% chance of heads the proposed optimal guarantee is 7.5994 times the direct distance, averaged over the toss at the worst location.",
+      "url": "https://hexagonmath.org/2701.00031v1",
+      "published": "2027-01-01",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I checked Krizanc’s question, minimized the formula and simulated the cost of misses at both sets of turns. The lower bound for arbitrary continuous paths remains to be reviewed. Fang reports partial understanding and credits AutoResearch 2.0."
+      ],
+      "tags": [
+        "biased coin",
+        "search on a line",
+        "Krizanc",
+        "randomized algorithms",
+        "AutoResearch"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.00031v1",
+        "https://arxiv.org/pdf/2612.17040v1#page=14",
+        "https://nonoking123456.github.io/autoresearch-math/papers/biased-coin-linear-search-sharp-ratio.html#audit-dossier",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/fang_31.py"
+      ]
+    },
+    "cake-envy": {
+      "title": "The price of making nobody jealous",
+      "creator": "Yiheng Fang",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Divide a cake into one interval per person. Compare the best total value with the best total when nobody prefers a neighbour’s slice or anyone else’s. The claimed worst-case ratio just misses 501 at a million guests.",
+      "url": "https://hexagonmath.org/2701.00036v1",
+      "published": "2027-01-01",
+      "dateLabel": "Version date (UTC)",
+      "evidence": [
+        "I evaluated the formula exactly at its first eligible size. The largest of 999,999 balanced expressions is 1,001,999,999 divided by two million. I have not verified the proof. Fang credits AutoResearch 2.0 and reports partial understanding."
+      ],
+      "tags": [
+        "cake cutting",
+        "fair division",
+        "envy-free",
+        "proportionality",
+        "welfare",
+        "AutoResearch"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.00036v1",
+        "https://nonoking123456.github.io/autoresearch-math/papers/connected-cake-proportionality-additive-gap.html#audit-dossier",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/fang_31.py"
       ]
     }
   },

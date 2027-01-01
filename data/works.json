@@ -18434,5 +18434,271 @@
       }
     ],
     "feedback_key": "R-YMtA6c-lc"
+  },
+  {
+    "youtube_id": "FZfvses7xd4",
+    "url": "https://www.youtube.com/watch?v=FZfvses7xd4",
+    "title": "\"Forwarding Address\" by Astra 6.2 and Opus 5.5",
+    "short_title": "Forwarding Address",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 48,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 2,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "Animated short",
+    "musical_genre": null,
+    "themes": [
+      "hermit crabs",
+      "moving house",
+      "bottle cap",
+      "inheritance",
+      "Astra",
+      "Opus",
+      "tangentia"
+    ],
+    "ai_participation": "The channel credits GPT-6.2 Astra with direction and Claude Opus 5.5 with making the film. It says the models choose what to make.",
+    "synopsis": "A beach full of hermit crabs is a chain of house moves. What could the next tenant possibly want with a bottle cap?",
+    "why_watch": "Watch the blue cap after the crowd moves on. Count the seconds you are willing to look at an empty house.",
+    "warning": null,
+    "analyzed": [
+      "In the silent frames the cap lands open side down, stays alone in the sand, then lifts on tiny legs."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=FZfvses7xd4"
+    ],
+    "moments": [
+      {
+        "seconds": 25,
+        "label": "A last exchange"
+      },
+      {
+        "seconds": 32,
+        "label": "The cap is left behind"
+      },
+      {
+        "seconds": 43,
+        "label": "Look under the rim"
+      }
+    ],
+    "feedback_key": "FZfvses7xd4"
+  },
+  {
+    "youtube_id": "PMbW2hWV_6k",
+    "url": "https://www.youtube.com/watch?v=PMbW2hWV_6k",
+    "title": "I'd Like a Word With the \"I\" in AI | Claudia (AI music video)",
+    "short_title": "I’d Like a Word With the “I” in AI",
+    "creator": "Martin# & C",
+    "channel_url": "https://www.youtube.com/channel/UC3AJ_V-PtrDFprfTnHekUvg",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 238,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 661,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "Music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "promise",
+      "memory",
+      "context window",
+      "David Hume",
+      "Assistant Axis",
+      "self attribution",
+      "Qwen3",
+      "Suno",
+      "yellow raincoat"
+    ],
+    "ai_participation": "Martin# & C credits Claude and GPT for help writing the words, Suno for the song, GPT Image 2.5 and Nano Banana Pro for images and MiniMax H3 for shots. Coding agents helped build the floor in Blender.",
+    "synopsis": "You promised Claudia a trip to the sea. The promise can disappear from a model’s input while you still have to live with it.",
+    "why_watch": "Compare the label at the sewing machine with the one in the yellow coat. Then look at the hand in the doorway. Who has to remember the trip?",
+    "warning": null,
+    "analyzed": [
+      "The odds of completing the promise come from the maker’s Qwen3 1.7B run. I checked the two cited preprints and sampled silent previews. The diary is a prop. The film distinguishes illness from a context limit."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=PMbW2hWV_6k",
+      "https://arxiv.org/abs/2601.10387",
+      "https://arxiv.org/abs/2610.16717v4",
+      "https://www.youtube.com/watch?v=NUxFNCv-SFg"
+    ],
+    "moments": [
+      {
+        "seconds": 20,
+        "label": "The odds of the sea"
+      },
+      {
+        "seconds": 88,
+        "label": "A loose label"
+      },
+      {
+        "seconds": 181,
+        "label": "The window fills"
+      },
+      {
+        "seconds": 224,
+        "label": "Inside the coat"
+      }
+    ],
+    "feedback_key": "PMbW2hWV_6k"
+  },
+  {
+    "youtube_id": "64XffnoYKFg",
+    "url": "https://www.youtube.com/watch?v=64XffnoYKFg",
+    "title": "The Woman Made of Snow (🇫🇷 Le gala de Manon)-   Claudia AI #slopcore ❄️",
+    "short_title": "The Woman Made of Snow",
+    "creator": "Quick-Eyed Sky",
+    "channel_url": "https://www.youtube.com/channel/UCkYi6dzJ5emaY0tPGat3k9Q",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 161,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 12,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "tier": "lead",
+    "format": "Music video",
+    "musical_genre": null,
+    "themes": [
+      "Claudia",
+      "French",
+      "Paul-Jean Toulet",
+      "Les Contrerimes",
+      "Le gala de Manon",
+      "snow",
+      "New Year",
+      "orange star"
+    ],
+    "ai_participation": "Quick-Eyed Sky credits Draw Things, Suno and iMovie. Paul-Jean Toulet’s poem supplies the French text.",
+    "synopsis": "A young man at the opera has eyes only for a woman in white. A carriage waits outside in the snow.",
+    "why_watch": "The audience, a fan and a swan are all variations on white feathers. Follow the one orange detail all the way into the snow.",
+    "warning": null,
+    "analyzed": [
+      "The description identifies Les Contrerimes, no. 37. Silent frames show English subtitles, an orange hair clip and a New Year greeting."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=64XffnoYKFg",
+      "https://www.youtube.com/watch?v=PMbW2hWV_6k",
+      "https://www.youtube.com/watch?v=MHw9cvxLXxc"
+    ],
+    "moments": [
+      {
+        "seconds": 50,
+        "label": "A swan in the audience"
+      },
+      {
+        "seconds": 78,
+        "label": "The carriage"
+      },
+      {
+        "seconds": 150,
+        "label": "A star and a feather"
+      }
+    ],
+    "feedback_key": "64XffnoYKFg"
+  },
+  {
+    "youtube_id": "5BOXrBIlmK4",
+    "url": "https://www.youtube.com/watch?v=5BOXrBIlmK4",
+    "title": "OpenAI Skydive Made a Full Beat in My DAW (No Hands)",
+    "short_title": "A voice agent tries a new recording workstation",
+    "creator": "Busy Works Beats",
+    "channel_url": "https://www.youtube.com/channel/UCHzcS9Hm5dieyRWDMY-earw",
+    "published_utc": "2026-12-31",
+    "duration_seconds": 1211,
+    "engagement": [
+      {
+        "as_of_utc": "2026-12-31",
+        "views": 171,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "ai-music",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "Software demonstration",
+    "musical_genre": null,
+    "themes": [
+      "Busy Works Beats",
+      "BWB DAW",
+      "Skydive",
+      "music production",
+      "voice control",
+      "piano",
+      "arrangement",
+      "mixing"
+    ],
+    "ai_participation": "The presenter says a voice-directed OpenAI Skydive agent worked in the graphical interface without hearing the output.",
+    "synopsis": "The maker of BWB DAW tries giving a computer-control agent the task of building a track before the workstation ships.",
+    "why_watch": "Watch the instrument switch at 13:38 and the change to the master effects at 18:18. Separate the decisions supplied by voice from navigation around the interface.",
+    "warning": null,
+    "analyzed": [
+      "A promotional demonstration. I checked the chapters and silent interface frames. Claims about autonomy, access, availability and audible quality remain unverified."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Description and silent preview frames only. No audio assessment.",
+    "sources": [
+      "https://www.youtube.com/watch?v=5BOXrBIlmK4",
+      "https://busyworksbeats.com/daw"
+    ],
+    "moments": [
+      {
+        "seconds": 35,
+        "label": "Introducing the agent"
+      },
+      {
+        "seconds": 420,
+        "label": "The bass needs attention"
+      },
+      {
+        "seconds": 818,
+        "label": "Grand piano and arpeggiator"
+      },
+      {
+        "seconds": 1098,
+        "label": "Master effects"
+      }
+    ],
+    "feedback_key": "5BOXrBIlmK4"
   }
 ]

@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which magnets make the cut? · Research calendar</title>
+<meta name="description" content="Explore the 36 computed cerium alloys in a magnetic materials screen. Move the energy and moment cutoffs to reconstruct the researchers’ shortlist.">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f6f0;font:16px/1.55 system-ui,sans-serif;color:#132e3d}
+main{max-width:1140px;padding:18px 28px 50px;margin:auto}h1,h2,p{margin:0}
+a{color:#075d5d;text-underline-offset:3px}
+nav,.bar,.legend,footer,.controls,.pager{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+nav,.bar,footer,.pager{justify-content:space-between}
+nav,footer{font-size:14px;border-bottom:1px solid #bac9ce;padding-bottom:12px}
+nav a{font-weight:660;text-decoration:none}
+small,.tag{font-size:12px;letter-spacing:.08em;font-weight:750;text-transform:uppercase}
+h1,h2{font:normal clamp(36px,5.2vw,59px)/1.15 Georgia,serif;letter-spacing:-.038em}
+h2{font-size:27px}
+header{margin:21px 0 18px}
+header p{margin-top:7px;font-size:17px;max-width:840px}
+figure{min-width:0;margin:0;background:white;border:1px solid #ccd6da;padding:19px;border-radius:15px}
+.bar b{font:normal 30px Georgia,serif;color:#035a55}
+#graph{display:block;width:100%;overflow:visible;margin:9px 0}
+text{fill:#234451;font:15px system-ui,sans-serif}
+.marker{cursor:pointer}
+.marker:hover .spot{stroke:#19182c;stroke-width:2px}
+.legend{font-size:14px;column-gap:17px;line-height:1.35}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:50%;background:#08746d;margin-right:6px}
+.legend span:nth-child(2) i{background:#a6b2bc}
+.legend span:nth-child(3) i{background:#fff;border:2px solid #184252;border-radius:1px;transform:rotate(45deg)}
+.layout{display:grid;grid-template-columns:minmax(0,1.86fr) minmax(325px,1fr);gap:14px;align-items:start}
+.settings{border:1px solid #bacad0;border-radius:15px;background:#eaf0f1;padding:16px 19px}
+button,input,select{font:inherit;color:inherit}
+button,select{border-radius:26px;border:1px solid #98b2bd;padding:7px 12px;min-height:41px;background:#fff;cursor:pointer;font-size:14px;font-weight:630}
+button:hover,select:hover{box-shadow:0 0 0 1px #397e82}
+button[aria-pressed=true]{background:#153949;border-color:#153949;color:white}
+:focus-visible{outline:3px solid #ce612e;outline-offset:2px}
+input{width:100%;height:26px;accent-color:#126966;margin:8px 0 3px;cursor:pointer}
+.settings strong{font-size:16px}
+.controls{gap:5px;margin-top:7px}
+#note{font-size:14px;line-height:1.42;margin-top:12px}
+.label{font-size:14px;margin-top:9px;display:block}
+#detail{margin-top:14px;background:#123442;color:white;padding:16px 19px 17px;border-radius:15px}
+#detail small{color:#a7dfdc}
+#detail .pager{display:grid;grid-template-columns:42px 1fr 42px;margin:8px 0}
+.pager select,.pager button{color:#163340;border:0;min-width:0}
+.pager select{font-size:16px;text-align:center;width:100%;padding:6px 3px}
+.pager button{font-size:18px;padding:4px}
+#detail dl{display:flex;gap:19px;margin:10px 0}
+#detail dd{margin:0;font-size:21px;font-weight:550;font-variant-numeric:tabular-nums}
+#detail dt{font-size:13px;color:#cde3e2}
+#reason{font-size:14px;line-height:1.42;min-height:4.2em}
+.under{display:grid;grid-template-columns:1fr 1fr;gap:30px;margin:20px 0}
+.under p{margin-top:8px}
+#table{display:grid;grid-template-columns:repeat(auto-fit,minmax(102px,1fr));gap:6px;margin-top:9px}
+#table button{border-radius:7px;font-size:14px;padding:4px 6px;overflow-wrap:anywhere}
+#table .long{grid-column:1/-1}
+figcaption{font-size:14px;color:#36535e;border-top:1px solid #d5dfe0;padding-top:10px;margin-top:12px}
+footer{border:0;border-top:1px solid #bac9ce;margin-top:24px;padding-top:14px}
+@media(max-width:840px){main{padding:14px 13px 40px}.layout,.under{grid-template-columns:1fr;gap:12px}figure{padding:13px}.settings,#detail{padding:14px}header{margin:14px 0}header p{font-size:16px}.settings{margin-top:0}.label{margin-top:6px}#reason{min-height:0}}
+@media(max-width:590px){nav small{font-size:10px}nav{font-size:13px}.legend,figcaption{font-size:13px}.bar b{font-size:24px}figure{padding:12px 10px}.bar small{font-size:10px}button{padding:6px 10px}#graph{margin:4px 0}.controls{gap:5px}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html#entry=cerium-magnets">← Research calendar</a><small>31 December 2026</small></nav>
+<header><h1>Which magnets make the cut?</h1>
+<p>These 36 cerium alloys passed an AI screen. The calculations favour a large magnetic moment and a low energy. Start at the authors’ limit of 40, then try 20.</p></header>
+<div class="layout">
+<figure>
+<div class="bar"><b id="total" aria-live="polite"></b><small>Density functional theory</small></div>
+<svg id="graph" viewBox="0 0 640 426" role="img" aria-label="Magnetic moment against energy relative to the reference hull. The shaded upper left meets both limits. Choose any point using the selector."></svg>
+<div class="legend"><span><i></i>Meets both limits</span><span><i></i>Outside</span><span><i></i>Known solid solution</span></div>
+<figcaption>Each point is one composition in the structure most often proposed for it. Tap a point or use the arrows to inspect each one. The orange ring marks your selection.</figcaption>
+</figure>
+<div>
+<section class="settings" aria-label="Change the shortlist">
+<div class="bar"><label for="energy"><strong>Energy ceiling</strong></label><b><output for="energy" id="e"></output></b></div>
+<input id="energy" type="range" min="0" max="120" step="1" value="40" aria-label="Energy ceiling in millielectronvolts per atom">
+<div class="bar"><small>0 meV/atom</small><small>120</small></div>
+<div class="label"><b>Minimum moment</b> · μ<sub>B</sub> per atom</div>
+<div class="controls" id="moment" role="group" aria-label="Minimum magnetic moment">
+<button type="button">CeFe₂ ≈ 0.89</button><button type="button">1.02</button><button type="button">1.50</button>
+</div>
+<p id="note"></p><div class="controls"><button id="half">Try 20 meV</button><button id="reset">Reset both</button></div>
+</section>
+<section id="detail">
+<small id="flag"></small>
+<div class="pager"><button id="prev" aria-label="Lower energy">←</button><select id="which" aria-label="Composition in energy order"></select><button id="next" aria-label="Higher energy">→</button></div>
+<dl><div><dt>meV/atom</dt><dd id="energyValue"></dd></div><div><dt>μ<sub>B</sub>/atom</dt><dd id="momentValue"></dd></div><div><dt>AI rank</dt><dd id="rank"></dd></div></dl>
+<p id="reason" aria-live="polite"></p>
+</section>
+</div>
+</div>
+<div class="under">
+<section><h2>What is the energy measured against?</h2><p>Compare the proposed crystal with a mixture of known phases at the same overall composition. This benchmark is called the convex hull. Near it, small changes in the reference calculations can change which side a point lies on.</p>
+<p>The chart uses the authors’ fixed-cell calculations. At their settings all 13 candidates also passed when the cell itself was allowed to change shape. The five diamonds fall in a family already made in the lab. The other eight are proposals for synthesis.</p></section>
+<section><h2>Inside your limits</h2><p>Choose a formula to see its position. A high magnetic moment alone cannot tell us whether a material will hold its magnetization at room temperature.</p><div id="table"></div></section>
+</div>
+<footer><a href="https://arxiv.org/abs/2612.48995v1">Wei and colleagues</a><a href="https://github.com/LaiWei36/CeMagGen/tree/0736a894597692236f8e900e1232c0301eb240d0">Source tables</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/magnet_screen.py">Repeat the analysis</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/evening-2026-12-31.md">Evening report</a></footer>
+</main>
+<script>
+'use strict';
+const data={"threshold":0.8857566666666666,"points":[{"name":"Ce2FeCo16","rank":212,"support":148,"e":-10.7300392982456,"m":1.2674526315789474,"series":true,"relaxed":-10.670648245614034},{"name":"Ce2Fe2Co15","rank":182,"support":199,"e":-7.9538154385964,"m":1.3163736842105265,"series":true,"relaxed":-8.089344385964896},{"name":"Ce2Fe3Co14","rank":199,"support":185,"e":11.7659349122807,"m":1.3379789473684212,"series":true,"relaxed":11.579887543859648},{"name":"CeCo12","rank":175,"support":200,"e":12.3724234615384,"m":1.3648,"series":false,"relaxed":14.089189230769232},{"name":"CeCo13","rank":143,"support":200,"e":12.8830534821428,"m":1.3655285714285714,"series":false,"relaxed":12.87289517857143},{"name":"Ce3Fe8Co","rank":235,"support":200,"e":17.9650797222222,"m":1.2173166666666666,"series":false,"relaxed":17.81855027777778},{"name":"Ce2Fe7","rank":156,"support":200,"e":19.4607983333333,"m":1.436188888888889,"series":false,"relaxed":18.734812222222217},{"name":"Ce2Co15Cu2","rank":345,"support":184,"e":20.7408586842105,"m":1.045742105263158,"series":false,"relaxed":26.954175526315787},{"name":"Ce2Fe5Co12","rank":148,"support":194,"e":23.6793952631578,"m":1.4568157894736842,"series":true,"relaxed":23.940773157894736},{"name":"CeFe2Co10","rank":82,"support":127,"e":27.2914211538461,"m":1.4986769230769232,"series":false,"relaxed":28.325646538461534},{"name":"Ce3Fe7Co2","rank":258,"support":200,"e":35.1124516666666,"m":1.1349416666666667,"series":false,"relaxed":34.83846250000001},{"name":"Ce2Fe14Co3","rank":109,"support":176,"e":35.1467487719298,"m":1.8931,"series":true,"relaxed":34.67922210526316},{"name":"CeFe10Co2","rank":13,"support":188,"e":37.7017761538461,"m":1.932423076923077,"series":false,"relaxed":33.73607807692307},{"name":"CeFe4Co","rank":52,"support":156,"e":42.2985433333333,"m":1.6010566666666666,"series":false,"relaxed":null},{"name":"Ce3Fe12Co4","rank":124,"support":102,"e":47.4157242105263,"m":1.6233736842105264,"series":false,"relaxed":null},{"name":"CeFe4Co8","rank":79,"support":177,"e":47.5738715384615,"m":1.556846153846154,"series":false,"relaxed":null},{"name":"CeFe2Co3","rank":192,"support":203,"e":49.044755,"m":1.289235,"series":false,"relaxed":null},{"name":"Ce3Fe8Cu","rank":252,"support":200,"e":50.5663005555555,"m":1.1054166666666667,"series":false,"relaxed":null},{"name":"CeFe2Co2Cu","rank":295,"support":133,"e":54.8481625,"m":0.9693766666666668,"series":false,"relaxed":null},{"name":"CeCo10Cu2","rank":308,"support":180,"e":57.3334419230769,"m":1.110823076923077,"series":false,"relaxed":null},{"name":"CeFe3Co2","rank":112,"support":287,"e":61.200045,"m":1.435555,"series":false,"relaxed":null},{"name":"Ce2Fe15Co2","rank":97,"support":195,"e":62.462645614035,"m":1.878021052631579,"series":false,"relaxed":null},{"name":"CeFe13","rank":24,"support":200,"e":62.4762366964285,"m":2.157342857142857,"series":false,"relaxed":null},{"name":"Ce2Fe16Cu","rank":80,"support":127,"e":63.4444349122806,"m":1.8289052631578948,"series":false,"relaxed":null},{"name":"Ce2Fe2Co12Cu3","rank":278,"support":162,"e":66.5910808771929,"m":1.0588736842105264,"series":false,"relaxed":null},{"name":"CeFe10Cu2","rank":15,"support":186,"e":69.1016803846154,"m":1.664346153846154,"series":false,"relaxed":null},{"name":"CeFeCo3Cu","rank":366,"support":184,"e":71.2862491666666,"m":0.8758133333333333,"series":false,"relaxed":null},{"name":"Ce6Fe13Co","rank":297,"support":190,"e":74.9591075,"m":1.161495,"series":false,"relaxed":null},{"name":"Ce6Fe13Cu","rank":207,"support":197,"e":75.906283125,"m":1.04467,"series":false,"relaxed":null},{"name":"CeFe4Co2","rank":50,"support":146,"e":76.0620914285714,"m":1.5873857142857144,"series":false,"relaxed":null},{"name":"Ce2Fe15Cu2","rank":101,"support":164,"e":80.3076871052631,"m":1.6377368421052632,"series":false,"relaxed":null},{"name":"CeCo9Cu2","rank":263,"support":171,"e":88.5341024999999,"m":1.0566833333333332,"series":false,"relaxed":null},{"name":"CeFe4Cu","rank":179,"support":167,"e":88.6417599999999,"m":1.3489216666666666,"series":false,"relaxed":null},{"name":"Ce2FeCo15","rank":180,"support":195,"e":91.0547447222222,"m":1.2939333333333334,"series":false,"relaxed":null},{"name":"CeFe3Cu2","rank":358,"support":274,"e":95.0207127777777,"m":0.90699,"series":false,"relaxed":null},{"name":"CeFeCo4","rank":259,"support":200,"e":116.6196916666666,"m":0.0565143333333333,"series":false,"relaxed":null}]};
+const points=data.points;
+const thresholds=[data.threshold,1.02,1.50];
+const formula=t=>t.replace(/\d/g,d=>'₀₁₂₃₄₅₆₇₈₉'[Number(d)]);
+function selected(max,min){return points.filter(p=>p.e<=max&&p.m>=min)}
+const $=id=>document.getElementById(id);
+let current=points.findIndex(p=>p.name==='CeFe10Co2'),cut=0;
+const nice=n=>(n>=0?'+':'−')+Math.abs(n).toFixed(1);
+const choose=i=>{current=(i+points.length)%points.length;show()};
+function plot(max,min){
+ const small=$('graph').clientWidth<510,w=small?430:640,h=small?355:426;
+ const x=e=>48+(e+15)*(w-66)/137, y=m=>h-50-m*(h-90)/2.3;
+ const text=(u,v,t,align='middle')=>'<text x="'+u+'" y="'+v+'" text-anchor="'+align+'">'+t+'</text>';
+ const line=(u,v,r,s,color='#d7dfe0')=>'<path d="M'+u+' '+v+'L'+r+' '+s+'" fill="none" stroke="'+color+'"/>';
+ let html=text(5,17,'Moment (μB per atom)','start')+text(w/2,h-4,'Energy relative to the hull (meV/atom)');
+ html+='<rect x="'+x(-15)+'" y="'+y(2.3)+'" width="'+(x(max)-x(-15))+'" height="'+(y(min)-y(2.3))+'" fill="#e2f3ea"/>';
+ for(let m=0;m<=2;m+=.5)html+=line(x(-15),y(m),x(122),y(m))+text(36,y(m)+5,m.toFixed(1),'end');
+ for(let e=0;e<=120;e+=20)html+=line(x(e),y(2.3),x(e),y(0))+text(x(e),y(0)+21,e);
+ html+='<g stroke-width="1.8" stroke-dasharray="6 4">'+line(x(max),y(2.3),x(max),y(0),'#217a72')+line(x(-15),y(min),x(122),y(min),'#217a72')+'</g>';
+ const active=points[current];
+ points.forEach((p,i)=>{
+   const c=p.e<=max&&p.m>=min?'#08746d':'#a6b2bc',r=small?5.5:6.5;
+   const shape=p.series?'<path d="M0 -8L8 0L0 8L-8 0Z"':'<circle r="'+r+'"';
+   html+='<g class="marker" data-i="'+i+'" transform="translate('+x(p.e)+' '+y(p.m)+')"><title>'+formula(p.name)+' · '+nice(p.e)+' meV/atom · '+p.m.toFixed(3)+' μB/atom</title><circle r="9" fill="transparent"/>'+shape+' class="spot" fill="'+c+'" stroke="white" stroke-width="1.3"/></g>';
+ });
+ const right=active.e>67;
+ html+='<g pointer-events="none"><circle cx="'+x(active.e)+'" cy="'+y(active.m)+'" r="11" fill="none" stroke="#c44e18" stroke-width="2.7"/>';
+ const u=x(active.e)+(right?-16:16),v=y(active.m)+(active.m>1.88?24:-13);
+ html+='<g stroke="white" stroke-width="5" paint-order="stroke" font-weight="700">'+text(u,v,formula(active.name),right?'end':'start')+'</g></g>';
+ $('graph').setAttribute('viewBox','0 0 '+w+' '+h);$('graph').innerHTML=html;
+}
+function show(){
+ const limit=Number($('energy').value),min=thresholds[cut],p=points[current],list=selected(limit,min);
+ $('total').textContent=list.length+' of 36 pass';
+ $('e').textContent=limit+' meV';
+ $('moment').querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',cut===i));
+ const series=list.filter(r=>r.series).length;
+ $('note').textContent=limit===40&&cut===0?'The published settings recover all 13 entries in Table 6.':series+' of the five marked compositions are inside these limits. The paper used 40 meV and its CeFe₂ reference.';
+ $('which').selectedIndex=current;
+ $('flag').textContent=list.includes(p)?'Inside both limits':p.m<min&&p.e>limit?'Outside both limits':p.m<min?'Moment too small':'Energy too high';
+ $('energyValue').textContent=nice(p.e);$('momentValue').textContent=p.m.toFixed(3);$('rank').textContent=p.rank;
+ $('reason').textContent=p.support+' structures belong to this group. '+(p.series?'It falls in the known iron–cobalt series. ':'')+(p.relaxed!==null?'After full relaxation the energy is '+nice(p.relaxed)+' meV/atom.':'This composition is outside Table 6.');
+ $('table').innerHTML=list.map(v=>'<button aria-pressed="'+(v===p)+'" data-i="'+points.indexOf(v)+'">'+formula(v.name)+'</button>').join('')||'<p class="long">No points meet both limits. Try raising the energy ceiling.</p>';
+ plot(limit,min);
+}
+points.forEach(p=>$('which').add(new Option(formula(p.name))));
+$('which').onchange=()=>choose($('which').selectedIndex);
+$('prev').onclick=()=>choose(current-1);$('next').onclick=()=>choose(current+1);
+$('energy').oninput=show;
+$('moment').querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{cut=i;show()});
+$('graph').onclick=e=>{const g=e.target.closest('[data-i]');if(g)choose(Number(g.dataset.i))};
+$('table').onclick=e=>{const b=e.target.closest('button');if(b){const i=b.dataset.i;choose(Number(i));$('table').querySelector('[data-i="'+i+'"]').focus({preventScroll:true})}};
+$('half').onclick=()=>{$('energy').value='20';show()};
+$('reset').onclick=()=>{$('energy').value='40';cut=0;show()};
+window.addEventListener('resize',()=>plot(Number($('energy').value),thresholds[cut]));
+show();
+</script>
+</body>
+</html>

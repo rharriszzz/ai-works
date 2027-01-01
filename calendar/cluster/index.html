@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to move thirteen atoms · Research calendar</title>
+<meta name="description" content="Turn two pentagons or stretch the whole shell of a Lennard–Jones cluster. Compare all 78 pair energies at the same displacement.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#132e3d;--muted:#42596a;--teal:#096863;--orange:#a14118;--line:#bfcccf}
+body{margin:0;background:#f7f6f0;color:var(--ink);font:16px/1.58 system-ui,sans-serif}
+main{max-width:1140px;margin:auto;padding:0 28px 36px}
+a{color:#075d64;text-underline-offset:3px}
+nav,footer{display:flex;align-items:center;gap:14px;justify-content:space-between;flex-wrap:wrap;font-size:14px;font-weight:650}
+nav{border-bottom:1px solid var(--line);padding:16px 0 13px}
+nav a{text-decoration:none}
+nav span,.eyebrow{font-size:12px;font-weight:740;letter-spacing:.1em;text-transform:uppercase}
+h1,h2,p{margin:0}
+h1,h2{font:normal 32px/1.06 Georgia,serif;letter-spacing:-.032em}
+h1{font-size:clamp(37px,5vw,65px);margin:22px 0 12px}
+.intro{font-size:18px;max-width:870px;margin-bottom:18px}
+section,.below{display:grid;gap:16px;grid-template-columns:1.18fr 1fr}
+figure,aside{margin:0;border-radius:18px;overflow:hidden;min-width:0}
+figure{color:#e7f4f5;background:radial-gradient(ellipse at 50% 46%,#244b5a,#112f42 66%,#0d2938);display:flex;flex-direction:column;justify-content:space-between;padding:16px 20px}
+.toolbar,.legend,.pair,.label,.amount,.motion{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+button{font:inherit;font-size:14px;font-weight:670;cursor:pointer;color:inherit;border:1px solid #96adb5;border-radius:22px;padding:8px 15px;background:none}
+figure button{border-color:#87a4b0;padding:6px 12px;font-size:13px}
+button:hover{border-color:currentColor}
+button:focus-visible,a:focus-visible,input:focus-visible,svg:focus-visible{outline:3px solid #df8724;outline-offset:3px}
+#model{display:block;width:100%;height:auto;min-height:230px;max-height:418px;touch-action:none;cursor:grab;user-select:none}
+#model:active{cursor:grabbing}
+figcaption{font-size:13px;color:#d2e3e4}
+.legend{justify-content:flex-start;gap:6px 18px;margin-bottom:8px}
+.legend span:before{content:"";width:.78em;height:.78em;border-radius:50%;display:inline-block;margin-right:7px;background:var(--dot);box-shadow:0 0 0 1px #ffffff30}
+aside{padding:19px 22px 21px;background:white;border:1px solid var(--line)}
+.motion{margin:11px 0 17px;gap:7px}.motion button{flex:1 0 auto}
+.motion [aria-pressed="true"]{background:var(--ink);color:white;border-color:var(--ink)}
+.label{font-size:15px;font-weight:690}
+output{font:normal 30px Georgia,serif;color:var(--teal);font-variant-numeric:tabular-nums}
+input[type=range]{width:100%;margin:5px 0 0;cursor:pointer;accent-color:var(--teal);height:25px}
+.small,.amount{font-size:13px;color:var(--muted)}
+#explain{min-height:3.5em;margin:10px 0 13px;font-size:15px;line-height:1.45}
+.meter{position:relative;margin:15px 0 5px;padding-bottom:22px}
+.scale{height:14px;border-radius:3px;background:#e8eff0}
+.scale b{display:block;height:100%;background:var(--teal);border-radius:3px}
+#stretchBar{background:#bc5529}
+.pair{font-size:14px;font-weight:650;margin:8px 0 4px}
+.pair strong{font-variant-numeric:tabular-nums}
+.limit{position:absolute;left:16.6667%;top:24px;bottom:19px;width:1px;background:repeating-linear-gradient(var(--ink) 0 4px,transparent 4px 7px)}
+.limit span{position:absolute;top:100%;left:0;transform:translateX(-50%);font-size:12px;white-space:nowrap;color:var(--muted)}
+#claim{font-size:15px;margin:8px 0 0;color:var(--muted)}
+.below{grid-template-columns:1fr 1fr;gap:32px;margin:24px 0}.below p{margin:8px 0 0}
+footer{border-top:1px solid var(--line);padding-top:14px;justify-content:flex-start;gap:8px 22px}
+@media(max-width:820px){section,.below{grid-template-columns:1fr}.below{gap:18px}#model{max-height:400px}figure{padding:14px 17px}.intro{font-size:16px}}
+@media(max-width:530px){main{padding:0 13px 24px}nav,nav span{font-size:12px}figure,aside{padding:14px}h2{font-size:28px}.eyebrow{font-size:11px}figure button{padding:6px 9px}.motion button{font-size:13px;padding:8px 10px}.legend{gap:6px 12px}#explain{min-height:0}.intro{margin-bottom:14px}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html#entry=cluster-13">← Research calendar</a><span>31 December 2026</span></nav>
+<h1>How to move thirteen atoms</h1>
+<p class="intro">Twelve atoms surround a thirteenth. For the same total displacement, which costs less energy, twisting the two pentagons or expanding the shell?</p>
+<section aria-label="Compare two motions">
+<figure>
+<div class="toolbar"><span class="eyebrow" id="factor">Motion × 16</span><div><button id="size">True scale</button> <button id="view">Top view</button></div></div>
+<svg id="model" viewBox="-260 -200 520 400" role="img" tabindex="0" aria-label="Rotatable cluster with two pentagons, two poles and a centre. Drag or press arrow keys to turn.">
+<defs>
+<radialGradient id="sea" cx=".29" cy=".25" r=".79"><stop stop-color="#e7fff5"/><stop offset=".37" stop-color="#63e6cd"/><stop offset=".8" stop-color="#199888"/><stop offset="1" stop-color="#0b5b5a"/></radialGradient>
+<radialGradient id="sun" cx=".29" cy=".25" r=".79"><stop stop-color="#fff8db"/><stop offset=".4" stop-color="#ffb373"/><stop offset=".77" stop-color="#e77340"/><stop offset="1" stop-color="#9a411f"/></radialGradient>
+<radialGradient id="ice" cx=".29" cy=".25" r=".79"><stop stop-color="white"/><stop offset=".48" stop-color="#d3eaf5"/><stop offset="1" stop-color="#5b8ca4"/></radialGradient>
+<radialGradient id="gold" cx=".29" cy=".25" r=".79"><stop stop-color="#fffae1"/><stop offset=".4" stop-color="#ffe270"/><stop offset="1" stop-color="#c78a1e"/></radialGradient>
+</defs>
+<g id="scene"></g>
+</svg>
+<figcaption>
+<div class="legend"><span style="--dot:#79edd3">Upper five</span><span style="--dot:#ffab70">Lower five</span><span style="--dot:#d3eaf5">Poles</span><span style="--dot:#ffe270">Centre</span></div>
+Drag or use the arrow keys to turn. Outlines show the starting positions. Lines connect neighbours in the original shell.
+</figcaption>
+</figure>
+<aside>
+<h2>Choose a motion</h2>
+<div class="motion"><button id="twist" aria-pressed="true">Twist both rings</button><button id="stretch" aria-pressed="false">Expand the shell</button></div>
+<label class="label" for="amount">Total displacement <output id="value" for="amount">0.020</output></label>
+<input id="amount" type="range" min="0" max="30" value="20" step="1">
+<div class="amount"><span>0</span><span>In shell radii</span><span>0.030</span></div>
+<p id="explain"></p>
+<h2>Energy above minimum</h2>
+<p class="small">In units of one pair’s well depth</p>
+<div class="meter">
+<div class="pair">Twist <strong id="twistCost"></strong></div>
+<div class="scale"><b id="twistBar"></b></div>
+<div class="pair">Expand <strong id="stretchCost"></strong></div>
+<div class="scale"><b id="stretchBar"></b></div>
+<div class="limit"><span>0.020</span></div>
+</div>
+<p id="claim" aria-live="polite"></p>
+</aside>
+</section>
+<div class="below">
+<div><h2>What stays the same?</h2><p>Add the squares of the distances each atom moves, then take the square root. Both motions use the same value. We keep the centre fixed and calculate all 78 pair energies in three dimensions at true scale. Magnification affects the picture only.</p></div>
+<div><h2>Why mark 0.020?</h2><p>Kerem Kat reports that within this energy allowance, moving straight to the nearest ideal cluster brings the energy down all the way. The two paths here illustrate a local comparison. The paper’s optimal small motion begins with the twist and adds smaller adjustments.</p></div>
+</div>
+<footer><a href="https://hexagonmath.org/2701.00025v1">Kat’s paper</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/cluster-check-2026-12-31.md">Why the twist is cheaper</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/cluster13.py">Check the numbers</a></footer>
+</main>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), pi=Math.PI;
+const {sin,cos,asin,sqrt,hypot}=Math;
+let twisting=true, enlarged=true, az=.94, el=.26, drag=null;
+function cluster(d,twist){
+  const p=[[0,0,0,'gold']],r=twist?1:1+d/sqrt(12),t=twist?2*asin(d/sqrt(32)):0;
+  for(const s of [1,-1]){
+    p.push([0,0,s*r,'ice']);
+    for(let j=0;j<5;j++){
+      const u=j*2*pi/5+(s>0?0:pi/5)+s*t;
+      p.push([2*r*cos(u)/sqrt(5),2*r*sin(u)/sqrt(5),s*r/sqrt(5),s>0?'sea':'sun']);
+    }
+  }
+  return p;
+}
+const original=cluster(0,true);
+function dist(a,b){return hypot(a[0]-b[0],a[1]-b[1],a[2]-b[2])}
+function excess(p){
+  let e=0;
+  for(let i=0;i<13;i++)for(let j=0;j<i;j++){
+    const x=24256/(19443*dist(p[i],p[j])**6);
+    e+=x*(x-2);
+  }
+  return Math.max(0,e+287282/6481);
+}
+const edges=[];
+for(let i=1;i<13;i++)for(let j=1;j<i;j++)if(dist(original[i],original[j])<1.1)edges.push([i,j]);
+function project([x,y,z,c]){
+  const h=x*sin(az)+y*cos(az),v=x*cos(az)-y*sin(az);
+  const depth=h*cos(el)+z*sin(el);
+  return [v*156,(h*sin(el)-z*cos(el))*156,depth,c];
+}
+function render(){
+  const d=Number($('amount').value)/1000;
+  const p=cluster(d*(enlarged?16:1),twisting).map(project),o=original.map(project);
+  const draw=[];
+  for(const [i,j] of edges){
+    const a=p[i],b=p[j],z=(a[2]+b[2])/2;
+    const dx=b[0]-a[0],dy=b[1]-a[1],len=hypot(dx,dy);
+    const r1=16+2.1*a[2],r2=16+2.1*b[2];
+    if(len<=r1+r2)continue;
+    const same=a[3]===b[3];
+    const stroke=same?(a[3]==='sea'?'#80eed5':'#ffae73'):'#c1dce9';
+    draw.push([z-.05,`<line x1="${a[0]+r1*dx/len}" y1="${a[1]+r1*dy/len}" x2="${b[0]-r2*dx/len}" y2="${b[1]-r2*dy/len}" stroke="${stroke}" stroke-width="${same?3.1:1.65}" opacity="${.59+z*.24}"/>`]);
+  }
+  p.forEach(([x,y,z,c],i)=>{
+    const [u,v]=o[i],r=(i===0?20:16.5)+2.1*z;
+    if(hypot(u-x,v-y)>1)draw.push([z-.015,`<circle class="start" cx="${u}" cy="${v}" r="${r}" fill="none" stroke="#e6f4f5" stroke-opacity=".65" stroke-dasharray="3 3" stroke-width="1.3"/>`]);
+    draw.push([z,`<circle class="atom" cx="${x}" cy="${y}" r="${r}" fill="url(#${c})" stroke="#d5edf4" stroke-opacity=".23" opacity="${Math.min(1,1+.25*z)}"/>`]);
+  });
+  $('scene').innerHTML=draw.sort((a,b)=>a[0]-b[0]).map(row=>row[1]).join('');
+  $('view').textContent=el===pi/2?'Side view':'Top view';
+}
+function update(){
+  const d=Number($('amount').value)/1000;
+  $('value').textContent=d.toFixed(3);
+  $('factor').textContent=enlarged?'Motion × 16':'True motion';
+  $('size').textContent=enlarged?'True scale':'Enlarge × 16';
+  $('twist').setAttribute('aria-pressed',String(twisting));
+  $('stretch').setAttribute('aria-pressed',String(!twisting));
+  const t=excess(cluster(d,true)),r=excess(cluster(d,false));
+  $('explain').textContent=twisting?'The pentagons turn '+(360/pi*asin(d/sqrt(32))).toFixed(3)+'° each in opposite directions. Both poles stay put.':'All twelve outer atoms move out by '+(100*d/sqrt(12)).toFixed(3)+'% of the original radius. The pentagons keep their alignment.';
+  for(const [key,x] of [['twist',t],['stretch',r]]){
+    $(key+'Cost').textContent=x.toFixed(6);
+    $(key+'Bar').style.width=100*x/.12+'%';
+  }
+  $('claim').textContent=d===0?'Both start at the minimum. Slide to the right to compare.':'Expansion costs '+(r/t).toFixed(2)+' times as much. '+(r<=.02?'Both motions stay within 0.020.':t<=.02?'Only the twist stays within 0.020.':'Both motions exceed 0.020.');
+  render();
+}
+$('amount').oninput=update;
+$('twist').onclick=()=>{twisting=true;update()};
+$('stretch').onclick=()=>{twisting=false;update()};
+$('size').onclick=()=>{enlarged=!enlarged;update()};
+$('view').onclick=()=>{az=.94;el=el===pi/2 ? .26 : pi/2;render()};
+const m=$('model');
+function turn(a,b){az+=a;el=Math.max(-pi/2,Math.min(pi/2,el+b));render()}
+m.onpointerdown=e=>{m.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY,e.pointerId]};
+m.onpointermove=e=>{
+  if(!drag||drag[2]!==e.pointerId)return;
+  turn((drag[0]-e.clientX)*.012,(e.clientY-drag[1])*.012);
+  drag=[e.clientX,e.clientY,e.pointerId];
+};
+m.onlostpointercapture=()=>{drag=null};
+m.onkeydown=e=>{
+  const v={ArrowLeft:[.12,0],ArrowRight:[-.12,0],ArrowUp:[0,.12],ArrowDown:[0,-.12]}[e.key];
+  if(v){e.preventDefault();turn(...v)}
+};
+update();
+</script>
+</body>
+</html>
