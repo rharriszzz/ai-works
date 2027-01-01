@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Room for point 51? · Four colors and a triangle</title>
+<style>
+:root{--ink:#192947;--dim:#4b596c;--paper:#f9f7ef;--line:#c9c9bf;--red:#b52d21;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:1rem/1.47 system-ui,sans-serif}
+main{width:min(100%,1136px);margin:auto;padding:0 34px}
+nav,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+nav,footer{padding:18px 0;font-size:.9rem;border-bottom:1px solid var(--line)}
+a{color:var(--red);text-underline-offset:.18em}
+nav a{color:var(--ink);font-weight:700;text-decoration:none}
+nav a:hover{text-decoration:underline}
+h1,h2,h3,p,figure{margin:0}
+.kicker,time,.tag{letter-spacing:.13em;text-transform:uppercase;font-size:.73rem;font-weight:740;color:var(--dim)}
+header{padding:29px 0 27px}
+h1,h2,h3{font:normal 2.1rem/1.08 var(--serif);letter-spacing:-.026em}
+h1{font-size:clamp(2.7rem,6.4vw,5.4rem);margin:5px 0 11px}
+.deck{font:1.35rem/1.34 var(--serif);max-width:81ch}
+header .row{margin-top:14px;justify-content:flex-start;gap:5px 20px;font-weight:600;font-size:.93rem}
+.lab{display:grid;grid-template-columns:1.05fr 1fr;background:#fffefa;border:1px solid var(--line);border-radius:13px;overflow:hidden}
+.lab figure{background:var(--ink);color:white;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:23px 29px}
+.lab figure .tag{color:#cdd5eb}
+.lab figure .row{gap:4px 16px}
+#co{font-variant-numeric:tabular-nums;font-size:.82rem}
+#map{display:block;width:100%;height:auto;cursor:crosshair;aspect-ratio:1;touch-action:manipulation}
+figcaption,.foot{color:#dae0ec;font-size:.88rem;line-height:1.45}
+.side{padding:clamp(21px,3.3vw,40px);align-self:center}
+.side h2{margin-bottom:9px}
+.side p{max-width:46ch}
+button,select{font:inherit;color:inherit;border:1px solid #adb3bd;background:#fffefa;border-radius:6px;cursor:pointer;padding:8px 13px;min-height:42px}
+button:hover,select:hover{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+:focus-visible{outline:3px solid #b54519;outline-offset:4px}
+#map:focus-visible{outline-color:white}
+select{min-width:69px;padding:5px 7px;margin-left:6px;font-size:1rem}
+.inputs{display:flex;align-items:center;gap:9px 17px;flex-wrap:wrap;margin:18px 0 16px;font-weight:640;font-size:.93rem}
+#reset{margin-left:auto;padding:5px 11px;font-size:.87rem}
+.swatches{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:9px 0 15px}
+.swatches button{padding:8px 3px;display:flex;flex-direction:column;align-items:center;font-weight:650;gap:3px;font-size:.89rem}
+.swatches button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:0;background:#f5f4ec;border-color:var(--ink)}
+.swatches button:focus-visible{outline:3px solid #b54519;outline-offset:4px}
+.dot{width:25px;height:25px;display:inline-grid;place-content:center;border-radius:50%;color:#101825;font-weight:800;font-size:.91rem}
+#result{border-top:1px solid var(--line);padding-top:17px;min-height:163px}
+#answer{font:bold 1.48rem/1.2 var(--serif)}
+#reason{margin-top:6px;font-size:.97rem}
+.witness{display:flex;gap:17px;align-items:center;margin-top:14px;flex-wrap:wrap}
+.witness[hidden]{display:none}
+#next,.smallbtn{font-size:.82rem;min-height:36px;padding:6px 11px}
+#trip{display:flex;align-items:center;gap:4px}
+#trip b{font-variant-numeric:tabular-nums;display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;color:var(--ink)}
+.step{display:flex;align-items:center;justify-content:center;color:var(--dim);font-weight:700}
+#tip{color:var(--dim);font-size:.91rem;line-height:1.48}
+#safe{font-size:.86rem;color:var(--red);font-weight:600;padding:5px 0;border:0;background:transparent;text-decoration:underline;text-underline-offset:3px;min-height:36px}
+#safe:hover{box-shadow:none;color:var(--ink)}
+.block{margin:36px 0;padding-top:28px;border-top:1px solid var(--line)}
+.block h2{font-size:clamp(1.9rem,3.1vw,2.75rem);margin:5px 0 15px}
+.block p{max-width:85ch;margin:9px 0}
+.proof{display:grid;grid-template-columns:4fr 5fr;gap:28px;align-items:center;margin-top:16px}
+.proof figure{border-radius:12px;background:var(--ink);padding:6px 14px 16px;color:white;text-align:center}
+.proof svg{display:block;width:100%;height:auto;max-width:396px;margin:auto}
+.proof .tag{font-size:.77rem}
+.proof .swatches{margin-bottom:16px}
+.proof button{flex-direction:row;justify-content:center;gap:6px}
+#verdict{font-weight:620;min-height:4.35em}
+details{border:1px solid var(--line);padding:14px 20px;background:#fffefa;border-radius:7px;margin:18px 0}
+summary{font-weight:700;cursor:pointer}
+details ol{max-width:79ch;padding-left:22px}li{margin:9px 0}
+footer{border-top:1px solid var(--line);border-bottom:0;justify-content:flex-start;gap:9px 24px;padding-bottom:40px}
+@media(max-width:910px){
+main{padding:0 22px}.lab{grid-template-columns:minmax(270px,1fr) minmax(367px,1fr)}.side{padding:20px}.lab figure{padding:20px}
+.inputs{gap:10px}#reset{margin-left:0}
+.proof{gap:20px}.proof button{flex-direction:column}
+}
+@media(max-width:755px){
+main{max-width:590px;padding:0 15px}.lab,.proof{display:block}.lab figure{padding:17px 20px}.lab #map{width:min(100%,405px);margin:auto}
+header{padding:20px 0}.deck{font-size:1.16rem}.side h2{font-size:1.78rem}.side{padding:20px 17px}
+.proof figure{margin-bottom:20px}#verdict{min-height:0}.block{margin:28px 0;padding-top:22px}
+h1{font-size:clamp(2.23rem,9.4vw,3.4rem)}header .row{font-size:.84rem;gap:6px 15px}
+nav{padding:14px 0;font-size:.78rem}time,.tag,.kicker{font-size:.66rem}figcaption{font-size:.82rem}
+#result{min-height:0;margin-bottom:13px}.swatches button{font-size:.82rem}.inputs{font-size:.82rem}
+#co{font-size:.78rem}.inputs select{min-width:61px}.witness{gap:10px}.proof button{gap:4px}
+}
+@media(max-width:380px){main{padding:0 11px}.side,.lab figure{padding:14px}.swatches{gap:5px}.swatches button{font-size:.77rem}.inputs{gap:6px}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html#entry=ramsey-59">← Research calendar</a><time datetime="2027-01-01">January 1, 2027</time></nav>
+<header>
+<p class="kicker">Ramsey theory &nbsp; / &nbsp; Four colors</p>
+<h1>Room for point 51?</h1>
+<p class="deck">Join every pair of 50 points. Fan Chung found a way to color the 1,225 links so that none of the 19,600 triangles has three sides of one color. How much can you change?</p>
+<div class="row"><a href="#extend">Try adding point 51 ↓</a><a href="#proof">What changes at 59? ↓</a><a href="https://hexagonmath.org/2701.00488v1">New paper ↗</a></div>
+</header>
+<section class="lab" aria-label="Change one link in the 50 point example">
+<figure>
+<div class="row"><span class="tag">Every pair of points</span><span id="co">Row 49 · Column 50</span></div>
+<canvas id="map" width="1000" height="1000" tabindex="0" aria-label="Color matrix. Use arrow keys or choose two points in the controls."></canvas>
+<figcaption>Choose a square or use the arrow keys. The two halves mirror each other. White squares mark the link you chose. Rings mark the other two links of the triangle shown.</figcaption>
+</figure>
+<div class="side">
+<h2>Change one link</h2>
+<p>Pick two points and try another color. Each choice starts from the original pattern.</p>
+<div class="inputs">
+<label>Point <select id="a"></select></label><label>Point <select id="b"></select></label><button type="button" id="reset">Reset</button>
+</div>
+<p id="old" class="tag"></p>
+<div class="swatches" id="edit" role="group" aria-label="Color to try"></div>
+<div id="result" role="status" aria-live="polite" aria-atomic="true">
+<div id="answer"></div><p id="reason"></p>
+<div class="witness" id="witness"><div id="trip"></div><button id="next">Next triangle</button></div>
+</div>
+<p id="tip">Of the 3,675 possible changes, just 96 work. They have something in common.</p>
+<button id="safe">Show a change that works</button>
+</div>
+</section>
+<section class="block" id="extend">
+<div class="tag">A two-link puzzle</div>
+<h2>Add one point. Keep every old link.</h2>
+<p>Points 49 and 50 each have 16 coral, 16 gold and 16 blue links. Their only violet link joins them to each other. Before choosing all 50 new colors, try just the two links below.</p>
+<div class="proof">
+<figure>
+<svg viewBox="0 0 360 244" role="img" aria-label="Two new links between point 51 and points 49 and 50">
+<g fill="none" stroke-width="9" stroke-linecap="round">
+<path d="M59 189H301" stroke="#b7a0ef"/>
+<path id="leftline" d="M59 189L180 47" stroke="#f9ae95"/>
+<path id="rightline" d="M301 189L180 47" stroke="#f9ae95"/>
+</g>
+<g fill="#f9f7ef" stroke="#192947" stroke-width="4">
+<circle cx="59" cy="189" r="29"/><circle cx="301" cy="189" r="29"/><circle cx="180" cy="47" r="29"/>
+</g>
+<g text-anchor="middle" font-family="system-ui" font-size="21" font-weight="700" fill="#192947">
+<text x="59" y="196">49</text><text x="301" y="196">50</text><text x="180" y="54">51</text>
+</g>
+<g fill="white" text-anchor="middle" font-family="system-ui" font-size="14" font-weight="600">
+<text id="leftname" x="69" y="103"></text><text id="rightname" x="290" y="103"></text><text x="180" y="216">Violet</text>
+</g>
+</svg>
+<figcaption id="attempts"></figcaption>
+</figure>
+<div>
+<p class="tag">49 to 51</p><div id="left" class="swatches" role="group" aria-label="Color from 49 to 51"></div>
+<p class="tag">50 to 51</p><div id="right" class="swatches" role="group" aria-label="Color from 50 to 51"></div>
+<div id="verdict" role="status" aria-live="polite"></div>
+</div>
+</div>
+<details><summary>Why can’t a point have 17 links of one color?</summary>
+<p>Suppose all 17 are coral. If any two neighbors have a coral link, there is a coral triangle through the center. Otherwise those 17 neighbors have only three colors available between them.</p>
+<ol>
+<li>Pick one of the 17. Of its 16 links to the others, at least six share a color, say blue. Avoiding a blue triangle leaves just two colors between those six points.</li>
+<li>Pick one of the six. Of its five links, at least three share a color, say gold. To avoid a gold triangle, all three links between those neighbors must be violet. There is the triangle.</li>
+</ol>
+<p>So both new links must be violet. That completes the triangle 49, 50, 51. We have ruled out extending <em>this</em> 50-point pattern. A different coloring on 51 points could still work.</p>
+</details>
+<details><summary>Which 96 changes work in the first puzzle?</summary>
+<p>Choose one of points 1–48 and one of 49 or 50. Change their link to violet. The only other violet link at the special point goes to its twin, and the twin still has the old color to your chosen point. There are 48 × 2 such moves.</p>
+<p>I tested all 3,675 single changes. Each of the other 3,579 makes at least one triangle of one color. These counts concern changing one link at a time.</p>
+</details>
+</section>
+<section class="block" id="proof">
+<p class="tag">The January 1 result</p>
+<h2>How many points force a triangle?</h2>
+<p>The smallest number that forces a single-color triangle under <em>every</em> four-coloring is called <i>R</i>(3, 3, 3, 3). Chung’s 1973 construction makes it at least <strong>51</strong>. A <a href="https://arxiv.org/abs/2610.36648v2">November preprint</a> gave an upper bound of 60.</p>
+<p><a href="https://hexagonmath.org/2701.00488v1">Tomoaki Kobayakawa’s new paper</a> claims <strong>59</strong> suffices. Each point would have 58 links. If all four colors occurred at most 14 times, there would be only 56. The proof starts by following colors that occur at least 15 times at one end of a link.</p>
+<p>I checked the reduction in Lean and replayed it with Nanoda. The conclusion depends on ten finite exclusions. I repeated both small sets of searches and checked samples in the eight other families. <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/ramsey-check-2027-01-01.md">See the checks and their limits.</a></p>
+</section>
+<footer><a href="https://www.ramseygraphs.org/coloring/3-3-3-3-50-1">The reconstructed coloring</a>
+<a href="https://github.com/rharriszzz/ai-works/blob/main/tools/ramsey_59.py">Reproduce the counts</a>
+<a href="https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-01.md">Morning digest</a></footer>
+<noscript>The interactive puzzles need JavaScript. You can still expand the two explanations and read the evidence.</noscript>
+</main>
+<script>
+'use strict';
+const names=['','Coral','Gold','Blue','Violet'];
+const paint=['#192947','#ff8c70','#f6cf54','#68c9d9','#b7a0ef'];
+const first=[0,2,3,3,4,4,4,3,2,4,2,3,2,3,4,2];
+// Each cell below maps 0,2,3,4 from a sixteen-point block to the
+// corresponding color in the full matrix. Slot 1 is never read.
+const blocks=[
+ ['00234','30214','20134'],
+ ['30214','00314','10324'],
+ ['20134','10324','00124']
+];
+function color(a,b){
+  if(a===b)return 0;
+  if(Math.max(a,b)>=48)return 1+Math.floor(Math.min(a,b)/16);
+  return +blocks[a>>4][b>>4][first[(a^b)&15]];
+}
+function triangles(a,b,c){
+  const third=[];
+  for(let i=0;i<50;i++)if(color(a,i)===c&&color(b,i)===c)third.push(i);
+  return third;
+}
+function obstruction(l,r){
+  if(l!==4)return {point:49,shade:l};
+  if(r!==4)return {point:50,shade:r};
+  return {point:51,shade:4};
+}
+// DOM
+const $=id=>document.getElementById(id);
+const cell=20;
+const ctx=$('map').getContext('2d');
+const map=document.createElement('canvas');
+map.width=map.height=1000;
+const bg=map.getContext('2d');
+bg.fillStyle=paint[0];
+bg.fillRect(0,0,1000,1000);
+for(let i=0;i<50;i++)for(let j=0;j<50;j++){
+  bg.fillStyle=paint[color(i,j)];
+  bg.fillRect(j*cell,i*cell,19,19);
+}
+for(const i of [16,32,48]){
+  bg.fillStyle=paint[0];bg.fillRect(i*cell-2,0,4,1000);bg.fillRect(0,i*cell-2,1000,4);
+}
+function draw(a,b,c,t){
+  ctx.drawImage(map,0,0);
+  ctx.fillStyle='rgba(7,20,46,.19)';ctx.fillRect(0,0,1000,1000);
+  for(const [i,j] of [[a,b],[b,a]]){
+    ctx.drawImage(map,0,i*cell,1000,20,0,i*cell,1000,20);
+    ctx.drawImage(map,j*cell,0,20,1000,j*cell,0,20,1000);
+  }
+  for(const [i,j] of [[a,b],[b,a]]){
+    const x=j*cell+10,y=i*cell+10;
+    ctx.lineWidth=4;
+    ctx.strokeStyle='white';
+    ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(x,y);ctx.lineTo(x,0);ctx.stroke();
+    ctx.fillStyle=paint[c];ctx.fillRect(x-9,y-9,18,18);
+    ctx.strokeRect(x-8,y-8,16,16);
+  }
+  if(t===undefined)return;
+  for(const [i,j] of [[a,t],[b,t],[t,a],[t,b]]){
+    const x=j*cell+10,y=i*cell+10;
+    ctx.beginPath();ctx.arc(x,y,8,0,2*Math.PI);
+    ctx.lineWidth=5;ctx.strokeStyle='#101a33';ctx.stroke();
+    ctx.lineWidth=3;ctx.strokeStyle='white';ctx.stroke();
+    ctx.fillStyle=paint[c];ctx.fill();
+  }
+}
+function buttons(id,action){
+  for(let c=1;c<=4;c++){
+    const b=document.createElement('button');
+    b.innerHTML='<span class="dot" style="background:'+paint[c]+'">'+c+'</span>'+names[c];
+    b.addEventListener('click',()=>action(c));
+    $(id).append(b);
+  }
+}
+function selectColor(id,c){
+  [...$(id).children].forEach((b,i)=>b.setAttribute('aria-pressed',String(c===i+1)));
+}
+let a=48,b=49,current=1,third=[],idx=0;
+function witness(){
+  draw(a,b,current,third[idx]);
+  $('witness').hidden=!third.length;
+  if(!third.length)return;
+  $('trip').replaceChildren();
+  $('trip').setAttribute('aria-label','Points '+[a+1,b+1,third[idx]+1].join(', '));
+  for(const i of [a,b,third[idx]]){
+    if($('trip').childElementCount)$('trip').append('·');
+    const dot=document.createElement('b');
+    dot.textContent=i+1;dot.style.background=paint[current];$('trip').append(dot);
+  }
+  $('next').hidden=third.length<2;
+  $('next').textContent='Next · '+(idx+1)+' of '+third.length;
+}
+function render(){
+  const old=color(a,b);
+  $('a').value=a;$('b').value=b;
+  for(const opt of $('a').options)opt.disabled=+opt.value===b;
+  for(const opt of $('b').options)opt.disabled=+opt.value===a;
+  $('co').textContent='Row '+(a+1)+' · Column '+(b+1);
+  $('old').textContent='Original color · '+names[old];
+  selectColor('edit',current);
+  idx=0;
+  third=triangles(a,b,current);
+  const n=third.length,shade=names[current].toLowerCase();
+  $('answer').textContent=n?n+' '+shade+' triangle'+(n===1?'':'s'):'No single-color triangles';
+  if(old===current){
+    $('reason').textContent='This is the original color. Try changing it to see whether the pattern survives.';
+  }else if(n){
+    $('reason').textContent=(n===1?'One other point has ':n+' other points each have ')+shade+
+      ' links to both '+(a+1)+' and '+(b+1)+'. The new link completes '+(n===1?'the triangle.':'each triangle.');
+  }else{
+    $('reason').textContent='It works! No third point has '+shade+' links to both endpoints. This is one of only 96 safe moves.';
+  }
+  witness();
+}
+function move(x,y,c){
+  if(x===y)return;
+  a=x;b=y;current=c||color(a,b);render();
+}
+for(const id of ['a','b']){
+  for(let i=0;i<50;i++)$(id).add(new Option(i+1,i));
+  $(id).addEventListener('change',()=>move(+$('a').value,+$('b').value));
+}
+$('map').addEventListener('click',e=>{
+  const rect=$('map').getBoundingClientRect();
+  const coord=x=>Math.max(0,Math.min(49,Math.floor(50*x)));
+  const x=coord((e.clientY-rect.top)/rect.height),y=coord((e.clientX-rect.left)/rect.width);
+  move(x,y);
+});
+$('map').addEventListener('keydown',e=>{
+  const delta={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]}[e.key];
+  if(!delta)return;
+  e.preventDefault();
+  let x=a,y=b;
+  do{x=(x+delta[0]+50)%50;y=(y+delta[1]+50)%50}while(x===y);
+  move(x,y);
+});
+buttons('edit',c=>{current=c;render()});
+$('next').addEventListener('click',()=>{idx=(idx+1)%third.length;witness()});
+$('reset').addEventListener('click',()=>move(48,49,1));
+let example=0;
+$('safe').addEventListener('click',()=>{move(example%48,48+Math.floor(example/48),4);example=(example+1)%96});
+render();
+let left=1,right=3;
+const tried=new Set();
+function extend(){
+  tried.add(left*10+right);
+  for(const [id,c] of [['left',left],['right',right]]){
+    selectColor(id,c);$(id+'line').setAttribute('stroke',paint[c]);$(id+'name').textContent=names[c];
+  }
+  $('attempts').textContent=tried.size+' of 16 pairs tried';
+  const {point,shade}=obstruction(left,right);
+  $('verdict').textContent=point===51?
+    'All three links are violet. Points 49, 50 and 51 form the triangle we were trying to avoid.':
+    'Point '+point+' would have 17 '+names[shade].toLowerCase()+' links. Its neighbors would need to get by with three colors. The most they can fit is 16.';
+}
+buttons('left',c=>{left=c;extend()});
+buttons('right',c=>{right=c;extend()});
+extend();
+</script>
+</body>
+</html>

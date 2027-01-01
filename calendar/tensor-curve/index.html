@@ -58,6 +58,20 @@ aside{margin:14px 0 26px;max-width:91ch}
 .columns{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:25px 0}
 .columns p{font-size:.98rem}
 .guide{border-top:1px solid var(--line);padding-top:28px}
+#january{scroll-margin-top:9px}
+#january h2{margin-top:6px}
+#january .columns{margin:20px 0 12px}
+#january .plate{margin:0 0 16px}
+#january .plate h3{color:var(--gold);text-wrap:balance}
+.dial{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;margin:14px 0}
+#dim{width:min(100%,280px);accent-color:var(--gold);height:28px;margin:0;cursor:pointer}
+#dim:focus-visible{outline-color:var(--sea)}
+#ceiling{font-size:.92rem;color:var(--sea)}
+#levels{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,81px),1fr));gap:8px}
+#levels div{border-top:2px solid var(--sea);padding:8px 10px;background:#2b3555}
+#levels span{display:block;color:#eeeff6;font-size:.85rem}
+#levels strong{font:normal 2rem/1.15 var(--serif)}
+#january .plate p{margin:9px 0 0;font-size:.94rem}
 .chapter{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:20px 0 12px;border-bottom:1px solid var(--line)}
 .chapter .jump{font-weight:720;font-size:.96rem;letter-spacing:.015em;text-decoration:none;line-height:1.7}
 .chapter .jump:hover{text-decoration:underline}
@@ -108,7 +122,7 @@ label,.time{font-size:.82rem}
 <p class="eyebrow">OpenAI mathematics &nbsp; / &nbsp; Family 389</p>
 <h1>The arithmetic tensor curve</h1>
 <p class="deck">OpenAI proposes a geometry in which each prime has its own orbit. A good way into the 39 papers is to ask why the orbit for 2 returns at 8 and nothing returns at 6.</p>
-<div class="sources"><a href="https://www.youtube.com/watch?v=WnDyNPVCa5Y">Alexander’s video · 20:58 ↗</a><a href="https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf">OpenAI’s guide · 36 pages ↗</a><a href="#index">Browse all 39 papers ↓</a></div>
+<div class="sources"><a href="https://www.youtube.com/watch?v=WnDyNPVCa5Y">Alexander’s video · 20:58 ↗</a><a href="https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf">OpenAI’s guide · 36 pages ↗</a><a href="#january">January 1 · Try a prediction ↓</a><a href="#index">Browse all 39 papers ↓</a></div>
 </header>
 <figure class="plate">
 <div class="row"><h2>When does a prime come home?</h2><span class="eyebrow">The rational numbers</span></div>
@@ -130,7 +144,7 @@ label,.time{font-size:.82rem}
 <p>The arithmetic weight at a return is log <i>p</i>, even on the second or third lap. That is the von Mangoldt function Λ(<i>n</i>). In the formula on <a data-guide="5">page 5</a>, the weight is divided by √<i>n</i> before it multiplies the test function.</p></div>
 <div><h3>Where the zeros come in</h3>
 <p>On a curve over a finite field, one can count points by following cycles of a map called Frobenius. One can also count them from the eigenvalues of a linear operator. Both counts describe the same zeta function.</p>
-<p>The authors seek a counterpart for number fields. In their proposal a zero corresponds to ½ + <i>it</i>, with <i>t</i> an eigenvalue of a self-adjoint operator. Such eigenvalues are real. The hard part is accounting for <em>every</em> zero, with exactly the right multiplicity.</p></div>
+<p>In the proposed counterpart for number fields, a zero corresponds to ½ + <i>it</i>, with <i>t</i> an eigenvalue of a self-adjoint operator. Such eigenvalues are real. The authors first argue that the zeros lie on the line, then identify the eigenvalues with their multiplicities. <a href="#january">Why does the order matter?</a></p></div>
 </div>
 <details><summary>Why call it a tensor curve?</summary>
 <p>The word “curve” comes from the jobs the space is meant to do. Mathematically, the authors construct a stack, a space that keeps track of symmetries. It has a time flow. Christopher Deninger had proposed interpreting prime powers as the successive returns of that flow.</p>
@@ -151,7 +165,28 @@ label,.time{font-size:.82rem}
 <div class="chapter"><a class="jump" href="https://www.youtube.com/watch?v=WnDyNPVCa5Y&amp;t=782s">13:02 ↗</a>
 <div><h3>Which statements have Lean code?</h3><p>The percentage in the repository’s introduction describes the whole collection. The <a href="https://github.com/openai/math/blob/main/lean/docs/389.md">Family 389 scope note</a> links 11 formal targets. I compared all 11 theorem headers with their solution files. Each matched after normalizing whitespace. This checks the text only. I have not independently verified those proofs. Euler’s constant has no separate target in that list.</p></div></div>
 </section>
-<section class="read" id="index">
+<section class="read guide" id="january">
+<div class="eyebrow">1 January 2027 &nbsp; / &nbsp; Reading the claims</div>
+<h2>Which comes first, the zeros or the operator?</h2>
+<div class="columns">
+<div><h3>1 &nbsp; Locate the zeros</h3>
+<p>In OpenAI’s proposed argument a zero off the line would make a sum over primes grow too fast. Positivity of ranks and degrees limits that growth. The argument draws on earlier claims about Dedekind zeta functions and Artin <i>L</i>-functions. The first already includes the ordinary Riemann hypothesis.</p></div>
+<div><h3>2 &nbsp; Count them</h3>
+<p>Now the authors can match the heights of the zeros to the spectrum of an operator, including repetitions. Reversing those steps would hide a major assumption. See <a href="https://hexagonmath.org/2701.00281v1">Tokuhiro Eto’s Tables 3 and 4</a> and <a data-guide="5">OpenAI’s guide, page 5</a>. Both arguments still need scrutiny.</p></div>
+</div>
+<div class="plate">
+<h3>A different spectrum · Which vibrations are possible?</h3>
+<p>Think of the Laplacian as measuring how quickly a wave varies in space. For a special family of curved spaces, <a href="https://hexagonmath.org/2701.00569v1" style="color:var(--sea)">Ma Yicen</a> predicts a very short list of possible low eigenvalues. This uses a hypothesis drawn from Paper XXII.</p>
+<div class="dial"><label for="dim">Dimension <output id="dimension" for="dim">7</output></label><input type="range" min="2" max="12" value="7" step="1" id="dim"><span id="ceiling"></span></div>
+<div id="levels" aria-live="polite" aria-label="Possible scalar eigenvalues below the threshold"></div>
+<p id="excluded"></p>
+</div>
+<details><summary>What is assumed, and how were these numbers calculated?</summary>
+<p>The spaces are finite-volume real hyperbolic congruence manifolds of curvature −1. Under Ma’s hypothesis H about which representations can occur, Theorem A restricts scalar Laplace eigenvalues strictly below (n − 1)² / 4 to j(n − 1 − j), with j an integer from 0 up to, but excluding, (n − 1) / 2. A particular space can miss values on the list.</p>
+<p>At n = 7 the cutoff is 9. An eigenvalue of 6 would give a parameter √(9 − 6) = √3. In the paper’s local calculation √3 + 2 would occur just once, violating a rule that noninteger values come in pairs. The <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/tensor_spectrum.py">finite check</a> tests that calculation. Establishing H from <a data-part="XXII">Paper XXII</a> is the much larger question.</p></details>
+<p class="note">Eto and Ma both describe their submissions as primarily AI-generated and report no human verification. <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-01.md">More on the January papers and the separate GLₙ project</a></p>
+</section>
+<section class="read guide" id="index">
 <h2>The 39 papers in reading order</h2>
 <p class="prose">The 29 numbered papers and 10 lettered companions total 19,125 pages. I checked each PDF against the December 30 guide. Select a title for its abstract or use the PDF link for the full text.</p>
 <div id="directory">
@@ -240,6 +275,9 @@ function selectPapers(papers,group,query){
  return papers.filter(([id,title])=>(group==='all'||sets[group].includes(id))&&
    (exact?id.toLowerCase()===q:(id+' '+title).toLowerCase().includes(q)));
 }
+function levels(n){
+ return Array.from({length:Math.floor(n/2)},(_,j)=>j*(n-1-j));
+}
 // DOM
 const $=id=>document.getElementById(id);
 const papers=JSON.parse($('papers').textContent);
@@ -252,6 +290,21 @@ const element=(tag,cls,t)=>{
 };
 for(const a of document.querySelectorAll('[data-part]'))a.href=base+a.dataset.part+'/paper.pdf';
 for(const a of document.querySelectorAll('[data-guide]'))a.href=base+'guide/guide.pdf#page='+a.dataset.guide;
+function spectrum(){
+  const n=Number($('dim').value),limit=(n-1)**2/4;
+  const values=levels(n);
+  $('dimension').value=n;
+  $('ceiling').textContent='Possible values strictly below '+limit;
+  $('levels').replaceChildren(...values.map((value,j)=>{
+    const item=element('div','','');
+    item.append(element('span','',j+' × '+(n-1-j)+' ='),element('strong','',value));
+    return item;
+  }));
+  const trial=n===7?6:values.length===1?limit/2:values[1]/2;
+  $('excluded').textContent='An eigenvalue of '+trial+' would fall below '+limit+' but miss the list. It would contradict the prediction. A space need not have every value shown.';
+}
+$('dim').addEventListener('input',spectrum);
+spectrum();
 function clock({p,k,laps,part}){
   const div=element('div','clock'+(k?' hit':''),'');
   const t=2*Math.PI*part, x=60+44*Math.sin(t), y=60-44*Math.cos(t);

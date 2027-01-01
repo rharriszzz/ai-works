@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What a random path misses · Research calendar</title>
+<meta name="description" content="Take a random path among 1,034 endings. See why a mathematically unbiased estimator can miss almost all of them.">
+<style>
+:root{--ink:#183029;--muted:#4b625b;--rule:#c9d3c9;--green:#006553;--mint:#9fe7cc;--orange:#ffaf70;--paper:#faf8f1;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.53 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1110px;margin:auto;padding:0 30px 38px}
+a{color:var(--green);text-underline-offset:3px}
+nav,footer,.row{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 20px}
+nav,footer{font-size:.87rem;padding:17px 0;border-bottom:1px solid var(--rule)}
+nav a{font-weight:640;text-decoration:none}
+nav a:hover{text-decoration:underline}
+header{padding:30px 0 24px}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.deck,.number{font:normal 1rem/1.1 var(--serif)}
+h1{font-size:clamp(2.6rem,6.4vw,4.7rem);letter-spacing:-.046em;margin:5px 0 12px;text-wrap:balance}
+h2{font-size:clamp(1.82rem,3vw,2.22rem);letter-spacing:-.026em}
+h3{font-size:1.52rem}
+time,.tag{font-size:.73rem;font-weight:720;letter-spacing:.12em;color:var(--muted);text-transform:uppercase}
+.deck{max-width:67ch;font-size:clamp(1.2rem,2.1vw,1.46rem);line-height:1.38}
+.lab{display:grid;grid-template-columns:1fr 1.02fr;background:#fffef9;border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+figure,.trial{padding:24px 28px}
+figure{background:#103a35;color:white}
+figure .tag{color:var(--mint)}
+figure svg{display:block;width:100%;max-height:280px;margin:6px auto}
+figure .row{gap:13px;flex-wrap:nowrap}
+.metric{flex:1}
+.metric+.metric{padding-left:18px;border-left:1px solid #457265}
+.number{font-size:clamp(2.08rem,3.7vw,2.72rem);color:var(--orange);display:block;letter-spacing:-.025em}
+.metric p,figcaption{font-size:.91rem;color:#e2f1eb}
+figcaption{border-top:1px solid #457265;margin-top:17px;padding-top:12px}
+.trial>p{margin:10px 0 16px}
+.buttons{display:flex;gap:5px;flex-wrap:wrap;margin:7px 0 18px}
+button{font:620 .94rem system-ui,sans-serif;color:var(--ink);border:1px solid #a6b5ae;border-radius:6px;background:transparent;padding:9px 10px;cursor:pointer}
+button[aria-pressed=true]{color:white;background:var(--green);border-color:var(--green)}
+button:hover{box-shadow:0 0 0 1px var(--green)}
+button:focus-visible,a:focus-visible{outline:3px solid #196ca0;outline-offset:3px}
+#risk{color:var(--green);font-size:2.45rem}
+.track{height:12px;border-radius:4px;background:#dde9de;margin:10px 0 8px;overflow:hidden}
+#bar{background:#007762;height:100%}
+#explain,.sub{font-size:.9rem;color:var(--muted);margin:0}
+#start{margin:17px 0 12px;border-color:var(--ink);background:var(--ink);color:white;padding:11px 17px}
+#reading{min-height:5.4em;padding-top:12px;border-top:1px solid var(--rule);font-size:.95rem}
+#reading strong{font-size:1.1rem;display:block;margin-bottom:3px}
+section.read{padding-top:28px;margin-top:28px;border-top:1px solid var(--rule)}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:18px 0 14px}
+.read p{max-width:80ch;margin-top:10px}
+details{border:1px solid var(--rule);border-radius:7px;padding:13px 16px;margin-top:18px}
+summary{cursor:pointer;color:var(--green);font-weight:640}
+footer{margin-top:34px;border-top:1px solid var(--rule);border-bottom:0}
+@media(max-width:830px){
+main{padding:0 20px}.lab,.columns{grid-template-columns:1fr}.columns{gap:14px}
+figure svg{max-width:440px}.trial,figure{padding:20px}
+}
+@media(max-width:510px){
+main{padding:0 13px}.trial,figure{padding:16px}header{padding:21px 0 18px}
+nav{font-size:.8rem}nav time,.tag{font-size:.65rem}button{font-size:.86rem;padding:10px 8px}
+.metric p,figcaption{font-size:.84rem}.metric+.metric{padding-left:12px}
+h1{font-size:2.4rem}.number{font-size:1.96rem}
+}
+</style>
+</head><body>
+<main>
+<nav><a href="../index.html#entry=yong-histories">← Research calendar</a><time datetime="2027-01-01">January 1, 2027</time></nav>
+<header>
+<p class="tag">Probability &nbsp; / &nbsp; Counting by sampling</p>
+<h1>What a random path misses</h1>
+<p class="deck">There are 1,034 endings here. Can you estimate that number by following a hundred paths? Most samples will miss the branch where almost all the endings live.</p>
+</header>
+<section class="lab" aria-label="Try an estimate">
+<figure>
+<p class="tag">Each colored dot is one ending</p>
+<svg viewBox="0 0 450 274" role="img" aria-label="Ten mint dots along a path and 1,024 orange dots in a square reached only after ten heads in a row.">
+<defs><pattern id="dots" width="7" height="7" patternUnits="userSpaceOnUse" x="203" y="28"><circle cx="3.5" cy="3.5" r="2.1" fill="#ffaf70"/></pattern></defs>
+<rect x="203" y="28" width="224" height="224" fill="url(#dots)"/>
+<g fill="#e2f1eb" font-size="14" font-weight="600" text-anchor="middle">
+<text x="52" y="17">Tails</text><text x="138" y="17">Heads</text><text x="315" y="17" fill="#ffcfac">32 × 32 endings</text></g>
+<path d="M138 27 V250 H194 M186 243 L194 250 L186 257" fill="none" stroke="#fff" stroke-width="2"/>
+<g id="exits"></g>
+</svg>
+<div class="row">
+<div class="metric"><span class="number">99.03%</span><p>of all endings lie in the orange square.</p></div>
+<div class="metric"><span class="number">0.098%</span><p>of random paths reach that square.</p></div>
+</div>
+<figcaption>Toss a fair coin. Tails ends the path at the dot on the left. Heads takes you down one step. After ten heads, choose one orange dot uniformly.</figcaption>
+</figure>
+<div class="trial">
+<h2>How many paths will you try?</h2>
+<p>At each fork, multiply by the number of choices. Average those products across your sample. The true answer is always <strong>1,034</strong>.</p>
+<p class="tag" id="label">Paths in one sample</p>
+<div class="buttons" id="sizes" role="group" aria-labelledby="label"></div>
+<div class="row"><strong>Chance of missing orange</strong><output class="number" id="risk"></output></div>
+<div class="track" aria-hidden="true"><div id="bar"></div></div>
+<p id="explain"></p>
+<button type="button" id="start">Draw a sample</button>
+<div aria-live="polite" aria-atomic="true" id="reading">Try 100 paths a few times. Then try 10,000. Compare each estimate with 1,034.</div>
+</div>
+</section>
+<noscript>Sampling needs JavaScript. With 100 paths there is a 90.69% chance of missing every orange ending.</noscript>
+<section class="read">
+<h2>Why the average works in the long run</h2>
+<div class="columns">
+<div><h3>Ten ways to stop early</h3>
+<p>The first mint ending has probability ½. Its path counts for 2. The second has probability ¼ and counts for 4. Multiply probability by weight and each ending contributes exactly 1 to the expected value. Together they contribute 10.</p></div>
+<div><h3>One very large weight</h3>
+<p>Each orange ending has probability 1 in 1,048,576. A path that reaches one counts for 1,048,576. Collectively they contribute 1,024 to the expected value. A single hit in 100 paths adds over 10,000 to your estimate.</p></div>
+</div>
+<details><summary>Check the arithmetic</summary>
+<p>Each path misses orange with probability 1 − 1/1,024. Raise that number to the sample size to get the probability that every path misses. Even a sample of 1,000 paths has about a 38% chance of missing. The bar shows this exact probability, independent of your draws.</p>
+<p>The sampler stops at the entrance to the square and accounts for all 1,024 final choices at once. Each has the same weight, so their individual positions make no difference. Each click gives a fresh sample.</p></details>
+</section>
+<section class="read">
+<h2>One chess draw in 50 million games</h2>
+<p>This is a small example I made to illustrate <a href="https://hexagonmath.org/2701.00767v1">Alexander Yong’s paper</a>. The paper counts complete move histories. Two routes to the same position can be different histories.</p>
+<p>An earlier estimate for Connect Four was only 0.12% above the new reported count. For chess, a single game in the sample contributed almost the entire sum of weights. Even so, the estimate was thousands of powers of ten below a lower bound built from long sequences of rook moves.</p>
+<p>I replayed the 16 supplied traces and a 7,183-ply checkmate. The full set of 50 million random games was beyond this check. <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-01.md#one-chess-draw-in-50-million-games">Read the numbers and the limitations</a>.</p>
+</section>
+<footer><a href="https://hexagonmath.org/src/2701.00767v1/files">Original data files ↗</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/history_counts.py">Check the tables and traces ↗</a></footer>
+</main>
+<script>
+'use strict';
+const sizes=[10,100,500,1000,3000,10000];
+function miss(n){return (1023/1024)**n}
+function sample(n,random=Math.random){
+  let hits=0,sum=0;
+  for(let i=0;i<n;i++){
+    let heads=0;
+    while(heads<10&&random()<.5)heads++;
+    if(heads===10)hits++;
+    sum+=heads===10?1048576:2**(heads+1);
+  }
+  return {hits,mean:sum/n};
+}
+// DOM
+const $=id=>document.getElementById(id);
+const show=n=>n.toLocaleString('en-US',{maximumFractionDigits:2});
+for(let i=0;i<10;i++){
+  const y=34+i*22;
+  $('exits').insertAdjacentHTML('beforeend','<g transform="translate(0 '+y+')">'+
+    '<path d="M52 0 H138" stroke="#83baa9" stroke-width="1.5"/><circle cx="52" r="6" fill="#9fe7cc"/>'+
+    '<circle cx="138" r="4" fill="white"/><text x="32" y="5" font-size="14" text-anchor="end" fill="#dcf8eb">'+(i+1)+'</text></g>');
+}
+let size=100,trial=0;
+function choose(n){
+  size=n;trial=0;
+  for(const [i,b] of [...$('sizes').children].entries())b.setAttribute('aria-pressed',String(n===sizes[i]));
+  const p=miss(n)*100;
+  $('risk').value=p.toFixed(2)+'%';
+  $('bar').style.width=p+'%';
+  $('explain').textContent='For '+show(n)+' paths the chance of at least one hit is '+(100-p).toFixed(2)+'%.';
+  $('reading').textContent='Draw a few samples of '+show(n)+' paths. Compare each estimate with 1,034.';
+}
+for(const n of sizes){
+  const b=document.createElement('button');b.type='button';b.textContent=show(n);
+  b.onclick=()=>choose(n);$('sizes').append(b);
+}
+$('start').onclick=()=>{
+  const {hits,mean}=sample(size);
+  const result=document.createElement('strong');
+  result.textContent='Sample '+show(++trial)+' · Estimate '+show(mean);
+  const msg=hits?show(hits)+' orange hit'+(hits===1?'':'s')+' in '+show(size)+' paths. Orange alone contributed '+show(1048576*hits/size)+'.':
+    'All '+show(size)+' paths stopped at mint dots. The sample missed all 1,024 orange endings.';
+  $('reading').replaceChildren(result,msg);
+};
+choose(size);
+</script>
+</body></html>

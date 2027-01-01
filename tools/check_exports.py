@@ -1,4 +1,4 @@
-"""Export and independently check the December 31 theorem sets.
+"""Export and independently check selected theorem sets in the digest.
 
 Run inside the relevant project after compiling the modules. Use lake env with
 nanoda_bin and the matching Lean exporter on PATH. See the reports for pins.
@@ -12,6 +12,7 @@ from subprocess import run
 
 RANK = 'GeneralLinearForms.ClassicalForms.RankTwo.'
 CHECKS = {
+    'ramsey': (['Local59Short'], ['Schur.upperOfTenLocal', 'Schur.schurOfTenLocal']),
     'burnett': (['Burnett.Check1', 'Burnett.Check2', 'Burnett.Check3'],
                 ['check_'+t for t in ('ineq1', 'ineq2', 'algebra', 'calib_minkowski',
                                       'calib_negativePressure', 'calib_energyViolation',
@@ -44,7 +45,7 @@ AXIOMS = ['propext', 'Classical.choice', 'Quot.sound']
 
 def check(which, folder):
     modules, targets = CHECKS[which]
-    exporter = 'leanexport' if which in ('burnett', 'skills') else 'lean4export'
+    exporter = 'leanexport' if which in ('burnett', 'skills', 'ramsey') else 'lean4export'
     folder = folder.resolve()
     folder.mkdir(parents=True, exist_ok=False)
     data, types, settings = (folder/name for name in ('targets.ndjson', 'types.txt', 'settings.json'))

@@ -22,6 +22,7 @@ h1,h2,.deck{font-family:Georgia,'Times New Roman',serif;font-weight:400}
 h1{font-size:clamp(2.7rem,5.3vw,4.85rem);line-height:1.03;letter-spacing:-.045em;margin:9px 0 15px}
 h2{font-size:clamp(1.75rem,3.3vw,2.25rem);line-height:1.15;letter-spacing:-.025em}
 .intro{margin:31px 0 27px}
+.news{max-width:90ch;font-size:.97rem;margin:17px 0 0;border-left:3px solid var(--teal);padding:2px 0 2px 14px}
 .deck{font-size:clamp(1.18rem,2vw,1.52rem);line-height:1.36;max-width:790px;text-wrap:pretty}
 .rust{color:var(--rust)}.teal{color:var(--teal)}
 .lab{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(348px,1fr);border:1px solid var(--rule);background:var(--white);border-radius:11px;overflow:hidden}
@@ -107,6 +108,7 @@ footer{border-top:1px solid var(--rule);border-bottom:0;margin:25px 0;justify-co
 <div class="kicker">Mathematics &nbsp; / &nbsp; Fermat’s Last Theorem</div>
 <h1>The Fermat speedrun</h1>
 <p class="deck">The smallest complete proof takes <strong class="rust">57.2 times</strong> as many instructions to check as a proof just <strong class="teal">3.32% larger</strong>. What does that extra room buy?</p>
+<p class="news"><strong>January 1, 2027</strong> · <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0004">Deicyde’s entry 100</a> sets a record of <strong>56,471 formatted lines</strong>, down 407. Its complete proof grew by 15,439 bytes compared with the previous line winner. I <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-01.md#i-replayed-entry-100">replayed the export with all three checkers</a>. The line contest uses a different Lean version and supplies no comparable instruction count. The chart and table preserve the <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/fermat-speedrun-2026-12-31.md">December 31 snapshot</a>.</p>
 </div>
 <div class="lab">
 <figure>
@@ -137,7 +139,7 @@ footer{border-top:1px solid var(--rule);border-bottom:0;margin:25px 0;justify-co
 </div>
 <noscript><p>The plot and size limit need JavaScript. Entry 76 uses 35,095,400 bytes and 13,620,830,013,636 instructions. Entry 99 uses 36,259,333 bytes and 238,144,660,761 instructions.</p></noscript>
 <section class="read">
-<h2>Five ways to win</h2>
+<h2>Five ways to win · December 31</h2>
 <p>Every entry proves the same statement in Lean. For positive integers <i>x</i>, <i>y</i> and <i>z</i> and an integer <i>n</i> greater than two, <i>x</i><sup>n</sup> + <i>y</i><sup>n</sup> ≠ <i>z</i><sup>n</sup>. The five leaderboards reward different choices about how to write the proof.</p>
 <table aria-label="December 31 records with links to the official releases">
 <thead><tr><th scope="col">Measure</th><th scope="col">Record</th><th scope="col">Author</th><th scope="col">What counts</th></tr></thead>

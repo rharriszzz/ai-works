@@ -3490,6 +3490,53 @@
         "bsd-full": "The December 25 release provides context for leading terms in the special case of abelian varieties.",
         "archive-navier-stokes-millennium-prize-announcement": "September’s construction used forcing. The December claim starts with the velocity alone."
       }
+    },
+    {
+      "title": "Room for point 51? · The tensor curve, a Fermat record and one chess draw",
+      "date": "2027-01-01",
+      "path": "reports/morning-2027-01-01.md",
+      "recommendations": [
+        "ib-mA3sG1bs",
+        "bc4-1zymQdU"
+      ],
+      "route": [
+        "ib-mA3sG1bs",
+        "bc4-1zymQdU"
+      ],
+      "readings": [
+        "ramsey-59",
+        "ma-spectrum",
+        "eto-curve",
+        "hodge-standard",
+        "rubinstein-gln",
+        "wise-groups",
+        "nitride-depth",
+        "spin-diode",
+        "loopspice",
+        "ace-flash-withdrawn",
+        "yong-histories",
+        "hat-rigidity"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "arithmetic-tensor-curve",
+        "liu-function-fields"
+      ],
+      "references": [
+        "gln-checks",
+        "baez-p1",
+        "baez-p3",
+        "WnDyNPVCa5Y"
+      ],
+      "notes": {
+        "flt-speedrun": "Deicyde’s entry 100 cuts the formatted line count from 56,878 to 56,471. I replayed the public export with Lean, con-ron and con-leche. All three passed. Submission 116 was pending at 11:22 a.m. Eastern.",
+        "arithmetic-tensor-curve": "Eto separates the zero location argument from the spectral interpretation. Ma explicitly assumes an input from Paper XXII. Chen invokes several comparison results in a proposed proof of the Hodge standard conjecture.",
+        "liu-function-fields": "The Liuxiv index lists 532 pages, up from 531 yesterday. Liu describes minor wording and citation fixes. He marks internal AI checks and no human verification.",
+        "gln-checks": "MIT’s six passes and two runs without a verdict apply to the anonymous library.",
+        "baez-p1": "Compare how the two projects use positivity and where each starts.",
+        "baez-p3": "Chen’s claim would address one of the standard conjectures in this question.",
+        "WnDyNPVCa5Y": "Return to 2:46 for the question about an independent route to the Grand Riemann hypothesis."
+      }
     }
   ],
   "items": {
@@ -8778,9 +8825,14 @@
         "December 31 evening · Proposal 114 reports 33,277,309 canonical bytes from the axioms. Lean accepted the submitter’s export, but con-ron ran over the memory limit. The official mark is still entry 76 at 35,095,400 bytes.",
         "December 31 correction · The 1:48 a.m. count of 238,135,866,555 preceded the merge. Release cost-0021 sets the record at 238,144,660,761 instructions, down 6.106% from entry 91.",
         "December 31 night · I checked the five releases and compared 99 distinct proof exports with instruction counts. I reproduced the canonical byte scores of the smallest complete proof and the checking winner. Lean and con-ron both accepted the checking winner here. Three counts of each cost finalist gave a 6.111% reduction by local medians.",
-        "December 31 at 11:28 p.m. Eastern · Andrew Sutherland closed submission 114. Lean accepted the export, but con-ron exceeded its memory limit. The record from the axioms remains 35,095,400 canonical bytes."
+        "December 31 at 11:28 p.m. Eastern · Andrew Sutherland closed submission 114. Lean accepted the export, but con-ron exceeded its memory limit. The record from the axioms remains 35,095,400 canonical bytes.",
+        "January 1, 2027 · Deicyde’s entry 100 cuts the formatted line count from 56,878 to 56,471. I replayed the public export with Lean, con-ron and con-leche. All three passed. Submission 116 was pending at 11:22 a.m. Eastern."
       ],
       "related": [
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0004",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/115",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/116",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-01.md",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114#issuecomment-8273033184",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114#issuecomment-8270218444",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -14606,13 +14658,14 @@
         "ai-research"
       ],
       "format": "LiuXiv preprint · version 2",
-      "summary": "Liu claims reciprocity for quasi-split groups and a transfer result over function fields. The revised manuscript has 396 pages, down from 2,596. The constantterm submission addresses number fields.",
+      "summary": "Liu claims reciprocity for quasi-split groups and a transfer result over function fields. The manuscript stood at 396 pages on December 30 and 532 on January 1. The separate constantterm submission addresses number fields.",
       "url": "https://jihaoliu.org/abs/2612.0205/",
       "published": "2026-12-29",
       "dateLabel": "Version 2 (UTC)",
       "evidence": [
         "The author’s version history confirms the 396-page rewrite of December 29 at 09:11 UTC. Three stars mark a favourite. The listing reports machine verification and no human verification. Barton checked dependencies. A full proof review remains open.",
-        "December 30 at 11:17 a.m. Eastern · Liu’s full index still shows three stars, 396 pages, internal AI checks and no human verification. The index had 341 entries and 22 three-star favourites. No December 30 listings were visible."
+        "December 30 at 11:17 a.m. Eastern · Liu’s full index still shows three stars, 396 pages, internal AI checks and no human verification. The index had 341 entries and 22 three-star favourites. No December 30 listings were visible.",
+        "January 1, 2027 · The Liuxiv index lists 532 pages, up from 531 yesterday. Liu describes minor wording and citation fixes. He marks internal AI checks and no human verification."
       ],
       "tags": [
         "Langlands",
@@ -14627,12 +14680,12 @@
         "★★★"
       ],
       "related": [
+        "https://jihaoliu.org/liuxiv.html?show=all",
         "https://hexagonmath.org/2612.10710v2",
         "https://hexagonmath.org/pdf/2612.10710v2#page=11",
         "https://yavchn.com/story/hn/51088637",
         "https://www.laurentlafforgue.org/math/fulltext.pdf#page=1",
-        "https://jihaoliu.org/liuxiv.html?stars=3&show=all",
-        "https://jihaoliu.org/liuxiv.html?show=all"
+        "https://jihaoliu.org/liuxiv.html?stars=3&show=all"
       ]
     },
     "liu-barton": {
@@ -18279,7 +18332,8 @@
       "published": "2026-12-31",
       "dateLabel": "GitHub release · guide dated December 30",
       "evidence": [
-        "Matched all 39 PDFs to the guide and counted 19,125 pages plus the 36-page guide. Matched the text of 11 Lean theorem headers to the submitted solutions. No proof replay. Page 5 names earlier results the zero count uses."
+        "Matched all 39 PDFs to the guide and counted 19,125 pages plus the 36-page guide. Matched the text of 11 Lean theorem headers to the submitted solutions. No proof replay. Page 5 names earlier results the zero count uses.",
+        "January 1, 2027 · Eto separates the zero location argument from the spectral interpretation. Ma explicitly assumes an input from Paper XXII. Chen invokes several comparison results in a proposed proof of the Hodge standard conjecture."
       ],
       "tags": [
         "OpenAI",
@@ -18293,6 +18347,10 @@
         "prime powers"
       ],
       "related": [
+        "https://rharriszzz.github.io/ai-works/tensor-curve/#january",
+        "https://hexagonmath.org/2701.00281v1",
+        "https://hexagonmath.org/2701.00569v1",
+        "https://hexagonmath.org/2701.00496v1",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
@@ -18446,6 +18504,376 @@
       "related": [
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Finite-tests-for-Euclidean-distance-colorings-December-9-2026/paper.pdf"
+      ]
+    },
+    "ramsey-59": {
+      "title": "Four colors, 59 points and one unavoidable triangle?",
+      "creator": "Tomoaki Kobayakawa",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and code",
+      "summary": "Chung colored every link between 50 points without making a triangle of one color. A new computer-assisted argument would lower the upper bound from 60 to 59. Try adding point 51 to her example.",
+      "url": "https://hexagonmath.org/2701.00488v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Lean and Nanoda checked the deduction from ten finite statements. I inspected both sets of logs, matched all 217,298,987 nodes across two families and reran samples in the other eight. The full calculation remains outside this check. I also tested all 3,675 single changes to the 50-point example. Only 96 work."
+      ],
+      "tags": [
+        "Ramsey theory",
+        "R(3,3,3,3)",
+        "Fan Chung",
+        "Schur numbers",
+        "Lean",
+        "Nanoda",
+        "SAT",
+        "LRAT",
+        "Codex",
+        "Claude",
+        "Researcher evaluations"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/ramsey/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/ramsey-check-2027-01-01.md",
+        "https://github.com/meeqinc/ramsey-3333-59",
+        "https://doi.org/10.5281/zenodo.25857729",
+        "https://www.ramseygraphs.org/coloring/3-3-3-3-50-1",
+        "https://arxiv.org/abs/2610.36648v2"
+      ]
+    },
+    "ma-spectrum": {
+      "title": "Why would 6 be impossible in seven dimensions?",
+      "creator": "Ma Yicen",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Conditional preprint",
+      "summary": "For finite-volume hyperbolic congruence manifolds, an assumption drawn from OpenAI’s Paper XXII would sharply limit low Laplace eigenvalues. In dimension seven, the only possibilities below 9 would be 0, 5 and 8.",
+      "url": "https://hexagonmath.org/2701.00569v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Compared the cited passages of XXII with hypothesis H and tested the local arithmetic on 85,680 grid points, including forms. This leaves H and the full deduction open. The record reports primarily AI-generated text and no human verification."
+      ],
+      "tags": [
+        "arithmetic tensor curve",
+        "Arthur parameters",
+        "Burger–Li–Sarnak",
+        "Laplacian",
+        "spectral gap",
+        "OpenAI",
+        "hyperbolic geometry"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/tensor-curve/#january",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.tex#L121660-L121688",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/tensor_spectrum.py",
+        "https://hexagonmath.org/2701.00281v1"
+      ]
+    },
+    "eto-curve": {
+      "title": "Do the zeros come first or does the operator?",
+      "creator": "Tokuhiro Eto",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Reading guide",
+      "summary": "An off-line zero would make a prime sum grow too fast. In the proposed argument, positivity rules that out before an operator accounts for the zeros with their multiplicities.",
+      "url": "https://hexagonmath.org/2701.00281v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Tables 3 and 4 separate the steps and compare them with constantterm/gln. OpenAI’s guide names earlier inputs including the Dedekind case, which already contains ordinary RH. Eto reports AI generation and no human verification."
+      ],
+      "tags": [
+        "arithmetic tensor curve",
+        "OpenAI",
+        "Grand Riemann hypothesis",
+        "Artin holomorphy",
+        "Dedekind zeta",
+        "Langlands",
+        "self-adjoint operator"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/tensor-curve/#january",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf#page=5",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
+        "https://hexagonmath.org/2701.00220v1"
+      ]
+    },
+    "hodge-standard": {
+      "title": "What sign should a cycle have when it meets itself?",
+      "creator": "Sihan Chen",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Chen claims the cohomological Hodge standard conjecture for rational cycle classes in positive characteristic. On a surface the test asks for negative self-intersection perpendicular to an ample class.",
+      "url": "https://hexagonmath.org/2701.00496v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Sections 7 and 8 draw on several recent comparison results, including the arithmetic tensor curve series. This differs from the Clay Hodge conjecture. The author reports AI generation and no human verification."
+      ],
+      "tags": [
+        "standard conjectures",
+        "algebraic cycles",
+        "positive characteristic",
+        "primitive cohomology",
+        "Hodge",
+        "arithmetic tensor curve",
+        "OpenAI"
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/I/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-01.md"
+      ]
+    },
+    "rubinstein-gln": {
+      "title": "A reader’s map of the anonymous GLₙ project",
+      "creator": "Michael O. Rubinstein with Claude Fable 5.2, Codex Astra 6.3 and Gemini Neon",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Exposition",
+      "summary": "Where should a reader start checking the mathematics behind constantterm/gln? Section 27 lists definitions and comparisons to inspect. Section 26 gives a shorter route to the Selberg bound in rank two.",
+      "url": "https://hexagonmath.org/2701.00220v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The 279-page account describes commit 9924a353b. MIT’s independent checks refer to a different revision. They still show six passes and two runs without a verdict. This project is separate from OpenAI’s tensor curve."
+      ],
+      "tags": [
+        "Langlands",
+        "Ramanujan",
+        "Selberg",
+        "Grand Riemann hypothesis",
+        "Lean",
+        "constantterm",
+        "Michael Rubinstein",
+        "Researcher evaluations"
+      ],
+      "related": [
+        "https://www.math.uwaterloo.ca/~mrubinst/langlands_gln/GLN-overview.pdf",
+        "https://github.com/constantterm/gln/tree/9924a353b",
+        "https://math.mit.edu/~drew/gln/",
+        "https://hexagonmath.org/2701.00281v1"
+      ]
+    },
+    "wise-groups": {
+      "title": "Can two groups be recognised as the same?",
+      "creator": "Daniel T. Wise",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "An automatic structure gives a finite machine for checking how a group element changes when multiplied by a generator. Wise claims there is no algorithm that always decides isomorphism, even if both machines are supplied.",
+      "url": "https://hexagonmath.org/2701.00637v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The proposed proof encodes an undecidable orbit problem using covers of a four-punctured sphere. Read the question and reduction. The author reports primarily AI-generated text and no human verification."
+      ],
+      "tags": [
+        "automatic groups",
+        "isomorphism problem",
+        "undecidability",
+        "group theory"
+      ],
+      "related": []
+    },
+    "nitride-depth": {
+      "title": "When do GaN and AlN carry heat equally well?",
+      "creator": "Yan Li, Liang Zhong and colleagues",
+      "categories": [
+        "semiconductors",
+        "electronics",
+        "physics",
+        "condensed-matter",
+        "science"
+      ],
+      "format": "Crystal measurements",
+      "summary": "At room temperature AlN leads GaN in a fit to the whole experiment. When the probe samples about half a micrometre, both undoped crystals give about 110 W per metre per kelvin.",
+      "url": "https://arxiv.org/abs/2612.50763v1",
+      "published": "2026-12-31",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "The team swept from 100 kHz to 200 MHz on single crystals at 300 K. The separate one-micrometre film figures are model predictions. Neither is a device rating."
+      ],
+      "tags": [
+        "GaN",
+        "gallium nitride",
+        "AlN",
+        "aluminium nitride",
+        "phonons",
+        "thermal conductivity",
+        "heat spreading",
+        "beyond silicon"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.50763v1"
+      ],
+      "stage": "research",
+      "beyondSilicon": true
+    },
+    "spin-diode": {
+      "title": "Spin a ring, stop it and look for a current",
+      "creator": "Denis Kochan",
+      "categories": [
+        "electronics",
+        "physics",
+        "condensed-matter",
+        "science"
+      ],
+      "format": "Theory",
+      "summary": "A superconducting ring has a weak link that passes more current in one direction than the other. After a back-and-forth twist dies away, the ring could retain a current whose sign reveals that preference.",
+      "url": "https://arxiv.org/abs/2612.50639v1",
+      "published": "2026-12-31",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "Kochan derives different phase-slip thresholds for the two directions. The residual current is a prediction under stated dynamical assumptions. The paper proposes a measurement."
+      ],
+      "tags": [
+        "superconducting diode",
+        "Josephson junction",
+        "rotation",
+        "fluxoid",
+        "persistent current"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.50639v1"
+      ],
+      "stage": "research"
+    },
+    "loopspice": {
+      "title": "Where does a hidden oscillation begin?",
+      "creator": "Tianshi Wang",
+      "categories": [
+        "electronics",
+        "physics",
+        "science"
+      ],
+      "format": "Circuit simulation",
+      "summary": "Putting 6.25 nH in series with a 200 Ω bridge brings back an 8.19 GHz oscillation. A second bridge in parallel suppresses it. The two branches swing in opposite directions.",
+      "url": "https://arxiv.org/abs/2612.50653v1",
+      "published": "2026-12-31",
+      "dateLabel": "Submitted to arXiv",
+      "evidence": [
+        "Figure 17 compares a stability calculation with a time-domain ngspice run. Both are simulations. No hardware measurement in this example."
+      ],
+      "tags": [
+        "LoopSPICE",
+        "ngspice",
+        "stability",
+        "RF",
+        "odd mode",
+        "analog circuits"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.50653v1"
+      ],
+      "stage": "research"
+    },
+    "ace-flash-withdrawn": {
+      "title": "Which ACE Music v1 Flash claims need another look?",
+      "creator": "Junmin Gong and colleagues",
+      "categories": [
+        "ai-music",
+        "ai-research"
+      ],
+      "format": "Withdrawal notice",
+      "summary": "The authors withdrew their report after internal review flagged Figure 1. It compared music generation quality and latency. A new Claudia video credits the tool for its vocals and backing.",
+      "url": "https://arxiv.org/abs/2612.40640v3",
+      "published": "2026-12-31",
+      "dateLabel": "Withdrawal · version 3",
+      "evidence": [
+        "Checked the withdrawal notice against Figure 1 of version 2. A production credit can document use. It cannot establish a quality or speed advantage."
+      ],
+      "tags": [
+        "ACE Music v1 Flash",
+        "generation speed",
+        "quality",
+        "latency",
+        "withdrawal",
+        "YuE2 Studio",
+        "music generation"
+      ],
+      "related": [
+        "https://arxiv.org/pdf/2612.40640v2#page=1",
+        "https://www.youtube.com/watch?v=bc4-1zymQdU"
+      ]
+    },
+    "yong-histories": {
+      "title": "One chess draw in 50 million games",
+      "creator": "Alexander Yong with OpenAI Codex",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Counting experiment",
+      "summary": "A 2019 estimate of complete Connect Four games came within 0.13% of the new reported count. In chess a single game dominated the sample, and the same method missed a lower bound by thousands of powers of ten.",
+      "url": "https://hexagonmath.org/2701.00767v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The two 43-row tables agree. I replayed the 16 supplied chess traces, checked their legal move counts and separately replayed a 7,183-ply checkmate. I did not rerun the 50 million random games or the complete enumeration."
+      ],
+      "tags": [
+        "chess",
+        "Connect Four",
+        "sampling",
+        "importance weights",
+        "game tree",
+        "rook",
+        "probability",
+        "OpenAI Codex",
+        "Researcher evaluations"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/sampling/",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/history_counts.py",
+        "https://hexagonmath.org/src/2701.00767v1/files",
+        "https://arxiv.org/abs/1901.11161"
+      ]
+    },
+    "hat-rigidity": {
+      "title": "Can you replace a single patch of an infinite tiling?",
+      "creator": "requirebuzz",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Short preprint",
+      "summary": "A proposed proof says that if two Hat tilings of the plane differ on just a finite patch, they are identical. The same is claimed for Spectres all of one handedness.",
+      "url": "https://hexagonmath.org/2701.00705v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The proof uses recurrence and a choice of best filling that a local exchange would improve. Read the two-page argument. Its application of the border rules to all tilings deserves scrutiny. The contributor reports some human review of AI-generated work."
+      ],
+      "tags": [
+        "Hat",
+        "Spectre",
+        "aperiodic monotiles",
+        "tilings",
+        "finite changes",
+        "Batle",
+        "Bednorz"
+      ],
+      "related": [
+        "https://arxiv.org/abs/2607.15326v2",
+        "https://arxiv.org/abs/2303.10798",
+        "https://arxiv.org/abs/2305.17743v2"
       ]
     }
   },

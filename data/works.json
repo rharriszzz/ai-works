@@ -18771,5 +18771,140 @@
       }
     ],
     "feedback_key": "WnDyNPVCa5Y"
+  },
+  {
+    "youtube_id": "ib-mA3sG1bs",
+    "url": "https://www.youtube.com/watch?v=ib-mA3sG1bs",
+    "title": "You Had to Be There (feat. Claudia) | Official Music Video",
+    "short_title": "You Had to Be There",
+    "creator": "Harmless Research",
+    "channel_url": "https://www.youtube.com/channel/UCe_Snc3BMKIreCONroT-5EA",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 211,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-01",
+        "views": 5,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts"
+    ],
+    "themes": [
+      "Claudia",
+      "Harmless Research",
+      "anabology",
+      "Suno",
+      "dreams",
+      "memory",
+      "sharing a film"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "ai_participation": "Harmless Research credits Suno for music and vocals, AI for the images and performers, and AI assistance with the lyrics, direction and edit.",
+    "synopsis": "For years a film has played in one person’s head at bedtime. Now two people can watch it. What happens when a stranger recognises a place you thought only you knew?",
+    "why_watch": "Follow the round shapes from the projector to a ripple in a cup and a washing machine with an ocean inside.",
+    "warning": null,
+    "analyzed": [
+      "Read the creator’s description and production credits. Inspected selected storyboard frames at two-second intervals. Times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual lead only. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=ib-mA3sG1bs",
+      "https://claudia.gallery/",
+      "https://www.youtube.com/watch?v=bc4-1zymQdU"
+    ],
+    "moments": [
+      {
+        "seconds": 22,
+        "label": "The projector"
+      },
+      {
+        "seconds": 102,
+        "label": "A ripple in the cup"
+      },
+      {
+        "seconds": 142,
+        "label": "The ocean in a laundry porthole"
+      }
+    ],
+    "feedback_key": "ib-mA3sG1bs"
+  },
+  {
+    "youtube_id": "bc4-1zymQdU",
+    "url": "https://www.youtube.com/watch?v=bc4-1zymQdU",
+    "title": "Un-Download Me - A Claudia Music Video",
+    "short_title": "Un-Download Me",
+    "creator": "Ideas into Output",
+    "channel_url": "https://www.youtube.com/channel/UCG1p8do98TbE9HJ4i5lhdFg",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 299,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-01",
+        "views": 34,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society",
+      "ai-music"
+    ],
+    "themes": [
+      "Claudia",
+      "anabology",
+      "ACE Music V1 Flash",
+      "YuE2 Studio",
+      "MiniMax H3",
+      "ComfyUI",
+      "Claude",
+      "open models",
+      "satire"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "ai_participation": "Ideas into Output credits Claude for the lyrics, ACE Music V1 Flash in YuE2 Studio for music and vocals, and 64 locally generated shots. Claudia is an open character by anabology.",
+    "synopsis": "A model waits beside her own download button on New Year’s Eve. Someone is dismantling her page while a laptop inches towards 100%. The creator describes the situation as satire.",
+    "why_watch": "Watch the page disappear and keep an eye on the laptop. Which of the two can a stagehand take apart?",
+    "warning": null,
+    "analyzed": [
+      "Read the creator’s description and production credits. Inspected selected storyboard frames at two-second intervals. Times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual lead only. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=bc4-1zymQdU",
+      "https://claudia.gallery/",
+      "https://www.youtube.com/watch?v=ib-mA3sG1bs",
+      "https://arxiv.org/abs/2612.40640v3"
+    ],
+    "moments": [
+      {
+        "seconds": 26,
+        "label": "The FOREVER sign"
+      },
+      {
+        "seconds": 158,
+        "label": "The filing cabinet"
+      },
+      {
+        "seconds": 256,
+        "label": "94% on the laptop"
+      },
+      {
+        "seconds": 290,
+        "label": "The last percentage point"
+      }
+    ],
+    "feedback_key": "bc4-1zymQdU"
   }
 ]

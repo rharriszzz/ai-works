@@ -12,7 +12,9 @@ Search titles, topics, creators, credits, notes and source URLs. A slash focuses
 
 Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductors`. For the last two supply `stage` with one of `product`, `samples`, `prototype` or `research`. Give non-silicon, compound and hybrid devices a semiconductor category, material tags and `beyondSilicon: true`. Keep the evidence and its date. Use retrospective roles for late discoveries, with the source date in `published`.
 
-## Coverage through December 31, 2026
+## Coverage through January 1, 2027
+
+**[January 1 morning · Room for point 51?](../reports/morning-2027-01-01.md)** · [Try the coloring](https://rharriszzz.github.io/ai-works/ramsey/) · [Test the tensor curve’s prediction](https://rharriszzz.github.io/ai-works/tensor-curve/#january) · [Sample 1,034 endings](https://rharriszzz.github.io/ai-works/sampling/) · [Fermat entry 100](../reports/morning-2027-01-01.md#i-replayed-entry-100)
 
 **[December 31 year-end · The arithmetic tensor curve](../reports/year-end-2026-12-31.md)** · [Explore the prime orbits and 39 papers](https://rharriszzz.github.io/ai-works/tensor-curve/) · [Euler’s constant at 8:29](https://www.youtube.com/watch?v=WnDyNPVCa5Y&t=509s) · [Check the index](../tools/tensor_curve.py)
 
@@ -150,7 +152,7 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 1,041 entries include 940 from the documented history, of which 264 are explicit selections. Two diamond entries also appear among the 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 1,055 entries include 954 from the documented history, of which 266 are explicit selections. Two diamond entries also appear among the 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 
@@ -176,11 +178,13 @@ node tools/test_pinwheel.js
 node tools/test_cubes.js
 node tools/test_afternoon_31.js
 node tools/test_evening_31.js
+node tools/test_tensor_curve.js
+node tools/test_january.js
 python3 tools/fermat_speedrun.py
 git diff --check
 ```
 
-Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files, the SVG tab icon and the three calendar templates. The [builder](../tools/build_calendar.py) lists the standalone pages to copy, including [Two ways to get −2](curve/index.html), [Two shapes, one spectrum](genus/index.html), [the Earth–Moon puzzle](earth-moon/index.html) and [the cylinder wake](wake/index.html). Keep the wake’s local field.js beside its page. The builder also copies the standalone semiconductor guide and dated PDF from `semiconductors/`. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
+Open `calendar/dist/index.html` in Google Chrome. This self-contained file can be rebuilt offline. The build reads the four indexed JSON files, the SVG tab icon and the three calendar templates. The [builder](../tools/build_calendar.py) lists the standalone pages to copy, including [Room for point 51?](ramsey/index.html), [What a random path misses](sampling/index.html), [Two ways to get −2](curve/index.html), [Two shapes, one spectrum](genus/index.html), [the Earth–Moon puzzle](earth-moon/index.html) and [the cylinder wake](wake/index.html). Keep the wake’s local field.js beside its page. The builder also copies the standalone semiconductor guide and dated PDF from `semiconductors/`. It checks that referenced reports exist. No GitHub token or external scripts are needed. The output is ignored by Git.
 
 **GitHub Pages is the only publishing destination for this project.** The [Pages workflow](../.github/workflows/pages.yml) tests the calendar on pushes to main and publishes the generated calendar, the essay under `hold-still/`, the interactive pages and the semiconductor guide. Check the deployment and compare the [live calendar](https://rharriszzz.github.io/ai-works/) with the local build. Research remains on demand.
 

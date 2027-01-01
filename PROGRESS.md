@@ -1,5 +1,9 @@
 # AI Works progress
 
+**[January 1 morning · Room for point 51?](reports/morning-2027-01-01.md)** · [Try the coloring](https://rharriszzz.github.io/ai-works/ramsey/) · [Test the tensor curve’s prediction](https://rharriszzz.github.io/ai-works/tensor-curve/#january) · [Sample 1,034 endings](https://rharriszzz.github.io/ai-works/sampling/) · [Fermat entry 100](reports/morning-2027-01-01.md#i-replayed-entry-100)
+
+[Checked the Ramsey implication and selected searches](reports/ramsey-check-2027-01-01.md), all 3,675 recolorings of Chung’s example and [Ma’s local arithmetic](tools/tensor_spectrum.py). Replayed the new Fermat line winner with three kernels. [Checked Yong’s two tables](tools/history_counts.py), 16 sampled chess histories and a 7,183-ply mate. The two Claudia videos are visual leads only.
+
 **[December 31 year-end · The arithmetic tensor curve](reports/year-end-2026-12-31.md)** · [Explore the prime orbits and 39 papers](https://rharriszzz.github.io/ai-works/tensor-curve/) · [Euler’s constant at 8:29](https://www.youtube.com/watch?v=WnDyNPVCa5Y&t=509s) · [Check the index](tools/tensor_curve.py)
 
 The year-end report connects four passages of Samuel Allen Alexander’s video to OpenAI’s papers. The 55 new results occupy 25,241 pages. I compared the 11 theorem headers linked for the curve with the solutions without replaying them. Two additional papers on coloring the plane appear under family 158.
@@ -150,7 +154,7 @@ The night edition adds twelve readings, one video recommendation and a short fil
 
 **[Search the calendar](https://rharriszzz.github.io/ai-works/) · [Coverage](calendar/README.md)**
 
-December 31, 2026 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 1,041 distinct entries. Of these, 940 appear on 58 documented days, including 264 explicit selections. Two of the 940 also appear among the 103 retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
+January 1, 2027 · The public calendar combines all ten subjects. The [report index](data/digest.json) now has 1,055 distinct entries. Of these, 954 appear on 59 documented days, including 266 explicit selections. Two of the 954 also appear among the 103 retrospective suggestions, including 40 in the [December 28 review](reports/physics-electronics-2026-12-28.md) and two in the [diamond note](reports/diamond-2026-12-28.md). The [monthly history](reports/history/README.md) covers August through December with gaps. The earliest recovered day is August 5. Recover earlier dated suggestions when supported by a record. A source publication date alone cannot establish when Richard received a recommendation.
 
 [December 15 evening · ChatGPT news and Codex continuity notes](reports/chatgpt-to-codex-2026-12-15.md) — includes the corrected Beal verification status, sources and next listening questions.
 

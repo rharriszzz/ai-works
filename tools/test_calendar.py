@@ -26,6 +26,22 @@ class CalendarTest(unittest.TestCase):
         self.assertEqual(set(self.items['twEZnlF8jdY']['categories']), {'mathematics', 'ai-research'})
         self.assertGreaterEqual(len(self.items['s91rdFlXHGI']['events']), 2)
 
+    def test_january_morning(self):
+        report, = [j for j, r in enumerate(self.data['reports'])
+                   if r['url'].endswith('/morning-2027-01-01.md')]
+        route = self.data['reports'][report]['route']
+        self.assertEqual(route, ['ib-mA3sG1bs', 'bc4-1zymQdU'])
+        self.assertEqual(sum(self.items[k]['duration'] for k in route), 510)
+        self.assertTrue(self.items['nitride-depth']['beyondSilicon'])
+        self.assertEqual(self.items['nitride-depth']['published'], '2026-12-31')
+        for key, role in [('ma-spectrum', 'readings'), ('ramsey-59', 'readings'),
+                          ('yong-histories', 'readings'), ('nitride-depth', 'readings'),
+                          ('arithmetic-tensor-curve', 'updates'), ('flt-speedrun', 'updates'),
+                          ('WnDyNPVCa5Y', 'references'), *[(k, 'recommendations') for k in route]]:
+            event, = [e for e in self.items[key]['events'] if e['report'] == report]
+            self.assertEqual((event['calendarDate'], event['role']), ('2027-01-01', role))
+        self.assertIn('lines-0004', fermat.PAGE.read_text(encoding='utf8'))
+
     def test_tensor_curve(self):
         report, = [j for j, r in enumerate(self.data['reports'])
                    if r['url'].endswith('/year-end-2026-12-31.md')]

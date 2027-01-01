@@ -6,7 +6,15 @@ const vm=require('node:vm');
 const html=readFileSync(join(__dirname,'../calendar/tensor-curve/index.html'),'utf8');
 const definitions=html.split('<script>')[1].split('// DOM')[0];
 const papers=JSON.parse(html.split('id="papers" type="application/json">')[1].split('</script>')[0]);
-const {primes,reading,selectPapers}=vm.runInNewContext(definitions+'\n({primes,reading,selectPapers})');
+const {primes,reading,selectPapers,levels}=vm.runInNewContext(
+  definitions+'\n({primes,reading,selectPapers,levels})');
+for(let n=2;n<=12;n++){
+  const rho=(n-1)/2;
+  const expected=[];
+  for(let s=rho;s>0;s--)expected.push(rho**2-s**2);
+  assert.deepEqual(Array.from(levels(n)),expected);
+}
+assert.deepEqual([...levels(7)],[0,5,8]);
 const powers={2:1,3:1,4:2,5:1,7:1,8:3,9:2,11:1,13:1,16:4};
 for(let n=1;n<=16;n++){
   let hits=0;
