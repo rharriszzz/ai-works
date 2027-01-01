@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What passed? · The arithmetic tensor curve and GLₙ</title>
+<style>
+:root{--ink:#112f34;--paper:#faf8f2;--soft:#e4eee8;--muted:#486167;--line:#c5d1ca;--pine:#006352;--rust:#994018;--saffron:#fae6cb;font:17px/1.55 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body,h1,h2,h3,p{margin:0}main,header,footer{width:min(1110px,93%);margin:auto}header,footer,.links,.chooser,.split{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+a{color:var(--pine);text-underline-offset:3px;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+a,button,summary{touch-action:manipulation}button,input{font:inherit;color:inherit}button,summary{cursor:pointer}
+:focus-visible{outline:3px solid #ac410b;outline-offset:4px}header,footer{padding:18px 0;font-size:.86rem;font-weight:650}header{border-bottom:1px solid var(--line)}
+h1,h2,h3,.display{font:normal 2rem/1.1 Georgia,serif;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(3rem,8vw,5.6rem);margin:8px 0 12px}
+h2{font-size:clamp(1.75rem,4vw,2.55rem);margin:7px 0 10px}h3{font-size:1.55rem;margin-bottom:12px}
+.kicker,.tag,.metric,code{font:600 .78rem/1.45 ui-monospace,monospace;letter-spacing:.05em}
+.kicker,.tag{text-transform:uppercase}.kicker{color:var(--muted)}
+.intro{display:grid;grid-template-columns:1fr auto;align-items:center;gap:40px;padding:34px 0}
+.intro p{max-width:660px;font-size:1.08rem}
+.tally{min-width:186px;text-align:right;color:var(--pine);border-left:1px solid var(--line);padding:12px 0 12px 28px}
+.display{font-size:3.35rem;line-height:1.15;font-variant-numeric:lining-nums}
+.chooser{align-items:baseline;border-bottom:1px solid var(--line);margin:5px 0 18px}
+#sets{display:flex;gap:15px}#sets button{background:none;padding:8px 2px 11px;border:0;border-bottom:4px solid transparent;font-weight:bold;font-size:.98rem}
+#sets button[aria-pressed=true]{color:var(--pine);border-bottom-color:currentColor}
+#sets button:hover,.pick:hover{background:var(--soft)}.fine{font-size:.85rem;color:var(--muted)}
+.desk{display:grid;grid-template-columns:minmax(270px,35fr) minmax(0,65fr);gap:24px;align-items:start}
+.pick{display:grid;align-items:center;grid-template-columns:24px 1fr auto;gap:8px;background:none;border:0;border-bottom:1px solid var(--line);width:100%;min-height:49px;text-align:left;padding:10px 8px;font-size:.89rem;font-weight:600}
+.num{font:normal .75rem monospace;color:var(--muted)}.pick[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink);border-radius:6px}
+.pick[aria-pressed=true] .num{color:#badace}.dots{display:flex;gap:2px}.dots i{width:6px;height:14px;border-radius:1px;background:#138167}.pick[aria-pressed=true] i{background:#8dd6b2}.dots i.missing,.pick[aria-pressed=true] i.missing{background:#e4a066;box-shadow:inset 0 -5px 0 #873a1c}
+#brief{padding:16px 7px 0;font-size:.85rem;color:var(--muted)}
+#detail{background:white;border:1px solid var(--line);padding:clamp(15px,2.5vw,26px);border-radius:13px}
+#blurb{margin-bottom:12px}.links{justify-content:flex-start;gap:6px 20px;font-size:.86rem;font-weight:650}
+#checks{margin:20px 0 10px;display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.check{display:grid;grid-template-columns:20px 1fr auto;align-items:center;gap:4px 6px;line-height:1.35;padding:12px 10px;border:1px solid #cbdfd5;background:#eff7f1;border-radius:5px;font-size:.87rem;color:var(--ink);text-decoration:none}
+.check:hover{border-color:var(--pine)}.check b{font-weight:650}.check small{grid-column:2/-1;font-size:.78rem;color:var(--pine)}.check .tick{color:var(--pine);font-weight:700}
+.wait{background:var(--saffron);border-color:#eccda9}.wait small,.wait .tick{color:var(--rust)}
+details{margin-top:10px;border-top:1px solid var(--line);padding-top:9px;font-size:.87rem}
+summary{font-weight:650;color:var(--pine)}details p,#extra{margin-top:8px}#extra a{display:inline-block;margin:4px 12px 2px 0}#names,code{overflow-wrap:anywhere;letter-spacing:0}
+ol{padding-left:1.45rem}li{margin:5px 0}#counts{font-size:.9rem;margin:15px 0 4px}
+#local{margin-top:12px;padding:10px 13px;background:var(--soft);border-left:3px solid var(--pine);font-size:.86rem}
+.example{display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:start;padding:28px 0;margin-top:28px;border-top:1px solid var(--line)}
+.example p+p{margin-top:12px}.lab{background:var(--ink);color:white;padding:24px;border-radius:13px}.lab .kicker{color:#c3dfd8}
+.lab output{color:#a4ecca;font-size:clamp(1.7rem,4vw,2.3rem);font-family:Georgia,serif;font-variant-numeric:tabular-nums;display:block;margin:12px 0}
+#range{width:100%;accent-color:#8ce6bb;height:26px;margin:14px 0 4px}
+.track{height:9px;background:#587278;border-radius:8px;overflow:hidden;margin:8px 0 16px}
+#meter{height:100%;background:#8ce6bb}.lab .fine{color:#d7e8e2}.smallbutton{border:1px solid #b9e4d4;background:none;color:white;border-radius:5px;font-size:.82rem;padding:7px 12px;min-height:40px}
+#factors{font-family:ui-monospace,monospace;font-size:.92rem;overflow-wrap:anywhere}
+#scope{padding:20px 0;margin-bottom:10px;display:grid;grid-template-columns:1fr 1fr;gap:26px}
+footer{border-top:1px solid var(--line);margin-bottom:30px}
+#compact{display:none}select{font:inherit;width:100%;padding:10px 7px;color:inherit;background:white;border:1px solid var(--line);border-radius:6px}
+[hidden]{display:none!important}
+@media(max-width:960px){.desk{gap:13px;grid-template-columns:31fr 69fr}.dots{display:none}.pick{grid-template-columns:20px 1fr;font-size:.84rem}.check{padding:10px 7px}.check b{font-size:.83rem}}
+@media(max-width:785px){.desk,.example,#scope{display:block}.intro{grid-template-columns:1fr;gap:12px;padding:22px 0 10px}.intro p{font-size:1rem}.tally{display:none}#choices,#brief{display:none}#compact{display:block;margin:0 0 11px}.chooser{margin-bottom:9px;gap:5px}.chooser>.fine{display:none}.example>div+div,#scope>div+div{margin-top:20px}header,footer{font-size:.8rem;gap:4px}#sets{gap:13px}#sets button{font-size:.9rem}.lab{padding:18px}}
+@media(max-width:530px){#checks{grid-template-columns:1fr}.check{min-height:45px;grid-template-columns:16px 1fr auto}.check small{grid-column:3;max-width:110px;text-align:right}.check .arrow{display:none}.check b{overflow-wrap:anywhere}.check small{font-size:.72rem}.intro h1{font-size:2.9rem}#sets{gap:10px}#sets button{font-size:.85rem}.lab .split{gap:6px}.tally{display:none}.links{gap:7px 12px}}
+</style>
+</head>
+<body>
+<header><a href="../#entry=tensor-checks">← Research calendar</a><a href="../tensor-curve/">The 39 papers ↗</a></header>
+<main>
+<section class="intro">
+<div><div class="kicker">1 January 2027 &nbsp; / &nbsp; Proof records</div>
+<h1>What passed?</h1>
+<p id="intro">Andrew Sutherland reports eight successful steps for each of OpenAI’s eleven formal statements. Choose one to see the actual logs.</p></div>
+<div class="tally"><div class="display" id="total">88 / 88</div><div class="tag" id="caption">Steps passed</div></div>
+</section>
+<div class="chooser">
+<div id="sets" role="group" aria-label="Proof collection"><button type="button" aria-pressed="true">Tensor curve · 11</button><button type="button" aria-pressed="false">GLₙ bridges · 52</button></div>
+<p class="fine">Each bar represents one step. Select a step to open its log.</p>
+</div>
+<div class="desk">
+<div>
+<div id="choices" role="group" aria-label="Challenges"></div>
+<label id="compact"><span class="kicker">Choose a challenge</span><select id="pick"></select></label>
+<p id="brief"></p>
+</div>
+<article id="detail">
+<div class="split"><span class="kicker" id="section"></span><span class="metric" id="score"></span></div>
+<h2 id="title" aria-live="polite"></h2>
+<p id="blurb"></p>
+<div id="links" class="links"></div>
+<div id="checks"></div>
+<p id="counts"></p>
+<p class="fine" id="end"></p>
+<p id="local" hidden></p>
+<details id="attempts"><summary id="more"></summary><p id="why"></p><div id="extra"></div></details>
+<details id="files"><summary>Formal names and export checksums</summary><ol id="names"></ol><div id="hashes"></div></details>
+</article>
+</div>
+<section class="example" id="zeta">
+<div>
+<div class="kicker">Try the Hecke statement &nbsp; / &nbsp; χ = 1</div>
+<h2>Can you choose a function with no zeros?</h2>
+<p>The <a id="hecke" href="#HeckeRiemannHypothesis">first challenge</a> asks for the <em>existence</em> of a function. Choose the rational numbers and the character that always returns 1. Every prime <i>p</i> now contributes a specific factor 1/(1 − <i>p</i><sup>−s</sup>).</p>
+<p>For Re(<i>s</i>) &gt; 1 the product fixes the function. It agrees there with Riemann’s ζ. Uniqueness of meromorphic continuation forces agreement throughout the open strip 0 &lt; Re(<i>s</i>) &lt; 1. You cannot choose a new function there to erase the zeros.</p>
+<p>The theorem puts each zero in that strip on Re(<i>s</i>) = ½. This is the mathematical specialization. A separate Lean proof identifying the function with Mathlib’s ζ would be a useful next check.</p>
+</div>
+<div class="lab">
+<div class="kicker">Euler product at s = 2</div>
+<output id="product" for="range"></output>
+<p id="factors"></p>
+<label for="range" id="rangeLabel">Primes included</label>
+<input id="range" type="range" min="1" max="100" value="3">
+<div class="split"><button type="button" class="smallbutton" data-n="1">1 prime</button><button type="button" class="smallbutton" data-n="3">3 primes</button><button type="button" class="smallbutton" data-n="100">100 primes</button></div>
+<div class="track"><div id="meter"></div></div>
+<p class="fine">Limit π²/6 ≈ 1.644934067</p><p class="fine" id="gap"></p>
+<p class="fine">This calculation stays in the region of convergence. It illustrates how the formula fixes the values there. It cannot test a zero in the critical strip.</p>
+</div>
+</section>
+<section class="example" id="tau" hidden>
+<div><div class="kicker">Try a bridge &nbsp; / &nbsp; Ramanujan’s τ</div>
+<h2>Which products work?</h2>
+<p>Multiply out <i>q</i> ∏ (1 − <i>q</i><sup>n</sup>)<sup>24</sup>. The coefficient of <i>q</i><sup>m</sup> is τ(<i>m</i>). Only finitely many factors can affect any chosen coefficient.</p>
+<p>A <a href="https://math.mit.edu/~drew/gln/bridges/lean/Statements/DeltaRiemannHypothesis.lean">statement in the 22-theorem set</a> predicts τ(<i>ab</i>) = τ(<i>a</i>)τ(<i>b</i>) when the two inputs have no common prime factor. Try 2 and 3. Then use 2 twice.</p>
+</div>
+<div class="lab"><div class="kicker">Calculate both sides</div><output id="tauResult"></output>
+<div class="split"><button type="button" class="smallbutton" data-pair="2,3">2 × 3</button><button type="button" class="smallbutton" data-pair="2,2">2 × 2</button><button type="button" class="smallbutton" data-pair="3,4">3 × 4</button></div>
+<p id="tauMath"></p><p class="fine" id="tauWhy"></p></div>
+</section>
+<div id="scope"><div><h3>What does a pass mean?</h3><p>Export prepares the question. The comparison programs check that the solution supplies proofs of the named statements. Four further runs check the solution’s declarations. These steps use overlapping evidence. A pass still leaves us to ask whether the formal statement expresses the intended mathematics.</p></div>
+<div><h3>Where the evidence ends</h3><p id="limits"></p></div></div>
+<noscript>The tables need JavaScript. The complete logs are linked on the <a href="https://math.mit.edu/~drew/arithmetic-tensor-curve/">curve</a> and <a href="https://math.mit.edu/~drew/gln/bridges/">GLₙ</a> pages.</noscript>
+</main>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/tensor-checks-2027-01-01.md">How we checked the records ↗</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/tensor_checks.py">Reproduce the audit ↗</a></footer>
+<script type="application/json" id="records">
+{
+  "files": 267,
+  "fingerprint": "3186b130c7bb94b8aee16226fb03f0d079ff8f8751e17f4a14a904e691749b8e",
+  "commentChanges": [
+    "bridges/record/challenge-24-statements/Statements/DeltaRiemannHypothesis.lean",
+    "bridges/record/challenge-24-statements/Statements/EigenvalueOneQuarter.lean",
+    "bridges/record/challenge-24-statements/Statements/FontaineMazurFiniteImage.lean",
+    "bridges/record/challenge-24-statements/Statements/HasseWeilGaloisRepresentations.lean",
+    "bridges/record/challenge-24-statements/Statements/PCurvature.lean",
+    "bridges/record/challenge-24-statements/Statements/RamanujanPetersson.lean",
+    "bridges/record/challenge-24-statements/Statements/SelbergEigenvalue.lean",
+    "bridges/record/challenge-24-statements/Statements/StrongArtinEvenLFunction.lean",
+    "bridges/record/challenge-28-statements/Statements/EigenvalueOneQuarter.lean",
+    "bridges/record/challenge-28-statements/Statements/SelbergEigenvalue.lean"
+  ],
+  "rows": [
+    {
+      "id": "HeckeRiemannHypothesis",
+      "names": [
+        "OAI.NumberTheory.Langlands.HeckeLFunctions.HeckeFront.heckeRiemannHypothesis"
+      ],
+      "declarations": [
+        37278,
+        342399
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2
+      },
+      "end": "2027-01-01T03:58:49Z",
+      "digests": [
+        "f22b41e01c49d183f786a3210c39351b72c790ac79b986384bd80a77aaa36b6e",
+        "71229e2bc86be01a88c495501fe04e79437e816ad906684c0c793bd34e4d598e"
+      ]
+    },
+    {
+      "id": "UnramifiedFontaineMazur",
+      "names": [
+        "OAI.NumberTheory.Langlands.WeightMonodromy.finiteImageOfUnramifiedAtP"
+      ],
+      "declarations": [
+        28709,
+        356151
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2
+      },
+      "end": "2027-01-01T03:58:17Z",
+      "digests": [
+        "d735a8018a8ebcfcb2d2ff93ed26a6fcc26117561687aec22fe0e1e7fbfd91a6",
+        "fc8a27286e431d2be7f0d0a2cd51642d5cbc6123d65524d0cfcc1e81c59acc59"
+      ]
+    },
+    {
+      "id": "GeneralizedRamanujan",
+      "names": [
+        "OAI.NumberTheory.Langlands.Challenges.generalizedRamanujan"
+      ],
+      "declarations": [
+        40389,
+        652848
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2
+      },
+      "end": "2027-01-01T05:21:00Z",
+      "digests": [
+        "54c8021e0cedc90cea8563261c62e904acb334be87b2ca860b188a11c28b6268",
+        "b12a2e98a37921cd14ab0176895d8390921757da5d5c1e944031fe876d035863"
+      ]
+    },
+    {
+      "id": "GrandRiemannHypothesis",
+      "names": [
+        "OAI.NumberTheory.Langlands.Challenges.grandRiemannHypothesis"
+      ],
+      "declarations": [
+        40349,
+        652831
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2
+      },
+      "end": "2027-01-01T05:21:54Z",
+      "digests": [
+        "83a21ba621bfe7f73132fc0e0e1ac1120f9cb62ba9c150f950ba1c5e134467d0",
+        "79cf61ae5d9b3dd44f8df2940d93bd1f91c3770813fe6f2037e6f70b724d57f3"
+      ]
+    },
+    {
+      "id": "StrongArtin",
+      "names": [
+        "OAI.NumberTheory.Langlands.Challenges.strongArtin"
+      ],
+      "declarations": [
+        40515,
+        671030
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda-2",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2,
+        "nanoda": 143
+      },
+      "end": "2027-01-01T05:20:28Z",
+      "digests": [
+        "88c3474abe42a2ef58491f0bbf27fff191376661128767648383ee826cc91538",
+        "4ecdf75a13575281ae7aa1192268a2102f22e53770fac7094aaf5e6bc2f031fc"
+      ]
+    },
+    {
+      "id": "LanglandsFunctoriality",
+      "names": [
+        "OAI.NumberTheory.Langlands.Challenges.langlandsFunctoriality"
+      ],
+      "declarations": [
+        40453,
+        671019
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda-2",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2,
+        "nanoda": 143
+      },
+      "end": "2027-01-01T05:23:18Z",
+      "digests": [
+        "83b6e52fdadf5113a294514ba04f78e4ba3bb0378b496eaecc83cc40aee60351",
+        "3716d9e23d9f82140b39476c6cf44600572c8734cbd098177fbd0f76a8b68a40"
+      ]
+    },
+    {
+      "id": "GlobalLanglandsGroup",
+      "names": [
+        "OAI.NumberTheory.Langlands.Challenges.globalLanglandsGroup"
+      ],
+      "declarations": [
+        43911,
+        671048
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda-2",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2,
+        "nanoda": 143
+      },
+      "end": "2027-01-01T05:23:05Z",
+      "digests": [
+        "7361823c1bc9e6f1a744b9d62307513e3713e252ede124d284041b2e521965f0",
+        "7a23a83ce154904d2399fa107946dcd25e432ff6fd507c9ae0184474857639c9"
+      ]
+    },
+    {
+      "id": "WeightMonodromy",
+      "names": [
+        "OAI.NumberTheory.Langlands.Challenges.GaloisTheory.weightMonodromy"
+      ],
+      "declarations": [
+        39785,
+        821847
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda-2",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2,
+        "nanoda": 143
+      },
+      "end": "2027-01-01T05:43:33Z",
+      "digests": [
+        "b5103c5b0672c5d805a851720d7b1729682185419b9d47f05f579a65fb615e90",
+        "fbc364afb49801bdf5af36e2916a7ee9ca5865ec36e346210b8373e44f7e482a"
+      ]
+    },
+    {
+      "id": "GaloisReciprocity",
+      "names": [
+        "OAI.NumberTheory.Langlands.Challenges.GaloisTheory.galoisReciprocity"
+      ],
+      "declarations": [
+        46597,
+        823257
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda-2",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2,
+        "nanoda": 143
+      },
+      "end": "2027-01-01T05:45:33Z",
+      "digests": [
+        "b551963ba74019da91c433fc8ac9489c367ff5bd5230c9352e53f265c76e5705",
+        "b7f4dd83cbb419f856b3f5b79e911d3946c557a808eaf63d8c64cb16818ee6f9"
+      ]
+    },
+    {
+      "id": "HasseWeil",
+      "names": [
+        "OAI.NumberTheory.Langlands.Challenges.Hasse.hasseWeil"
+      ],
+      "declarations": [
+        45209,
+        845133
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid-2",
+        "nanoda-2",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2,
+        "lean-paranoid": 143,
+        "nanoda": 143
+      },
+      "end": "2027-01-01T05:48:17Z",
+      "digests": [
+        "bc599128006d4b87490fd7dccd70ecbb019cc339a8741d655f8647a298f4a02b",
+        "b66dd86f27d2dab6114a1183c762afc3538bd75cb75e267e1d9ea4e56a4b1a30"
+      ]
+    },
+    {
+      "id": "BlochKato",
+      "names": [
+        "OAI.NumberTheory.Langlands.Challenges.GaloisTheory.blochKato"
+      ],
+      "declarations": [
+        43537,
+        957730
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid-2",
+        "nanoda-2",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 143,
+        "con-leche": 2,
+        "con-ron": 2,
+        "lean-paranoid": 143,
+        "nanoda": 143
+      },
+      "end": "2027-01-01T06:26:04Z",
+      "digests": [
+        "506953839421fbddd44f25095b0a6193765f03731c4e3aa23f22fd6b8ff3fe36",
+        "8723ed01bb3d297f8751db9772e4ee522d00c5f078bbae69ec609beb67798e86"
+      ]
+    },
+    {
+      "id": "BridgesPCurvature",
+      "names": [
+        "GlnBridges.pCurvatureReductionForm",
+        "GlnBridges.pCurvatureScalarForm"
+      ],
+      "declarations": [
+        17066,
+        214126
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "extra": {
+        "comparator-collect": 0,
+        "con-leche": 0,
+        "con-ron": 0
+      },
+      "end": "2026-12-31T02:31:14Z",
+      "digests": [
+        "e46fa332e53959463f61585c01bc9bbc9433c7e882860134014d2399541f3435",
+        "82b0b7c25e224b937f5e90c9ddf7d79a42614ded4f967da22f20444201e3ee32"
+      ]
+    },
+    {
+      "id": "BridgesLanglands",
+      "names": [
+        "GlnBridges.fontaineMazurFiniteImage",
+        "GlnBridges.hasseWeilGaloisRepresentations",
+        "GlnBridges.eigenvaluesAreAlgebraic",
+        "GlnBridges.selbergEigenvalueConjecture",
+        "GlnBridges.ramanujanPeterssonMaass",
+        "GlnBridges.ramanujanPeterssonHolomorphic",
+        "GlnBridges.ramanujanTauBound",
+        "GlnBridges.discriminantHeckeEigenform",
+        "GlnBridges.ramanujanPeterssonFC",
+        "GlnBridges.tauMultiplicative",
+        "GlnBridges.tauDivisorBound",
+        "GlnBridges.deltaEulerProduct",
+        "GlnBridges.deltaRiemannHypothesis",
+        "GlnBridges.deltaRiemannHypothesisMathlib",
+        "GlnBridges.deltaNontrivialZerosMathlib",
+        "GlnBridges.deltaRiemannHypothesisAnalytic",
+        "GlnBridges.deltaRiemannHypothesisFC",
+        "GlnBridges.strongArtinEven_galoisToMaass",
+        "GlnBridges.strongArtinEven_maassToGalois",
+        "GlnBridges.strongArtinEven_galoisToMaassWithLFunction",
+        "GlnBridges.strongArtinEven_galoisToNewform",
+        "GlnBridges.strongArtinEven_newformToGalois"
+      ],
+      "declarations": [
+        75136,
+        1770874
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator-collect",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "extra": {
+        "con-leche": 2,
+        "con-ron": 2
+      },
+      "end": "2026-12-31T16:59:39Z",
+      "digests": [
+        "fc1eaaa72f5b6c3fb682ca028fcfcc86c8fa9b36a3d682c5126022d67ba00039",
+        "da994c1a64b7622ff52cee781be3b74122f9062c87b9d5f06f0dc9e2eecbb6ab"
+      ]
+    },
+    {
+      "id": "BridgesFurther",
+      "names": [
+        "GlnBridges.hasseWeil_abelianVarieties",
+        "GlnBridges.hasseWeilAndRiemannHypothesis_abelianVarieties",
+        "GlnBridges.hasseWeilAndRiemannHypothesisWithBadPlaces_abelianVarieties",
+        "GlnBridges.hasseWeilAndRiemannHypothesisWithConductor_abelianVarieties",
+        "GlnBridges.hasseWeil_withConductor",
+        "GlnBridges.hasseWeil_varieties",
+        "GlnBridges.hasseWeilAndRiemannHypothesis_varieties",
+        "GlnBridges.hasseWeilAndRiemannHypothesisWithHodgeNumbers_varieties",
+        "GlnBridges.hasseWeilAndRiemannHypothesisWithGaloisRepresentations_varieties",
+        "GlnBridges.hasseWeilAndRiemannHypothesisWithHodgeNumbersAndGaloisRepresentations_varieties",
+        "GlnBridges.hasseWeilZeta_varieties",
+        "GlnBridges.sectionConjecture",
+        "GlnBridges.sectionsComeFromRationalPoints",
+        "GlnBridges.existsCurveOfGenusAtLeastTwo",
+        "GlnBridges.birationalSectionConjecture",
+        "GlnBridges.openSectionConjecture",
+        "GlnBridges.holomorphicNewforms",
+        "GlnBridges.holomorphicNewformsAnalytic",
+        "GlnBridges.maassNewforms",
+        "GlnBridges.maassNewformsAllEigenvalues",
+        "GlnBridges.newformsMathlib",
+        "GlnBridges.newformsNontrivialZerosMathlib",
+        "GlnBridges.levelOneMathlib",
+        "GlnBridges.faltings_semisimplicity",
+        "GlnBridges.faltings_tateConjecture",
+        "GlnBridges.faltings_endomorphismsActIntegrally",
+        "GlnBridges.faltings_characteristicPolynomialsAreIntegral",
+        "GlnBridges.faltings_isogenyTheorem"
+      ],
+      "declarations": [
+        76088,
+        2238965
+      ],
+      "steps": [
+        "challenge-export",
+        "comparator-collect",
+        "con-leche-compare",
+        "con-ron-compare",
+        "lean-paranoid",
+        "nanoda",
+        "con-leche-v4.37",
+        "con-ron-v4.37"
+      ],
+      "codes": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        2
+      ],
+      "extra": {
+        "con-leche": 2,
+        "con-ron": 2
+      },
+      "end": "2027-01-01T16:17:36Z",
+      "digests": [
+        "d45717d7a336c273e88357a0d3fb42601b8128e093452c1ebd2a575def213445",
+        "19b26b99da6b93fa46fb0a2731985bd0e821846206ba08e0e93db81a28bac3fe"
+      ]
+    }
+  ]
+}
+</script>
+<script>
+'use strict';
+const info = [
+  ['Hecke RH','Zeros of Hecke L-functions','A unitary Hecke character fixes an Euler product to the right of 1. Its continuation must be analytic in the open critical strip and every zero there must have real part ½. Try the trivial character below.'],
+  ['Fontaine–Mazur','How many matrices can occur?','Consider a continuous p-adic Galois representation, unramified above p and outside finitely many other primes. The conclusion is strikingly short. Its image is a finite set.'],
+  ['Ramanujan','Local parameters on a circle','For cuspidal representations over number fields, the challenge asks for temperedness at every place. At a spherical finite place the normalized Satake parameters have absolute value 1.'],
+  ['Grand RH','Two families of L-functions','The statement concerns standard and Rankin–Selberg products formed from cuspidal data. Look for IncompleteRH and the finite set S of factors omitted from the product.'],
+  ['Strong Artin','Matching Frobenius eigenvalues','The challenge relates an irreducible complex Artin representation to cuspidal data. It specifies where both are unramified and which eigenvalues must match there.'],
+  ['Functoriality','Transfer between general linear groups','A homomorphism out of a product of general linear groups prescribes new local parameters. The target is a sum of cuspidal pieces with those parameters.'],
+  ['Langlands group','A group for a global correspondence','The challenge asks for a global group and a correspondence with cuspidal representations. It includes compatibility with inertia and Frobenius at unramified places.'],
+  ['Weight–monodromy','How a weight changes at a place','The statement connects the weights of geometric representations with local monodromy and includes a semisimplicity assertion for the Frobenius action.'],
+  ['Galois reciprocity','Matching even at the exceptional places','A match at almost all places is only the start. This challenge also specifies local comparison, Hodge–Tate weights and signs at real places.'],
+  ['Hasse–Weil','From point counts to zeros','For smooth proper varieties of pure dimension over a number field, the target includes continuation, a functional equation and a restriction on zeros. It supplies factors at the bad places too.'],
+  ['Bloch–Kato','An order of vanishing at zero','For geometric p-adic representations of weight −1, the target relates how many times an L-function vanishes at zero to the dimension of a space of extensions.'],
+  ['p-curvature · 2','Differential equations modulo primes','Two formulations on the affine line. In the scalar version, sufficiently many polynomial solutions modulo almost every prime force the formal power series solutions in characteristic zero to be algebraic.'],
+  ['Langlands · 22','From Fontaine–Mazur to Ramanujan’s τ','This set includes eigenvalue bounds, coefficients of the discriminant form Δ and an even two-dimensional case of Artin’s conjecture. Try multiplying coefficients below.'],
+  ['Further results · 28','Varieties, curves and newforms','These statements include Hasse–Weil, the section conjecture, zeros of L-functions of newforms and theorems of Faltings. The combined Hodge and Galois statement was added after the review of that topic.']
+];
+const labels = ['Challenge export','Comparator','con-leche · compare','con-ron · compare','Lean paranoid','nanoda','con-leche','con-ron'];
+const mit = 'https://math.mit.edu/~drew/';
+const git = 'https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/';
+function paths(i,r) {
+  const bridge=i>=11;
+  const home=mit+(bridge?'gln/bridges/':'arithmetic-tensor-curve/');
+  const check=home+'record/'+(bridge?(i===13?'check-bridges2/':'check-bridges/'):'check-a/');
+  const src=bridge?home+'record/challenge-'+(i===13?'28':'24')+'-statements/':git+'ComparatorChallenges/';
+  return {home,check,src,log:k=>check+r.id+'-'+k+'/log'};
+}
+function product(n) {
+  const primes=[];
+  let value=1;
+  for(let p=2;primes.length<n;p++) {
+    if(primes.some(q=>p%q===0)) continue;
+    primes.push(p);
+    value*=p*p/(p*p-1);
+  }
+  return {primes,value};
+}
+function coefficients(n) {
+  const a=Array(n+1).fill(0);
+  a[1]=1;
+  for(let k=1;k<n;k++) for(let j=0;j<24;j++)
+    for(let i=n;i>k;i--) a[i]-=a[i-k];
+  return a;
+}
+// DOM
+const $=id=>document.getElementById(id);
+const rows=JSON.parse($('records').textContent).rows;
+const sets=Array.from($('sets').querySelectorAll('button'));
+const num=n=>n.toLocaleString('en-US');
+function el(tag,s,cls='') {
+  const node=document.createElement(tag);
+  node.textContent=s;
+  node.className=cls;
+  return node;
+}
+function link(s,url,cls='') {
+  const a=el('a',s,cls);
+  a.href=url;
+  return a;
+}
+function go(i) {
+  history.replaceState(null,'','#'+rows[i].id);
+  show(i);
+}
+function show(i) {
+  const bridge=i>=11, r=rows[i], {home,check,src,log}=paths(i,r);
+  const first=bridge?11:0, last=bridge?14:11;
+  const other=Object.entries(r.extra);
+  sets.forEach((b,j)=>b.setAttribute('aria-pressed',j===Number(bridge)));
+  $('intro').textContent=bridge?'Sutherland’s group derived 52 shorter statements from constantterm’s GLₙ proofs. The eight checks apply to each of three sets. Four runs gave no verdict.':'Andrew Sutherland reports eight successful steps for each of OpenAI’s eleven formal statements. Choose one to see the actual logs.';
+  $('total').textContent=bridge?'20 / 24':'88 / 88';
+  $('caption').textContent=bridge?'Steps passed in 3 sets':'Steps passed';
+  $('zeta').hidden=bridge;
+  $('tau').hidden=!bridge;
+  if($('choices').dataset.first!==String(first)) {
+    $('choices').dataset.first=first;
+    $('choices').replaceChildren();
+    $('pick').replaceChildren();
+    for(let j=first;j<last;j++) {
+      const b=el('button','','pick');
+      b.type='button';
+      b.append(el('span',String(j-first+1).padStart(2,'0'),'num'),el('span',info[j][0]));
+      const bars=el('span','','dots');
+      bars.setAttribute('aria-hidden','true');
+      rows[j].codes.forEach(code=>bars.append(el('i','',code?'missing':'')));
+      b.append(bars);
+      b.onclick=()=>go(j);
+      $('choices').append(b);
+      const opt=el('option',info[j][0]);
+      opt.value=j;
+      $('pick').append(opt);
+    }
+  }
+  Array.from($('choices').children).forEach((b,j)=>b.setAttribute('aria-pressed',i===j+first));
+  $('pick').value=i;
+  $('brief').textContent=bridge?'The original 29 results share a 37,779-line challenge file. These 52 consequences are written over Mathlib. Amber bars mark runs with no verdict.':'The 88 steps include 11 exports. All 11 challenges allow the same three axioms. See the settings file beside each statement.';
+  $('section').textContent=bridge?'Set '+(i-first+1)+' of 3 · '+r.names.length+' statements':'Statement '+(i+1)+' of 11';
+  $('score').textContent=r.codes.filter(n=>!n).length+' / 8 passed';
+  $('title').textContent=info[i][1];
+  $('blurb').textContent=info[i][2];
+  $('links').replaceChildren(link('Challenge ↗',src+r.id+'.lean'),link('Settings ↗',src+r.id+'.json'),link('MIT record ↗',home));
+  if(bridge) $('links').append(link('Definitions ↗',home+'lean/Statements/'+['PCurvature','DeltaRiemannHypothesis','HasseWeilVarietiesFull'][i-first]+'.lean'));
+  $('checks').replaceChildren();
+  r.steps.forEach((k,j)=>{
+    const wait=r.codes[j]!==0;
+    const a=link('',log(k),'check'+(wait?' wait':''));
+    let result=wait?'No verdict · capacity':'Passed';
+    if(!j) result='Exported';
+    if(k.endsWith('-2')) result+=' on retry';
+    if(k.endsWith('-collect')) result+=' · allocator changed';
+    a.append(el('span',wait?'–':'✓','tick'),el('b',labels[j]),el('span','↗','arrow'),el('small',result));
+    $('checks').append(a);
+  });
+  $('counts').textContent=num(r.declarations[0])+' declarations in the challenge export. The solution export contains '+num(r.declarations[1])+'.';
+  $('end').replaceChildren('Last recorded step · '+r.end.replace('T',' · ').replace('Z',' UTC')+' · ',link('Timeline ↗',check+'timeline.txt'));
+  $('local').hidden=![0,1,11].includes(i);
+  $('local').textContent='Local replay · con-ron and con-leche both accepted this pair of exports and matched '+(i===11?'both names.':'the named theorem.');
+  $('attempts').open=$('files').open=false;
+  $('more').textContent=other.length+' additional runs outside the eight';
+  $('why').textContent=!bridge?'Two older kernels declined a construction. The operator stopped an extra comparator run to free memory. Where necessary, stopped Lean paranoid and nanoda runs were repeated.':i===11?'Three additional checks passed, including the comparator with an allocator change and two earlier kernel versions.':'Two older kernels declined a construction. With the newer kernels, con-ron reached its expression storage limit on this large export. It gave no verdict in both modes.';
+  $('extra').replaceChildren(...other.map(([k,c])=>link(k+' · '+(c===143?'stopped':c===2?'declined':'passed')+' ↗',log(k))));
+  $('names').replaceChildren(...r.names.map(n=>{const li=el('li','');li.append(el('code',n));return li;}));
+  $('hashes').replaceChildren();
+  r.digests.forEach((sha,j)=>{
+    const p=el('p',(j?'Solution':'Challenge')+' · SHA-256 ');
+    p.append(el('code',sha));
+    $('hashes').append(p);
+  });
+  $('limits').replaceChildren(...(bridge?['Each set depends on the ',link('original GLₙ proofs',mit+'gln/'),'. The larger two cleared six steps each. Both con-ron modes ran out of room for expressions. The original project has its own record.']:['The ',link('scope document',git+'docs/389.md'),' names eleven targets. A proof of the transcendence of Euler’s constant is absent from this list. The checkers give no blanket verdict on the 39 preprints.']));
+}
+function chooseHash() {
+  const i=rows.findIndex(r=>r.id===location.hash.slice(1));
+  show(i<0?0:i);
+}
+function changeN(n) {
+  const {primes,value}=product(n), limit=Math.PI**2/6;
+  $('range').value=n;
+  $('product').textContent=value.toFixed(9);
+  $('factors').textContent=(n<=4?primes:[...primes.slice(0,2),0,primes.at(-1)]).map(p=>p?(p*p)+'/'+(p*p-1):'…').join(' × ');
+  $('rangeLabel').textContent=n+' prime'+(n===1?'':'s')+' · through '+primes.at(-1);
+  $('meter').style.width=(value/limit*100)+'%';
+  $('gap').textContent='Distance to the limit · '+(limit-value).toFixed(9);
+}
+function pair(a,b) {
+  const t=coefficients(a*b), value=t[a*b], rhs=t[a]*t[b];
+  $('tauResult').textContent='τ('+a*b+') = '+num(value);
+  $('tauMath').textContent='τ('+a+') × τ('+b+') = '+num(t[a])+' × '+num(t[b])+' = '+num(rhs);
+  $('tauWhy').textContent=value===rhs?'The two answers agree. These inputs are coprime.':'The gap is 2¹¹ = 2,048. For a prime squared, the recurrence gives τ(4) = τ(2)² − 2¹¹.';
+}
+sets[0].onclick=()=>go(0);
+sets[1].onclick=()=>go(11);
+$('pick').onchange=e=>go(Number(e.target.value));
+$('hecke').onclick=e=>{e.preventDefault();go(0);$('detail').scrollIntoView();};
+$('range').oninput=e=>changeN(Number(e.target.value));
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>changeN(+b.dataset.n));
+document.querySelectorAll('[data-pair]').forEach(b=>b.onclick=()=>pair(...b.dataset.pair.split(',').map(Number)));
+window.addEventListener('hashchange',chooseHash);
+chooseHash();
+changeN(3);
+pair(2,3);
+</script>
+</body>
+</html>

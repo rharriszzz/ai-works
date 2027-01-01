@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why fourteen won’t fit · Schur numbers</title>
+<style>
+:root{font:17px/1.55 system-ui,sans-serif;color:#202837;background:#faf8f2;--ink:#202837;--paper:#faf8f2;--line:#cecfc5;--slate:#525d68;--red:#a23b29}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}
+main,nav,footer{width:min(1050px,92%);margin:auto}
+nav,footer,.row,.options,.equation{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+nav,footer,.row{justify-content:space-between}nav,footer{font-size:.87rem;font-weight:650;padding:18px 0}
+nav{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line);margin-top:30px}
+header{margin:34px 0 22px}h1,h2{font:normal clamp(2.85rem,6.5vw,5rem)/1.04 Georgia,serif;letter-spacing:-.045em;margin:9px 0 16px;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4vw,2.65rem)}p{max-width:75ch}p+p{margin-top:13px}
+.kicker,.label{font:bold .78rem/1.4 ui-monospace,monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.label{color:var(--slate)}a{color:#144f70;text-underline-offset:3px}
+button,select{font:inherit;cursor:pointer;color:inherit;min-height:42px;border:1px solid #99a4a7;border-radius:6px;background:white;padding:8px 14px;font-size:.94rem;font-weight:600}
+button:hover,select:hover{border-color:var(--ink);box-shadow:0 1px 4px #1a273833}
+:focus-visible{outline:3px solid #a43215;outline-offset:4px}
+.board{background:#fff;border:1px solid var(--line);padding:clamp(14px,3vw,30px);border-radius:16px}
+.cards{display:grid;grid-template-columns:repeat(13,1fr);gap:6px;margin:21px 0 24px}
+.tile,.tone{background:var(--c);color:white;border:1px solid transparent;border-radius:7px;display:grid;place-content:center;text-align:center}
+.tile{padding:6px 0;font:normal clamp(1.5rem,3vw,2.25rem)/1.2 Georgia,serif;min-height:77px;position:relative}
+.tile small,.tone small{font:600 .7rem/1.35 system-ui,sans-serif;letter-spacing:.06em}
+.c0{--c:#175988}.c1{--c:#ac412a}.c2{--c:#00674f}.c3{--c:#744b92}.c4{--c:#83500c}.c5{--c:#38445d}.c6{--c:#596573}
+.flag{outline:3px solid var(--ink);outline-offset:2px;z-index:1}
+.options{margin-top:10px}.options button{padding:8px 16px;color:white;background:var(--c)}
+.challenge{display:grid;grid-template-columns:.9fr 1.1fr;gap:24px;align-items:center;border-top:1px solid var(--line);padding-top:21px}
+.result{border-left:1px solid var(--line);padding-left:26px}
+.equation{font:normal 1.75rem/1.2 Georgia,serif;margin:7px 0 10px}
+.tone{min-width:58px;min-height:55px;padding:5px 9px}
+.fine{font-size:.87rem;color:var(--slate)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:34px;margin:32px 0}
+.duo h2{font-size:1.8rem}
+section{border-top:1px solid var(--line);margin-top:36px;padding-top:30px}
+#mod{margin-top:19px}
+#cells{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:6px;margin:15px 0 20px}
+#cells button{min-height:45px;padding:5px 0;font-size:1.05rem}
+#cells button[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:1px}
+#cells .answer{box-shadow:inset 0 0 0 3px white,inset 0 0 0 5px var(--c)}
+.dark{background:var(--ink);color:white;border-color:var(--ink)}
+#proof{font-size:.93rem;margin-top:15px}#readout{font-weight:650;color:#024f48}
+#proof dl{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:15px 0}
+#proof dl div{background:#f1f2ed;padding:12px;border-radius:7px}
+dt{font-weight:700}dd{margin:6px 0 0}.math{font-family:Georgia,serif;font-size:1.12em}
+details{border-top:1px solid var(--line);margin-top:17px;padding-top:12px}summary{font-weight:650;cursor:pointer}
+details p{margin-top:10px}.controls{display:flex;gap:7px;align-items:center;flex-wrap:wrap}
+@media(max-width:820px){.cards{grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}.tile{min-height:58px}.challenge,.duo{grid-template-columns:1fr;gap:18px}.result{padding:0;border-left:0}.options button{flex:1;padding:8px}.duo{margin:26px 0}#cells{grid-template-columns:repeat(8,minmax(0,1fr))}}
+@media(max-width:580px){#cells{grid-template-columns:repeat(6,minmax(0,1fr))}.cards{gap:7px}.options{gap:6px}.options button{font-size:.83rem}.tone{min-width:46px;min-height:49px}.equation{gap:7px;font-size:1.43rem}#proof dl{grid-template-columns:1fr}#proof dl div{padding:9px 11px}dd{margin:2px 0 0}nav,footer{font-size:.81rem;gap:7px}header{margin-top:21px}.row>select{max-width:100%;padding:8px 5px}.tile{font-size:1.3rem}.label{font-size:.72rem}}
+</style>
+</head>
+<body>
+<nav><a href="../#entry=schur-order">← Research calendar</a><a href="../ramsey/">Try point 51 ↗</a></nav>
+<main>
+<header>
+<div class="kicker">1 January 2027 &nbsp; / &nbsp; Schur numbers</div>
+<h1>Why fourteen won’t fit</h1>
+<p>Give every number a color. If <strong>x + y = z</strong>, those three numbers must never all have the same color. Using a number twice is fair game. Here is a way to reach 13 with three colors.</p>
+</header>
+<article class="board">
+<div class="row"><span class="label" id="pattern">Pattern 1 of 3</span><button type="button" id="next">Next pattern →</button></div>
+<div class="cards" id="cards"></div>
+<div class="challenge">
+<div><strong>Which color can take 14?</strong><div class="options" id="options"></div></div>
+<div class="result" aria-live="polite"><div class="equation" id="sum"></div><p class="fine" id="block">Try a color to see which earlier pair blocks it.</p></div>
+</div>
+<details><summary>Could a different pattern work?</summary>
+<p id="count"></p><p>The search tries each next color in turn. It stops a branch as soon as a pair of that color sums to the new number. A longer row can never repair a sum already in the row.</p></details>
+</article>
+<div class="duo">
+<div><h2>See the triangle</h2>
+<p>Put points at 0, <i>x</i> and 14. Give each edge the color of its length. The edges have lengths <i>x</i>, 14 − <i>x</i> and 14. The sum you just made becomes a one-color triangle. In the <a href="../ramsey/">Ramsey problem</a> you can also color equal lengths differently.</p></div>
+<div><h2>What changed today?</h2>
+<p>The largest row using <i>k</i> colors is S(<i>k</i>). A <a href="https://hexagonmath.org/2701.00892v1">new preprint by Samuel Korsky</a> claims that log S(<i>k</i>) grows on the scale of <i>k</i> log <i>k</i>. This sharpens his <a href="https://hexagonmath.org/2612.08575v1">December bound</a>. The exact value at seven colors remains a separate problem.</p></div>
+</div>
+<section>
+<div class="kicker">Inside the paper &nbsp; / &nbsp; Lemma 2.1</div>
+<h2>The trick with the spare digits</h2>
+<p>Now wrap the row into a circle. At size 25, for example, 19 + 11 lands on 5. Leave 0 uncolored. The same rule applies to sums that wrap around. Pick two numbers below, even the same one twice.</p>
+<div class="board" id="mod">
+<div class="row">
+<select id="size" aria-label="Digit example">
+<option value="2,1">24 numbers · 4 colors</option>
+<option value="2,2">120 numbers · 6 colors</option>
+<option value="3,1">124 numbers · 6 colors</option>
+</select>
+<button class="dark" id="wrap" type="button">Show a wrap</button>
+</div>
+<div id="cells" role="group" aria-label="Choose two addends"></div>
+<div class="row"><div class="equation" id="addition" aria-live="polite"></div>
+<div class="controls"><button id="twice" type="button">Double the first</button><button id="clear" type="button">Clear</button></div></div>
+<p id="hint"></p>
+<div id="proof"><p id="digits"></p><dl id="explain"></dl></div>
+<p id="readout"></p>
+</div>
+</section>
+<section>
+<h2>Why give a carry its own color?</h2>
+<p id="reason"></p>
+<p>If all three numbers have only small digits, matching colors would force the same power of two to divide them and the same digit position to be odd after division. Two odd digits add to an even one. That rules out the shared color.</p>
+<p>The examples use the simplest rule for the binary vectors. Korsky’s main claim is that in large dimensions <i>m</i> these vectors can be colored much more efficiently, on the scale of <i>m</i>/log <i>m</i> colors. The digit trick then transfers that saving to integers. Checking these small examples leaves the large-dimensional argument open to review.</p>
+</section>
+<noscript>JavaScript runs the two finite searches. The <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/afternoon-2027-01-01.md">report</a> gives worked examples.</noscript>
+</main>
+<footer><a href="https://hexagonmath.org/pdf/2701.00892v1">Read Korsky’s paper ↗</a><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/test_schur.js">Check the examples ↗</a></footer>
+<script>
+'use strict';
+function search(n,k) {
+  const row=[-1], answers=[];
+  function add(x) {
+    if(x>n){answers.push(row.slice());return;}
+    const banned=new Set();
+    for(let i=1;2*i<=x;i++) if(row[i]===row[x-i]) banned.add(row[i]);
+    for(let c=0;c<k;c++) if(!banned.has(c)) {
+      row.push(c);
+      add(x+1);
+      row.pop();
+    }
+  }
+  add(1);
+  return answers;
+}
+function witnesses(row,c) {
+  const hits=[];
+  for(let i=1;2*i<=row.length;i++)
+    if(row[i]===c&&row[row.length-i]===c) hits.push([i,row.length-i]);
+  return hits;
+}
+function classify(x,m,a) {
+  const b=2**a, d=3*b-1, digits=[];
+  let t=x;
+  for(let i=0;i<m;i++) {
+    let v=t%d;
+    if(v>=2*b)v-=d;
+    digits.push(v);
+    t=(t-v)/d;
+  }
+  if(!x)return {x,digits,c:-1,why:'Zero has no color.'};
+  const big=digits.findIndex(v=>v>=b);
+  if(big!==-1) return {x,digits,c:big,why:'First large digit in position '+(big+1)+'.'};
+  let j=0;
+  while(digits.every(v=>v%(2**(j+1))===0)) j++;
+  const bit=digits.findIndex(v=>v%(2**(j+1))!==0);
+  return {x,digits,c:m+j*m+bit,why:(j?'Divide by '+(2**j)+'. ':'')+'First odd digit in position '+(bit+1)+'.'};
+}
+function example(m,a) {
+  const b=2**a,d=3*b-1,q=d**m;
+  const cells=Array.from({length:q},(_,x)=>classify(x,m,a));
+  let bad=0,pairs=0;
+  for(let i=1;i<q;i++) for(let j=i;j<q;j++) {
+    pairs++;
+    if(cells[i].c===cells[j].c&&cells[i].c===cells[(i+j)%q].c) bad++;
+  }
+  return {m,a,b,d,q,cells,bad,pairs};
+}
+// DOM
+const $=id=>document.getElementById(id);
+const names=['Blue','Red','Green','Plum','Ochre','Slate'];
+const all=search(13,3), next=search(14,3), rows=all.filter(r=>r[1]===0&&r[2]===1);
+let which=0,previous=-1,hit=0,board,chosen=[];
+function el(tag,text,cls='') {
+  const e=document.createElement(tag);e.textContent=text;e.className=cls;return e;
+}
+function tile(x,c,cls='tone',button=false) {
+  const e=el(button?'button':'span',x,cls+' c'+(c<0?6:c));
+  e.append(el('small',c<0?'–':String.fromCharCode(65+c)));
+  e.setAttribute('aria-label',x+' · '+(c<0?'No color':names[c]));
+  return e;
+}
+function equation(box,a,b,c,sign) {
+  $(box).replaceChildren(tile(a.x,a.c),el('span','+'),tile(b.x,b.c),el('span',sign),tile(c.x,c.c));
+}
+function pattern(){
+  const row=rows[which];
+  $('pattern').textContent='Pattern '+(which+1)+' of '+rows.length;
+  $('cards').replaceChildren(...row.slice(1).map((c,i)=>tile(i+1,c,'tile')));
+  $('sum').replaceChildren();
+  $('block').textContent='Try a color to see which earlier pair blocks it.';
+  previous=-1;
+}
+function attempt(c) {
+  const pairs=witnesses(rows[which],c);
+  hit=c===previous?(hit+1)%pairs.length:0;
+  previous=c;
+  const [x,y]=pairs[hit];
+  Array.from($('cards').children).forEach((e,i)=>e.classList.toggle('flag',[x,y].includes(i+1)));
+  equation('sum',{x,c},{x:y,c},{x:14,c},'=');
+  $('block').textContent=names[c]+' already contains '+(x===y?'7. Using it twice counts.':x+' and '+y+'.')+(pairs.length>1?' Tap again for another pair.':'');
+}
+function changeSize(){
+  board=example(...$('size').value.split(',').map(Number));
+  const {m,d,b,cells,pairs,bad}=board;
+  $('cells').replaceChildren();
+  for(const obj of cells.slice(1)){
+    const e=tile(obj.x,obj.c,'tone',true);
+    e.onclick=()=>{chosen=chosen.length===1?[...chosen,obj.x]:[obj.x];display();};
+    $('cells').append(e);
+  }
+  $('digits').textContent='Read the '+m+' digits from left to right, starting with the units. In base '+d+' allow digits from '+(1-b)+' to '+(2*b-1)+'. A large digit is at least '+b+'.';
+  $('reason').textContent='In base '+d+', a small digit has absolute value at most '+(b-1)+'. Two small digits minus a third have absolute value at most '+(3*b-3)+', too small for a nonzero multiple of '+d+'. So earlier small digits add exactly. At a shared first large digit, the difference is between 1 and '+(3*b-2)+'. Again there is no multiple of '+d+'.';
+  $('readout').textContent=pairs.toLocaleString('en-US')+' pairs checked, including doubles. '+bad+' one-color sums.';
+  wrap();
+}
+function wrap(){
+  const {cells,q}=board;
+  for(let x=q-1;x>0;x--) for(let y=q-x+1;y<x;y++) {
+    if(cells[x].c===cells[y].c) {chosen=[x,y];display();return;}
+  }
+}
+function display(){
+  const {cells,q}=board;
+  const [x,y]=chosen, z=y?(x+y)%q:undefined;
+  $('twice').disabled=!x;
+  $('proof').hidden=!x;
+  $('addition').replaceChildren();
+  if(y) {
+    equation('addition',cells[x],cells[y],cells[z],x+y>=q?'≡':'=');
+    $('hint').textContent=(x+y>=q?'Subtract '+q+' from '+(x+y)+'. ':'')+
+      (z===0?'Zero is outside the coloring.':cells[x].c===cells[y].c?'The two inputs match. Their sum changes color.':'The inputs already have different colors.');
+  } else {
+    if(x) $('addition').append(tile(x,cells[x].c),el('span','+ ?'));
+    $('hint').textContent=x?'Pick a second number.':'Choose any two numbers.';
+  }
+  Array.from($('cells').children).forEach((e,i)=>{
+    e.setAttribute('aria-pressed',chosen.includes(i+1));
+    e.classList.toggle('answer',i+1===z);
+  });
+  $('explain').replaceChildren();
+  for(const i of (y?[x,y,z]:chosen)) {
+    const v=cells[i], box=el('div','');
+    box.append(el('dt',i+' → ('+v.digits.join(', ')+')'),el('dd',v.why));
+    $('explain').append(box);
+  }
+}
+$('count').textContent='The search found '+all.length+' labeled colorings through 13 and '+next.length+' through 14. Renaming the colors to start with A and B leaves the three patterns above. Thus S(3) = 13.';
+names.slice(0,3).forEach((name,c)=>{
+  const button=el('button',String.fromCharCode(65+c)+' · '+name,'c'+c);
+  button.onclick=()=>attempt(c);
+  $('options').append(button);
+});
+$('next').onclick=()=>{which=(which+1)%rows.length;pattern();};
+$('size').onchange=changeSize;
+$('wrap').onclick=wrap;
+$('twice').onclick=()=>{chosen=[chosen[0],chosen[0]];display();};
+$('clear').onclick=()=>{chosen=[];display();};
+pattern();changeSize();
+</script>
+</body>
+</html>

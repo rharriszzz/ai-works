@@ -174,7 +174,7 @@ if __name__ == '__main__':
     html = build()
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding='utf-8')
-    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division', 'matching', 'triangles', 'packing', 'curve', 'pinwheel', 'cubes', 'genus', 'wake', 'earth-moon', 'flatten', 'magnets', 'cluster', 'fermat', 'tensor-curve', 'ramsey', 'sampling'):
+    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division', 'matching', 'triangles', 'packing', 'curve', 'pinwheel', 'cubes', 'genus', 'wake', 'earth-moon', 'flatten', 'magnets', 'cluster', 'fermat', 'tensor-curve', 'ramsey', 'sampling', 'checks', 'schur', 'book'):
         target = dest.parent / page / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
         source = (ROOT / 'calendar' / page / 'index.html').read_text(encoding='utf-8')

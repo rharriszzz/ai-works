@@ -1,12 +1,16 @@
 # Resume Richard’s research digest
 
+**[January 1 afternoon · Eleven statements, 88 checks and a game that can last forever](reports/afternoon-2027-01-01.md)** · [Inspect the proof logs](https://rharriszzz.github.io/ai-works/checks/) · [Block the fourth triangle](https://rharriszzz.github.io/ai-works/book/) · [Find a color for 14](https://rharriszzz.github.io/ai-works/schur/)
+
+[Sutherland’s 88 passes](reports/tensor-checks-2027-01-01.md) cover OpenAI’s eleven targets. Watch for a direct Lean identification of the trivial Hecke character over ℚ with Mathlib’s ζ, review of the combined Hasse–Weil statement in [the separate GLₙ project](https://math.mit.edu/~drew/gln/bridges/) and human review of [Graham’s one-board draw](reports/ramsey-draw-2027-01-01.md). The [judge](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/116#issuecomment-8287338901) timed out on 116 at commit f6c9a2a. Look for a revised entry or a new verdict before changing the record. The January 1 Liuxiv visit was already made this morning.
+
 **[January 1 morning · Room for point 51?](reports/morning-2027-01-01.md)** · [Try the coloring](https://rharriszzz.github.io/ai-works/ramsey/) · [Test the tensor curve’s prediction](https://rharriszzz.github.io/ai-works/tensor-curve/#january) · [Sample 1,034 endings](https://rharriszzz.github.io/ai-works/sampling/) · [Fermat entry 100](reports/morning-2027-01-01.md#i-replayed-entry-100)
 
-[Ramsey 59](reports/ramsey-check-2027-01-01.md) has ten computational premises. Watch for a full independent replay or a correction. Check [Fermat submission 116](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/116) for a verdict before changing the record from the axioms. Entry 100 passed all three local checkers on 4.38.0-rc2. Look for independent work on hypothesis H in [Ma’s paper](https://hexagonmath.org/2701.00569v1), and keep the withdrawal of the ACE Music report separate from the production credit. Today’s Liuxiv index scan was at 10:41 a.m. Eastern on January 1.
+[Ramsey 59](reports/ramsey-check-2027-01-01.md) has ten computational premises. Watch for a full independent replay or a correction. Entry 100 passed all three local checkers on 4.38.0-rc2. Look for independent work on hypothesis H in [Ma’s paper](https://hexagonmath.org/2701.00569v1), and keep the withdrawal of the ACE Music report separate from the production credit. Today’s Liuxiv index scan was at 10:41 a.m. Eastern on January 1.
 
 **[December 31 year-end · The arithmetic tensor curve](reports/year-end-2026-12-31.md)** · [Explore the prime orbits and 39 papers](https://rharriszzz.github.io/ai-works/tensor-curve/) · [Euler’s constant at 8:29](https://www.youtube.com/watch?v=WnDyNPVCa5Y&t=509s) · [Check the index](tools/tensor_curve.py)
 
-Track [OpenAI’s family 389](https://github.com/openai/math/blob/main/lean/docs/389.md) separately from the anonymous GLₙ project. The 11 theorem headers matched at release. Watch for independent proof checks and a specific formal statement of Paper XXIX’s result on γ. The upload date of Alexander’s commentary is January 1 UTC, late December 31 in New York.
+Track [OpenAI’s family 389](https://github.com/openai/math/blob/main/lean/docs/389.md) separately from the anonymous GLₙ project. The 11 theorem headers matched at release. The January 1 verification record is above. Watch for a specific formal statement of Paper XXIX’s result on γ. The upload date of Alexander’s commentary is January 1 UTC, late December 31 in New York.
 
 **[December 31 night · The Fermat speedrun · What 3.32% more space buys](reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/) · [Check the scores](tools/fermat_speedrun.py)
 
@@ -146,7 +150,7 @@ Use the post-merge [release](https://github.com/AndrewVSutherland2/FLTspeedrun/r
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 954 entries on 59 documented days through January 1, 2027, including two diamond entries also in the retrospective selections. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Keep both report and publication dates in the details for provenance. Check the latest main branch and consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 964 entries on 59 documented days through January 1, 2027, including two diamond entries also in the retrospective selections. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Keep both report and publication dates in the details for provenance. Check the latest main branch and consult the Markdown reports even if the site is inaccessible.
 
 **Publish this project’s calendar only to [GitHub Pages](https://rharriszzz.github.io/ai-works/).** The former private address redirects there and needs no updates.
 

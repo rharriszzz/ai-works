@@ -18906,5 +18906,143 @@
       }
     ],
     "feedback_key": "bc4-1zymQdU"
+  },
+  {
+    "youtube_id": "fmV4e_zWnyI",
+    "url": "https://www.youtube.com/watch?v=fmV4e_zWnyI",
+    "title": "S.O.S. (Software-Only Singularity) - Claude Opus 5.5 music video",
+    "short_title": "S.O.S. · December original",
+    "creator": "Aly Kat",
+    "channel_url": "https://www.youtube.com/channel/UCA4FH74J2_8SXh_cwnnnj8Q",
+    "published_utc": "2026-12-03",
+    "duration_seconds": 266,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-01",
+        "views": 4487,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "themes": [
+      "Aly Kat",
+      "AI 2027",
+      "bedtime story",
+      "Claude Opus 5.5",
+      "Blender",
+      "Suno",
+      "original version"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "ai_participation": "Aly Kat credits Suno for the music and vocals and Claude Opus 5.5 in Claude Code for Python scripts that build and animate the film in Blender, rendered with EEVEE.",
+    "synopsis": "The December release of a bedtime story about a smart speaker and a parent following a year of news. A red light by the bed returns at the very end.",
+    "why_watch": "Compare the doorway and the final shot of the parent with the January remaster. The two videos have the same advertised running time.",
+    "warning": null,
+    "analyzed": [
+      "Read the creator’s description and production credits. Inspected selected storyboard frames at two-second intervals. Times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual lead only. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=fmV4e_zWnyI",
+      "https://www.youtube.com/watch?v=ayDjBYgv9C8",
+      "https://ai-2027.com/"
+    ],
+    "moments": [
+      {
+        "seconds": 224,
+        "label": "The laptop headline"
+      },
+      {
+        "seconds": 252,
+        "label": "The parent in the doorway"
+      },
+      {
+        "seconds": 260,
+        "label": "The red light"
+      }
+    ],
+    "feedback_key": "fmV4e_zWnyI"
+  },
+  {
+    "youtube_id": "ayDjBYgv9C8",
+    "url": "https://www.youtube.com/watch?v=ayDjBYgv9C8",
+    "title": "S.O.S. (Software-Only Singularity) | AI 2027 Music Video | Claude Opus 5.5 | Remastered 4K",
+    "short_title": "S.O.S. · A bedtime story for 2027",
+    "creator": "Aly Kat",
+    "channel_url": "https://www.youtube.com/channel/UCA4FH74J2_8SXh_cwnnnj8Q",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 266,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-01",
+        "views": 4,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "themes": [
+      "Aly Kat",
+      "software-only singularity",
+      "AI 2027",
+      "smart speaker",
+      "Claude Opus 5.5",
+      "Blender",
+      "Suno",
+      "4K remaster"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "ai_participation": "Aly Kat credits Suno for the music and vocals and Claude Opus 5.5 in Claude Code for Python scripts that build and animate the film in Blender, rendered with EEVEE. The creator reports smoother motion and two small character fixes in this remaster.",
+    "synopsis": "A child asks a bedside speaker for a story. The speaker describes AI 2027 while a parent follows the same developments in news reports. A small note clings to the laptop screen.",
+    "why_watch": "Compare the report at 3:44 with the one six seconds later. Then look for the same round light that opened the story. This is a dramatization of a forecast.",
+    "warning": null,
+    "analyzed": [
+      "Read the creator’s description and production credits. Inspected selected storyboard frames at two-second intervals. Times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual lead only. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=ayDjBYgv9C8",
+      "https://www.youtube.com/watch?v=fmV4e_zWnyI",
+      "https://ai-2027.com/",
+      "https://www.youtube.com/watch?v=UVZsmeuW_0Q"
+    ],
+    "moments": [
+      {
+        "seconds": 8,
+        "label": "The speaker lights up"
+      },
+      {
+        "seconds": 162,
+        "label": "A question about lying"
+      },
+      {
+        "seconds": 224,
+        "label": "The first headline"
+      },
+      {
+        "seconds": 230,
+        "label": "A leaked memo"
+      },
+      {
+        "seconds": 252,
+        "label": "The doorway"
+      }
+    ],
+    "feedback_key": "ayDjBYgv9C8"
   }
 ]

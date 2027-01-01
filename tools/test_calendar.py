@@ -26,6 +26,24 @@ class CalendarTest(unittest.TestCase):
         self.assertEqual(set(self.items['twEZnlF8jdY']['categories']), {'mathematics', 'ai-research'})
         self.assertGreaterEqual(len(self.items['s91rdFlXHGI']['events']), 2)
 
+    def test_january_afternoon(self):
+        report, = [j for j, r in enumerate(self.data['reports'])
+                   if r['url'].endswith('/afternoon-2027-01-01.md')]
+        self.assertEqual(self.data['reports'][report]['route'], ['ayDjBYgv9C8'])
+        for video, day in [('fmV4e_zWnyI', '2026-12-03'), ('ayDjBYgv9C8', '2027-01-01')]:
+            self.assertEqual(self.items[video]['published'], day)
+            self.assertEqual(self.items[video]['duration'], 266)
+        for key in ('tensor-checks', 'ramsey-draw', 'schur-order', 'gln-bridges',
+                    'network-capacity', 'vortex-filament', 'five-orbits', 'samarium-zero'):
+            event, = [e for e in self.items[key]['events'] if e['report'] == report]
+            self.assertEqual((event['role'], event['calendarDate']), ('readings', '2027-01-01'))
+        verdict, = [e for e in self.items['flt-speedrun']['events'] if e['report'] == report]
+        self.assertIn('timed out', verdict['note'])
+        app = (calendar.ROOT / 'calendar/app.js').read_text(encoding='utf8')
+        for name in ('checks', 'book', 'schur'):
+            self.assertIn(name+'/index.html', app)
+            self.assertTrue((calendar.ROOT / 'calendar' / name / 'index.html').is_file())
+
     def test_january_morning(self):
         report, = [j for j, r in enumerate(self.data['reports'])
                    if r['url'].endswith('/morning-2027-01-01.md')]

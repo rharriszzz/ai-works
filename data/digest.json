@@ -3537,6 +3537,51 @@
         "baez-p3": "Chen’s claim would address one of the standard conjectures in this question.",
         "WnDyNPVCa5Y": "Return to 2:46 for the question about an independent route to the Grand Riemann hypothesis."
       }
+    },
+    {
+      "title": "Eleven statements, 88 checks and a game that can last forever",
+      "date": "2027-01-01",
+      "path": "reports/afternoon-2027-01-01.md",
+      "recommendations": [
+        "ayDjBYgv9C8"
+      ],
+      "route": [
+        "ayDjBYgv9C8"
+      ],
+      "readings": [
+        "tensor-checks",
+        "ramsey-draw",
+        "schur-order",
+        "gln-bridges",
+        "network-capacity",
+        "vortex-filament",
+        "five-orbits",
+        "samarium-zero"
+      ],
+      "updates": [
+        "arithmetic-tensor-curve",
+        "flt-speedrun",
+        "gln-checks",
+        "schur-growth"
+      ],
+      "references": [
+        "fmV4e_zWnyI",
+        "ramsey-59",
+        "euler-gamma",
+        "newtonian-escape",
+        "WnDyNPVCa5Y"
+      ],
+      "notes": {
+        "arithmetic-tensor-curve": "Andrew Sutherland reports 88/88 steps passed for the eleven named targets. Here both con-ron and con-leche accepted two of the eleven. The 39 preprints extend beyond this list.",
+        "flt-speedrun": "Entry 116 cleared the size requirement by 4,834 bytes and passed Lean. The judge’s con-ron run timed out at 90 minutes. Deicyde’s 35,095,400 bytes from the axioms still lead.",
+        "gln-checks": "A separate verification page now covers 52 shorter consequences. The p-curvature set passed all eight checks. Two larger sets had six passes each and two runs without a verdict.",
+        "schur-growth": "Korsky’s January 1 preprint strengthens the earlier lower bound. It places the logarithm on the scale of k log k for both ordinary and modular Schur numbers.",
+        "fmV4e_zWnyI": "December 3 original of the January 1 remaster. The parent in the doorway at 4:12 gives a direct comparison.",
+        "ramsey-59": "Compare the finite S(7) bound with the new growth estimate. The ten computational premises in the morning check still matter.",
+        "euler-gamma": "Euler’s constant has no dedicated target among the eleven newly checked statements.",
+        "newtonian-escape": "Graham’s new sufficient condition for five bodies in higher dimensions has different hypotheses from the three-dimensional result.",
+        "WnDyNPVCa5Y": "The answer to the verification question has changed since this discussion of the release."
+      }
     }
   ],
   "items": {
@@ -8826,9 +8871,12 @@
         "December 31 correction · The 1:48 a.m. count of 238,135,866,555 preceded the merge. Release cost-0021 sets the record at 238,144,660,761 instructions, down 6.106% from entry 91.",
         "December 31 night · I checked the five releases and compared 99 distinct proof exports with instruction counts. I reproduced the canonical byte scores of the smallest complete proof and the checking winner. Lean and con-ron both accepted the checking winner here. Three counts of each cost finalist gave a 6.111% reduction by local medians.",
         "December 31 at 11:28 p.m. Eastern · Andrew Sutherland closed submission 114. Lean accepted the export, but con-ron exceeded its memory limit. The record from the axioms remains 35,095,400 canonical bytes.",
-        "January 1, 2027 · Deicyde’s entry 100 cuts the formatted line count from 56,878 to 56,471. I replayed the public export with Lean, con-ron and con-leche. All three passed. Submission 116 was pending at 11:22 a.m. Eastern."
+        "January 1, 2027 · Deicyde’s entry 100 cuts the formatted line count from 56,878 to 56,471. I replayed the public export with Lean, con-ron and con-leche. All three passed. Submission 116 was pending at 11:22 a.m. Eastern.",
+        "January 1, 2027 · Afternoon · Entry 116 cleared the size requirement by 4,834 bytes and passed Lean. The judge’s con-ron run timed out at 90 minutes. Deicyde’s 35,095,400 bytes from the axioms still lead."
       ],
       "related": [
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/116#issuecomment-8287338901",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0034",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0004",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/115",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/116",
@@ -8842,7 +8890,6 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0015",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0034",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0037",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0034",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0014",
         "https://andrewvsutherland2.github.io/FLTspeedrun/records.json",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/16",
@@ -11497,9 +11544,13 @@
       "published": "2026-12-26",
       "dateLabel": "Hexagon date",
       "evidence": [
-        "Read Theorem 1.1 and the digit construction in section 2. The author lists ChatGPT as a tool and reports full understanding. I have not checked the full asymptotic proof."
+        "Read Theorem 1.1 and the digit construction in section 2. The author lists ChatGPT as a tool and reports full understanding. I have not checked the full asymptotic proof.",
+        "January 1, 2027 · Afternoon · Korsky’s January 1 preprint strengthens the earlier lower bound. It places the logarithm on the scale of k log k for both ordinary and modular Schur numbers."
       ],
-      "related": []
+      "related": [
+        "https://hexagonmath.org/2701.00892v1",
+        "https://rharriszzz.github.io/ai-works/schur/"
+      ]
     },
     "cosmic-charge": {
       "title": "Can the equations continue beyond the limit of prediction?",
@@ -14617,7 +14668,8 @@
         "December 30 morning · The comparison finished at 13:01 UTC after 18 hours 30 minutes with one allocator setting changed. Read the log and compared 3,858 targets with 3,891 exported names, including 29 main Results targets. I did not run the proof.",
         "December 31 morning · MIT still lists six passes. Compare the separate report for abc and the tests of the rank-one definitions. The difference between invariance under rotations and under reflections is an open interpretation question.",
         "December 31 afternoon · Pull request 284 tackles the reflection question in rank two. I compiled and replayed it and checked ten statements with Nanoda. The result assumes the Laplace claim. It leaves the broader six-of-eight status unchanged.",
-        "December 31 evening · Proposal 286 tests a cubic Hecke character and its local polynomials. The contributor explains why the example cannot serve as a particular auxiliary character. Proposals 284 and 285 also remained open at this check."
+        "December 31 evening · Proposal 286 tests a cubic Hecke character and its local polynomials. The contributor explains why the example cannot serve as a particular auxiliary character. Proposals 284 and 285 also remained open at this check.",
+        "January 1, 2027 · Afternoon · A separate verification page now covers 52 shorter consequences. The p-curvature set passed all eight checks. Two larger sets had six passes each and two runs without a verdict."
       ],
       "tags": [
         "Langlands",
@@ -14630,6 +14682,8 @@
         "Sutherland"
       ],
       "related": [
+        "https://math.mit.edu/~drew/gln/bridges/index.html",
+        "https://rharriszzz.github.io/ai-works/checks/#BridgesPCurvature",
         "https://github.com/constantterm/gln",
         "https://math.mit.edu/~drew/gln/challenge/comparator.json",
         "https://math.mit.edu/~drew/gln/challenge/names-Results.txt",
@@ -18333,7 +18387,8 @@
       "dateLabel": "GitHub release · guide dated December 30",
       "evidence": [
         "Matched all 39 PDFs to the guide and counted 19,125 pages plus the 36-page guide. Matched the text of 11 Lean theorem headers to the submitted solutions. No proof replay. Page 5 names earlier results the zero count uses.",
-        "January 1, 2027 · Eto separates the zero location argument from the spectral interpretation. Ma explicitly assumes an input from Paper XXII. Chen invokes several comparison results in a proposed proof of the Hodge standard conjecture."
+        "January 1, 2027 · Eto separates the zero location argument from the spectral interpretation. Ma explicitly assumes an input from Paper XXII. Chen invokes several comparison results in a proposed proof of the Hodge standard conjecture.",
+        "January 1, 2027 · Afternoon · Andrew Sutherland reports 88/88 steps passed for the eleven named targets. Here both con-ron and con-leche accepted two of the eleven. The 39 preprints extend beyond this list."
       ],
       "tags": [
         "OpenAI",
@@ -18347,6 +18402,9 @@
         "prime powers"
       ],
       "related": [
+        "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+        "https://rharriszzz.github.io/ai-works/checks/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/tensor-checks-2027-01-01.md",
         "https://rharriszzz.github.io/ai-works/tensor-curve/#january",
         "https://hexagonmath.org/2701.00281v1",
         "https://hexagonmath.org/2701.00569v1",
@@ -18874,6 +18932,259 @@
         "https://arxiv.org/abs/2607.15326v2",
         "https://arxiv.org/abs/2303.10798",
         "https://arxiv.org/abs/2305.17743v2"
+      ]
+    },
+    "tensor-checks": {
+      "title": "All 88 checks pass for the arithmetic tensor curve",
+      "creator": "Andrew V. Sutherland",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Independent verification",
+      "summary": "Eleven formal challenges each cleared eight steps. For the Hecke theorem take the rational numbers and the character 1. Why does the resulting product force the function to be Riemann’s zeta?",
+      "url": "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+      "published": "2027-01-01",
+      "dateLabel": "Verification page",
+      "evidence": [
+        "Matched 22 challenge and settings files to the MIT manifest. Reconciled 130 logs, including 42 earlier or extra attempts. Both local checkers accepted the Hecke and unramified Fontaine–Mazur exports. The full set of 39 papers and the Euler constant claim have different scopes."
+      ],
+      "tags": [
+        "OpenAI",
+        "family 389",
+        "Lean",
+        "Hecke characters",
+        "Riemann hypothesis",
+        "unramified Fontaine–Mazur",
+        "research verification",
+        "Claude Code"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/checks/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/tensor-checks-2027-01-01.md",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/389.md",
+        "https://math.mit.edu/~drew/arithmetic-tensor-curve/record/check-a/timeline.txt",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/tensor_checks.py"
+      ]
+    },
+    "ramsey-draw": {
+      "title": "Four triangles and an infinite supply of points",
+      "creator": "Peter Graham",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and Lean proof",
+      "summary": "Each time Blue threatens a fourth triangle on one edge, Red adds a leaf. Can Blue arrange a draw from an empty board? Graham claims a defense on a single infinite complete graph and a lower bound of n/4 turns for a forced win on n points.",
+      "url": "https://hexagonmath.org/2701.00949v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Matched both copies of the TeX. A fresh Lean 4.35.0 build passed. A separate Python check covered 8,055 records and 194,367 move tests. Lean proves Blue’s defense and the finite bound. Red’s defense uses an earlier strategy-stealing result. The author reports partial human understanding."
+      ],
+      "tags": [
+        "one infinite board",
+        "strong Ramsey game",
+        "four triangles",
+        "David Hartarsky Tiba",
+        "strategy stealing",
+        "Lean",
+        "OpenAI",
+        "Anthropic",
+        "Google"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/book/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/ramsey-draw-2027-01-01.md",
+        "https://github.com/6/clank-lab/tree/5beeb53ccbf154025339d63bf4d56b825668628d/results/strong-ramsey-draw/",
+        "https://github.com/6/clank-lab/tree/5beeb53ccbf154025339d63bf4d56b825668628d/results/strong-ramsey-draw/lean",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/ramsey_draw.py",
+        "https://arxiv.org/abs/1710.09955",
+        "https://arxiv.org/abs/2612.48438",
+        "https://arxiv.org/abs/1605.05443"
+      ]
+    },
+    "schur-order": {
+      "title": "How many colors does a sum need?",
+      "creator": "Samuel Korsky",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Three colors can take you to 13 without a one-color sum. What happens with many colors? Korsky claims log S(k) grows on the scale of k log k, even when sums wrap around.",
+      "url": "https://hexagonmath.org/2701.00892v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The contributor credits ChatGPT and reports understanding all parts. I enumerated every three-coloring through 13 and checked three small modular constructions. The high-dimensional argument needs independent review."
+      ],
+      "tags": [
+        "Schur numbers",
+        "modular coloring",
+        "binary projective space",
+        "Ramsey theory",
+        "ChatGPT",
+        "Korsky"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/schur/",
+        "https://hexagonmath.org/pdf/2701.00892v1#page=3",
+        "https://hexagonmath.org/2612.08575v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/ramsey-check-2027-01-01.md"
+      ]
+    },
+    "gln-bridges": {
+      "title": "52 shorter statements from the anonymous Langlands proofs",
+      "creator": "Andrew V. Sutherland and collaborators",
+      "categories": [
+        "mathematics"
+      ],
+      "format": "Proof verification",
+      "summary": "The 29 main GLₙ results use a challenge file of 37,779 lines. New derivations give 52 statements over Mathlib. Try multiplying Ramanujan’s coefficients for 2 and 3, then try 2 twice.",
+      "url": "https://math.mit.edu/~drew/gln/bridges/index.html",
+      "published": "2027-01-01",
+      "dateLabel": "Verification page",
+      "evidence": [
+        "Audited 31 run logs. The two p-curvature results cleared eight steps and both local comparisons. The sets of 22 and 28 each cleared six. Both con-ron modes reached capacity. The combined Hodge and Galois statement awaits a separate review of its wording."
+      ],
+      "tags": [
+        "constantterm",
+        "GLₙ",
+        "Langlands",
+        "Grothendieck",
+        "p-curvature",
+        "Hasse–Weil",
+        "Ramanujan tau",
+        "Lean",
+        "Mathlib"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/checks/#BridgesPCurvature",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/tensor-checks-2027-01-01.md",
+        "https://math.mit.edu/~drew/gln/",
+        "https://math.mit.edu/~drew/gln/bridges/lean/Statements/DeltaRiemannHypothesis.lean",
+        "https://math.mit.edu/~drew/gln/bridges/lean/Statements/HasseWeilVarietiesFull.lean"
+      ]
+    },
+    "network-capacity": {
+      "title": "An irrational limit for a finite network",
+      "creator": "Adam Benenson",
+      "categories": [
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Preprint and Lean code",
+      "summary": "Every finite rate is a fraction. In a network with 240 vertices and 651 edges the proposed common capacity for two sender–receiver pairs is (583 + √5)/16. At widths 7 and 26 the maximum message lengths per source would be 256 and 951.",
+      "url": "https://hexagonmath.org/2701.00852v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Read the tagged theorem for widths through 122 and checked the rounding examples. No Lean replay here. Benenson describes directing a team of AI agents and reports partial human understanding."
+      ],
+      "tags": [
+        "network coding",
+        "irrational capacity",
+        "supremum",
+        "finite network",
+        "information theory",
+        "Lean"
+      ],
+      "related": [
+        "https://github.com/abenenson/network-coding-capacity/tree/v1.0.0",
+        "https://github.com/abenenson/network-coding-capacity/blob/v1.0.0/NetworkCoding/Irrational/TwoPair/ExtendedWidths.lean#L89-L95",
+        "https://hexagonmath.org/pdf/2701.00852v1#page=2"
+      ]
+    },
+    "vortex-filament": {
+      "title": "Can an ideal fluid follow a prescribed vortex ring?",
+      "creator": "Kaiwen Jin",
+      "categories": [
+        "physics",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Start with a smooth closed curve moving by binormal curvature flow. Jin claims to construct thin vortex tubes in smooth three-dimensional Euler flows whose vorticity approaches the moving curve after a logarithmic time rescaling.",
+      "url": "https://hexagonmath.org/2701.00906v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The initial data are chosen to realize the motion. The limit is tested against fixed fields. This does not cover arbitrary nearby tubes. Jin credits OpenAI Codex for the argument, manuscript and internal checks and reports partial human understanding."
+      ],
+      "tags": [
+        "Euler equations",
+        "vortex filament",
+        "binormal curvature flow",
+        "fluid mechanics",
+        "OpenAI Codex"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.00906v1#page=1"
+      ]
+    },
+    "five-orbits": {
+      "title": "Five gravitating bodies in four or more dimensions",
+      "creator": "Peter Graham",
+      "categories": [
+        "physics",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and Lean code",
+      "summary": "Under an inverse-distance potential, the paper claims almost every initial state gives a global orbit. For five bodies the three exponents at dimension four are −1, −1 and −3. They decrease as the dimension rises.",
+      "url": "https://hexagonmath.org/2701.00924v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Checked the substitution. The general criterion and volume bound have Lean files. The paper applies them by hand. The criterion alone fails for five bodies with inverse-distance potential in three dimensions. Partial human understanding reported."
+      ],
+      "tags": [
+        "Newtonian gravity",
+        "five-body problem",
+        "Barry Simon",
+        "global orbits",
+        "Lean",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "related": [
+        "https://github.com/6/clank-lab/tree/5beeb53ccbf154025339d63bf4d56b825668628d/results/global-n-body-orbits",
+        "https://hexagonmath.org/pdf/2701.00924v1#page=2",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/391.md"
+      ]
+    },
+    "samarium-zero": {
+      "title": "Can a magnet keep its order as its total moment vanishes?",
+      "creator": "Teo Banica",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science",
+        "ai-research"
+      ],
+      "format": "Theory",
+      "summary": "Spin and orbital contributions in samarium oppose one another. Could they cancel near room temperature while the spins remain ordered? A proposed route needs few conduction electrons, yet those same electrons often help the spins stay aligned.",
+      "url": "https://hexagonmath.org/2701.00929v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The earlier X-ray evidence concerns a samarium–gadolinium alloy. The new article models compensation and proposes materials requirements. No room-temperature demonstration. The contributor credits Claude and reports partial human understanding."
+      ],
+      "tags": [
+        "samarium",
+        "zero magnetization",
+        "ferromagnetism",
+        "compensation temperature",
+        "orbital moment",
+        "Claude"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.00929v1#page=26",
+        "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.70.134418"
       ]
     }
   },

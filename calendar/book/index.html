@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The fourth triangle · A Ramsey game</title>
+<style>
+:root{--ink:#192735;--blue:#0d5898;--red:#ae351f;--muted:#4c5c68;--paper:#faf9f3;--line:#c9d2d5;font:17px/1.53 system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}main,nav,footer{width:min(1060px,92%);margin:auto}nav,footer,.bar,.buttons{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+nav,footer,.bar{justify-content:space-between}nav,footer{padding:18px 0;font-size:.87rem;font-weight:650}nav{border-bottom:1px solid var(--line)}
+h1,h2,.big{font:normal clamp(2.95rem,7vw,5rem)/1.05 Georgia,serif;letter-spacing:-.045em;text-wrap:balance}h2{font-size:clamp(1.96rem,4vw,2.56rem)}h1,h2{margin:9px 0 14px}
+header{padding:32px 0 23px}header p{max-width:760px;font-size:1.06rem}
+.kicker{font:700 .77rem/1.5 ui-monospace,monospace;letter-spacing:.07em;color:var(--muted);text-transform:uppercase}
+a{color:var(--blue);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+.panel{display:grid;grid-template-columns:1.3fr 1fr;overflow:hidden;border:1px solid var(--line);background:white;border-radius:15px}
+figure{display:grid;align-content:center;background:#eef3f6;margin:0;padding:18px 24px 22px;border-right:1px solid var(--line);min-width:0}
+svg{margin:auto;width:100%;display:block;max-height:375px}
+svg text{font:bold 17px system-ui;fill:var(--ink);text-anchor:middle;dominant-baseline:central}
+circle{stroke:var(--ink);stroke-width:1.8;fill:white}
+line{stroke-width:3;stroke:var(--blue);stroke-linecap:round}
+.redline{stroke:var(--red);stroke-dasharray:7 5}
+.new{stroke-width:5}.spine{stroke-width:6}
+.wait{stroke-width:2;stroke:#59686e;stroke-dasharray:3 7}
+.hot{fill:#ffedb2}.done{fill:#a6dfed}.dim{fill:#eef3f6;stroke:#8a969e}
+.blue{color:var(--blue)}.red{color:var(--red)}
+aside{padding:26px;align-self:center}
+.fine,figcaption{font-size:.87rem;color:var(--muted)}
+.buttons{margin:20px 0 15px}
+button{border:1px solid #8a969e;min-height:44px;border-radius:6px;background:white;font:600 .89rem system-ui;color:inherit;cursor:pointer;padding:9px 13px}
+button:hover:not(:disabled){border-color:var(--ink);box-shadow:0 2px 6px #212d3d24}
+button:disabled{opacity:.52;cursor:default}
+.primary,button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--red);outline-offset:4px}
+#verdict,#follow{margin-top:12px;border-left:3px solid var(--blue);padding-left:14px;font-size:.94rem}
+#moves{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-top:14px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin:34px 0}
+p+p{margin-top:12px}section{padding-top:24px;border-top:1px solid var(--line);margin-top:28px}
+section>p{max-width:80ch;margin-bottom:18px}
+.big{font-size:2rem}
+#details{border-top:1px solid var(--line);padding:18px 0;margin-top:22px}
+#details summary{cursor:pointer;font-weight:650}#details p{margin-top:12px;max-width:80ch}
+footer{border-top:1px solid var(--line)}
+@media(max-width:865px){.panel,.split{grid-template-columns:1fr}.split{gap:20px}.panel figure{border:0;border-bottom:1px solid var(--line);padding:14px}svg{max-height:300px}.panel aside{padding:18px}.buttons{gap:7px}button{padding:8px 10px}header{padding:20px 0}.bar{gap:5px}.bar span,figcaption{font-size:.81rem}}
+@media(max-width:450px){nav,footer{font-size:.8rem}.bar{font-size:.85rem}header p{font-size:1rem}.panel figure{padding:10px}.buttons button{flex:auto}#moves button{padding:6px}.kicker{letter-spacing:.03em}}
+</style>
+</head>
+<body>
+<nav><a href="../#entry=ramsey-draw">← Research calendar</a><a href="../schur/">Color the sums ↗</a></nav>
+<main>
+<header>
+<div class="kicker">1 January 2027 &nbsp; / &nbsp; A strong Ramsey game</div>
+<h1>The fourth triangle</h1>
+<p>You play Red. Take turns claiming one free edge. The first player to own four triangles sharing a single edge wins. On an infinite board, can Blue keep you busy forever?</p>
+</header>
+<div class="panel">
+<figure>
+<div class="bar"><span class="kicker blue">— Blue · solid</span><span class="kicker red">– – Red · dashed</span></div>
+<svg id="fan" viewBox="0 0 468 294" role="img" aria-label="Three blue triangles share the edge XY. A fourth needs one more blue edge."></svg>
+<figcaption id="caption"></figcaption>
+</figure>
+<aside>
+<div class="kicker" id="number"></div>
+<h2 id="prompt"></h2>
+<p id="position"></p>
+<div class="buttons"><button class="primary" id="block">Block Blue</button><button id="skip">Play elsewhere</button><button id="reset">Start over</button></div>
+<div id="verdict" aria-live="polite"></div>
+</aside>
+</div>
+<div class="split">
+<div><h2>A draw with infinitely many points</h2>
+<p>In the position above, each block adds one red edge ending at a fresh point. You never make a triangle. Each blue threat needs just one more point, and there is always another one available.</p>
+<p>This explains one way to keep the game going. The harder question is how Blue can defend from an empty board, whatever Red does.</p></div>
+<div><h2>Why a finite board is different</h2>
+<p>On every sufficiently large finite complete graph Red can force a win. But a round can touch at most four new points. With <i>n</i> points, a strategy that forces a win within <i>N</i> Red moves must satisfy <i>n</i> ≤ 4<i>N</i>, according to <a href="https://hexagonmath.org/2701.00949v1">Peter Graham’s preprint</a>.</p>
+<p>For instance, on 101 points a forced win would take at least 26 Red moves in the worst case. No fixed move limit works for every board size.</p></div>
+</div>
+<section>
+<div class="kicker">Inside the proof &nbsp; / &nbsp; Record 370 · 8,055 positions</div>
+<h2>What happens before the endless threats?</h2>
+<p>Blue has just claimed 4–5. Two triangles now share 2–5. Choose Red’s next move. The points 6 and 7 stand for unused vertices. Every available move in this example is represented, up to renaming those new points.</p>
+<div class="panel">
+<figure>
+<div class="bar"><span class="kicker blue">— Blue · solid</span><span class="kicker red">– – Red · dashed</span></div>
+<svg id="table" viewBox="0 0 430 302" role="img" aria-label="Example 370 after the blue reply"></svg>
+<figcaption>A thick dashed line marks your move. The edges at crossings share no point unless a numbered dot is shown.</figcaption>
+</figure>
+<aside>
+<div class="kicker">Try any of the twelve replies</div>
+<div id="moves" role="group" aria-label="Choose Red’s edge"></div>
+<div id="follow" aria-live="polite"></div>
+</aside>
+</div>
+<details id="details">
+<summary>Which parts have been checked?</summary>
+<p>The finite table describes the early positions. The Lean development proves that the replies work, including cases with outside vertices and the later threat strategies. We rebuilt it and also checked all 194,367 finite move tests using a separate <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/ramsey_draw.py">Python program</a> based on sets of neighbors.</p>
+<p>Lean supplies Blue’s defense and the finite lower bound. An existing strategy-stealing argument supplies Red’s ability to avoid defeat. The combination gives the claimed draw. This page illustrates two parts of the argument. It does not implement the complete strategy.</p>
+</details>
+</section>
+</main>
+<footer><a href="https://github.com/6/clank-lab/tree/5beeb53ccbf154025339d63bf4d56b825668628d/results/strong-ramsey-draw">Paper and Lean code ↗</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/ramsey-draw-2027-01-01.md">Our check ↗</a><a href="../ramsey/">Try point 51 ↗</a></footer>
+<script>
+'use strict';
+const replies={'03':1525,'05':1524,'14':'T','23':1527,'35':1526,'06':1495,'16':'T','26':'T','36':1528,'46':'T','56':'T','67':'T'};
+const red=['01','02','04','13','34'],blue=['12','15','24','25','45'];
+function state(blocked,win) {
+  const vertices={X:[174,30],Y:[174,264],A:[22,147],B:[73,147],C:[124,147]};
+  const edges=[['X','Y','spine']];
+  for(const p of ['A','B','C']) edges.push(['X',p,''],['Y',p,'']);
+  for(let j=0;j<Math.min(blocked,4);j++) {
+    const name=String(blocked-Math.min(blocked,4)+j+1);
+    vertices[name]=[225+50*j,147];
+    edges.push(['X',name,'redline'],['Y',name,'']);
+  }
+  vertices.Z=[225+50*Math.min(blocked,4),147];
+  edges.push(['X','Z',win?'new':'wait'],['Y','Z','new']);
+  return {vertices,edges};
+}
+// DOM
+const $=id=>document.getElementById(id);
+function add(svg,name,props,text) {
+  const e=document.createElementNS('http://www.w3.org/2000/svg',name);
+  for(const [k,v] of Object.entries(props)) e.setAttribute(k,v);
+  if(text!==undefined) e.textContent=text;
+  svg.append(e);
+}
+function draw(id,vertices,edges,style) {
+  const svg=$(id);
+  svg.replaceChildren();
+  for(const [a,b,cls] of edges) {
+    const [x1,y1]=vertices[a],[x2,y2]=vertices[b];
+    add(svg,'line',{x1,y1,x2,y2,class:cls});
+  }
+  for(const [key,[x,y]] of Object.entries(vertices)) {
+    add(svg,'circle',{cx:x,cy:y,r:18,class:style(key)});
+    add(svg,'text',{x,y},key);
+  }
+}
+let blocked=0,win=false;
+function show() {
+  const {vertices,edges}=state(blocked,win);
+  $('fan').setAttribute('viewBox',String(-99+25*Math.min(blocked,4))+' 0 468 294');
+  draw('fan',vertices,edges,k=>k==='Z'?(win?'done':'hot'):'');
+  $('fan').setAttribute('aria-label','Blue has '+(win?'four':'three')+' triangles on XY. '+blocked+' previous threats blocked. '+(win?'Blue has won.':'Edge XZ is open.'));
+  $('number').textContent=blocked+' blocked · '+(win?4:3)+' of 4 blue triangles';
+  $('prompt').textContent=win?'Blue wins.':blocked?'Here comes another.':'Your move.';
+  $('position').textContent=win?'Blue owns both edges to Z. The triangles through A, B, C and Z all share XY.':'Blue just took YZ. The dotted edge XZ would complete a fourth blue triangle on XY.';
+  $('caption').textContent=(blocked?'Each numbered point was once Z. ':'The shared edge XY is the spine. ')+(blocked>4?'Only the latest four blocks are shown.':'Z is a fresh point.');
+  $('block').disabled=$('skip').disabled=win;
+  $('verdict').textContent=win?'You spent a move away from the threat. Blue took XZ on the very next turn.':blocked?'You took XZ. Blue found a fresh point and linked it to Y. You have '+blocked+' red edge'+(blocked===1?'':'s')+' at X and no red triangle.':'Start here with no red edges. Block XZ, or take a harmless edge away from the picture.';
+}
+function choose(key) {
+  const vertices=[[31,148],[96,39],[225,29],[96,255],[221,272],[305,143],[296,222],[398,271]];
+  const edges=[...red.map(k=>[...k,'redline']),...blue.map(k=>[...k,k==='25'?'spine':'']),[...key,'redline new']];
+  draw('table',vertices,edges,v=>key.includes(v)?'hot':Number(v)>5?'dim':'');
+  const label=key.split('').join('–');
+  $('table').setAttribute('aria-label','Red chooses '+label+'. The blue triangles through 1 and 4 share 2–5.');
+  $('follow').textContent='Red '+label+'. '+(replies[key]==='T'?'The proof can move directly to its two-triangle defense, Lemma T. This is a different starting point from the three triangles above.':'After renaming the vertices, this matches position '+replies[key]+'. Blue can use the reply stored there. The two-triangle test alone would miss this move.');
+  for(const b of $('moves').children) b.setAttribute('aria-pressed',b.dataset.key===key);
+}
+for(const key of Object.keys(replies).sort((a,b)=>Number(a)-Number(b))) {
+  const b=document.createElement('button');
+  b.textContent=key.split('').join('–');
+  b.dataset.key=key;b.onclick=()=>choose(key);
+  $('moves').append(b);
+}
+$('block').onclick=()=>{blocked++;show();};
+$('skip').onclick=()=>{win=true;show();};
+$('reset').onclick=()=>{blocked=0;win=false;show();};
+show();choose('03');
+</script>
+</body>
+</html>
