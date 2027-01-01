@@ -3440,6 +3440,17 @@
         "NUxFNCv-SFg": "The same channel takes Claudia to a house where the record of a promise can disappear.",
         "MHw9cvxLXxc": "Follow the orange star in a second film, this time at the opera."
       }
+    },
+    {
+      "title": "The Fermat speedrun · What 3.32% more space buys",
+      "date": "2026-12-31",
+      "path": "reports/fermat-speedrun-2026-12-31.md",
+      "corrections": [
+        "flt-speedrun"
+      ],
+      "notes": {
+        "flt-speedrun": "The smallest proof takes 57.2 times as many instructions to check as one just 3.32% larger. Compare 99 proofs. The published record is 238,144,660,761 instructions."
+      }
     }
   ],
   "items": {
@@ -8685,14 +8696,14 @@
       ]
     },
     "flt-speedrun": {
-      "title": "How short can a proof of Fermat’s Last Theorem get?",
+      "title": "The FLT speedrun · How small and how fast can a proof of Fermat’s Last Theorem get?",
       "creator": "Andrew Sutherland",
       "categories": [
         "mathematics",
         "ai-research"
       ],
       "format": "Proof competition",
-      "summary": "Deicyde’s entry 98 took the source-token record at 537,605. Entry 99 by imyesung lowered checking cost to 238,135,866,555 processor instructions. Andrew Sutherland’s line record remained 56,878.",
+      "summary": "The smallest complete proof takes 57.2 times as many instructions to check as a proof just 3.32% larger. Five leaderboards track bytes above Mathlib, bytes from the axioms, tokens, formatted lines and checking cost.",
       "url": "https://andrewvsutherland2.github.io/FLTspeedrun/",
       "published": "2026-12-21",
       "dateLabel": "Announced at MIT",
@@ -8724,8 +8735,10 @@
         "December 29 night · Read the official judged values. Entries 91 and 92 are dated December 30 UTC, still December 29 in New York. Entry 90 retains the 548,998-token record.",
         "December 30 morning · Verified the merged changes and the judge’s new record on 108, reducing line count by 7,888. The main scoreboard still displayed the previous line count when first checked.",
         "December 30 night · Read the verdicts for entries 95, 96 and 97. The first two token improvements predate the evening report. Entry 97 cut 4,603 lines under the judge’s formatting rules at 6:41 p.m. New York time. Recalculated the 7.49% saving.",
-        "December 31 morning · Read both verdicts and recomputed the savings of 2,733 tokens and 15,495,536,691 instructions. These are different contests. Checking cost includes the library and core.",
-        "December 31 evening · Proposal 114 reports 33,277,309 canonical bytes from the axioms. Lean accepted the submitter’s export, but con-ron ran over the memory limit. The official mark is still entry 76 at 35,095,400 bytes."
+        "December 31 morning · Read both verdicts and recomputed the savings of 2,733 tokens and a preliminary 15,495,536,691 instructions. The post-merge correction follows below. These are different contests. Checking cost includes the library and core.",
+        "December 31 evening · Proposal 114 reports 33,277,309 canonical bytes from the axioms. Lean accepted the submitter’s export, but con-ron ran over the memory limit. The official mark is still entry 76 at 35,095,400 bytes.",
+        "December 31 correction · The 1:48 a.m. count of 238,135,866,555 preceded the merge. Release cost-0021 sets the record at 238,144,660,761 instructions, down 6.106% from entry 91.",
+        "December 31 night · I checked the five releases and compared 99 distinct proof exports with instruction counts. I reproduced the canonical byte scores of the smallest complete proof and the checking winner. Lean and con-ron both accepted the checking winner here. Three counts of each cost finalist gave a 6.111% reduction by local medians."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
@@ -8804,7 +8817,26 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/111#issuecomment-8238303581",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/112#issuecomment-8246725393",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/113#issuecomment-8246834629",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114"
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0047",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0003",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0020",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0021",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/113",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114#issuecomment-8270218444",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/53052411119",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/blob/main/RULES.md#55-checking-cost"
+      ],
+      "tags": [
+        "FLT speedrun",
+        "Fermat’s Last Theorem",
+        "Lean",
+        "Mathlib",
+        "proof checking",
+        "Deicyde",
+        "imyesung",
+        "Andrew Sutherland",
+        "con-ron"
       ]
     },
     "eto-bsd": {

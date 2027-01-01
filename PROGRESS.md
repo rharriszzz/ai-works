@@ -1,5 +1,9 @@
 # AI Works progress
 
+**[December 31 night · The Fermat speedrun · What 3.32% more space buys](reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/) · [Check the scores](tools/fermat_speedrun.py)
+
+The post-merge record for Fermat’s Last Theorem is 238,144,660,761 checking instructions. Lean and con-ron accepted the published export locally. The [old and new calls](tools/fermat_helper.py) confirm that a proof helper lost its unused argument in all four places. The correction uses the existing calendar entry and keeps the evening viewing route.
+
 **[December 31 evening · A clock in a closed universe and a trap in seventeen tiles](reports/evening-2026-12-31.md)** · [Play Flatten](https://rharriszzz.github.io/ai-works/flatten/) · [Turn thirteen atoms](https://rharriszzz.github.io/ai-works/cluster/) · [Choose a magnet](https://rharriszzz.github.io/ai-works/magnets/)
 
 The evening edition adds eighteen readings, three film selections and one further video lead. Four earlier entries have updates. Lean and Nanoda accepted the [closed-universe targets](reports/burnett-check-2026-12-31.md), the [queue theorem](reports/daley-check-2026-12-31.md), the [conditional model guarantees](reports/skills-check-2026-12-31.md), the singular-motion results and [eight Hecke character statements](reports/eisenstein-check-2026-12-31.md) with adapted dependencies. I [proved the integer shortcut for Flatten](reports/flatten-check-2026-12-31.md), checked [twenty table designs](tools/tables_337.py) and [compared two motions of a cluster](reports/cluster-check-2026-12-31.md).

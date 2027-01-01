@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Explore 99 Lean proofs of Fermat’s Last Theorem. Set a size limit and find the proof that takes the fewest instructions to check.">
+<title>The Fermat speedrun · Richard’s research digest</title>
+<style>
+:root{--ink:#172e3c;--muted:#4d6270;--rust:#ab421a;--teal:#006e62;--rule:#cfd6d4;--paper:#f9f8f3;--white:#fffefa;--mono:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1160px;padding:0 30px;margin:0 auto}
+a{color:var(--teal);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+header,footer,.split{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+header,footer{font-size:.88rem;flex-wrap:wrap;padding:17px 0;border-bottom:1px solid var(--rule)}
+header a{color:var(--ink);text-decoration:none;font-weight:650}
+header a:hover{text-decoration:underline}
+header time,.kicker{font-size:.74rem;font-weight:700;letter-spacing:.115em;text-transform:uppercase;color:var(--muted)}
+h1,h2,p,figure{margin:0}
+h1,h2,.deck{font-family:Georgia,'Times New Roman',serif;font-weight:400}
+h1{font-size:clamp(2.7rem,5.3vw,4.85rem);line-height:1.03;letter-spacing:-.045em;margin:9px 0 15px}
+h2{font-size:clamp(1.75rem,3.3vw,2.25rem);line-height:1.15;letter-spacing:-.025em}
+.intro{margin:31px 0 27px}
+.deck{font-size:clamp(1.18rem,2vw,1.52rem);line-height:1.36;max-width:790px;text-wrap:pretty}
+.rust{color:var(--rust)}.teal{color:var(--teal)}
+.lab{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(348px,1fr);border:1px solid var(--rule);background:var(--white);border-radius:11px;overflow:hidden}
+figure,.limit{min-width:0;padding:23px 25px}
+figure{display:flex;flex-direction:column}
+.key,figcaption,.note,.score small,.inspect,footer{font-size:.87rem;color:var(--muted)}
+.key{margin:3px 0 11px}
+#graph{display:block;width:100%;height:260px;overflow:visible;user-select:none;touch-action:pan-y}
+#graph text{font-family:system-ui,sans-serif;font-size:12px;fill:var(--muted)}
+#graph .tag{font-weight:700;font-size:13px;paint-order:stroke;stroke:var(--white);stroke-width:4px;stroke-linejoin:round}
+#graph circle{cursor:pointer}
+figcaption{text-align:center;margin:0 0 17px}
+.inspect{border-top:1px solid var(--rule);padding-top:12px;margin-top:auto}
+.inspect label{font-weight:650}
+select,button,input{font:inherit;cursor:pointer}
+select,button{border:1px solid #bbc9cb;background:var(--white);color:var(--ink);border-radius:6px}
+select{max-width:100%;min-width:0;padding:6px;font-size:.9rem}
+#point{flex:1;width:0}
+.reading{margin:8px 0 1px;line-height:1.45;color:var(--ink);font-weight:600}
+#links{display:flex;gap:4px 12px;flex-wrap:wrap}
+.limit{background:#eff3ef;border-left:1px solid var(--rule);display:flex;flex-direction:column}
+.limit h2{font-size:1.83rem}
+.limit p{margin:7px 0 0;font-size:.95rem}
+.control{margin:21px 0 13px}
+label[for=budget]{font-size:.85rem;font-weight:700}
+output{font:600 1.05rem var(--mono)}
+input{width:100%;height:26px;margin:8px 0;display:block;accent-color:var(--teal)}
+.presets{display:flex;gap:6px;flex-wrap:wrap}
+button{padding:6px 10px;font-size:.85rem;font-weight:600}
+button:hover{background:#e2edea}
+button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+:focus-visible{outline:3px solid #2974bb;outline-offset:3px}
+.score{padding:14px 0 14px 13px;border-left:4px solid currentColor;margin-top:9px;background:var(--white);border-radius:0 7px 7px 0}
+#best{font-size:1rem;font-weight:700}
+#work{display:block;font:600 clamp(1.35rem,2.25vw,1.7rem)/1.5 var(--mono);letter-spacing:-.04em}
+.score small{display:block;color:var(--ink)}
+#explain{line-height:1.49;margin-top:15px;min-height:4.4em}
+section.read{margin:34px 0 37px}
+.read p{max-width:79ch;margin:12px 0}
+table{border-collapse:collapse;width:100%;margin:15px 0;text-align:left}
+td,th{vertical-align:baseline;padding:12px 14px 12px 0;border-bottom:1px solid var(--rule)}
+thead th{font-size:.78rem;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+td:last-child,th:last-child{padding-right:0}
+td:nth-child(2),th:nth-child(2){text-align:right;white-space:nowrap}
+td:nth-child(2){font-family:var(--mono);font-size:.97rem}
+td:nth-child(3),th:nth-child(3){padding-left:17px}
+td:last-child{font-size:.92rem;color:var(--muted)}
+.explain{display:grid;grid-template-columns:1fr 1fr;gap:42px;border-top:1px solid var(--rule);padding-top:29px}
+.explain h2{font-size:1.85rem}
+code{font-size:.94em;font-family:var(--mono)}
+footer{border-top:1px solid var(--rule);border-bottom:0;margin:25px 0;justify-content:flex-start;gap:9px 20px}
+@media(max-width:910px){
+ main{max-width:760px;padding:0 22px}.lab,.explain{grid-template-columns:1fr}
+ .limit{border-top:1px solid var(--rule);border-left:0}
+ #explain{min-height:0}.control{margin-top:15px}.explain{gap:16px}
+ .inspect .split{align-items:center}#point{max-width:80%}
+}
+@media(max-width:720px){
+ main{padding:0 16px}header{font-size:.78rem}header time,.kicker{font-size:.67rem}
+ .intro{margin:23px 0 20px}.split{gap:7px}
+ h1{font-size:clamp(2.1rem,9.3vw,3.1rem)}
+ .deck{font-size:1.19rem}
+ figure,.limit{padding:17px 15px}.key,figcaption,.inspect{font-size:.8rem}
+ #graph{height:222px}.reading{margin-top:9px}
+ .limit h2{font-size:1.6rem}button{padding:8px 9px}
+ .presets{gap:5px}select{font-size:.86rem}
+ table,tbody{display:block}thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+ tbody tr{display:grid;grid-template-columns:auto auto;gap:3px 10px;border-bottom:1px solid var(--rule);padding:11px 0}
+ tbody th,tbody td,td:nth-child(3){border:0;padding:0;font-size:.9rem}
+ td:nth-child(2){font-size:.92rem}td:nth-child(n+3){grid-column:1/-1}
+ td:last-child{font-size:.88rem;color:var(--muted)}footer{margin-top:0}
+}
+@media(max-width:390px){
+ .presets button{font-size:.78rem;padding:7px}#work{font-size:1.23rem}.control .split{flex-wrap:wrap}
+ .reading{font-size:.78rem}#point{font-size:.8rem}
+}
+</style>
+</head>
+<body>
+<main>
+<header><a href="../index.html#entry=flt-speedrun">← Research calendar</a><time datetime="2026-12-31">31 December 2026</time></header>
+<div class="intro">
+<div class="kicker">Mathematics &nbsp; / &nbsp; Fermat’s Last Theorem</div>
+<h1>The Fermat speedrun</h1>
+<p class="deck">The smallest complete proof takes <strong class="rust">57.2 times</strong> as many instructions to check as a proof just <strong class="teal">3.32% larger</strong>. What does that extra room buy?</p>
+</div>
+<div class="lab">
+<figure>
+<h2>99 proofs of one theorem</h2>
+<p class="key">Checking instructions, in billions · logarithmic scale</p>
+<svg id="graph" role="img" aria-label="Scatter plot of total proof size and checking instructions. The smallest proof and the cheapest to check sit at the upper and lower left. Use the list below to read each point."></svg>
+<figcaption>Whole proof in millions of canonical bytes</figcaption>
+<div class="inspect">
+<div class="split"><label for="point">Inspect a proof</label><select id="point"></select></div>
+<div id="detail" aria-live="polite"><p id="value" class="reading"></p><div id="links"></div></div>
+</div>
+</figure>
+<section class="limit" aria-labelledby="pick">
+<h2 id="pick">Set a size limit</h2>
+<p>Which proof can Lean check in the fewest instructions? Try moving the limit by a single byte.</p>
+<div class="control">
+<div class="split"><label for="budget">Maximum bytes</label><output id="cap" for="budget"></output></div>
+<input type="range" id="budget" min="35095400" max="37680064" value="36259333" step="1">
+<div class="presets">
+<button id="min">Smallest</button><button id="short">1 byte short</button><button id="admit">Admit #99</button>
+</div>
+</div>
+<div aria-live="polite" aria-atomic="true">
+<div id="winner" class="score teal"><div id="best"></div><span id="work"></span><small id="which"></small></div>
+<p id="explain"></p>
+</div>
+</section>
+</div>
+<noscript><p>The plot and size limit need JavaScript. Entry 76 uses 35,095,400 bytes and 13,620,830,013,636 instructions. Entry 99 uses 36,259,333 bytes and 238,144,660,761 instructions.</p></noscript>
+<section class="read">
+<h2>Five ways to win</h2>
+<p>Every entry proves the same statement in Lean. For positive integers <i>x</i>, <i>y</i> and <i>z</i> and an integer <i>n</i> greater than two, <i>x</i><sup>n</sup> + <i>y</i><sup>n</sup> ≠ <i>z</i><sup>n</sup>. The five leaderboards reward different choices about how to write the proof.</p>
+<table aria-label="December 31 records with links to the official releases">
+<thead><tr><th scope="col">Measure</th><th scope="col">Record</th><th scope="col">Author</th><th scope="col">What counts</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0037">Above Mathlib</a></th><td>13,772,481</td><td>Deicyde · #76</td><td>Bytes added to the fixed library</td></tr>
+<tr><th scope="row"><a class="rust" href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0034">From the axioms</a></th><td>35,095,400</td><td>Deicyde · #76</td><td>Bytes including all dependencies used</td></tr>
+<tr><th scope="row"><a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0047">Source tokens</a></th><td>537,605</td><td>Deicyde · #98</td><td>Each name costs one token, comments are free</td></tr>
+<tr><th scope="row"><a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0003">Lines of code</a></th><td>56,878</td><td>Andrew Sutherland · #97</td><td>Lines after the judge reformats the source</td></tr>
+<tr><th scope="row"><a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0021">Checking cost</a></th><td>238,144,660,761</td><td>imyesung · #99</td><td>Instructions to read and check the export</td></tr>
+</tbody>
+</table>
+<p class="note">Entry 76 contains two different proofs. The version that adds the least to Mathlib needs 139,131,809 bytes when you include the library it uses. The other version wins on total size. A canonical byte measures the contest’s standard encoding of the proof, so the file you download will have a different size.</p>
+</section>
+<section class="read explain">
+<div><h2>Make Lean do the arithmetic</h2>
+<p>Suppose you know <i>a</i> = <i>b</i>. Then <i>f</i>(<i>a</i>) = <i>f</i>(<i>b</i>). A long chain of replacements like this can take a lot of space. <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/pull/72">Andrew Sutherland</a> packed groups of steps into numbers and gave Lean a procedure, itself proved correct, to check them.</p>
+<p>That revision cut total size by 7.09%. Checking took 2.54 times as many instructions. Lean had to unpack the numbers and do the work. The smallest proof still includes <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/blob/ce35d2b353cb487022d93f0b03735f120d07cae7/proof-axioms/OAI/Congruence.lean#L3-L11">the procedure</a>.</p></div>
+<div><h2>Give Lean less to read</h2>
+<p>In the previous checking record, one helper took three arguments, <code>P</code>, <code>d</code> and <code>h</code>. It immediately handed <code>P</code> and <code>h</code> to another function. Why pass <code>d</code> at all? <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/pull/113">imyesung</a> dropped it from all four calls.</p>
+<p>That was one of many edits. I counted 104,286 fewer function applications across the new export. Lean took 36.07 seconds on the official run. The score excludes the build and the second checker. Entry 99 uses 94.74% fewer checking instructions than the original proof.</p></div>
+</section>
+<section class="read">
+<h2>How the comparison works</h2>
+<p>Move down and left on the plot to spend less work and less space. Only two proofs lack a rival that beats them on both measures. Entry 99 is fourth smallest overall. Entry 76 beats both intervening proofs on size and checking cost.</p>
+<p class="note">The plot covers 143 historical records on four boards. I counted identical exports once using their SHA-256 hashes. Some points overlap. The lines board uses a different Lean version and has no comparable instruction counts. The data are a December 31 snapshot. The contest is ongoing.</p>
+</section>
+<footer>
+<a href="https://andrewvsutherland2.github.io/FLTspeedrun/">Live leaderboards ↗</a>
+<a href="https://andrewvsutherland2.github.io/FLTspeedrun/records.json">Official data</a>
+<a href="https://github.com/AndrewVSutherland2/FLTspeedrun/blob/main/RULES.md">Rules</a>
+<a href="https://github.com/rharriszzz/ai-works/blob/main/reports/fermat-speedrun-2026-12-31.md">Local checks and score correction</a>
+<a href="https://github.com/rharriszzz/ai-works/blob/main/tools/fermat_speedrun.py">Reproduce the plot</a>
+</footer>
+</main>
+<script type="application/json" id="proofs">
+[
+{"bytes":35095400,"cost":13620830013636,"records":[["axioms-0034",76,"Deicyde"]],"sha256":"544416c93e11e2819a9aaf31fc4b224deb4b933f6d99a1a8c87c22f0503b116c"},
+{"bytes":35106892,"cost":13729907650873,"records":[["axioms-0033",70,"Deicyde"]],"sha256":"a8eebdc8ce83967c25fbc4cb23322f62fb17d33df8530dedaf5a26cd63940842"},
+{"bytes":35111861,"cost":13734635174339,"records":[["axioms-0032",66,"Andrew Sutherland"]],"sha256":"8d3371aca6be48efee0aaf1681cc2cdc88a6a69c5e1b216ceca433a5aa757885"},
+{"bytes":36259333,"cost":238144660761,"records":[["cost-0021",99,"imyesung"]],"sha256":"e5dc5f3e0dcbfd31e239f73dda4ac5a95b9e1c41cc62193fb2c1b96733864577"},
+{"bytes":37680064,"cost":253631403246,"records":[["cost-0020",91,"imyesung"]],"sha256":"47c36cfc13cb3a9299977e342dda77303008b18ddd3da24c1e521b9361c61561"},
+{"bytes":37790127,"cost":5402449046793,"records":[["axioms-0031",64,"Deicyde"]],"sha256":"73b283c253bd423419ecb0f16baf7ede15c979c8d098354f68b33befcafcb9a9"},
+{"bytes":37813618,"cost":5396549537117,"records":[["axioms-0030",58,"Deicyde"]],"sha256":"0ce50e0b89b464703ed5fa0e5ed180a24aa0be8d5a4fe533db6d394c77ed4f58"},
+{"bytes":38040423,"cost":5434229027536,"records":[["axioms-0029",53,"Andrew Sutherland"]],"sha256":"7a85d15a645d008998d02541a2a12f408dc109da6ba0f008ccd4ab8d298bd9cc"},
+{"bytes":39902299,"cost":267529528631,"records":[["cost-0019",87,"imyesung"]],"sha256":"97ae0567a05640c10a486ff82f4492e650781ccda85f02434fa07c3b8989d1fc"},
+{"bytes":39985367,"cost":269872981980,"records":[["cost-0018",85,"imyesung"]],"sha256":"64de9c5a902fea6df6a8eb6d8b2c29726efbccc7ee9a9421373a0945488ba364"},
+{"bytes":40923930,"cost":273856768696,"records":[["cost-0017",83,"imyesung"]],"sha256":"5debd81a673b0f166b797312475081d5d7432df942c2789a07aaefb143acb31c"},
+{"bytes":41358551,"cost":275275001055,"records":[["cost-0016",77,"imyesung"]],"sha256":"c6a27df605cbdc4dc66c3a4b2e11f8e9cd33ec9be303cd952c060d45b31bccb3"},
+{"bytes":41599504,"cost":287519253102,"records":[["cost-0015",73,"Deicyde"]],"sha256":"2f04ab2845c69b0e417fd535d44cb526e1667362c7eeef117d7eb6fbd138645b"},
+{"bytes":42306353,"cost":297471572750,"records":[["cost-0014",72,"Andrew Sutherland"]],"sha256":"a3eda12e72dd0dcde431d3fde3638d96491eb3839b200435088d85cccba4fc3f"},
+{"bytes":42329429,"cost":5406122796807,"records":[["axioms-0028",45,"Andrew Sutherland"]],"sha256":"47a8272627296e869d2e021d4721ce162fc9c6e30da3175eef542054e69b28b0"},
+{"bytes":46533767,"cost":5803474094433,"records":[["axioms-0027",40,"Deicyde"]],"sha256":"c06070d56bba99143e0c5c62e5fa13264caaa782f51e82587e2a7aba803c344b"},
+{"bytes":46777733,"cost":4792448669461,"records":[["axioms-0026",37,"Andrew Sutherland"]],"sha256":"db1ec4a49570fb112770db9c839dd44c4e93eecdb1bbecf357a1011aadd1723f"},
+{"bytes":51522180,"cost":8363620867563,"records":[["axioms-0025",34,"xuanji"]],"sha256":"84d6607ff424d3ff07b354927d767b173247b807aedfb369cfa4dcac622acb6f"},
+{"bytes":113868772,"cost":1342213186631,"records":[["axioms-0024",30,"Deicyde"]],"sha256":"a18106126a2471258381c42224308f08287213cade4a72c438084d6e044e8485"},
+{"bytes":117608309,"cost":1311508951585,"records":[["axioms-0023",26,"xuanji"],["cost-0013",26,"xuanji"]],"sha256":"69a51cf5b596efa4c4e9aa11355f33c44df498d476282ae4f4d684349b507aa0"},
+{"bytes":139131809,"cost":3889786910920,"records":[["main-0037",76,"Deicyde"]],"sha256":"d8bf8588de36737c7f3b101e811516e558a7c92182701cb6ee8e479c55a22653"},
+{"bytes":139137647,"cost":3888157446502,"records":[["main-0036",69,"Deicyde"]],"sha256":"3519df8a33893e908b60248d539d3f9560570935d9a6925dca3e853aa44812ea"},
+{"bytes":139148809,"cost":3887980830598,"records":[["main-0035",67,"Andrew Sutherland"]],"sha256":"7a24f2d5cb367248cdabfaf70012c6c579edd0fa4b2d9253dd46ce7334de8626"},
+{"bytes":139809883,"cost":3515944359491,"records":[["main-0034",63,"Deicyde"]],"sha256":"8535ad3253ed6841cb7eaf5a3d7c595ae53e964493f1e50235d8d635cc3f5954"},
+{"bytes":139858072,"cost":3518305530939,"records":[["main-0033",62,"Andrew Sutherland"]],"sha256":"c812acaa80ae802f54820d7b6a94e56ca6336f64ad9119bde3c731c3104c1e84"},
+{"bytes":140689754,"cost":1602721236548,"records":[["axioms-0022",25,"xuanji"],["cost-0012",25,"xuanji"]],"sha256":"974c6cdf6a734c2ab8e1fb1f45f7c18e9e6c0a620d270c1c7f2d03487dc52118"},
+{"bytes":141966694,"cost":2947384579551,"records":[["main-0032",61,"Deicyde"]],"sha256":"91fd7f1d7ac079358e3617c0c70b40b35278aeb9ecb59eeef095570847db313b"},
+{"bytes":141979771,"cost":2947141044110,"records":[["main-0031",57,"Deicyde"]],"sha256":"871c34e1b91e3a98b36d76a52b15a009d4df8b659fb0fcff2cba33a5fef7cfab"},
+{"bytes":142043960,"cost":2953432364226,"records":[["main-0030",49,"Bush Turkey Labs"]],"sha256":"093b3644f76738ef83eb7d6b0c6dcd57236f6c89ea5a8ecec5b4e1c9672cc648"},
+{"bytes":142340084,"cost":2916434372609,"records":[["main-0029",42,"Andrew Sutherland"]],"sha256":"cd31ae8e5aee42c4379c01ff5e6559578c72909b46b9d194bcf3be8769492ec1"},
+{"bytes":143542716,"cost":2825589138542,"records":[["main-0028",35,"Deicyde"]],"sha256":"868dfc3f6a28bac3eb49eac8c3dc1ff1baaf0a45b8f6f59573fb8789ccebe0d4"},
+{"bytes":143574758,"cost":2779768587416,"records":[["main-0027",31,"xuanji"]],"sha256":"8d94e398dcdb3096497cf69e1aaffde69929c7ea110e3d476b8cfb6eef712bca"},
+{"bytes":149524774,"cost":1713590764727,"records":[["axioms-0021",24,"Deicyde"]],"sha256":"c7a12da07cc310edc306020ef255bf25a34adc2443201538c3851399a2780bcd"},
+{"bytes":150532187,"cost":2272327977610,"records":[["main-0026",30,"Deicyde"]],"sha256":"1dd1c08d3ffdbd419e628320ac49f433dc452eba9f7b4fdd90f075c81b3e72c1"},
+{"bytes":150704854,"cost":2275678152463,"records":[["main-0025",28,"Felix Pernegger"]],"sha256":"565effc180ae58d579880c50d2f3c88586c0f7a7733f9ea659a8f495d1277d19"},
+{"bytes":150757064,"cost":2277604133732,"records":[["main-0024",27,"xuanji"]],"sha256":"6cb9daeb6d2bae75026218e602cb8b7f79108bc7e4cc5f85f7bd882ac76f29d8"},
+{"bytes":152657982,"cost":1685051413286,"records":[["axioms-0020",21,"xuanji"],["cost-0011",21,"xuanji"]],"sha256":"3a9e596497c7dcc325a3a196b6657f1c64616784e0b6646acc9cdd188a7fb422"},
+{"bytes":152926496,"cost":1741989084160,"records":[["main-0023",24,"Deicyde"]],"sha256":"fe4bed1dcc2c68fb7e3770cecb6749868691a3e9b1806748d56e4ea4a38ff7ca"},
+{"bytes":155686735,"cost":1753097084966,"records":[["main-0022",23,"dwrensha"]],"sha256":"6cdf6bfd1fca4dbadecc9d9df51a48889c2f4bebd5f70faf5674fa8084943817"},
+{"bytes":156702551,"cost":1757963654613,"records":[["main-0021",22,"xuanji"]],"sha256":"a66bf994382180c6f1f498ae2adebf1a9df5e325e1f7154e4b8ed509ffab847b"},
+{"bytes":157408517,"cost":1743892510876,"records":[["main-0020",20,"dwrensha"]],"sha256":"d7e30fa6f5d991b372dd24c2b61d2c239cf03260bb5a152d041001bbd29fc56e"},
+{"bytes":157699921,"cost":1749005330768,"records":[["main-0019",19,"weiwensangsang"],["axioms-0019",19,"weiwensangsang"],["cost-0010",19,"weiwensangsang"]],"sha256":"3bfefa8f9d22fb2a34a19947cd03eecd97dfad4aaadd70a584e28a8e93d91bc8"},
+{"bytes":157924306,"cost":1821100501431,"records":[["main-0018",18,"Deicyde"],["axioms-0018",18,"Deicyde"]],"sha256":"1725eb9e93d84c9ca97698058e76b1262e4ac161a8a458c63f586634ee574bd1"},
+{"bytes":158727714,"cost":1812718716190,"records":[["main-0017",17,"Andrew Sutherland"],["axioms-0017",17,"Andrew Sutherland"]],"sha256":"ab0c4bb6e4300082029e3857be7f782bab697c9db024cec8648f33c4efb5b41a"},
+{"bytes":160655816,"cost":1774273426785,"records":[["main-0016",16,"Andrew Sutherland"],["axioms-0016",16,"Andrew Sutherland"],["cost-0009",16,"Andrew Sutherland"]],"sha256":"1ee992746bfa8a3a8cf3f3fd13a67c5c7e294580fa7bbc5d9132988738b4aeb8"},
+{"bytes":164453334,"cost":1825607928357,"records":[["main-0015",15,"Andrew Sutherland"],["axioms-0015",15,"Andrew Sutherland"]],"sha256":"0a753d560bcfc9cf5dd24b1e178b798904630bedb6429f0defbb3fd16d936302"},
+{"bytes":164621335,"cost":1812925063243,"records":[["main-0014",14,"Andrew Sutherland"],["axioms-0014",14,"Andrew Sutherland"],["cost-0008",14,"Andrew Sutherland"]],"sha256":"95f056fb7e429e2216e510340a71f726e319013238164a6aeeadfc0292ebd74b"},
+{"bytes":166124261,"cost":1853697707984,"records":[["main-0013",13,"Andrew Sutherland"],["axioms-0013",13,"Andrew Sutherland"],["cost-0007",13,"Andrew Sutherland"]],"sha256":"ad28f4bcb6c212d00c6e462b2065404d6afc1765b3f668861f0225a857ebaad2"},
+{"bytes":168075854,"cost":1890907899854,"records":[["main-0012",12,"Andrew Sutherland"],["axioms-0012",12,"Andrew Sutherland"]],"sha256":"1ad189a1277c25d27b0c11d06cb6b90f3974833e1f9100fed5bd90f2715d3400"},
+{"bytes":169871101,"cost":1882810248548,"records":[["main-0011",11,"Andrew Sutherland"],["axioms-0011",11,"Andrew Sutherland"],["cost-0006",11,"Andrew Sutherland"]],"sha256":"9f0753ef164eedf2cb6be9d10bc9940c8eb2b0141e2753e1390fe445800922a0"},
+{"bytes":171694820,"cost":1896668748916,"records":[["main-0010",10,"Andrew Sutherland"],["axioms-0010",10,"Andrew Sutherland"]],"sha256":"479e30c9d02e196381420f454467fd607b32023d9e03d26f88938b6ef5cce262"},
+{"bytes":174242994,"cost":1925955412271,"records":[["main-0009",9,"Andrew Sutherland"],["axioms-0009",9,"Andrew Sutherland"]],"sha256":"212ca0769931a3d353a6cf06bdb9f78789366a4ef1535219a6cd7531e65b1241"},
+{"bytes":174483032,"cost":1932185147040,"records":[["main-0008",8,"Andrew Sutherland"],["axioms-0008",8,"Andrew Sutherland"],["tokens-0008",8,"Andrew Sutherland"]],"sha256":"0bafd342ae8d364e660ded85c24c6938c92a269f719d5735aadb9a8a13051716"},
+{"bytes":174588672,"cost":1903539987762,"records":[["main-0007",7,"Andrew Sutherland"],["axioms-0007",7,"Andrew Sutherland"],["tokens-0007",7,"Andrew Sutherland"],["cost-0005",7,"Andrew Sutherland"]],"sha256":"9c2d7ae875424363c3e3afb633faf392e3c75657b276fe21b5d65d65943fbe7b"},
+{"bytes":179766812,"cost":1924718842518,"records":[["main-0006",6,"Andrew Sutherland"],["axioms-0006",6,"Andrew Sutherland"],["tokens-0006",6,"Andrew Sutherland"],["cost-0004",6,"Andrew Sutherland"]],"sha256":"758853eb27c61545a3d595d5f69966a3b32c0c25e2d7ab0899da99de2fbf8474"},
+{"bytes":180067167,"cost":2017287209409,"records":[["tokens-0009",29,"Andrew Sutherland"],["tokens-0010",30,"Deicyde"]],"sha256":"f01d8326bf6b1a271707ed02d9456d2ac4d52a6337d8cfbab6f02178685ef9c9"},
+{"bytes":180743266,"cost":2008075775675,"records":[["tokens-0012",33,"Jonathan Roy"]],"sha256":"0038afa3f1a7dd44241611622d8371c00fdf216364b1dc66d3bf6ad6c073373d"},
+{"bytes":180815443,"cost":2013415853741,"records":[["tokens-0011",32,"Andrew Sutherland"]],"sha256":"c4c80d380868317ff78252e527295fa1e760c9d4ee16e56fe781afd5a85c12ec"},
+{"bytes":180857387,"cost":2011334588813,"records":[["tokens-0013",36,"Jonathan Roy"]],"sha256":"116a275d59e71d193ec9f0940cb55643c4bb032207ad1c971a8d8c5a126e6a5d"},
+{"bytes":181110984,"cost":2011937662734,"records":[["tokens-0014",38,"Jonathan Roy"]],"sha256":"c773f6e2e6ed410a82783e46172c2c5dea5870b65ca3d080800ccdbdae894803"},
+{"bytes":181125310,"cost":2012024539924,"records":[["tokens-0015",39,"Jonathan Roy"]],"sha256":"d7b04e2ee280b3ce6b8b29d595bc155d2a7a37e8e336b564e6944ca324401253"},
+{"bytes":181152371,"cost":2011942290377,"records":[["tokens-0016",41,"Deicyde"]],"sha256":"6cc139c7492cb6175734ed5e61636c69d3b8f90482ad9886e609d7a6970f44ee"},
+{"bytes":181349709,"cost":2016853397320,"records":[["tokens-0017",43,"Jonathan Roy"]],"sha256":"5a3872b84cbda91d7f7039511018e16e04399af9766e342b69df933bba923490"},
+{"bytes":181686520,"cost":2021772447553,"records":[["tokens-0018",44,"Jonathan Roy"]],"sha256":"b585229ab30945bf0b1c702adb5048234c256dd548faa2faa554d46b346e35ef"},
+{"bytes":181860596,"cost":2025235400169,"records":[["tokens-0019",46,"Jonathan Roy"]],"sha256":"9feb713d054c06150ad90414b57ed58fce81857c8f871bd9829a7d26d81049e5"},
+{"bytes":182755930,"cost":1953577135843,"records":[["main-0005",5,"Andrew Sutherland"],["axioms-0005",5,"Andrew Sutherland"],["tokens-0005",5,"Andrew Sutherland"]],"sha256":"ad7ae6114365fd89ceb126a1c82e4210176e22f36b6bcbd2765815fd5a340204"},
+{"bytes":182888559,"cost":1954874147404,"records":[["main-0004",4,"Andrew Sutherland"],["axioms-0004",4,"Andrew Sutherland"],["tokens-0004",4,"Andrew Sutherland"]],"sha256":"a253c6d715fd99a7a21963ae908b1570c13dbb6d236c572d7ee8f8890407c5d6"},
+{"bytes":182957034,"cost":2042841137976,"records":[["tokens-0020",47,"Jonathan Roy"]],"sha256":"13e2f2e6f002cd0d4e45930e7499bd7ab0554b5f7a78cfe145618dcf42da2e66"},
+{"bytes":182986115,"cost":1956856122838,"records":[["main-0003",3,"Andrew Sutherland"],["axioms-0003",3,"Andrew Sutherland"],["tokens-0003",3,"Andrew Sutherland"],["cost-0003",3,"Andrew Sutherland"]],"sha256":"98b8bd739bfe4f7b17d3db8143c57fb749c46ea970e868d6cb3c1cc8dad090ac"},
+{"bytes":184343080,"cost":1971484082267,"records":[["main-0002",2,"Andrew Sutherland"],["axioms-0002",2,"Andrew Sutherland"],["tokens-0002",2,"Andrew Sutherland"],["cost-0002",2,"Andrew Sutherland"]],"sha256":"9ad95da0060a4dd313a5542a993e66544d408e1abcdf1c14bfaa2ecb9600a186"},
+{"bytes":187222585,"cost":1997665819672,"records":[["main-0001",1,"Andrew Sutherland"],["axioms-0001",1,"Andrew Sutherland"],["tokens-0001",1,"Andrew Sutherland"],["cost-0001",1,"Andrew Sutherland"]],"sha256":"9780d3459c41f64eb883942922942c8029e19345382b294bd55540b720b02e7f"},
+{"bytes":195462568,"cost":2316693790944,"records":[["tokens-0021",48,"Andrew Sutherland"]],"sha256":"48653a80dc739d4ba69e6adf599d789a81e8610e25b365072931b11cff7fa2ee"},
+{"bytes":195793213,"cost":2320771297177,"records":[["tokens-0022",50,"Andrew Sutherland"]],"sha256":"b851594e3af6ffbe31250097673850fd59ba82a1010646c58263e9bb5054ed3f"},
+{"bytes":195877009,"cost":2320698979780,"records":[["tokens-0023",51,"Jonathan Roy"]],"sha256":"d46fa6c29b309bc06d40f054e7287ac8da4958e5c618ef800f4d3a67b9a61836"},
+{"bytes":196445352,"cost":2337893808925,"records":[["tokens-0025",54,"Jonathan Roy"]],"sha256":"1e41b580fcbeb7366740b2b0bbcba5796fd23be11af32b3f04e0036fa3560207"},
+{"bytes":196445352,"cost":2338031366608,"records":[["tokens-0026",55,"Felix Pernegger"]],"sha256":"c1b6afcdfed28dff9f2984828bae7d9d3d0518564c88772368c29144430befcb"},
+{"bytes":196445388,"cost":2337726043898,"records":[["tokens-0024",52,"Jonathan Roy"]],"sha256":"f6ccdf998f6327ec71cf907d343df51621fd18f072a4ddae139e598723a9a139"},
+{"bytes":196509429,"cost":2339178689557,"records":[["tokens-0028",59,"Deicyde"]],"sha256":"1b17b1f441fc3129a18d899a6a923f86f4af74e87a113b90783360ed6ae16aab"},
+{"bytes":196509429,"cost":2339374101009,"records":[["tokens-0027",56,"Jonathan Roy"]],"sha256":"b2b1a8847f4b4a3068f4cacfc2529b9186d0c987c6365852d22b33a60495e200"},
+{"bytes":196595068,"cost":2340978154430,"records":[["tokens-0029",60,"Deicyde"]],"sha256":"dad622123a6768219d968def5b262a18de3838d0722c742fb528208c072470d1"},
+{"bytes":198265494,"cost":2349048627265,"records":[["tokens-0030",65,"GSJProgo"]],"sha256":"1c94e36eec2791d9551581efda0ee54f8e094ea2d62142a1e49eaee257db12d7"},
+{"bytes":198344721,"cost":2351547421105,"records":[["tokens-0031",68,"Deicyde"]],"sha256":"62c3ee5cb79108c051eef0e92a98280db8abfe31a405da8b210ab0758e5ab5d2"},
+{"bytes":198916873,"cost":2352996833265,"records":[["tokens-0032",71,"Bortlesboat"]],"sha256":"d7a9568ca6f1f4a056f36d9fd71cdb24411545e3ccc71eaa3f7da5c2194c3820"},
+{"bytes":198922079,"cost":2353541409467,"records":[["tokens-0033",74,"Deicyde"]],"sha256":"fb684b7f6caeb8870699d50ced958cb64a99fcdb0abed07fa3cb40865d57f362"},
+{"bytes":199280649,"cost":2361782751432,"records":[["tokens-0038",81,"Manvir Jaswal"]],"sha256":"b0b0d920530496be96232e84be2dc7b618ee7acd9980f85ea3c9d81f86b91902"},
+{"bytes":199518638,"cost":2356318639981,"records":[["tokens-0034",75,"Deicyde"]],"sha256":"c0b9832eedd76377b3e843966ed9ba41771d5f20842c069d426592b181a67547"},
+{"bytes":199827650,"cost":2362235212686,"records":[["tokens-0035",78,"Moiseis Cecconello"]],"sha256":"442e82842b539fefaffd8688623055e313940fef7bdac29545b51f8466585cdd"},
+{"bytes":199840925,"cost":2366815799411,"records":[["tokens-0037",80,"Rudy Alvarez"]],"sha256":"7f6e48b3f3524a544d118e9b5bfb9d956c725597186074de8ed75dec4b2c0c7f"},
+{"bytes":200053061,"cost":2367176013220,"records":[["tokens-0039",82,"Moiseis Cecconello"]],"sha256":"6448edf81db4b3107833cc12d6dc6f6b1b87e7bd17c310aeb0b1da473ae7e041"},
+{"bytes":200191461,"cost":2370973255118,"records":[["tokens-0036",79,"Moiseis Cecconello"]],"sha256":"9569634187fe690e18d0d441a8abcd983bb0380b726cb5e7178beed8a41cc13f"},
+{"bytes":200568211,"cost":2374750044815,"records":[["tokens-0041",86,"Rudy Alvarez"]],"sha256":"b5101bceacf1016a220664d7a7a54050e328ba04d1ae42bb7014075cbb829d6f"},
+{"bytes":200857469,"cost":2376608212572,"records":[["tokens-0040",84,"Moiseis Cecconello"]],"sha256":"373b14e9286101346ba5387108e88b8a174bde6b1b3dc9a94b61a543e3ca7737"},
+{"bytes":200873590,"cost":2379349997676,"records":[["tokens-0042",89,"Manvir Jaswal"]],"sha256":"28c12190e80186a51610a233fc30d69b265ee2be6e9b18dc3d25f5a3bbc31cb3"},
+{"bytes":200951786,"cost":2386769513239,"records":[["tokens-0043",90,"Rudy Alvarez"]],"sha256":"9cbf356e38f1c7b58f67082d862a0c79170737dc871872d5dae938a94cccabf0"},
+{"bytes":201755581,"cost":2391863808448,"records":[["tokens-0044",93,"Deicyde"]],"sha256":"97e253df6f4ef57cc5890c800d99c271b71ac02f05bbf238df8d3e918eaac935"},
+{"bytes":201932380,"cost":2391840929216,"records":[["tokens-0045",95,"Rudy Alvarez"]],"sha256":"6badcde95299877bef62442f3b437f83ce23fc127aff0e6760cefd8c00a0ffa5"},
+{"bytes":202887570,"cost":2403948584986,"records":[["tokens-0046",96,"Deicyde"]],"sha256":"8f031bbb3de764e6af04d8afe9eba2781fc301e73fdda60477d6fa47ccb484b6"},
+{"bytes":203482657,"cost":2409100721362,"records":[["tokens-0047",98,"Deicyde"]],"sha256":"7926d9c98b750cb174d419e0483c1a0d23b98e012544e9adf43e5bde294184f3"},
+{"bytes":204674856,"cost":4530685414044,"records":[["main-0000",0,"OpenAI"],["axioms-0000",0,"OpenAI"],["tokens-0000",0,"OpenAI"],["cost-0000",0,"OpenAI"]],"sha256":"4bf7bfc6d4e9abc73c4af0d29f7cc623073cbffa3a88cd352574a227f406d413"}
+]
+</script>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const number = n => n.toLocaleString('en-US');
+const proofs = JSON.parse($('proofs').textContent);
+const byTag = tag => proofs.find(p => p.records.some(r => r[0] === tag));
+const small = byTag('axioms-0034'), fast = byTag('cost-0021'), original = byTag('cost-0000');
+const labels = {main:'above Mathlib',axioms:'from axioms',tokens:'tokens',cost:'cost'};
+const label = tag => labels[tag.split('-')[0]];
+const entries = p => [...new Set(p.records.map(r=>'#'+r[1]))].join(' / ');
+const authors = p => [...new Set(p.records.map(r=>r[2]))].join(' & ');
+const slider = $('budget'), picker = $('point'), graph = $('graph');
+const presets = {min:small.bytes,short:fast.bytes-1,admit:fast.bytes};
+const colors = {rust:'#ab421a',teal:'#006e62',ink:'#214253'};
+const color = p => p===small ? colors.rust : p===fast ? colors.teal : colors.ink;
+let selected, coords = [];
+
+function plot(){
+  const width = graph.clientWidth, height = graph.clientHeight;
+  if(!width || !height)return;
+  const left = width<380 ? 45 : 52, right = width-11, bottom = height-26, top = 9;
+  const x = v => left+(right-left)*(v-30)/180;
+  const y = v => bottom-(bottom-top)*Math.log(v/200)/Math.log(16000/200);
+  coords = proofs.map(p=>[x(p.bytes/1e6),y(p.cost/1e9)]);
+  graph.setAttribute('viewBox',[0,0,width,height].join(' '));
+  graph.replaceChildren();
+  function add(tag,attrs,value){
+    const node = document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for(const [k,v] of Object.entries(attrs)) node.setAttribute(k,v);
+    if(value!==undefined) node.textContent=value;
+    graph.append(node);
+    return node;
+  }
+  for(const n of [250,500,1000,2000,4000,8000,16000]){
+    add('line',{x1:left,x2:right,y1:y(n),y2:y(n),stroke:'#dfe4e2'});
+    add('text',{x:left-7,y:y(n)+4,'text-anchor':'end'},number(n));
+  }
+  const ticks = width<420 ? [35,90,145,200] : [35,60,90,120,150,180,205];
+  for(const n of ticks){
+    add('line',{x1:x(n),x2:x(n),y1:top,y2:bottom,stroke:'#dfe4e2','stroke-dasharray':'3 5'});
+    add('text',{x:x(n),y:bottom+17,'text-anchor':'middle'},n);
+  }
+  function point(p,focus){
+    const [cx,cy] = coords[proofs.indexOf(p)];
+    const special = [small,fast,original].includes(p);
+    if(focus) add('circle',{cx,cy,r:10,fill:'none',stroke:color(p),'stroke-width':1.6});
+    const dot = add('circle',{cx,cy,r:special?5.6:4.2,fill:special||focus?color(p):'#607d90',
+      opacity:special||focus?1:.74,stroke:'#fffefa','stroke-width':1.1});
+    const title=document.createElementNS('http://www.w3.org/2000/svg','title');
+    title.textContent=entries(p)+' · '+authors(p)+' · '+number(p.bytes)+' bytes · '+number(p.cost)+' instructions';
+    dot.append(title);
+    dot.addEventListener('click',()=>inspect(p));
+  }
+  proofs.forEach(p=>point(p,false));
+  for(const [p,name,dx,dy] of [[small,'#76 · Smallest',16,5],[fast,'#99 · Least work',16,3],
+                                 [original,'OpenAI original',-10,-10]]){
+    const [cx,cy] = coords[proofs.indexOf(p)];
+    if(p!==selected)point(p,false);
+    const caption=add('text',{x:cx+dx,y:cy+dy,class:'tag','text-anchor':dx<0?'end':'start'},name);
+    caption.style.fill=color(p);
+    caption.style.cursor='pointer';
+    caption.addEventListener('click',()=>inspect(p));
+  }
+  point(selected,true);
+}
+
+function inspect(p){
+  selected = p;
+  picker.value=String(proofs.indexOf(p));
+  $('value').textContent=number(p.bytes)+' bytes · '+number(p.cost)+' instructions';
+  $('links').replaceChildren();
+  for(const [tag,entry] of p.records){
+    const a=document.createElement('a');
+    a.href='https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/'+tag;
+    a.textContent='#'+entry+' · '+label(tag)+' ↗';
+    $('links').append(a);
+  }
+  plot();
+}
+
+function setLimit(limit){
+  slider.value=limit;
+  slider.setAttribute('aria-valuetext',number(limit)+' canonical bytes');
+  $('cap').textContent=number(limit);
+  for(const [id,v] of Object.entries(presets))$(id).setAttribute('aria-pressed',String(v===limit));
+  const fits=proofs.filter(p=>p.bytes<=limit);
+  const best=fits.reduce((a,b)=>a.cost<=b.cost?a:b);
+  $('best').textContent=entries(best)+' · '+authors(best);
+  $('work').textContent=number(best.cost);
+  $('which').textContent='instructions to check '+number(best.bytes)+' bytes';
+  $('winner').className='score '+(best===small?'rust':'teal');
+  const gap=fast.bytes-limit;
+  const n=fits.length===1?'One proof fits. ':fits.length+' proofs fit. ';
+  $('explain').textContent=n+(gap===1?
+    'One more byte admits #99. Try it and watch the instruction count fall.':
+    gap>0?'Allow '+number(gap)+' more bytes to include #99. Until then, #76 wins on both measures.':
+    '#99 needs just 1.75% of the instructions it takes to check #76. No larger proof beats that.');
+  inspect(best);
+}
+
+proofs.forEach((p,i)=>{
+  const boards=[...new Set(p.records.map(r=>label(r[0])))].join(' + ');
+  picker.add(new Option(entries(p)+' · '+authors(p)+' · '+boards,i));
+});
+picker.addEventListener('change',()=>inspect(proofs[Number(picker.value)]));
+slider.addEventListener('input',()=>setLimit(Number(slider.value)));
+for(const [id,v] of Object.entries(presets))$(id).addEventListener('click',()=>setLimit(v));
+setLimit(Number(slider.value));
+new ResizeObserver(plot).observe(graph);
+</script>
+</body>
+</html>

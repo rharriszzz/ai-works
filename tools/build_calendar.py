@@ -129,6 +129,8 @@ def assemble(ledger):
                     event['note'] = notes[key]
                 records[key]['events'].append(event)
         check(set(notes) <= seen, f'Orphan note in {path}')
+        if seen and seen == set(entry.get('corrections', [])):
+            reports[n]['correctionOnly'] = True
         if 'feature' in entry:
             check(entry['feature'] and any(records[k].get('essay') == entry['feature'] for k in seen),
                   f'Unknown feature in {path}')
@@ -172,7 +174,7 @@ if __name__ == '__main__':
     html = build()
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding='utf-8')
-    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division', 'matching', 'triangles', 'packing', 'curve', 'pinwheel', 'cubes', 'genus', 'wake', 'earth-moon', 'flatten', 'magnets', 'cluster'):
+    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division', 'matching', 'triangles', 'packing', 'curve', 'pinwheel', 'cubes', 'genus', 'wake', 'earth-moon', 'flatten', 'magnets', 'cluster', 'fermat'):
         target = dest.parent / page / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
         source = (ROOT / 'calendar' / page / 'index.html').read_text(encoding='utf-8')

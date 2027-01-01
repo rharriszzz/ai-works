@@ -1,5 +1,9 @@
 # Resume Richard’s research digest
 
+**[December 31 night · The Fermat speedrun · What 3.32% more space buys](reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/) · [Check the scores](tools/fermat_speedrun.py)
+
+Use the post-merge [release](https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0021) for checking cost. Watch [submission 114](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114) for a verdict and any subsequent release. Its claimed 33,277,309 bytes are excluded from this snapshot.
+
 **[December 31 evening · A clock in a closed universe and a trap in seventeen tiles](reports/evening-2026-12-31.md)** · [Play Flatten](https://rharriszzz.github.io/ai-works/flatten/) · [Turn thirteen atoms](https://rharriszzz.github.io/ai-works/cluster/) · [Choose a magnet](https://rharriszzz.github.io/ai-works/magnets/)
 
 **[December 31 afternoon · Eleven colours, two shapes and a repeating wake](reports/afternoon-2026-12-31.md)** · [Colour both maps](https://rharriszzz.github.io/ai-works/earth-moon/) · [Compare the surfaces](https://rharriszzz.github.io/ai-works/genus/) · [Explore the wake](https://rharriszzz.github.io/ai-works/wake/)

@@ -6,6 +6,7 @@ import unittest
 from unittest.mock import patch
 
 import build_calendar as calendar
+import fermat_speedrun as fermat
 
 
 class CalendarTest(unittest.TestCase):
@@ -23,6 +24,29 @@ class CalendarTest(unittest.TestCase):
         self.assertEqual(len(self.items), len(self.data['items']))
         self.assertEqual(set(self.items['twEZnlF8jdY']['categories']), {'mathematics', 'ai-research'})
         self.assertGreaterEqual(len(self.items['s91rdFlXHGI']['events']), 2)
+
+    def test_fermat_competition(self):
+        reports = self.data['reports']
+        correction, = [r for r in reports if r['url'].endswith('/fermat-speedrun-2026-12-31.md')]
+        self.assertTrue(correction['correctionOnly'])
+        events = self.items['flt-speedrun']['events']
+        event, = [e for e in events if reports[e['report']] == correction]
+        self.assertEqual(event['role'], 'corrections')
+        self.assertIn('238,144,660,761', event['note'])
+
+        html = fermat.PAGE.read_text(encoding='utf-8')
+        rows = fermat.embedded(html)
+        small, fast = fermat.audit(rows)
+        self.assertEqual(fast['bytes'] - small['bytes'], 1163933)
+        self.assertEqual(round(small['cost'] / fast['cost'], 1), 57.2)
+        for delta, winner in [(-1, small), (0, fast)]:
+            eligible = [p for p in rows if p['bytes'] <= fast['bytes'] + delta]
+            self.assertEqual(min(eligible, key=lambda p: p['cost']), winner)
+        self.assertEqual(sum(any(entry == 76 for _, entry, _ in p['records']) for p in rows), 2)
+        self.assertTrue(any({entry for _, entry, _ in p['records']} == {29, 30} for p in rows))
+        for board, record in fermat.LAST.items():
+            self.assertIn(f'/releases/tag/{board}-{record:04}', html)
+            self.assertIn(f"{fermat.SCORES[board]:,}", html)
 
     def test_goriely_lecture(self):
         item = self.items['gnOr9TbViPk']
