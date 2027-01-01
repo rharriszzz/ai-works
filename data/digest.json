@@ -3451,6 +3451,45 @@
       "notes": {
         "flt-speedrun": "The smallest proof takes 57.2 times as many instructions to check as one just 3.32% larger. Compare 99 proofs. The published record is 238,144,660,761 instructions."
       }
+    },
+    {
+      "title": "The arithmetic tensor curve · A guide to OpenAI’s year-end release",
+      "date": "2026-12-31",
+      "path": "reports/year-end-2026-12-31.md",
+      "recommendations": [
+        "WnDyNPVCa5Y"
+      ],
+      "route": [
+        "WnDyNPVCa5Y"
+      ],
+      "readings": [
+        "arithmetic-tensor-curve",
+        "euler-gamma",
+        "ns-robust",
+        "vacuum-collapse",
+        "newtonian-escape",
+        "plane-seven"
+      ],
+      "updates": [
+        "baez-p2",
+        "flt-speedrun"
+      ],
+      "references": [
+        "gln-guide",
+        "gln-checks",
+        "twelve",
+        "bsd-full",
+        "archive-navier-stokes-millennium-prize-announcement"
+      ],
+      "notes": {
+        "baez-p2": "Which part of Bloch–Kato does the Lean statement capture? Compare order with leading coefficient at 10:50.",
+        "flt-speedrun": "Submission 114 closed at 11:28 p.m. after the second checker ran out of memory. The 35,095,400-byte record stands.",
+        "gln-guide": "Compare the use of positivity in the anonymous argument with the harmonic forms of Paper VII.",
+        "gln-checks": "The independent checks on MIT’s page cover a different submission.",
+        "twelve": "The guide names the earlier extended Riemann hypothesis for Dedekind zeta functions as an input.",
+        "bsd-full": "The December 25 release provides context for leading terms in the special case of abelian varieties.",
+        "archive-navier-stokes-millennium-prize-announcement": "September’s construction used forcing. The December claim starts with the velocity alone."
+      }
     }
   ],
   "items": {
@@ -8738,9 +8777,12 @@
         "December 31 morning · Read both verdicts and recomputed the savings of 2,733 tokens and a preliminary 15,495,536,691 instructions. The post-merge correction follows below. These are different contests. Checking cost includes the library and core.",
         "December 31 evening · Proposal 114 reports 33,277,309 canonical bytes from the axioms. Lean accepted the submitter’s export, but con-ron ran over the memory limit. The official mark is still entry 76 at 35,095,400 bytes.",
         "December 31 correction · The 1:48 a.m. count of 238,135,866,555 preceded the merge. Release cost-0021 sets the record at 238,144,660,761 instructions, down 6.106% from entry 91.",
-        "December 31 night · I checked the five releases and compared 99 distinct proof exports with instruction counts. I reproduced the canonical byte scores of the smallest complete proof and the checking winner. Lean and con-ron both accepted the checking winner here. Three counts of each cost finalist gave a 6.111% reduction by local medians."
+        "December 31 night · I checked the five releases and compared 99 distinct proof exports with instruction counts. I reproduced the canonical byte scores of the smallest complete proof and the checking winner. Lean and con-ron both accepted the checking winner here. Three counts of each cost finalist gave a 6.111% reduction by local medians.",
+        "December 31 at 11:28 p.m. Eastern · Andrew Sutherland closed submission 114. Lean accepted the export, but con-ron exceeded its memory limit. The record from the axioms remains 35,095,400 canonical bytes."
       ],
       "related": [
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114#issuecomment-8273033184",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114#issuecomment-8270218444",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0016",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0036",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0035",
@@ -8823,7 +8865,6 @@
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0020",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0021",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/113",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114#issuecomment-8270218444",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/53052411119",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/blob/main/RULES.md#55-checking-cost"
       ],
@@ -15183,7 +15224,8 @@
       "published": "2026-12-26",
       "dateLabel": "Published (UTC)",
       "evidence": [
-        "Read the author’s proposal. Personal selection in a seven-part series. No new prize or certification of proof."
+        "Read the author’s proposal. Personal selection in a seven-part series. No new prize or certification of proof.",
+        "December 31 · OpenAI’s Bloch–Kato target matches the order of vanishing to a Selmer dimension in weight −1. Baez’s problem also asks for leading coefficients. The guide treats some leading terms separately."
       ],
       "tags": [
         "John Baez",
@@ -15194,6 +15236,9 @@
         "L-functions"
       ],
       "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/ComparatorChallenges/BlochKato.lean#L631-L658",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf#page=16",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XIII/paper.pdf",
         "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/"
       ]
     },
@@ -18219,6 +18264,188 @@
         "https://hexagonmath.org/pdf/2701.00036v1",
         "https://nonoking123456.github.io/autoresearch-math/papers/connected-cake-proportionality-additive-gap.html#audit-dossier",
         "https://github.com/rharriszzz/ai-works/blob/main/tools/fang_31.py"
+      ]
+    },
+    "arithmetic-tensor-curve": {
+      "title": "The arithmetic tensor curve · When does a prime come home?",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Guide and 39 preprints",
+      "summary": "In OpenAI’s proposed geometry, a trip around the orbit of 2 takes log 2 units of time. Three trips give log 8. How could the same geometry explain every zero of an L-function?",
+      "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/README.md",
+      "published": "2026-12-31",
+      "dateLabel": "GitHub release · guide dated December 30",
+      "evidence": [
+        "Matched all 39 PDFs to the guide and counted 19,125 pages plus the 36-page guide. Matched the text of 11 Lean theorem headers to the submitted solutions. No proof replay. Page 5 names earlier results the zero count uses."
+      ],
+      "tags": [
+        "OpenAI",
+        "arithmetic tensor curve",
+        "Grand Riemann hypothesis",
+        "Deninger",
+        "Langlands",
+        "Ramanujan",
+        "Bloch–Kato",
+        "Lean",
+        "prime powers"
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VII/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/VIII/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/389.md",
+        "https://github.com/openai/math/pull/12",
+        "https://www.youtube.com/watch?v=WnDyNPVCa5Y",
+        "https://rharriszzz.github.io/ai-works/tensor-curve/"
+      ]
+    },
+    "euler-gamma": {
+      "title": "Is Euler’s constant a period?",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Paper XXIX",
+      "summary": "The harmonic sum minus the natural logarithm tends to γ. The authors claim that γ and log(2π) are algebraically independent over their field of mixed periods. This would imply γ is transcendental.",
+      "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/README.md",
+      "published": "2026-12-31",
+      "dateLabel": "GitHub release · paper dated December 30",
+      "evidence": [
+        "Checked the abstract, pages 5–6 and the guide on page 28. The conclusion would exclude γ from the periods of Kontsevich and Zagier. The family’s eleven Lean targets include no separate statement for γ."
+      ],
+      "tags": [
+        "Euler–Mascheroni constant",
+        "gamma",
+        "periods",
+        "transcendence",
+        "Kontsevich",
+        "Zagier",
+        "arithmetic tensor curve"
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf#page=6",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf#page=28",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/389.md",
+        "https://www.youtube.com/watch?v=WnDyNPVCa5Y&t=509s"
+      ]
+    },
+    "ns-robust": {
+      "title": "Can a smooth fluid produce its own singularity?",
+      "creator": "OpenAI",
+      "categories": [
+        "physics",
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Five preprints",
+      "summary": "OpenAI claims finite-time blowup in unforced three-dimensional Navier–Stokes flow at every positive viscosity. A single singular point persists even after small changes in the starting velocity.",
+      "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/388.md",
+      "published": "2026-12-31",
+      "dateLabel": "GitHub release · papers dated December 28",
+      "evidence": [
+        "The fourth paper starts with a smooth velocity field that vanishes outside a bounded region in three-dimensional space. The September announcement used an external force. No independent proof check here."
+      ],
+      "tags": [
+        "Navier–Stokes",
+        "unforced",
+        "fluid dynamics",
+        "Millennium Prize",
+        "blowup"
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-IV-Stability-of-a-self-sustaining-cascade-December-28-2026/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Robust-blowup-in-unforced-3D-Navier-Stokes-V-Returning-profiles-and-control-across-viscosities-December-28-2026/paper.pdf",
+        "https://openai.com/index/navier-stokes-solution/",
+        "https://www.claymath.org/wp-content/uploads/2022/06/navierstokes.pdf"
+      ]
+    },
+    "vacuum-collapse": {
+      "title": "Light from arbitrarily high curvature",
+      "creator": "OpenAI",
+      "categories": [
+        "physics",
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Six preprints",
+      "summary": "The authors propose vacuum spacetimes in which signals from arbitrarily high curvature reach every direction at infinity. The same initial data admit many inequivalent smooth futures beyond a Cauchy horizon.",
+      "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/390.md",
+      "published": "2026-12-31",
+      "dateLabel": "GitHub release · papers dated December 30",
+      "evidence": [
+        "Paper I claims failure of both weak and strong cosmic censorship on an open set of smooth data in four spacetime dimensions. This is a mathematical proposal about vacuum gravity."
+      ],
+      "tags": [
+        "cosmic censorship",
+        "general relativity",
+        "gravitational collapse",
+        "Cauchy horizon"
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf"
+      ]
+    },
+    "newtonian-escape": {
+      "title": "What changes with a sixth gravitating body?",
+      "creator": "OpenAI",
+      "categories": [
+        "physics",
+        "mathematics",
+        "ai-research",
+        "science"
+      ],
+      "format": "Five preprints",
+      "summary": "With up to five Newtonian point masses, almost every launch lasts forever. With six, the authors claim the system can spread infinitely far in finite time for a set of launches of positive volume.",
+      "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/391.md",
+      "published": "2026-12-31",
+      "dateLabel": "GitHub release · papers dated December 29",
+      "evidence": [
+        "A companion preprint connects survival to time one for six equal masses with Gaussian starts to a Chaitin halting probability. These claims concern ideal point masses under Newtonian gravity."
+      ],
+      "tags": [
+        "Newtonian gravity",
+        "N-body problem",
+        "six bodies",
+        "halting probability",
+        "Chaitin"
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Sharp-phase-volume-thresholds-for-Newtonian-explosion-and-superhyperbolic-escape-December-29-2026/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Universal-computation-and-algorithmic-randomness-in-Newtonian-gravity-December-29-2026/paper.pdf"
+      ]
+    },
+    "plane-seven": {
+      "title": "Seven colors for the plane?",
+      "creator": "OpenAI",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Two additions to an earlier series",
+      "summary": "Color the plane so that points a unit apart always differ. Seven colors suffice. OpenAI now claims every six-coloring fails, even with unrestricted color classes.",
+      "url": "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/158.md",
+      "published": "2026-12-31",
+      "dateLabel": "GitHub release · papers dated December 9",
+      "evidence": [
+        "Two December 9 manuscripts entered the catalogue under the existing family 158. They are outside the 55 papers listed as new results in the December 31 history. I did not replay the proof."
+      ],
+      "tags": [
+        "Hadwiger–Nelson",
+        "chromatic number",
+        "unit distance",
+        "coloring",
+        "Lean"
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-chromatic-number-of-the-Euclidean-plane-is-seven-December-9-2026/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Finite-tests-for-Euclidean-distance-colorings-December-9-2026/paper.pdf"
       ]
     }
   },

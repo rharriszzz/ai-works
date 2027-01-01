@@ -73,6 +73,8 @@ The local medians were 0.540% and 0.545% below their official values. I have not
 
 At 9:56 p.m. Eastern, [submission 114](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114) proposed 33,277,309 bytes from the axioms, another 5.18% smaller. The author reported a local Lean pass and a con-ron memory overrun. The [first official attempt](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114#issuecomment-8270218444) returned no verdict. The [second attempt](https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/53052411119/attempts/2) was running. A proposed size alone does not establish a record.
 
+**11:28 p.m. Eastern update.** Andrew Sutherland [closed submission 114](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114#issuecomment-8273033184). Lean accepted the export. The second checker, con-ron, ran out of memory. Entry 76 keeps the record at 35,095,400 bytes.
+
 ## Reproduce the comparison
 
 The [comparison script](../tools/fermat_speedrun.py) checks the embedded observations offline. With the published ledger and [auxiliary counts](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/checking-cost/instructions.json) it reconstructs them through the five release numbers above. A cost-board record takes precedence over any earlier auxiliary measurement of that export. The [helper inspection](../tools/fermat_helper.py) reads the uncompressed `export.ndjson` assets from cost-0020 and cost-0021, renamed as below, and checks their hashes first.

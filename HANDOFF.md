@@ -1,8 +1,12 @@
 # Resume Richard’s research digest
 
+**[December 31 year-end · The arithmetic tensor curve](reports/year-end-2026-12-31.md)** · [Explore the prime orbits and 39 papers](https://rharriszzz.github.io/ai-works/tensor-curve/) · [Euler’s constant at 8:29](https://www.youtube.com/watch?v=WnDyNPVCa5Y&t=509s) · [Check the index](tools/tensor_curve.py)
+
+Track [OpenAI’s family 389](https://github.com/openai/math/blob/main/lean/docs/389.md) separately from the anonymous GLₙ project. The 11 theorem headers matched at release. Watch for independent proof checks and a specific formal statement of Paper XXIX’s result on γ. The upload date of Alexander’s commentary is January 1 UTC, late December 31 in New York.
+
 **[December 31 night · The Fermat speedrun · What 3.32% more space buys](reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/) · [Check the scores](tools/fermat_speedrun.py)
 
-Use the post-merge [release](https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0021) for checking cost. Watch [submission 114](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114) for a verdict and any subsequent release. Its claimed 33,277,309 bytes are excluded from this snapshot.
+Use the post-merge [release](https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0021) for checking cost. Andrew Sutherland [closed submission 114](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/114#issuecomment-8273033184) after con-ron ran out of memory. Entry 76 retains the record from the axioms.
 
 **[December 31 evening · A clock in a closed universe and a trap in seventeen tiles](reports/evening-2026-12-31.md)** · [Play Flatten](https://rharriszzz.github.io/ai-works/flatten/) · [Turn thirteen atoms](https://rharriszzz.github.io/ai-works/cluster/) · [Choose a magnet](https://rharriszzz.github.io/ai-works/magnets/)
 
@@ -138,7 +142,7 @@ Use the post-merge [release](https://github.com/AndrewVSutherland2/FLTspeedrun/r
 
 **[Research calendar](https://rharriszzz.github.io/ai-works/) · [Dated index](data/digest.json) · [Coverage and update instructions](calendar/README.md)**
 
-Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 933 entries on 58 documented days through December 31, including two diamond entries also in the retrospective selections. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Keep both report and publication dates in the details for provenance. Check the latest main branch and consult the Markdown reports even if the site is inaccessible.
+Richard asked for a calendar covering the combined goals from August 1, 2026. The [monthly histories](reports/history/README.md) and recovered references supply 940 entries on 58 documented days through December 31, including two diamond entries also in the retrospective selections. The December 15 and 28 backfills contain 61 and 42 retrospective selections. Preserve their discovery and source dates separately. Earlier history remains partial. Save each new digest promptly, including repeat mentions and corrections. Keep both report and publication dates in the details for provenance. Check the latest main branch and consult the Markdown reports even if the site is inaccessible.
 
 **Publish this project’s calendar only to [GitHub Pages](https://rharriszzz.github.io/ai-works/).** The former private address redirects there and needs no updates.
 

@@ -18700,5 +18700,76 @@
       }
     ],
     "feedback_key": "5BOXrBIlmK4"
+  },
+  {
+    "youtube_id": "WnDyNPVCa5Y",
+    "url": "https://www.youtube.com/watch?v=WnDyNPVCa5Y",
+    "title": "Huge batch of math breakthroughs, the arithmetic tensor curve, released by OpenAI, ends 2026!",
+    "short_title": "What is OpenAI’s arithmetic tensor curve?",
+    "creator": "Dr. Samuel Allen Alexander",
+    "channel_url": "https://www.youtube.com/channel/UCr6jhIHZ02yEH_fPEmFtdMA",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 1258,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-01",
+        "views": 1366,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "tier": "lead",
+    "format": "Reading and commentary",
+    "musical_genre": null,
+    "themes": [
+      "OpenAI",
+      "The arithmetic tensor curve",
+      "Grand Riemann hypothesis",
+      "Langlands",
+      "Euler’s constant",
+      "Bloch–Kato",
+      "Lean"
+    ],
+    "ai_participation": "Human commentary on research generated with AI. No AI production role established.",
+    "synopsis": "Samuel Allen Alexander opens OpenAI’s year-end GitHub release. He asks whether the Grand Riemann argument is independent of the anonymous one, reacts to the claim about Euler’s constant and asks how much is in Lean.",
+    "why_watch": "Start at 8:29 and turn to page 28 of the guide. The authors claim far more than the irrationality of Euler’s constant.",
+    "warning": null,
+    "analyzed": [
+      "Checked the video’s metadata, sampled frames and listened to selected passages in the original English audio. Matched four passages to the guide, papers and Lean statements. The upload was December 31 at 10:33 p.m. in New York, January 1 UTC."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Sampled passages and primary documents. The mathematical claims await independent scrutiny.",
+    "sources": [
+      "https://www.youtube.com/watch?v=WnDyNPVCa5Y",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/README.md",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/389.md",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/README.md",
+      "https://rharriszzz.github.io/ai-works/tensor-curve/"
+    ],
+    "moments": [
+      {
+        "seconds": 166,
+        "label": "Grand Riemann, the anonymous argument and Langlands"
+      },
+      {
+        "seconds": 509,
+        "label": "A reader points to Euler’s constant"
+      },
+      {
+        "seconds": 650,
+        "label": "Bloch–Kato and the first nonzero coefficient"
+      },
+      {
+        "seconds": 782,
+        "label": "How much has been checked in Lean?"
+      }
+    ],
+    "feedback_key": "WnDyNPVCa5Y"
   }
 ]

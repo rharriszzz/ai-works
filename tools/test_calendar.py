@@ -7,6 +7,7 @@ from unittest.mock import patch
 
 import build_calendar as calendar
 import fermat_speedrun as fermat
+import tensor_curve
 
 
 class CalendarTest(unittest.TestCase):
@@ -24,6 +25,26 @@ class CalendarTest(unittest.TestCase):
         self.assertEqual(len(self.items), len(self.data['items']))
         self.assertEqual(set(self.items['twEZnlF8jdY']['categories']), {'mathematics', 'ai-research'})
         self.assertGreaterEqual(len(self.items['s91rdFlXHGI']['events']), 2)
+
+    def test_tensor_curve(self):
+        report, = [j for j, r in enumerate(self.data['reports'])
+                   if r['url'].endswith('/year-end-2026-12-31.md')]
+        video = self.items['WnDyNPVCa5Y']
+        self.assertEqual(self.data['reports'][report]['route'], [video['id']])
+        self.assertEqual(video['published'], '2027-01-01')
+        self.assertEqual([m['seconds'] for m in video['moments']], [166, 509, 650, 782])
+        for key, role in [(video['id'], 'recommendations'), ('arithmetic-tensor-curve', 'readings'),
+                          ('euler-gamma', 'readings'), ('baez-p2', 'updates'), ('flt-speedrun', 'updates')]:
+            event, = [e for e in self.items[key]['events'] if e['report'] == report]
+            self.assertEqual(event['calendarDate'], '2026-12-31')
+            self.assertEqual(event['role'], role)
+        html = tensor_curve.PAGE.read_text(encoding='utf8')
+        papers = tensor_curve.embedded(html)
+        tensor_curve.check_papers(papers)
+        self.assertIn(tensor_curve.PIN, html)
+        self.assertEqual([p[2] for p in papers if p[0] in {'VII', 'XXIX'}], [218, 850])
+        for moment in video['moments']:
+            self.assertIn(f"{video['id']}&amp;t={moment['seconds']}s", html)
 
     def test_fermat_competition(self):
         reports = self.data['reports']

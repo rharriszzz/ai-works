@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The arithmetic tensor curve · A reader’s guide</title>
+<meta name="description" content="Explore the prime orbits in OpenAI’s proposal. Follow Samuel Allen Alexander’s video to the claims on Riemann, Ramanujan, Euler’s constant and Bloch–Kato, and browse the 39 papers.">
+<style>
+:root{--ink:#1f2643;--quiet:#515975;--plum:#863257;--paper:#faf8f1;--line:#d8d6cf;--gold:#ffce72;--sea:#9de2d9;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}
+body{background:var(--paper);margin:0;color:var(--ink);font:16px/1.56 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:0 32px}
+nav,footer,.row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+nav,footer{padding:17px 0;border-bottom:1px solid var(--line);font-size:.87rem}
+nav a{color:var(--ink);text-decoration:none;font-weight:650}
+a{color:var(--plum);text-underline-offset:.16em;text-decoration-thickness:1px}
+a:hover{text-decoration:underline;text-decoration-thickness:2px}
+nav time,.eyebrow{font-size:.73rem;text-transform:uppercase;letter-spacing:.13em;font-weight:700;color:var(--quiet)}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.deck,.formula{font:normal 1rem/1.12 var(--serif)}
+h1{font-size:clamp(2.85rem,6.2vw,4.8rem);letter-spacing:-.047em;margin:6px 0 13px;text-wrap:balance}
+h2{font-size:clamp(1.85rem,3.6vw,2.6rem);letter-spacing:-.03em}
+h3{font-size:1.57rem;letter-spacing:-.02em}
+main>header{margin:32px 0 26px}
+.deck{font-size:clamp(1.23rem,2.1vw,1.53rem);max-width:840px;line-height:1.36;text-wrap:pretty}
+.sources{display:flex;gap:6px 22px;flex-wrap:wrap;font-size:.93rem;font-weight:620;margin:17px 0 0}
+.plate{background:#212945;border-radius:10px;padding:25px 27px;color:#fffef7}
+.plate h2{font-size:clamp(1.74rem,3.2vw,2.05rem);color:#fffdf4}
+.plate p{color:#e1e3ed}
+.plate .eyebrow{color:var(--sea)}
+.intro{margin-top:6px;font-size:.95rem}
+.dials{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;text-align:center;margin:16px auto 15px}
+.clock{padding:3px 3px 9px;min-width:0;border:1px solid transparent;border-radius:8px}
+.clock.hit{background:#353a50;border-color:#b79e72}
+.clock svg{width:100%;display:block;overflow:visible;max-width:150px;margin:auto}
+.clock text{font-family:var(--serif);font-size:29px;fill:#f9f6f1}
+.clock small{display:block;font-size:.82rem;color:#c5cbe0}
+.clock.hit small{color:var(--gold);font-weight:700}
+.controls{border-top:1px solid #495372;padding-top:16px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:25px}
+label,button{font-weight:600}
+label,.time{font-size:.9rem}
+.time{color:var(--sea)}
+.numbers{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin-top:10px}
+button,input{font-family:inherit;font-size:.94rem;border-radius:5px;color:inherit;border:1px solid #a9aebd;background:transparent}
+button{padding:7px 12px;cursor:pointer}
+.numbers button{padding:7px 1px;background:#2a3454;border-color:#626c87}
+.numbers button:hover{border-color:var(--gold)}
+.numbers button[aria-pressed=true]{background:var(--gold);color:#292a39;border-color:var(--gold)}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #288ebb;outline-offset:3px}
+.plate button:focus-visible{outline-color:#fff}
+.formula{font-size:clamp(1.4rem,3vw,1.86rem);color:var(--gold)}
+#why{font-size:.94rem;margin-top:8px;line-height:1.46}
+aside,.note{font-size:.9rem;color:var(--quiet)}
+aside{margin:14px 0 26px;max-width:91ch}
+.read{margin:34px 0}
+.read p{margin:10px 0}
+.prose{max-width:82ch}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:36px;margin:25px 0}
+.columns p{font-size:.98rem}
+.guide{border-top:1px solid var(--line);padding-top:28px}
+.chapter{display:grid;grid-template-columns:110px minmax(0,1fr);gap:14px;padding:20px 0 12px;border-bottom:1px solid var(--line)}
+.chapter .jump{font-weight:720;font-size:.96rem;letter-spacing:.015em;text-decoration:none;line-height:1.7}
+.chapter .jump:hover{text-decoration:underline}
+.chapter p{max-width:84ch}
+details{border:1px solid var(--line);border-radius:7px;padding:13px 17px;margin:15px 0;background:#fffdf7}
+summary{cursor:pointer;font-weight:650}
+summary:focus-visible{outline:2px solid currentColor}
+details p{max-width:82ch}
+#directory{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+#directory input{flex:1 1 210px;background:white;padding:9px 11px;min-width:0}
+#directory button[aria-pressed=true]{color:white;background:var(--ink);border-color:var(--ink)}
+#total{font-size:.9rem;color:var(--quiet);margin:13px 0}
+.entry{display:grid;grid-template-columns:75px minmax(0,1fr) 78px 72px;gap:8px;align-items:baseline;padding:10px 2px;border-bottom:1px solid var(--line);font-size:.92rem}
+.entry b{font-family:var(--serif);font-size:1rem}
+.entry .length,.entry .source{text-align:right;font-size:.83rem}
+.entry .length{color:var(--quiet)}
+.entry .title{color:var(--ink)}
+.group{margin:25px 0 5px;font-size:1.24rem}
+footer{justify-content:flex-start;gap:10px 24px;border-top:1px solid var(--line);border-bottom:0;padding:21px 0 32px}
+@media(max-width:780px){
+main{padding:0 20px}.plate{padding:20px}.dials{gap:5px}.controls{grid-template-columns:1fr;gap:18px}
+.columns{grid-template-columns:1fr;gap:13px}.chapter{grid-template-columns:80px minmax(0,1fr)}
+.clock small{font-size:.77rem}.numbers{grid-template-columns:repeat(8,1fr)}
+#why{min-height:2.9em}
+}
+@media(max-width:610px){
+main{padding:0 14px}nav{font-size:.8rem}nav time,.eyebrow{font-size:.66rem}
+main>header{margin:22px 0 19px}.sources{font-size:.86rem;gap:6px 14px}
+h1{font-size:clamp(2.37rem,10vw,3.15rem);line-height:1.01}
+.plate{padding:17px 14px}.plate h2{font-size:1.55rem}.plate .intro{font-size:.88rem}.plate .eyebrow{display:none}
+.dials{grid-template-columns:repeat(3,1fr);margin:12px auto}.clock{padding:0 0 5px}
+.clock svg{max-width:101px}.clock small{font-size:.76rem}
+.controls{padding-top:12px}#why{min-height:4.4em;font-size:.9rem}.numbers{gap:5px}
+label,.time{font-size:.82rem}
+.entry{grid-template-columns:54px minmax(0,1fr) 58px;gap:7px;font-size:.9rem;padding:12px 0}
+.entry .source{grid-column:2;text-align:left}.entry .length{font-size:.79rem}
+.chapter{display:block;padding-top:15px}.chapter h3{margin-top:5px;font-size:1.45rem}
+.read{margin:26px 0}#directory button{font-size:.84rem;padding:9px}
+#directory input{flex-basis:100%;font-size:1rem}.deck{font-size:1.18rem}
+}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html#entry=arithmetic-tensor-curve">← Research calendar</a><time datetime="2026-12-31">December 31, 2026</time></nav>
+<header>
+<p class="eyebrow">OpenAI mathematics &nbsp; / &nbsp; Family 389</p>
+<h1>The arithmetic tensor curve</h1>
+<p class="deck">OpenAI proposes a geometry in which each prime has its own orbit. A good way into the 39 papers is to ask why the orbit for 2 returns at 8 and nothing returns at 6.</p>
+<div class="sources"><a href="https://www.youtube.com/watch?v=WnDyNPVCa5Y">Alexander’s video · 20:58 ↗</a><a href="https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf">OpenAI’s guide · 36 pages ↗</a><a href="#index">Browse all 39 papers ↓</a></div>
+</header>
+<figure class="plate">
+<div class="row"><h2>When does a prime come home?</h2><span class="eyebrow">The rational numbers</span></div>
+<p class="intro">Start every hand at the top. One lap for prime <i>p</i> takes log <i>p</i> units of time. The dials show the fraction of a lap.</p>
+<div class="dials" id="dials" aria-hidden="true"></div>
+<div class="controls">
+<div><div class="row"><span id="choose">Choose a number</span><span class="time" id="time"></span></div>
+<div class="numbers" id="buttons" role="group" aria-labelledby="choose"></div></div>
+<div role="status" aria-live="polite" aria-atomic="true"><div id="eq" class="formula"></div><p id="why"></p></div>
+</div>
+<noscript>At log 8, the orbit for 2 has made three complete laps. At log 6, no prime has completed a whole number of laps.</noscript>
+</figure>
+<aside>Try 4, 6, 8 and 9. These are all the primes needed through 16. The logarithms are natural. This illustration shows one feature of the proposed geometry. It cannot establish the location of any zero.</aside>
+<section class="read">
+<h2>How a return becomes a number</h2>
+<div class="columns">
+<div><h3>Start with a familiar trick</h3>
+<p>Multiplication turns into addition under a logarithm. A trip of length log 2 repeated three times lasts log 8. To get log 6 you need a trip of length log 2 <em>and</em> a trip of length log 3. Neither orbit is back at its starting point then.</p>
+<p>The arithmetic weight at a return is log <i>p</i>, even on the second or third lap. That is the von Mangoldt function Λ(<i>n</i>). In the formula on <a data-guide="5">page 5</a>, the weight is divided by √<i>n</i> before it multiplies the test function.</p></div>
+<div><h3>Where the zeros come in</h3>
+<p>On a curve over a finite field, one can count points by following cycles of a map called Frobenius. One can also count them from the eigenvalues of a linear operator. Both counts describe the same zeta function.</p>
+<p>The authors seek a counterpart for number fields. In their proposal a zero corresponds to ½ + <i>it</i>, with <i>t</i> an eigenvalue of a self-adjoint operator. Such eigenvalues are real. The hard part is accounting for <em>every</em> zero, with exactly the right multiplicity.</p></div>
+</div>
+<details><summary>Why call it a tensor curve?</summary>
+<p>The word “curve” comes from the jobs the space is meant to do. Mathematically, the authors construct a stack, a space that keeps track of symmetries. It has a time flow. Christopher Deninger had proposed interpreting prime powers as the successive returns of that flow.</p>
+<p>The construction starts with a rule for measuring tensors. For a nonzero matrix with its two factors at distance <i>d</i>, the measure is <i>d</i> times the logarithm of the rank. Tensoring matrices multiplies ranks, so the measure adds at those same sites. Extending the rule to many factors is where the choices begin. See <a href="https://github.com/openai/math/blob/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf#page=2">guide page 2</a>.</p></details>
+<details><summary>Try the two counts on a curve with nine points</summary>
+<p>Take <i>y</i>² + <i>y</i> = <i>x</i>³ over the field with two elements. There are three points, (0, 0), (0, 1) and the point at infinity. Over the field with four elements, the three nonzero choices of <i>x</i> all have cube 1. For each, <i>y</i>² + <i>y</i> = 1 has two solutions. That makes six new points.</p>
+<p>Squaring both coordinates fixes the first three and swaps the other six in three pairs. After two steps all nine are back. The eigenvalue count is 4 + 1 − (α² + β²), where α and β are the roots of <i>z</i>² + 2 = 0. Each square is −2, giving the same nine. This small example uses the classical finite-field formula.</p></details>
+</section>
+<section class="read guide">
+<h2>Four moments in the video</h2>
+<p class="prose">Dr. Samuel Allen Alexander reads the GitHub index and comments from other readers. Here is where to check the claims against the papers. The results below are claims by the authors.</p>
+<div class="chapter"><a class="jump" href="https://www.youtube.com/watch?v=WnDyNPVCa5Y&amp;t=166s">02:46 ↗</a>
+<div><h3>A second route to the Grand Riemann Hypothesis?</h3><p><a data-part="VII">Paper VII</a> treats the completed standard <i>L</i>-functions of unitary cuspidal representations of GLₙ over number fields. The authors claim every zero lies on the critical line. The same construction gives a proposed proof of generalized Ramanujan. <a data-part="VIII">Paper VIII</a> uses the group of motions of the curve for Langlands reciprocity.</p><p>The <a data-guide="5">guide on page 5</a> says its zero count uses earlier results on Dedekind zeta functions and Artin holomorphy. That matters if you were hoping to start here for a self-contained proof of ordinary RH.</p></div></div>
+<div class="chapter"><a class="jump" href="https://www.youtube.com/watch?v=WnDyNPVCa5Y&amp;t=509s">08:29 ↗</a>
+<div><h3>The surprise about Euler’s constant</h3><p>Add the first <i>n</i> reciprocals and subtract log <i>n</i>. The difference approaches γ ≈ 0.5772156649. <a data-part="XXIX">Paper XXIX</a> claims that γ and log(2π) are algebraically independent over a field containing the classical periods. That would settle even the basic question of whether γ is irrational. The short account is on <a data-guide="28">page 28</a>.</p></div></div>
+<div class="chapter"><a class="jump" href="https://www.youtube.com/watch?v=WnDyNPVCa5Y&amp;t=650s">10:50 ↗</a>
+<div><h3>How much of Bloch–Kato?</h3><p>The functions 3<i>x</i>² and 17<i>x</i>² both vanish to order two at zero. Their first nonzero coefficients differ. <a data-part="XIII">Paper XIII</a> addresses the order. <a href="https://johncarlosbaez.wordpress.com/2026/12/26/post-millennium-problem-2/">John Baez’s second problem</a> asks for the coefficient as well. The authors also discuss leading terms in particular settings, including <a data-guide="16">abelian varieties</a>. The full question remains open on this evidence.</p></div></div>
+<div class="chapter"><a class="jump" href="https://www.youtube.com/watch?v=WnDyNPVCa5Y&amp;t=782s">13:02 ↗</a>
+<div><h3>Which statements have Lean code?</h3><p>The percentage in the repository’s introduction describes the whole collection. The <a href="https://github.com/openai/math/blob/main/lean/docs/389.md">Family 389 scope note</a> links 11 formal targets. I compared all 11 theorem headers with their solution files. Each matched after normalizing whitespace. This checks the text only. I have not independently verified those proofs. Euler’s constant has no separate target in that list.</p></div></div>
+</section>
+<section class="read" id="index">
+<h2>The 39 papers in reading order</h2>
+<p class="prose">The 29 numbered papers and 10 lettered companions total 19,125 pages. I checked each PDF against the December 30 guide. Select a title for its abstract or use the PDF link for the full text.</p>
+<div id="directory">
+<input type="search" id="find" aria-label="Search paper numbers and titles" placeholder="Try VII, Selmer or Langlands">
+<button data-set="all" aria-pressed="true">All 39</button>
+<button data-set="start" aria-pressed="false">First reading</button>
+<button data-set="zeros" aria-pressed="false">Zeros and ranks</button>
+<button data-set="gamma" aria-pressed="false">Special values</button>
+</div>
+<p id="total" role="status"></p>
+<div id="list"></div>
+</section>
+<footer>
+<a href="https://github.com/openai/math/tree/main/preprints/The-arithmetic-tensor-curve-December-30-2026/guide">OpenAI’s table of papers</a>
+<a href="https://github.com/rharriszzz/ai-works/blob/main/reports/year-end-2026-12-31.md">Full report and verification notes</a>
+<a href="https://github.com/rharriszzz/ai-works/blob/main/tools/tensor_curve.py">Reproduce the count</a>
+</footer>
+</main>
+<script id="papers" type="application/json">
+[
+["I", "The arithmetic tensor curve and the zeros of Euler products", 410],
+["II", "Harmonic forms and Hilbert–Pólya operators for Hecke L-functions", 291],
+["III", "Local Weil groups and ramification on the arithmetic tensor curve", 207],
+["IV", "Spectral determinants and the zeros of completed L-functions", 159],
+["V", "Weight–monodromy and Frobenius semisimplicity from one coefficient prime", 522],
+["VI", "Geometric Galois representations and their companions on the arithmetic tensor curve", 850],
+["VII.A", "Lattice modifications and spaces of sections on the arithmetic tensor curve", 434],
+["VII.B", "Specialization of section maps on the arithmetic tensor curve", 542],
+["VII", "The grand Riemann hypothesis and the generalized Ramanujan conjecture", 218],
+["VIII", "Langlands reciprocity and functoriality for general linear groups over number fields", 74],
+["IX", "Higgs bundles, logarithmic connections, and orders of vanishing", 57],
+["X.A", "Simple connectivity of the Weil kernel of the arithmetic tensor curve", 244],
+["X", "The canonical Langlands group and its local maps", 56],
+["XI", "Selmer groups and the multiplicity of a central zero", 436],
+["XII", "Central orders and Bloch–Kato Selmer groups", 330],
+["XIII", "Mixed reciprocity and the Bloch–Kato conjecture", 456],
+["XIV", "Selmer heights as cup products on the arithmetic tensor curve", 294],
+["XV", "Leading terms and arithmetic volumes for abelian varieties", 65],
+["XV.A", "Signed special values of Artin L-functions", 651],
+["XV.B", "Periods and signed leading terms of algebraic Hecke L-functions", 382],
+["XVI", "Abel–Jacobi images and the support of Selmer classes", 217],
+["XVI.A", "The least higher Chow degree of an extension", 80],
+["XVI.B", "Galois density at one prime and extensions by positive twists", 148],
+["XVI.C", "Surjectivity of the higher regulator on products of elliptic curves over the rationals", 198],
+["XVI.D", "Geometric origin of iterated elliptic extensions", 39],
+["XVII", "The Fontaine–Mazur conjecture in Hodge–Tate weights zero and one", 267],
+["XVIII", "Arithmetic spectral flow and the heights of rational points", 66],
+["XIX", "Nonlinear Poisson summation and transfer on automorphic forms", 386],
+["XX", "All cuspidal L-functions of bounded rank in one quartic point count", 92],
+["XXI", "Ramanujan for reductive groups", 1197],
+["XXII", "Strict transfer and the arithmetic multiplicity formula", 1780],
+["XXIII", "Universal cuspidal transfer and sharp base change", 354],
+["XXIV", "Strict transfer reduced to two tests for split E₈", 34],
+["XXV", "Integral packets in the p-adic local Langlands correspondence", 1473],
+["XXVI", "Integral Hecke actions and reciprocity over number fields", 2888],
+["XXVI.A", "Multiplicity weights for exceptional groups and transfer to split F₄", 976],
+["XXVII", "Local packets and the dimensions of ordered eigenvarieties", 117],
+["XXVIII", "Hecke actions on Shimura towers and their integral cohomology", 1285],
+["XXIX", "Periods, special values, and the choice of arithmetic tensor curve", 850]
+]
+</script>
+<script>
+'use strict';
+const primes=[2,3,5,7,11,13];
+const sections={
+ I:'The curve, local factors and zeros',V:'Galois representations and automorphic forms',
+ IX:'The global group and its extensions',XI:'Central zeros, heights and special values',
+ XVI:'Geometric origin and the motion of a central zero',XIX:'Summation, transfer and multiplicity',
+ XXV:'Local and integral theory',XXIX:'Periods and the choice of a curve'
+};
+const sets={start:['I','II','VII','VIII','XXIX'],zeros:['I','II','IV','VII','XI','XII','XIII'],gamma:['XIV','XV','XV.A','XV.B','XXIX']};
+const base='https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/';
+const power=(n,p)=>{
+  let k=0;
+  while(n>1&&n%p===0){n/=p;k++}
+  return n===1?k:0;
+};
+function reading(n,p){
+  const k=power(n,p);
+  const laps=k||Math.log(n)/Math.log(p);
+  return {p,k,laps,part:laps-Math.floor(laps)};
+}
+function selectPapers(papers,group,query){
+ const q=query.trim().toLowerCase();
+ const exact=papers.some(([id])=>id.toLowerCase()===q);
+ return papers.filter(([id,title])=>(group==='all'||sets[group].includes(id))&&
+   (exact?id.toLowerCase()===q:(id+' '+title).toLowerCase().includes(q)));
+}
+// DOM
+const $=id=>document.getElementById(id);
+const papers=JSON.parse($('papers').textContent);
+const show=n=>n.toLocaleString('en-US');
+const element=(tag,cls,t)=>{
+  const e=document.createElement(tag);
+  e.className=cls;
+  e.textContent=t;
+  return e;
+};
+for(const a of document.querySelectorAll('[data-part]'))a.href=base+a.dataset.part+'/paper.pdf';
+for(const a of document.querySelectorAll('[data-guide]'))a.href=base+'guide/guide.pdf#page='+a.dataset.guide;
+function clock({p,k,laps,part}){
+  const div=element('div','clock'+(k?' hit':''),'');
+  const t=2*Math.PI*part, x=60+44*Math.sin(t), y=60-44*Math.cos(t);
+  const color=k?'#ffce72':'#9de2d9';
+  const rim=k?1:part;
+  div.innerHTML='<svg viewBox="0 0 120 114">'+
+    '<circle cx="60" cy="60" r="44" fill="none" stroke="#69718b" stroke-width="2"/>'+
+    '<circle cx="60" cy="60" r="44" pathLength="1" transform="rotate(-90 60 60)" fill="none" stroke="'+color+'" stroke-width="3" stroke-dasharray="'+rim+' 1"/>'+
+    '<path d="M60 5V25" stroke="#faf8f1" stroke-width="1.5"/>'+
+    '<circle cx="'+x+'" cy="'+y+'" r="'+(k?7:5)+'" fill="'+color+'" stroke="#212945" stroke-width="2"/>'+
+    '<text x="60" y="69" text-anchor="middle">'+p+'</text></svg>';
+  div.append(element('small','',(k||laps.toFixed(2))+(k===1?' lap':' laps')));
+  return div;
+}
+function choose(n){
+  const d=primes.map(p=>reading(n,p));
+  $('dials').replaceChildren(...d.map(clock));
+  $('time').textContent='log '+n+' ≈ '+Math.log(n).toFixed(3);
+  for(const b of $('buttons').children)b.setAttribute('aria-pressed',String(+b.textContent===n));
+  const hit=d.find(r=>r.k);
+  if(hit){
+    const {p,k}=hit;
+    $('eq').textContent=k===1?p+' is prime':'log '+n+' = '+k+' × log '+p;
+    $('why').textContent='The orbit for '+p+' has completed '+(k===1?'its first lap.':k+' full laps.')+
+      ' Its weight is log '+p+'. No other prime has returned at this instant.';
+  }else{
+    $('eq').textContent=n===1?'log 1 = 0':'No return at '+n;
+    $('why').textContent=n===1?'All six hands start together. No time has passed, so no orbit has completed a lap.':
+      n+' has at least two different prime factors. Its logarithm is a sum of different prime lengths. No single prime completes an exact number of laps.';
+  }
+}
+for(let i=1;i<=16;i++){
+  const b=element('button','',i);
+  b.addEventListener('click',()=>choose(i));
+  $('buttons').append(b);
+}
+choose(8);
+let active='all';
+function list(){
+ const chosen=selectPapers(papers,active,$('find').value);
+ $('list').replaceChildren();
+ $('total').textContent=chosen.length?(chosen.length+(chosen.length===1?' paper · ':' papers · ')+
+  show(chosen.reduce((s,p)=>s+p[2],0))+' pages'):'No matches. Choose All 39 or try a different title.';
+ let group='',heading='';
+ for(const paper of papers){
+   const [id,title,n]=paper;
+   if(sections[id])group=sections[id];
+   if(!chosen.includes(paper))continue;
+   if(heading!==group){
+      $('list').append(element('h3','group',group));heading=group;
+   }
+   const row=element('div','entry','');
+   const link=element('a','title',title);
+   link.href=base+id+'/README.md';
+   const pdf=element('a','source','PDF ↗');
+   pdf.setAttribute('aria-label','Read paper '+id+' as a PDF');
+   pdf.href=base+id+'/paper.pdf';
+   row.append(element('b','',id),link,element('span','length',show(n)+' pp.'),pdf);
+   $('list').append(row);
+ }
+}
+for(const b of document.querySelectorAll('[data-set]'))b.addEventListener('click',()=>{
+  active=b.dataset.set;
+  $('find').value='';
+  for(const c of document.querySelectorAll('[data-set]'))c.setAttribute('aria-pressed',String(c===b));
+  list();
+});
+$('find').addEventListener('input',list);
+list();
+</script>
+</body>
+</html>
