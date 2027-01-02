@@ -50,7 +50,11 @@ Then I supplied the GLₙ proof. I compared all 649 local import lists against t
 
 ### Independent replay
 
-**The seven target statements matched the challenge and the exported solution passed the axiom check.** These are the first two steps of [Lean’s comparison procedure](https://github.com/leanprover/lean4/blob/v4.37.1/src/lake/Lake/CLI/Check.lean#L674-L689). The separate kernel replays are in progress. A local sandbox setup error initially prevented the checker programs from launching. I corrected the missing directories before running them.
+**All six checkers accepted the same solution export.** [Lean’s comparator](https://github.com/leanprover/lean4/blob/v4.37.1/src/lake/Lake/CLI/Check.lean#L674-L689) matched all seven statements and accepted the axiom list. The [complete result](zeta-waves-2027-01-01.json) records six successes in one sandboxed run. Here is how to read it.
+
+- The export files were already on disk. Dependency resolution, building and exporting are marked `skipped`. I checked the two hashes before and after replay. A complete comparison including all six kernel runs took 846 seconds on this machine.
+- Lean default, Lean paranoid, nanoda, con-leche, con-ron and lean4lean all returned success. The first two are different modes of Lean. Six runs do not represent six unrelated implementations.
+- **Why do the counts differ by three?** I counted 90,636 theorem records, 19,523 definitions, 1,646 inductive blocks, 54 opaque declarations, three axioms and four quotient primitives in the solution. That gives the 111,866 reported by con-leche and con-ron. [lean4lean removes three entries](https://github.com/digama0/lean4lean/blob/d51e8adaabaaed19d838adbece49757d2a770b3c/Main.lean#L109-L116) because introducing `Quot` also introduces `Quot.mk`, `Quot.lift` and `Quot.ind`. It reports 111,863.
 
 The [example’s verification script](https://github.com/that1jj/gln/blob/016f38cc0266718f01ec5fcf2233c5352bf42efa/examples/zeta-waves/verify.sh) specifies the targets, tool versions and kernel commands. I followed that list for the local build. The GLₙ source changes mean this checks a particular adaptation. I have no result for a clean run of the entire script on the author’s original tree.
 
@@ -59,7 +63,7 @@ The [example’s verification script](https://github.com/that1jj/gln/blob/016f38
 | Challenge | 417,439,189 | `a5ab1d5ea0a11e187764be2fc0daa2603281363978ef8317ef6b6165a80c3d42` |
 | Solution | 1,325,661,504 | `39639fad0cb93092371c9f9e2437d7648282d51ffe3b71fea34db7e74dc7d4a8` |
 
-I used Lean 4.34.1 to compile the solution and build [lean4export](https://github.com/leanprover/lean4export/tree/076e8e57707e813375e8f9da8bf989799ace9680) and [lean4lean](https://github.com/digama0/lean4lean/tree/d51e8adaabaaed19d838adbece49757d2a770b3c). The comparator and the other five checkers are from Lean 4.37.1. The checker programs run in isolation with no network access.
+I used Lean 4.34.1 to compile the solution and build [lean4export](https://github.com/leanprover/lean4export/tree/076e8e57707e813375e8f9da8bf989799ace9680) and [lean4lean](https://github.com/digama0/lean4lean/tree/d51e8adaabaaed19d838adbece49757d2a770b3c). The comparator and the other five checkers are from Lean 4.37.1. The checker programs ran in isolation with no network access. I fixed missing directories in the sandbox after an initial launch failure. I got passes in two groups after an interrupted run, then ran the full list together to produce the linked result.
 
 ### Reproducing the local layout
 

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Counting pairs of prime gaps · A closer cut</title>
+<meta name="description" content="Plot normalized prime gaps. See why a triangle whose corner fills up first gives a better conditional bound of one part in 880.">
+<style>
+:root{font:17px/1.55 system-ui,sans-serif;--ink:#182d31;--line:#c4d0c8;--sea:#00695d;--night:#112e34;--gold:#ffcc69;--mint:#93e5c8;--paper:#f7f5ef}
+*{box-sizing:border-box}body,figure,h1,h2,p,fieldset{margin:0}body{color:var(--ink);background:var(--paper)}
+nav,main,footer{width:min(1040px,92%);margin:auto}
+nav,footer,.row,.tabs{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 16px}
+nav,footer{font-size:.88rem;padding:17px 0}nav{border-bottom:1px solid var(--line)}
+a{color:var(--sea);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+header{margin:24px 0 20px}h1,h2,.result,.numbers{font-family:Georgia,serif;font-weight:normal;line-height:1.1}
+h1{font-size:clamp(2.25rem,5.2vw,3.45rem);letter-spacing:-.033em;margin:6px 0 12px}
+h2{font-size:clamp(1.7rem,3.7vw,2.3rem);letter-spacing:-.02em}
+p{max-width:72ch;margin:10px 0}.intro{font-size:1.12rem;line-height:1.5}
+.eyebrow{font:bold .78rem/1.4 system-ui,sans-serif;letter-spacing:.09em;text-transform:uppercase;color:var(--sea)}
+section{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(16px,4vw,48px);align-items:center;border-bottom:1px solid var(--line);padding:23px 0 32px}
+#pairs{padding-top:0}figure{background:var(--night);border-radius:14px;padding:14px 18px 18px;color:#fff}
+svg{max-width:100%;width:100%;height:auto;display:block;overflow:visible}
+svg text{font:15px system-ui,sans-serif;fill:#d6e6e0}
+figcaption,.hint{font-size:.88rem;line-height:1.45}figcaption{color:#d4e6e3;margin-top:9px}figcaption b{color:var(--gold)}
+button,input{font:inherit;cursor:pointer}button{background:transparent;color:var(--ink);border:1px solid #939f9a;border-radius:9px;padding:8px 12px;min-height:43px;font-weight:600;font-size:.91rem}
+button:hover{box-shadow:inset 0 0 0 1px currentColor}button[aria-pressed=true]{background:var(--sea);color:white;border-color:var(--sea)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #c05610;outline-offset:3px}
+input[type=range]{width:100%;accent-color:var(--sea);margin:0;height:38px}
+.numbers{font-size:clamp(1.9rem,3.8vw,2.6rem);color:var(--sea);font-variant-numeric:tabular-nums;margin:0 0 4px;display:block}
+.tabs{gap:6px;margin:14px 0}.tabs button{flex:1}
+label,.row{font-weight:600;font-size:.92rem}.row output{font-variant-numeric:tabular-nums}
+#detail,#bound,.formula{font-variant-numeric:tabular-nums}
+#detail{min-height:2.9em;font-size:.96rem;margin:2px 0 12px}.result{display:block;font-size:clamp(2rem,4.5vw,2.7rem);color:var(--gold);margin:3px 0 8px}
+#msg{color:#e0f2ee;font-size:.95rem;line-height:1.43;display:block}
+#conclusion{border-top:1px solid #537076;padding-top:13px}
+#cutoff{margin-top:10px}.hint{color:#435a59;margin-top:10px}
+details{margin:23px auto 15px;max-width:77ch;padding:15px 0}
+summary{font-size:1.08rem;font-weight:600;color:var(--sea);cursor:pointer}
+footer{border-top:1px solid var(--line);margin-top:20px}noscript{display:block;padding:15px 0}
+@media (max-width:765px){section{grid-template-columns:1fr;gap:16px}#pairs figure{grid-row:2}p{font-size:1rem}.intro{font-size:1.02rem}header{margin-top:18px}figure{padding:12px}#bound{min-height:0}button{padding:8px 10px}.row{gap:5px 10px}}
+@media (max-width:370px){:root{font-size:16px}figure{padding:10px}svg text{font-size:16px}button{padding:7px 8px}}
+</style>
+</head>
+<body>
+<nav><a href="../index.html#entry=prime-gap-pairs">← Research calendar</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/prime-gap-pairs-2027-01-01.md">Proof and numerical check ↗</a></nav>
+<main>
+<header>
+<div class="eyebrow">Number theory &nbsp; / &nbsp; January 1, 2027</div>
+<h1>A closer look at two prime gaps</h1>
+<p class="intro">Pick three primes in a row. Plot the two gaps as a point. How much of the triangle can these points keep coming back to?</p>
+</header>
+<noscript>The controls need JavaScript. The linked proof explains the conditional improvement from 1/881 to 1/880 without it.</noscript>
+<section id="pairs">
+<figure>
+<svg id="plot" viewBox="0 0 390 365" role="img" aria-label="Two normalized gaps plotted in a triangle"></svg>
+<figcaption id="caption"></figcaption>
+</figure>
+<div>
+<p class="eyebrow">1 &nbsp; Make a point</p>
+<output class="numbers" id="triple" for="start"></output>
+<p id="detail"></p>
+<div class="row"><label for="start">Choose a starting prime</label><output for="start" id="which"></output></div>
+<input id="start" type="range" min="0" max="149" value="0">
+<div class="row"><button id="back">← Previous</button><button id="swap">13, 17, 19</button><button id="next">Next →</button></div>
+<p>On average the gaps get larger as we go. Divide both by the natural log of the <strong>first</strong> prime, a scale for the typical gap there.</p>
+<p>Imagine a tiny box around a target. Zoom in as much as you like. Can a positive fraction of starting primes still hit it along arbitrarily late stretches from <i>X</i> to <i>2X</i>?</p>
+</div>
+</section>
+<section id="slice">
+<div>
+<p class="eyebrow">2 &nbsp; Weigh the corner</p>
+<h2 id="challenge">Can you beat one in 881?</h2>
+<p><a href="https://hexagonmath.org/2701.01268v1">Olivier’s preprint</a> proposes an estimate that gives more weight to targets near the origin. If it holds, how much of the region must recurring targets cover?</p>
+<p>There’s only so much room in the corner. Move the cut to limit how much weight can come from there. Watch the denominator fall and then rise.</p>
+<div class="tabs" role="group" aria-label="Number of consecutive gaps"><button data-d="2">2 gaps</button><button data-d="3">3 gaps</button><button data-d="4">4 gaps</button></div>
+<div class="row" id="cutoff"><label for="cut">Fraction of side</label><output for="cut" id="frac"></output></div>
+<input id="cut" type="range" min="0" max="1600" value="1000">
+<div class="row"><button id="none">No cut</button><button id="chosen">Try 1/30</button></div>
+<p class="hint" id="hint"></p>
+</div>
+<figure>
+<svg id="graph" viewBox="0 0 400 253" role="img" aria-label="Upper limit on the reciprocal of the guaranteed fraction as the cut moves"></svg>
+<figcaption id="conclusion">
+<span>Conditional share of the <span id="measure">area</span></span>
+<output id="bound" for="cut" class="result"></output>
+<span id="msg"></span>
+</figcaption>
+</figure>
+</section>
+<details>
+<summary>How does a cut give a number?</summary>
+<p>Scale the triangle to have side one. Let <i>A</i> be the fraction of the area filled by recurring targets. For <i>s</i> between zero and one, the part inside a corner of side <i>s</i> can cover at most <i>s</i>² of the whole triangle. It can also cover at most <i>A</i>.</p>
+<p>The paper’s weighted estimate says that three times the integral of that covered fraction, from 0 to 1, is at least 1/300. Use the corner estimate up to <i>r</i> and the total from then on. This gives</p>
+<p class="formula">1/300 ≤ <i>r</i>³ + 3(1 − <i>r</i>)<i>A</i>.</p>
+<p>Try <i>r</i> = 1/30. Solving gives <i>A</i> ≥ 89/78,300 &gt; 1/880. This is a bound on the space of targets. It tells you nothing about the fraction of primes hitting one particular box.</p>
+<p>The controls use the analogous volume formula for more gaps. The bounds and comparisons use exact integers. The plotted curve and displayed decimals use rounded values.</p>
+<p><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/prime-gap-pairs-2027-01-01.md">See the derivation and its assumptions</a> · <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/GapDensity.lean">Read the Lean proof</a></p>
+</details>
+<p class="hint">This page tests a consequence of a proposed estimate about prime gaps. The finite plot gives examples. Establishing the estimate requires the paper’s separate analytic argument.</p>
+</main>
+<footer><a href="../waves/">Try waves from zeta zeros →</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md">Night edition</a></footer>
+<script>
+'use strict';
+const settings = {
+  2: {K:300, a:1, b:30, paper:881, n:880},
+  3: {K:35990, a:69, b:3599, paper:143960, n:141890},
+  4: {K:6210820, a:1896, b:141155, paper:31054100, n:30720404}
+};
+
+function sample() {
+  const primes=[];
+  for(let n=11; primes.length<152; n+=2) {
+    let ok=true;
+    for(let j=3; j*j<=n; j+=2) if(n%j===0) {ok=false;break}
+    if(ok) primes.push(n);
+  }
+  return primes.slice(0,150).map((p,i)=>{
+    const q=primes[i+1], r=primes[i+2];
+    return {p,q,r,x:(q-p)/Math.log(p),y:(r-q)/Math.log(p)};
+  });
+}
+
+// The guaranteed fraction is (1/K-r^(d+1))/((d+1)*(1-r)).
+function share(d,tick) {
+  const {a,b,K,n,paper}=settings[d];
+  const x=BigInt(a*tick), y=BigInt(b*1000), k=BigInt(K), power=BigInt(d);
+  const top=y**(power+1n)-k*x**(power+1n);
+  const bot=(power+1n)*k*(y-x)*y**power;
+  if(top<=0n || bot<=0n) throw Error('Outside the positive range');
+  const exact=bot%top===0n;
+  const den=Number(bot/top)+(exact?0:1);
+  return {radius:Number(x)/Number(y),inverse:Number(bot)/Number(top),den,exact,
+          improved:top*BigInt(paper)>bot,goal:top*BigInt(n)>bot,top,bot};
+}
+
+// DOM
+const $=id=>document.getElementById(id), points=sample();
+const fmt=x=>x.toLocaleString('en-US');
+const line=(x,y,a,b,stroke,extra='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+a+'" y2="'+b+'" stroke="'+stroke+'" '+extra+'/>';
+const txt=(x,y,str,anchor='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'">'+str+'</text>';
+function pair(i) {
+  i=(i+points.length)%points.length;
+  const {p,q,r,x,y}=points[i];
+  $('start').value=i;
+  $('which').textContent=(i+1)+' of 150';
+  $('triple').textContent=[p,q,r].join('  ·  ');
+  $('detail').textContent='Gaps of '+(q-p)+' then '+(r-q)+'. Divide each by log '+p+' to get ('+x.toFixed(3)+', '+y.toFixed(3)+').';
+  $('caption').innerHTML='<b>Gold</b> marks the chosen pair. Each of the 150 dots starts at a different prime, beginning with 11. Every pair shown has a sum below 5.';
+  $('start').setAttribute('aria-valuetext','Starting prime '+p);
+  const fx=s=>53+59*s, fy=s=>313-59*s;
+  let s='<path d="M53 18V313H348Z" fill="#21454a" stroke="#73aba7" stroke-width="1.2"/>';
+  for(let j=0;j<=5;j++) {
+    if(j>0&&j<5) s+=line(fx(j),313,fx(j),fy(5-j),'#33595b')+line(53,fy(j),fx(5-j),fy(j),'#33595b');
+    s+=txt(fx(j),334,j)+txt(41,fy(j)+5,j,'end');
+  }
+  s+='<text transform="translate(17,166) rotate(-90)" text-anchor="middle">Second gap / log p</text>'+txt(202,358,'First gap / log p');
+  s+=txt(291,64,'x + y ≤ 5');
+  for(const p of points) s+='<circle cx="'+fx(p.x)+'" cy="'+fy(p.y)+'" r="3.3" fill="#96e5ce" opacity=".65"/>';
+  s+=line(fx(x),313,fx(x),fy(y),'#ffcc69','stroke-dasharray="4 3"')+line(53,fy(y),fx(x),fy(y),'#ffcc69','stroke-dasharray="4 3"');
+  s+='<circle cx="'+fx(x)+'" cy="'+fy(y)+'" r="7" fill="#ffcc69" stroke="#102a31" stroke-width="2"/>';
+  $('plot').innerHTML=s;
+  $('plot').setAttribute('aria-label',$('detail').textContent+' The other dots show the full sample.');
+}
+let dimension=2;
+const xs=x=>84+296*x/1600;
+let axis='', ys;
+function axes(d) {
+  const {n}=settings[d];
+  const data=Array.from({length:161},(_,i)=>share(d,10*i).inverse);
+  const lo=n, hi=Math.max(...data);
+  ys=v=>205-(v-lo)*166/(hi-lo);
+  const label=n=>n<1e6?fmt(n):(n/1e6).toFixed(3)+'M';
+  axis=txt(19,18,'Denominator   ·   lower is better','start');
+  const references=[share(d,0).den,n];
+  references.forEach(v=>{
+    axis+=line(84,ys(v),380,ys(v),'#547879','stroke-dasharray="4 4"');
+    axis+=txt(76,ys(v)+5,label(v),'end');
+  });
+  axis+='<path d="'+data.map((v,i)=>(i?'L':'M')+xs(10*i).toFixed(1)+','+ys(v).toFixed(2)).join(' ')+'" fill="none" stroke="#96e5ce" stroke-width="3.2"/>';
+  axis+=txt(84,239,'No cut','start')+txt(380,239,'Larger corner →','end');
+}
+function slice(i) {
+  const d=dimension, {a,b,n,K,paper}=settings[d], s=share(d,i);
+  $('cut').value=i;
+  const percent=(s.radius*100).toFixed(4)+'%';
+  $('frac').textContent=i===1000?a+'/'+b+' ≈ '+percent:percent;
+  $('cut').setAttribute('aria-valuetext',$('frac').textContent);
+  $('chosen').textContent='Try '+a+'/'+b;
+  $('measure').textContent=d===2?'area':'volume';
+  $('bound').textContent=(s.exact?'≥ ':'> ')+'1 / '+fmt(s.den);
+  $('msg').textContent='Before rounding, the denominator is about '+s.inverse.toLocaleString('en-US',{minimumFractionDigits:3,maximumFractionDigits:3})+'. '+
+    (s.goal?'This cut reaches the improved bound.':s.improved?'That beats the paper’s fraction. See if you can lower the denominator again.':'Try moving closer to the low point.');
+  $('hint').textContent='For '+d+' gaps the paper’s weighted premise is at least 1/'+fmt(K)+'. Its published '+(d===2?'area':'volume')+' bound is '+(d===2?'above ':'at least ')+'1/'+fmt(paper)+'. Aim for more than 1/'+fmt(n)+'.';
+  const x=xs(i), y=ys(s.inverse);
+  $('graph').innerHTML=axis+line(x,y,x,218,'#ffcc69','stroke-dasharray="4 3"')+
+    '<circle cx="'+x+'" cy="'+y+'" r="6.5" fill="#ffcc69" stroke="#112e34" stroke-width="2"/>';
+  $('graph').setAttribute('aria-label','Guaranteed fraction '+$('bound').textContent+'. '+$('msg').textContent);
+}
+function setDimension(d) {
+  dimension=d;
+  $('challenge').textContent='Can you beat one in '+fmt(settings[d].paper)+'?';
+  document.querySelectorAll('[data-d]').forEach(btn=>btn.setAttribute('aria-pressed',Number(btn.dataset.d)===d));
+  axes(d);
+  slice(1000);
+}
+$('start').oninput=e=>pair(+e.target.value);
+$('back').onclick=()=>pair(+$('start').value-1);
+$('next').onclick=()=>pair(+$('start').value+1);
+$('swap').onclick=()=>pair(1);
+$('cut').oninput=e=>slice(+e.target.value);
+$('none').onclick=()=>slice(0);
+$('chosen').onclick=()=>slice(1000);
+document.querySelectorAll('[data-d]').forEach(btn=>btn.onclick=()=>setDimension(+btn.dataset.d));
+pair(0);
+setDimension(2);
+</script>
+</body>
+</html>

@@ -24,14 +24,14 @@ class JanuaryNight(unittest.TestCase):
         events = {k: e for k, i in items.items() for e in i['events'] if e['report'] == number}
         self.assertEqual({e['calendarDate'] for e in events.values()}, {'2027-01-01'})
         self.assertEqual(Counter(e['role'] for e in events.values()),
-                         dict(recommendations=4, readings=15, updates=6, references=2))
+                         dict(recommendations=5, readings=15, updates=6, references=2))
         self.assertIn('13,063,973', events['flt-speedrun']['note'])
         self.assertEqual(items['zeta-waves']['published'], '2027-01-02')
         self.assertEqual(items['BvCTX8GfvL0']['creator'], 'Dirac')
         route = archive['reports'][number]['route']
-        self.assertEqual([items[k]['duration'] for k in route], [170, 166, 1022, 60])
+        self.assertEqual([items[k]['duration'] for k in route], [170, 166, 1022, 60, 464])
         self.assertTrue(all(events[k]['role'] == 'recommendations' for k in route))
-        for folder in ['waves', 'modes']:
+        for folder in ['waves', 'modes', 'gaps']:
             self.assertIn(folder + '/index.html', (ROOT / 'calendar/app.js').read_text())
             self.assertTrue((ROOT / 'calendar' / folder / 'index.html').is_file())
 
@@ -42,6 +42,33 @@ class JanuaryNight(unittest.TestCase):
         self.assertEqual(previous-new, 708508)
         self.assertEqual(round(100*(1-new/previous), 3), 5.144)
         self.assertEqual(previous-new-(139131809-138473462), 50161)
+
+        # The organizer's own target is stricter than the contest rule.
+        record, attempt = 35095400, 33333751
+        self.assertEqual(record*95//100-attempt, 6879)
+        self.assertEqual(record*995//1000-attempt, 1586172)
+        self.assertEqual(33335796-attempt, 2045)
+
+    def test_wave_replay(self):
+        result = json.loads((ROOT / 'reports/zeta-waves-2027-01-01.json').read_bytes())
+        self.assertTrue(result['sandboxed'])
+        self.assertEqual(result['judgement'], 'accepted')
+        log = result['report']
+        for step in ('compare_statements', 'check_axioms'):
+            self.assertEqual(log[step]['judgement'], 'success')
+        self.assertEqual(set(log['config']['permitted_axioms']),
+                         {'Quot.sound', 'propext', 'Classical.choice'})
+        names = log['config']['theorem_names']
+        self.assertEqual(names[0], 'GaussianFoundations.Main.riemann')
+        self.assertEqual(len(set(names)), 7)
+        checks = log['kernel_reports']
+        self.assertEqual(set(checks), {'Lean default', 'Lean paranoid', 'con-leche',
+                                      'con-ron', 'lean4lean', 'nanoda'})
+        self.assertTrue(all(c['judgement'] == 'success' for c in checks.values()))
+        count = 90636 + 19523 + 1646 + 54 + 3 + 4
+        for k in ('con-leche', 'con-ron', 'lean4lean'):
+            expected = count - 3 if k == 'lean4lean' else count
+            self.assertIn(f'{expected} declarations', checks[k]['output']['proc']['stdout'])
 
     def test_waves(self):
         zeros = waves.read_data()

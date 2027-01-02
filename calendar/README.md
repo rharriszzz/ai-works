@@ -14,9 +14,9 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 ## Coverage through January 1, 2027
 
-**[January 1 night · A shorter Fermat proof, a wave that skips six and twenty peaks](../reports/night-2027-01-01.md)** · [See what happens at 8](https://rharriszzz.github.io/ai-works/waves/) · [Find the five distant peaks](https://rharriszzz.github.io/ai-works/modes/) · [Grudge](https://www.youtube.com/watch?v=-XdAJqlO8vI)
+**[January 1 night · A shorter Fermat proof, a wave that skips six and twenty peaks](../reports/night-2027-01-01.md)** · [See what happens at 8](https://rharriszzz.github.io/ai-works/waves/) · [Find the five distant peaks](https://rharriszzz.github.io/ai-works/modes/) · [Plot the prime gaps](https://rharriszzz.github.io/ai-works/gaps/) · [Grudge](https://www.youtube.com/watch?v=-XdAJqlO8vI)
 
-[Compute the waves](../tools/zeta_waves.py) · [Check twenty peaks](../tools/gaussian_modes.py) · [Read the uniformity proof](../tools/VuUniform.lean)
+[Compute the waves](../tools/zeta_waves.py) · [Check twenty peaks](../tools/gaussian_modes.py) · [Read the uniformity proof](../tools/VuUniform.lean) · [Why 880 works](../reports/prime-gap-pairs-2027-01-01.md)
 
 **[January 1 afternoon · Eleven statements, 88 checks and a game that can last forever](../reports/afternoon-2027-01-01.md)** · [Inspect the proof logs](https://rharriszzz.github.io/ai-works/checks/) · [Block the fourth triangle](https://rharriszzz.github.io/ai-works/book/) · [Find a color for 14](https://rharriszzz.github.io/ai-works/schur/)
 
@@ -160,7 +160,7 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 [Monthly counts, links and gaps](../reports/history/README.md) · [Browse August](https://rharriszzz.github.io/ai-works/#month=2026-08)
 
-The 1,084 entries include 983 from the documented history, of which 271 are explicit selections. Two diamond entries also appear among the 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
+The 1,085 entries include 984 from the documented history, of which 272 are explicit selections. Two diamond entries also appear among the 103 retrospective selections from [December 15](../reports/history/retrospective-2026-12-15.md), [December 28](../reports/physics-electronics-2026-12-28.md) and the [diamond note](../reports/diamond-2026-12-28.md). The calendar uses the day of the report or conversation. Retrospective finds appear on their source dates when those fall between the calendar start and the report day. **Reports** also lists leads with no exact recommendation day. They appear separately in search results.
 
 The calendar keeps New York dates for replies and reports, UTC dates for video uploads, premiere dates for plays and edition dates for poems. Research items retain the source date identified in the report, including submission or version dates where stated. A report can document an earlier claim that a later report corrected. Expand the entry to follow its history. See the [December 15 checkpoint](../reports/chatgpt-to-codex-2026-12-15.md) for the corrected Beal status.
 

@@ -19335,5 +19335,91 @@
       }
     ],
     "feedback_key": "caDSzRgSDPo"
+  },
+  {
+    "youtube_id": "HcVmpxyLFwY",
+    "url": "https://www.youtube.com/watch?v=HcVmpxyLFwY",
+    "title": "OpenAI Claims Euler's Constant Is Transcendental, and Not Even a Period",
+    "short_title": "Why π is a period and γ might lie beyond them",
+    "creator": "Dirac",
+    "channel_url": "https://www.youtube.com/channel/UCVZMZqc2FWXeljhdE647qyA",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 464,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 3978,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "themes": [
+      "OpenAI",
+      "arithmetic tensor curve",
+      "Euler constant",
+      "periods",
+      "transcendence",
+      "zeta",
+      "Corollary 131.2"
+    ],
+    "tier": "lead",
+    "format": "mathematics explainer",
+    "musical_genre": null,
+    "ai_participation": "Dirac explains a claim from OpenAI’s paper XXIX. The subject alone does not establish AI involvement in making the video.",
+    "synopsis": "Every finite difference between a harmonic sum and the log of its index is a period. Must the limit be one too? Compare a different infinite sum that fits into a single cube.",
+    "why_watch": "Start with π as the area of a disc. It is transcendental and still a period. That shows what is at stake in the stronger claim about γ.",
+    "warning": null,
+    "analyzed": [
+      "Read the description and inspected selected storyboard images sampled at five-second intervals. Times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual lead only. No listening or continuous viewing. The mathematical claims are attributed to the preprint.",
+    "sources": [
+      "https://www.youtube.com/watch?v=HcVmpxyLFwY",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf",
+      "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#one-more-from-dirac",
+      "https://arxiv.org/abs/1303.1856",
+      "https://arxiv.org/abs/0805.0349"
+    ],
+    "moments": [
+      {
+        "seconds": 0,
+        "label": "Harmonic steps against the curve"
+      },
+      {
+        "seconds": 70,
+        "label": "π as an area"
+      },
+      {
+        "seconds": 120,
+        "label": "The trap in taking a limit"
+      },
+      {
+        "seconds": 135,
+        "label": "One integral over a cube"
+      },
+      {
+        "seconds": 246,
+        "label": "Three progressively stronger claims"
+      },
+      {
+        "seconds": 330,
+        "label": "The point with coordinates γ and log(2π)"
+      },
+      {
+        "seconds": 430,
+        "label": "Theorem 144.1"
+      },
+      {
+        "seconds": 450,
+        "label": "The qualification at the end"
+      }
+    ],
+    "feedback_key": "HcVmpxyLFwY"
   }
 ]

@@ -45,7 +45,7 @@ For a way in, [try the coefficients of Ramanujan’s Δ](https://rharriszzz.gith
 
 ## Small enough but out of time
 
-At **12:58 p.m.** [the judge marked Fermat submission 116 invalid](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/116#issuecomment-8287338901) for its current commit. The [record](https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0034) is 35,095,400 bytes from the axioms. Five percent off leaves 33,340,630. Entry 116 measured 33,335,796, so **4,834 bytes** were left to spare.
+At **12:58 p.m.** [the judge marked Fermat submission 116 invalid](https://github.com/AndrewVSutherland2/FLTspeedrun/pull/116#issuecomment-8287338901) for its current commit. The [record](https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0034) is 35,095,400 bytes from the axioms. [Sutherland’s 5% commitment](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/333b89e6c0503c0d084d0e0b09295d7d2e425558/RULES.md#L654-L671) leaves 33,340,630. The judge requires 0.5%. Entry 116 measured 33,335,796, so **4,834 bytes** were left to spare.
 
 | Judge stage | Elapsed | Reported memory | Result |
 |---|---:|---:|---|

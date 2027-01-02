@@ -1,0 +1,63 @@
+{"version": "0.1.0",
+ "sandboxed": true,
+ "report":
+ {"resolve_dependencies":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "kernel_reports":
+  {"nanoda":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "lean4lean":
+   {"output":
+    {"proc":
+     {"stdout":
+      "[anonymous]:defnDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupEquiv: lean4lean took 1732\n[anonymous]:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.valueGroupOrderIso._proof_11: lean4lean took 1840\n[anonymous]:thmDecl IsDedekindDomain.HeightOneSpectrum.adicCompletion.embedding_valueGroupOrderIso: lean4lean took 1676\n[anonymous]:thmDecl GaussianFoundations.Theta.Test.exists_near: lean4lean took 1411\n[anonymous]:thmDecl GaussianFoundations.Cube.InfiniteSiteLimit.exists_initialGateStructure: lean4lean took 6323\nchecked 111863 declarations\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-ron":
+   {"output":
+    {"proc":
+     {"stdout": "con-ron: accepted 111866 declarations (--verified)\n",
+      "stderr": ""}},
+    "judgement": "success"},
+   "con-leche":
+   {"output":
+    {"proc":
+     {"stdout": "con-leche: accepted 111866 declarations (--verified)\n",
+      "stderr":
+      "con-leche: stats: phases: parse 8.9s (index 0.0s), check 8.2s\ncon-leche: stats: check pool: 8.221s wall, 28 workers, 111866 records, busy 228.074s (99.0%); tail 0.077s after the last start, 28 busy then, 0.427s worker-time in it (19.7%)\ncon-leche: stats: peak RSS 1.64 GiB\n"}},
+    "judgement": "success"},
+   "Lean paranoid":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"},
+   "Lean default":
+   {"output": {"proc": {"stdout": "", "stderr": ""}}, "judgement": "success"}},
+  "export_solution":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "export_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "config":
+  {"theorem_names":
+   ["GaussianFoundations.Main.riemann",
+    "ZetaWaves.wave_limit_prime_power",
+    "ZetaWaves.wave_limit_other",
+    "ZetaWaves.wave_peak_shape",
+    "ZetaWaves.wave_no_peak",
+    "ZetaWaves.wave_ripple_height",
+    "ZetaWaves.wave_ripples"],
+   "solution_module": "ZetaWaves",
+   "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"],
+   "external_kernels":
+   {"nanoda": ["/opt/lean/bin/nanoda_bin"],
+    "lean4lean": ["/opt/l4l/lean4lean", "--import"],
+    "con-ron": ["/opt/lean/bin/con-ron"],
+    "con-leche": ["/opt/lean/bin/con-leche"],
+    "Lean paranoid":
+    ["/opt/lean/bin/leanchecker-paranoid", "--silent", "--from-export"]},
+   "definition_names": null,
+   "challenge_module": "ZetaWaves.Challenge"},
+  "compare_statements":
+  {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "check_axioms": {"output": {"str": {"string": ""}}, "judgement": "success"},
+  "build_solution": {"output": {"str": {"string": ""}}, "judgement": "skipped"},
+  "build_challenge":
+  {"output": {"str": {"string": ""}}, "judgement": "skipped"}},
+ "judgement": "accepted"}
