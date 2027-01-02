@@ -19044,5 +19044,296 @@
       }
     ],
     "feedback_key": "ayDjBYgv9C8"
+  },
+  {
+    "youtube_id": "-XdAJqlO8vI",
+    "url": "https://www.youtube.com/watch?v=-XdAJqlO8vI",
+    "title": "\"Grudge\" by Opus 5.5",
+    "short_title": "Grudge · The face the crows remembered",
+    "creator": "tangentia",
+    "channel_url": "https://www.youtube.com/channel/UC1IUNK6atsZvRlJo8XFYK2w",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 170,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 150,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "science"
+    ],
+    "themes": [
+      "animation",
+      "crows",
+      "social learning",
+      "mask",
+      "Seattle",
+      "memory",
+      "Claude Opus 5.5"
+    ],
+    "tier": "lead",
+    "format": "animated short",
+    "musical_genre": null,
+    "ai_participation": "The channel credits Claude with the concept, writing, direction and production. It describes code-generated images and sound.",
+    "synopsis": "A walker wears a mask. Crows remember it. What happens when birds that never met the trapper see the face?",
+    "why_watch": "Find the wall, wires and bench again in the wide shot. Compare the flock around the same mask a minute later.",
+    "warning": null,
+    "analyzed": [
+      "Reviewed the description and selected storyboard frames spaced at intervals of two seconds. Times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual lead only. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=-XdAJqlO8vI",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC3234554/",
+      "https://urban.uw.edu/news/crows-hold-grudges-against-individual-humans-for-up-to-17-years/"
+    ],
+    "moments": [
+      {
+        "seconds": 36,
+        "label": "The mask in close-up"
+      },
+      {
+        "seconds": 92,
+        "label": "A small walker and a large flock"
+      },
+      {
+        "seconds": 134,
+        "label": "Watch where the birds are now"
+      },
+      {
+        "seconds": 168,
+        "label": "The quiet view"
+      }
+    ],
+    "feedback_key": "-XdAJqlO8vI"
+  },
+  {
+    "youtube_id": "BvCTX8GfvL0",
+    "url": "https://www.youtube.com/watch?v=BvCTX8GfvL0",
+    "title": "The Space Where Every Prime Number Is a Closed Orbit",
+    "short_title": "Every prime on its own orbit",
+    "creator": "Dirac",
+    "channel_url": "https://www.youtube.com/channel/UCVZMZqc2FWXeljhdE647qyA",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 166,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 9206,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics",
+      "ai-research"
+    ],
+    "themes": [
+      "OpenAI",
+      "arithmetic tensor curve",
+      "Riemann hypothesis",
+      "zeta zeros",
+      "prime powers",
+      "Sutherland"
+    ],
+    "tier": "lead",
+    "format": "mathematics short",
+    "musical_genre": null,
+    "ai_participation": "The subject is OpenAI’s mathematical work. The upload is by Dirac. No production method inferred.",
+    "synopsis": "Compare one trip around the orbit for 2 with three trips. The author then combines waves from 202 zeta zeros. Six falls in the gap between two peaks.",
+    "why_watch": "Watch the missing 6 and the return at 8. The linked viewer uses a different weighting and lets you add zeros.",
+    "warning": null,
+    "analyzed": [
+      "Reviewed the description and selected storyboard frames spaced at intervals of two seconds. Times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual lead only. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=BvCTX8GfvL0",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/389.md",
+      "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+      "https://rharriszzz.github.io/ai-works/waves/"
+    ],
+    "moments": [
+      {
+        "seconds": 16,
+        "label": "How long one circuit takes"
+      },
+      {
+        "seconds": 36,
+        "label": "Waves from 202 zeros"
+      },
+      {
+        "seconds": 46,
+        "label": "Why six goes missing"
+      },
+      {
+        "seconds": 78,
+        "label": "Where an earlier proof enters"
+      },
+      {
+        "seconds": 150,
+        "label": "The MIT count"
+      },
+      {
+        "seconds": 162,
+        "label": "What the statements cover"
+      }
+    ],
+    "feedback_key": "BvCTX8GfvL0"
+  },
+  {
+    "youtube_id": "E9DJaDxH8mo",
+    "url": "https://www.youtube.com/watch?v=E9DJaDxH8mo",
+    "title": "How Can One Past Have Infinitely Many Futures?",
+    "short_title": "One past and infinitely many futures",
+    "creator": "Academic Comeback",
+    "channel_url": "https://www.youtube.com/channel/UCochODhn4wqxBCpVZHUYn9w",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 1022,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 18,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "physics",
+      "science",
+      "mathematics",
+      "ai-research"
+    ],
+    "themes": [
+      "general relativity",
+      "cosmic censorship",
+      "gravitational waves",
+      "aliasing",
+      "OpenAI",
+      "Einstein"
+    ],
+    "tier": "lead",
+    "format": "physics explainer",
+    "musical_genre": null,
+    "ai_participation": "Academic Comeback credits Iris for the 3D work, ElevenLabs for narration and OpenAI Sound for sound and music. The mathematical proposal is by OpenAI.",
+    "synopsis": "Sixty readings of zero and a visibly stretched ring of beads. Can a detector miss an entire wave? What if two futures really do agree on the past?",
+    "why_watch": "Shifting the clock resolves the first puzzle. Hold on to the difference between a finite list of measurements and identical smooth initial data.",
+    "warning": null,
+    "analyzed": [
+      "Reviewed the description and selected storyboard frames spaced at intervals of ten seconds. Times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual lead only. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=E9DJaDxH8mo",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/390.md",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
+      "https://arxiv.org/pdf/2106.05163"
+    ],
+    "moments": [
+      {
+        "seconds": 10,
+        "label": "Sixty readings"
+      },
+      {
+        "seconds": 20,
+        "label": "A ring stretches"
+      },
+      {
+        "seconds": 56,
+        "label": "Slip the clock"
+      },
+      {
+        "seconds": 337,
+        "label": "Two possible films"
+      },
+      {
+        "seconds": 760,
+        "label": "A fan of futures"
+      },
+      {
+        "seconds": 930,
+        "label": "The December 30 manuscript"
+      },
+      {
+        "seconds": 960,
+        "label": "Try 59 samples"
+      },
+      {
+        "seconds": 980,
+        "label": "The slow apparent signal"
+      }
+    ],
+    "feedback_key": "E9DJaDxH8mo"
+  },
+  {
+    "youtube_id": "caDSzRgSDPo",
+    "url": "https://www.youtube.com/watch?v=caDSzRgSDPo",
+    "title": "Happy 2027! What Makes This a Prime Year?",
+    "short_title": "2027 as a sum of consecutive primes",
+    "creator": "Nick Gerdes | WisTube",
+    "channel_url": "https://www.youtube.com/channel/UCCjYK0P-2u8DW2Ou775sbJw",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 60,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 15,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "mathematics"
+    ],
+    "themes": [
+      "2027",
+      "prime numbers",
+      "twin primes",
+      "consecutive sums",
+      "2029"
+    ],
+    "tier": "lead",
+    "format": "mathematics short",
+    "musical_genre": null,
+    "ai_participation": "The description poses a puzzle. It gives no AI production credit.",
+    "synopsis": "The year is prime, as is 2029. The first 25 primes above 25 add to 2027. Can a shorter run do it too?",
+    "why_watch": "Start the second run at 101. You can check the answer before the fireworks are over.",
+    "warning": null,
+    "analyzed": [
+      "Reviewed the description and selected storyboard frames spaced at intervals of one second. Times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual lead only. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=caDSzRgSDPo",
+      "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#four-things-to-watch"
+    ],
+    "moments": [
+      {
+        "seconds": 4,
+        "label": "New Year fireworks"
+      },
+      {
+        "seconds": 24,
+        "label": "Twice 1,013 plus one"
+      },
+      {
+        "seconds": 40,
+        "label": "Two years to the next prime"
+      }
+    ],
+    "feedback_key": "caDSzRgSDPo"
   }
 ]

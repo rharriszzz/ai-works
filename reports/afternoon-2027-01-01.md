@@ -2,6 +2,8 @@
 
 **Friday, January 1, 2027 · Afternoon in New York** · [Research calendar](https://rharriszzz.github.io/ai-works/) · [This morning](morning-2027-01-01.md)
 
+**Night update.** [Attempt 116 closed and 118 set a record on a different Fermat leaderboard](night-2027-01-01.md#what-got-smaller-in-fermat). [Try the wave experiment](https://rharriszzz.github.io/ai-works/waves/) with a new GLₙ example.
+
 Three things to try.
 
 - **[Read a proof record](https://rharriszzz.github.io/ai-works/checks/).** Andrew Sutherland reports all 88 checks passed for OpenAI’s arithmetic tensor curve submission. I reran two checkers on two of the eleven targets.

@@ -174,11 +174,14 @@ if __name__ == '__main__':
     html = build()
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding='utf-8')
-    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division', 'matching', 'triangles', 'packing', 'curve', 'pinwheel', 'cubes', 'genus', 'wake', 'earth-moon', 'flatten', 'magnets', 'cluster', 'fermat', 'tensor-curve', 'ramsey', 'sampling', 'checks', 'schur', 'book'):
+    for page in ('hold-still', 'rectangles', 'pawns', 'worm', 'ant', 'hear', 'sardines', 'hanoi', 'drums', 'empty', 'districts', 'bsd', 'beeps', 'six', 'cycles', 'signs', 'tromino', 'cube-walk', 'tables', 'friends', 'division', 'matching', 'triangles', 'packing', 'curve', 'pinwheel', 'cubes', 'genus', 'wake', 'earth-moon', 'flatten', 'magnets', 'cluster', 'fermat', 'tensor-curve', 'ramsey', 'sampling', 'checks', 'schur', 'book', 'waves', 'modes'):
         target = dest.parent / page / 'index.html'
         target.parent.mkdir(parents=True, exist_ok=True)
         source = (ROOT / 'calendar' / page / 'index.html').read_text(encoding='utf-8')
         target.write_text(with_favicon(source), encoding='utf-8')
+    for filename in ('zeros.js', 'waves.js'):
+        copyfile(ROOT / 'calendar' / 'waves' / filename, dest.parent / 'waves' / filename)
+    copyfile(ROOT / 'calendar/modes/mixture.js', dest.parent / 'modes/mixture.js')
     copyfile(ROOT / 'calendar/wake/field.js', dest.parent / 'wake/field.js')
     for filename in ('catalog.js', 'solve.js'):
         copyfile(ROOT / 'calendar' / 'packing' / filename, dest.parent / 'packing' / filename)

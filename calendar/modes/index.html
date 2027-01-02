@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Five Gaussians, twenty peaks · A counterexample you can explore</title>
+<style>
+:root{font:17px/1.55 system-ui,sans-serif;--ink:#202039;--paper:#fbf9f1;--muted:#575569;--line:#d4d2ca;--plum:#8e2c50;--dark:#191939;--gold:#faca74;color:var(--ink);background:var(--paper)}
+*{box-sizing:border-box}body,h1,h2,p,figure{margin:0}nav,footer,main{width:min(1060px,92%);margin:auto}
+nav,footer,.controls,.pager,.key{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}
+nav,footer{padding:16px 0;font-size:.88rem;justify-content:space-between}
+nav{border-bottom:1px solid var(--line)}footer{border-top:1px solid var(--line)}
+a{color:var(--plum);text-underline-offset:3px}
+header{margin:23px 0}.tag{font-size:.74rem;color:var(--plum);font-weight:740;letter-spacing:.12em;text-transform:uppercase}
+h1,h2{font:normal 2rem/1.1 Georgia,serif;letter-spacing:-.026em;margin:0 0 12px;text-wrap:balance}
+h1{font-size:clamp(2.4rem,5.7vw,4.2rem);margin:6px 0 12px}
+.lead{font-size:1.12rem;max-width:77ch}
+#explore{display:grid;grid-template-columns:1.18fr 1fr;align-items:start;gap:clamp(20px,4vw,55px)}
+figure{background:var(--dark);color:white;padding:14px 16px;border-radius:12px}
+.controls,.pager{justify-content:space-between;gap:8px}
+button{font:600 .9rem/1.2 system-ui,sans-serif;background:none;border:1px solid #b7b4be;color:inherit;border-radius:6px;padding:10px 13px;cursor:pointer;min-height:42px}
+button:focus-visible,a:focus-visible{outline:3px solid #2c99b8;outline-offset:2px}
+button:hover{box-shadow:inset 0 0 0 1px currentColor}
+.controls button{flex:1;border-color:#85839c}
+button[aria-pressed=true]{background:var(--gold);color:var(--dark);border-color:var(--gold)}
+canvas{display:block;width:100%;aspect-ratio:1;cursor:crosshair;margin:10px 0;border-radius:6px;touch-action:pan-y}
+figcaption{font-size:.86rem;color:#e0dfe9;min-height:3.1em;line-height:1.44}
+.side{padding:8px 0}.pager{margin:20px 0 16px}.pager span{font-weight:670;font-variant-numeric:tabular-nums}
+#coords,.quiet{font-size:.91rem;color:var(--muted)}#coords{font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+#slice{width:100%;display:block;margin:8px 0 2px}
+.prose{display:grid;grid-template-columns:1fr 1fr;gap:32px;padding:28px 0;border-top:1px solid var(--line);margin-top:32px}
+p+p{margin-top:12px}.key{margin:16px 0 10px;border-top:1px solid var(--line);padding-top:16px;font-weight:650}
+.note{font-size:.93rem;padding:15px 18px;background:#f2ede4;border-left:3px solid var(--plum);margin:0 0 30px}
+@media(max-width:800px){:root{font-size:16px}#explore,.prose{display:block}.side{padding-top:20px}.prose section+section{margin-top:24px}
+main{max-width:610px}figure{padding:12px}button{padding:9px 8px}.pager{margin-top:14px}header{margin:17px 0}.lead{font-size:1rem}}
+</style>
+</head>
+<body>
+<nav><a href="../">← Research calendar</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/gaussian-modes-2027-01-01.md">How to check all 20 ↗</a></nav>
+<main>
+<header>
+<div class="tag">Statistics &nbsp; / &nbsp; January 1, 2027</div>
+<h1>Five Gaussians, twenty peaks</h1>
+<p class="lead">Stretch five bell curves into long, thin ridges. Add them with equal weights. A conjecture predicted at most fifteen peaks in the plane. You can find fifteen just in the middle. Where are the other five?</p>
+</header>
+<div id="explore">
+<figure>
+<div class="controls" role="group" aria-label="Scale of the map">
+<button id="close" aria-pressed="true">Center · 15</button>
+<button id="far" aria-pressed="false">Zoom out · +5</button>
+</div>
+<canvas id="field" width="840" height="840" role="img" aria-label="A heat map of the density with fifteen central peaks marked">The center has ten peaks on a narrow ring and five at the tips of a star. Zoom out for five more near the component means.</canvas>
+<figcaption id="caption"></figcaption>
+</figure>
+<div class="side">
+<div class="tag">Explore the peaks</div>
+<div class="pager">
+<button id="prev" aria-label="Previous peak">← Previous</button><span id="counter"></span><button id="next" aria-label="Next peak">Next →</button>
+</div>
+<div aria-live="polite" aria-atomic="true"><h2 id="group"></h2><p id="explain"></p><p id="coords"></p></div>
+<div class="key">A slice through this peak</div>
+<svg viewBox="0 0 420 156" id="slice" role="img" aria-label="Density along an axis through the marked point"></svg>
+<p class="quiet" id="cut"></p>
+</div>
+</div>
+<div class="prose">
+<section><h2>Where the count comes from</h2>
+<p>Each component has standard deviation 1 across its ridge and 1,000 along it. Its mean is about 1,000 units from the origin. From up close, the ridges look like intersecting strips. Switch between the views to see the difference in scale.</p>
+<p>Five tips and ten small humps near the middle give fifteen. Each remote mean has another peak very close by. That gives <strong>at least twenty</strong>. There could be others.</p></section>
+<section><h2>How do we know?</h2>
+<p>A bright patch can hide several peaks. A plotted line can miss a direction in which the surface rises. The <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/gaussian_modes.py">numerical check</a> uses rational bounds on slopes and curvature in two dimensions. It finds twenty disjoint discs, each with a strict maximum inside.</p>
+<p><a href="https://hexagonmath.org/pdf/2701.01232v1#page=11">David Tarkenton’s pentagram</a> supplies the exact directions and offset. This example fixes the stretch at 1,000 and checks the resulting mixture directly. <a href="https://hexagonmath.org/2701.01250v1">The companion paper</a> treats every dimension from two up.</p></section>
+</div>
+<p class="note">A marker is the center of a certified disc. On these scales its peak is indistinguishable from the center. The map uses the actual sum in the close-up and a diagram of the five ridge axes in the wide view. Each slice uses the same full mixture. The density is multiplied by the common factor 10,000π.</p>
+</main>
+<footer><a href="../waves/">Another source of peaks · zeta zeros</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md">January 1 night edition</a></footer>
+<script src="mixture.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const {centers,normals,offset,stretch}=mixture;
+const canvas=$('field'),ctx=canvas.getContext('2d'),W=canvas.width;
+let i=0, saved=0, far=15, raster;
+const range=()=>i<15?6.5:1100;
+const u=x=>W*(.5+x/(2*range()));
+function density(x,y){
+  let z=0;
+  for(const [a,b] of normals){
+    const r=x*a+y*b-offset, t=(-x*b+y*a)/stretch-1;
+    z+=Math.exp(-.5*(r*r+t*t));
+  }
+  return z;
+}
+function field(){
+  if(raster) return ctx.putImageData(raster,0,0);
+  const ramp=[[26,25,57],[56,42,92],[120,54,112],[186,72,99],[235,128,85],[255,207,116],[255,243,190]];
+  raster=ctx.createImageData(W,W);
+  for(let j=0,n=0;j<W;j++) for(let k=0;k<W;k++){
+    const z=density(13*((k+.5)/W-.5),13*(.5-(j+.5)/W));
+    const v=Math.min(5.999,z*4.27), a=Math.floor(v), b=v-a;
+    for(let c=0;c<3;c++) raster.data[n++]=Math.round((1-b)*ramp[a][c]+b*ramp[a+1][c]);
+    raster.data[n++]=255;
+  }
+  ctx.putImageData(raster,0,0);
+}
+function axes(){
+  ctx.fillStyle='#201f42';ctx.fillRect(0,0,W,W);
+  for(const [a,b] of normals){
+    const x=a*offset,y=b*offset;
+    const grad=ctx.createLinearGradient(u(x+b*1300),u(-y+a*1300),u(x-b*1000),u(-y-a*1000));
+    grad.addColorStop(0,'#993e69');grad.addColorStop(.5,'#df645c');grad.addColorStop(1,'#ffe194');
+    ctx.beginPath();ctx.moveTo(u(x+b*1700),u(-y+a*1700));ctx.lineTo(u(x-b*1700),u(-y-a*1700));
+    ctx.strokeStyle=grad;ctx.lineWidth=5;ctx.stroke();
+  }
+  ctx.fillStyle='#fff4d6';ctx.fillRect(W/2-7,W/2-7,14,14);
+  ctx.font='600 32px system-ui';
+  ctx.fillStyle='#1a1939';ctx.fillRect(W/2+18,W/2-61,ctx.measureText('15 near here').width+24,49);
+  ctx.fillStyle='#fff4d6';ctx.fillText('15 near here',W/2+30,W/2-26);
+}
+function mark(n){
+  const [x,y]=centers[n];
+  const radius=n===i?18:8;
+  ctx.beginPath();ctx.arc(u(x),u(-y),radius,0,2*Math.PI);
+  ctx.fillStyle='#20203d';ctx.strokeStyle='#fff';ctx.lineWidth=n===i?5:3;ctx.fill();ctx.stroke();
+  if(n===i){ctx.beginPath();ctx.arc(u(x),u(-y),7,0,2*Math.PI);ctx.fillStyle='#6ee7d7';ctx.fill()}
+}
+function slice(x,y){
+  const wide=i>=15;
+  const [a,b]=normals[i%5];
+  const radius=wide?700:i<10?.08:.25;
+  const ys=Array.from({length:201},(_,j)=>{
+    const t=radius*(j-100)/100;
+    return density(x-b*t,y+a*t);
+  });
+  const hi=Math.max(...ys),lo=Math.min(...ys);
+  const path=ys.map((z,j)=>(j?'L':'M')+(30+j*1.8).toFixed(1)+' '+(18+98*(hi-z)/(hi-lo)).toFixed(3)).join(' ');
+  $('slice').innerHTML='<path d="'+path+' L390 116 H30 Z" fill="#f5ddca"/>'+
+    '<path d="'+path+'" fill="none" stroke="#902e50" stroke-width="3"/>'+
+    '<path d="M30 116H390 M210 18V116" stroke="#6a5b70" stroke-dasharray="3 4"/>'+
+    '<circle cx="210" cy="18" r="5" fill="#902e50"/><g font-size="15" text-anchor="middle" fill="#50465b"><text x="33" y="139">−'+radius+'</text><text x="210" y="139">0</text><text x="390" y="139">+'+radius+'</text></g>';
+  $('cut').textContent='Move along ridge '+(i%5+1)+'’s direction. The height drops by '+(ys[100]-ys[200]).toPrecision(3)+' over the '+radius+' units to the right. The vertical scale expands to show the change.';
+}
+function draw(n){
+  i=(n+20)%20;
+  const wide=i>=15;
+  if(wide){far=i;axes()} else {saved=i;field()}
+  for(let j=wide?15:0;j<(wide?20:15);j++)mark(j);
+  $('close').setAttribute('aria-pressed',String(!wide));
+  $('far').setAttribute('aria-pressed',String(wide));
+  const [x,y]=centers[i];
+  $('caption').textContent=wide?'2,200 units across. Lines show ridge directions with exaggerated widths. Select a dot or the central square.':'13 units across. Brighter colors mean greater density. Select a dot to see a slice.';
+  canvas.setAttribute('aria-label',wide?'Five distant peaks on the ridge axes. The central square contains fifteen more.':'Density near the origin. Ten peaks form a ring and five mark the tips.');
+  $('counter').textContent=(i+1)+' of 20';
+  $('group').textContent=wide?'Near a distant mean':i<10?'Ten around the ring':'Five tips of the star';
+  $('explain').textContent=wide?'The other four ridges are far enough away that this component keeps its own maximum. The middle of the map contains the entire close-up.':i<10?'The ring looks almost smooth. Its height varies just enough to give ten separate summits. A narrow slice reveals the small change.':'Two ridges cross near this point. Move from tip to tip and notice the small departures from the symmetry of a regular star.';
+  $('coords').textContent='Disc center ('+x.toFixed(4)+', '+y.toFixed(4)+')';
+  slice(x,y);
+}
+$('next').onclick=()=>draw(i+1);
+$('prev').onclick=()=>draw(i-1);
+$('close').onclick=()=>draw(saved);
+$('far').onclick=()=>draw(far);
+canvas.onclick=e=>{
+  const r=canvas.getBoundingClientRect();
+  const x=W*(e.clientX-r.left)/r.width,y=W*(e.clientY-r.top)/r.height;
+  if(i>=15&&Math.hypot(x-W/2,y-W/2)<70)return draw(saved);
+  let best=Infinity,n=i;
+  for(let j=i>=15?15:0;j<(i>=15?20:15);j++){
+    const t=Math.hypot(x-u(centers[j][0]),y-u(-centers[j][1]));
+    if(t<best){n=j;best=t}
+  }
+  if(best<75)draw(n);
+};
+draw(0);
+</script>
+</body>
+</html>

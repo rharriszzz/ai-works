@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why does 8 light up? · Waves from zeta zeros</title>
+<meta name="description" content="Add cosines from the first 7,830 zeta zeros. Explore a prime power, a missing peak and a ripple that turns positive.">
+<style>
+:root{font:17px/1.5 system-ui,sans-serif;--ink:#172c39;--muted:#465b61;--teal:#026960;--bg:#faf8f0;--stage:#112d3a;--sea:#79e3cc;--gold:#ffcc7d;--line:#cad1c8;background:var(--bg);color:var(--ink)}
+*{box-sizing:border-box}body,h1,h2,p,figure,dl,dd{margin:0}main,nav,footer{max-width:1080px;width:92%;margin:auto}
+a{color:var(--teal);text-underline-offset:3px}a:hover{text-decoration-thickness:2px}
+nav,footer,.row,.legend,.picks{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px}
+nav,footer{padding:18px 0;font-size:.88rem}nav{border-bottom:1px solid var(--line);justify-content:space-between}
+header{margin:24px 0 19px}.label{font-size:.74rem;font-weight:740;letter-spacing:.12em;text-transform:uppercase;color:var(--teal)}
+h1,h2,.number{font-family:Georgia,'Times New Roman',serif;letter-spacing:-.03em;font-weight:normal;line-height:1.09}
+h1{font-size:clamp(2.35rem,5.4vw,4.1rem);margin:6px 0 10px}h2{font-size:clamp(1.55rem,3.1vw,2.05rem);margin:0 0 10px}
+.intro{font-size:clamp(1rem,2vw,1.13rem);max-width:75ch}
+figure{padding:20px 26px 22px;background:var(--stage);color:#fafffb;border-radius:12px;box-shadow:0 3px 0 #18374212}
+button{color:inherit;background:transparent;border:1px solid #7395a1;font:inherit;font-size:.91rem;font-weight:540;font-variant-numeric:tabular-nums;padding:6px 12px;min-height:40px;cursor:pointer;border-radius:6px;touch-action:manipulation}
+button:hover{border-color:var(--gold);background:#1c414f}button[aria-pressed=true]{color:#0c2831;background:var(--gold);border-color:var(--gold)}
+button:focus-visible,a:focus-visible{outline:3px solid #0d88c0;outline-offset:3px}
+figure button:focus-visible{outline-color:white}
+.picks{gap:6px}.picks button{min-width:44px}
+.row{justify-content:space-between}.row+.row{margin-top:12px}.row strong{font-weight:600}
+.mute,.legend,.help{color:#c6dbe0;font-size:.88rem}#total{font-variant-numeric:tabular-nums}
+#numbers button[aria-pressed=true]{background:var(--sea);border-color:var(--sea)}
+#plot{display:block;width:100%;height:clamp(240px,31vw,330px);margin:12px auto 0;overflow:visible;font-variant-numeric:tabular-nums}
+#plot text{font-size:13px;font-family:system-ui,sans-serif}
+.legend{gap:6px 18px;padding:0 0 14px}.legend span{display:inline-flex;align-items:center;gap:8px}
+.key{display:inline-block;width:24px;border-bottom:3px solid var(--sea)}
+#expected{display:inline-block;border-radius:50%;width:9px;height:9px;background:var(--gold)}
+#expected.curve{border-radius:0;width:24px;height:0;background:none;border-bottom:2px dashed var(--gold)}
+.line{border-top:1px solid #486270;padding-top:14px;margin-top:2px}
+.result{display:grid;grid-template-columns:1.3fr 1fr 1fr;align-items:end;gap:10px;padding:15px 0 11px;font-variant-numeric:tabular-nums}
+dt{color:#c6dbe0;font-size:.84rem}dd{font-size:clamp(1.34rem,3.8vw,2.15rem);line-height:1.23;font-weight:550}
+#finite{color:var(--sea)}#atlimit{color:var(--gold)}.number{font-size:clamp(1.7rem,3.8vw,2.47rem)}
+#why{font-size:.97rem;max-width:85ch}#offsets[hidden]{display:none}#offsets:not([hidden]){display:flex;margin:12px 0 0}#offsets button{flex:1}
+#probe{color:var(--gold);font-variant-numeric:tabular-nums}
+aside{display:flex;gap:20px;align-items:center;justify-content:space-between;margin:18px 0 29px;padding-bottom:23px;border-bottom:1px solid var(--line)}
+aside p{max-width:74ch}.go{border-color:var(--teal);color:var(--teal);flex-shrink:0;font-weight:650;padding:10px 14px}
+.go:hover{background:#e4f2ea;border-color:#1d7a70}
+article{display:grid;grid-template-columns:1fr 1fr;gap:32px 42px;margin:26px 0}
+article p+p,details p{margin-top:10px}article section{min-width:0}summary{cursor:pointer;font-weight:640}
+details{border-block:1px solid var(--line);padding:18px 0;margin:13px 0 2px;color:var(--muted);font-size:.93rem}
+.eq{font:1.1rem/1.55 Georgia,serif;color:var(--ink)}.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;margin:14px 0 5px;font-variant-numeric:tabular-nums;font-size:.88rem}
+th,td{text-align:right;padding:5px 4px;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+@media(max-width:760px){:root{font-size:16px}figure{padding:15px}article{display:block}article section+section{margin-top:24px}aside{gap:12px;align-items:start;flex-direction:column}nav{padding:13px 0}header{margin:17px 0}
+.row{gap:9px}.picks{gap:5px}.picks button{padding:5px 8px;min-width:39px}.legend{gap:6px 14px;font-size:.8rem}#plot text{font-size:12px}
+#numbers,#cutoffs,#modes{width:100%}#numbers button,#cutoffs button,#modes button{flex:1}
+.result{grid-template-columns:1fr 1fr;gap:8px}.result>div:first-child{grid-column:1/-1;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.number{font-size:1.42rem}.result dd:not(.number){font-size:1.6rem}#total{font-size:.82rem}
+}
+@media(max-width:400px){#numbers button{min-width:32px}.legend{font-size:.78rem}.picks button{padding:6px 4px}#offsets button{font-size:.85rem}nav{font-size:.79rem}}
+</style>
+</head>
+<body>
+<nav><a href="../">← Research calendar</a><a href="../tensor-curve/">The arithmetic tensor curve ↗</a></nav>
+<main>
+<header>
+<div class="label">Number theory &nbsp; / &nbsp; January 1, 2027</div>
+<h1>Why does 8 light up?</h1>
+<p class="intro">Give each zero of the zeta function a cosine. Add the waves. Six and eight are both composite, but only one is a power of a single prime. Watch what happens as you add more zeros.</p>
+</header>
+<figure aria-label="Add waves from the zeros of zeta">
+<div class="row">
+<strong>Height cutoff <i>T</i></strong><span class="mute" id="total"></span>
+<div class="picks" id="cutoffs" role="group" aria-label="Height cutoff">
+<button data-t="100">100</button><button data-t="500">500</button><button data-t="2000">2,000</button><button data-t="8000">8,000</button>
+</div>
+</div>
+<svg id="plot" role="img" aria-label="Zeta waves"></svg>
+<div class="legend"><span><i class="key"></i>Finite sum</span><span><i id="expected"></i><span id="theory">Limiting heights</span></span></div>
+<div class="row line">
+<div class="picks" id="numbers" role="group" aria-label="Inspect a number">
+<button data-q="6">6</button><button data-q="8">8</button><button data-q="9">9</button><button data-q="12">12</button><button data-q="13">13</button><button data-q="16">16</button>
+</div>
+<div class="picks" id="modes" role="group" aria-label="View">
+<button data-view="all">Full range</button><button data-view="near">Zoom in</button>
+</div>
+</div>
+<div class="picks" id="offsets" role="group" aria-label="Offset in the close-up" hidden>
+<button data-k="-3">−3π</button><button data-k="-2">−2π</button><button data-k="0">Center</button><button data-k="2">+2π</button><button data-k="3">+3π</button>
+</div>
+<figcaption aria-live="polite" aria-atomic="true">
+<dl class="result">
+<div><dt id="probe"></dt><dd class="number" id="factor"></dd></div>
+<div><dt>Finite sum</dt><dd id="finite"></dd></div>
+<div><dt>Limit as <i>T</i> grows</dt><dd id="atlimit"></dd></div>
+</dl>
+<p id="why"></p>
+</figcaption>
+<noscript>This plot needs JavaScript. The numerical table below gives the comparison at 6 and 8.</noscript>
+</figure>
+<aside>
+<p><strong>Catch the first ripple.</strong> Look just to the right of 8. At 500 the sum is negative there. Change the cutoff to 2,000. A small positive bump appears. At 8,000 it’s easier to see.</p>
+<button class="go" id="try">Try the +3π ripple →</button>
+</aside>
+<article>
+<section><h2>One prime or two?</h2>
+<p>The sum uses only the heights of zeros. The gold dots use something quite different, the prime factors of the integers. At a power <i>p</i><sup>k</sup> the predicted height is log(<i>p</i>)/√<span style="text-decoration:overline"> <i>p</i><sup>k</sup> </span>. Compare 8 and 16. Both use log 2, but the taller peak belongs to 8.</p>
+<p>Any other fixed real number above 1 has limit zero. The peaks narrow as the cutoff rises. Zooming in expands the horizontal scale with the cutoff so you can still see their shape.</p>
+<div class="scroll"><table aria-label="Finite sums at six and eight"><thead><tr><th>Cutoff</th><th>Zeros</th><th>At 6</th><th>At 8</th></tr></thead>
+<tbody>
+<tr><td>100</td><td>29</td><td>−0.13541</td><td>0.07526</td></tr>
+<tr><td>500</td><td>269</td><td>−0.02991</td><td>0.21072</td></tr>
+<tr><td>2,000</td><td>1,517</td><td>−0.00765</td><td>0.23628</td></tr>
+<tr><td>8,000</td><td>7,830</td><td>−0.00191</td><td>0.24285</td></tr>
+<tr><th colspan="2" scope="row">Limit</th><td>0</td><td>0.24506</td></tr>
+</tbody></table></div>
+</section>
+<section><h2>Two routes to the picture</h2>
+<p>At <a href="https://www.youtube.com/watch?v=BvCTX8GfvL0&amp;t=36s">0:36 in Dirac’s video</a>, 202 zeros bring out the prime powers. The video explains <a href="../tensor-curve/">OpenAI’s arithmetic tensor curve</a>, where a prime <i>p</i> returns after log <i>p</i> units of time. Three trips around the orbit of 2 take log 8. There’s no prime whose repeated trips take log 6.</p>
+<p>This plot uses the triangular weighting in <a href="https://github.com/constantterm/gln/pull/302">Derek Betances’s separate Lean example</a>. He credits Claude for the code. It uses the GLₙ project’s Riemann hypothesis result to obtain familiar limits. The finite sums here illustrate them. They cannot prove the hypothesis.</p>
+<p><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/zeta-waves-2027-01-01.md">Read the verification notes →</a></p>
+</section>
+</article>
+<details><summary>The formula, the offset and the data</summary>
+<p class="eq">W<sub>T</sub>(x) = −(4π/T) ∑<sub>0 &lt; γ &lt; T</sub> (1 − γ/T) cos(γ log x)</p>
+<p>Here γ is the positive imaginary part of a nontrivial zeta zero, repeated with its multiplicity. Logs are natural. In the close-up, <i>x</i> = <i>q</i> exp(<i>c</i>/<i>T</i>), so keeping the offset <i>c</i> fixed moves <i>x</i> toward <i>q</i>. The limiting height at the center is multiplied by (sin(<i>c</i>/2)/(<i>c</i>/2))², with value 1 at zero. At ±2π the factor is zero. At ±3π it is 4/(9π²), about 4.5%. These are sample points on the ripples.</p>
+<p>The data come from <a href="https://www.lmfdb.org/zeros/zeta/">LMFDB’s table of zeta zeros</a> rounded to nine decimal places, cross-checked against <a href="https://www-users.cse.umn.edu/~odlyzko/zeta_tables/">Andrew Odlyzko’s table</a>. The plot samples a uniform grid in log <i>x</i>. Each readout sums the cosines directly at the chosen point. <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/zeta_waves.py">Recompute the table</a>.</p>
+</details>
+</main>
+<footer><a href="../">All stories</a><a href="../checks/">What the 88 checks cover</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md">January 1 night edition</a></footer>
+<script src="zeros.js"></script>
+<script src="waves.js"></script>
+</body>
+</html>

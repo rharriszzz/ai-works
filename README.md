@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[January 1 night · A shorter Fermat proof, a wave that skips six and twenty peaks](reports/night-2027-01-01.md)** · [See what happens at 8](https://rharriszzz.github.io/ai-works/waves/) · [Find the five distant peaks](https://rharriszzz.github.io/ai-works/modes/) · [Grudge](https://www.youtube.com/watch?v=-XdAJqlO8vI)
+
 **[January 1 afternoon · Eleven statements, 88 checks and a game that can last forever](reports/afternoon-2027-01-01.md)** · [Inspect the proof logs](https://rharriszzz.github.io/ai-works/checks/) · [Block the fourth triangle](https://rharriszzz.github.io/ai-works/book/) · [Find a color for 14](https://rharriszzz.github.io/ai-works/schur/)
 
 **[January 1 morning · Room for point 51?](reports/morning-2027-01-01.md)** · [Try the coloring](https://rharriszzz.github.io/ai-works/ramsey/) · [Test the tensor curve’s prediction](https://rharriszzz.github.io/ai-works/tensor-curve/#january) · [Sample 1,034 endings](https://rharriszzz.github.io/ai-works/sampling/) · [Fermat entry 100](reports/morning-2027-01-01.md#i-replayed-entry-100)

@@ -3582,6 +3582,62 @@
         "newtonian-escape": "Graham’s new sufficient condition for five bodies in higher dimensions has different hypotheses from the three-dimensional result.",
         "WnDyNPVCa5Y": "The answer to the verification question has changed since this discussion of the release."
       }
+    },
+    {
+      "title": "A shorter Fermat proof, a wave that skips six and twenty peaks",
+      "date": "2027-01-01",
+      "path": "reports/night-2027-01-01.md",
+      "recommendations": [
+        "-XdAJqlO8vI",
+        "BvCTX8GfvL0",
+        "E9DJaDxH8mo",
+        "caDSzRgSDPo"
+      ],
+      "route": [
+        "-XdAJqlO8vI",
+        "BvCTX8GfvL0",
+        "E9DJaDxH8mo",
+        "caDSzRgSDPo"
+      ],
+      "readings": [
+        "zeta-waves",
+        "five-gaussians",
+        "multiply-modes",
+        "modes-prefix",
+        "vu-uniform",
+        "bhargava-ii",
+        "krieger-blowup",
+        "stirling-family",
+        "twist-orders",
+        "rossby-reflection",
+        "latin-duplex",
+        "dephase-spin",
+        "kagome-rectangles",
+        "sparse-rotations",
+        "prime-gap-pairs"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "gln-checks",
+        "arithmetic-tensor-curve",
+        "euler-gamma",
+        "vacuum-collapse",
+        "baez-p7"
+      ],
+      "references": [
+        "twelve",
+        "tensor-checks"
+      ],
+      "notes": {
+        "flt-speedrun": "At 9:29 p.m. Eastern Sutherland merged 118. His AVScodex submission saved 708,508 bytes above Mathlib, down 5.144% to 13,063,973. Lean and con-ron both passed. The records from the axioms and for checking cost stand.",
+        "gln-checks": "Betances submitted a seven-statement worked example using the GLₙ Riemann hypothesis. The sum of waves distinguishes 6 from 8. The example has its own verification scope.",
+        "arithmetic-tensor-curve": "Dirac’s short shows what one orbit can do. Two further preprints use the tensor curve, one on Stirling–Ramanujan constants and one on localization ranks.",
+        "euler-gamma": "Le Blanc includes γ in a family of constants by using OpenAI’s paper XXIX. The new work relies on the earlier claim.",
+        "vacuum-collapse": "Academic Comeback contrasts a wave that a sampling clock misses with inequivalent smooth futures for identical initial data.",
+        "baez-p7": "At 7:08 p.m. Baez replied to bjonas on independence from ZFC and the price of insisting on a constructive proof.",
+        "twelve": "Bhargava uses the rational-point case of Vojta’s inequality in the upper bounds for the new van der Waerden paper.",
+        "tensor-checks": "Dirac discusses the eleven targets. The new GLₙ example has its own seven statements."
+      }
     }
   ],
   "items": {
@@ -8872,9 +8928,14 @@
         "December 31 night · I checked the five releases and compared 99 distinct proof exports with instruction counts. I reproduced the canonical byte scores of the smallest complete proof and the checking winner. Lean and con-ron both accepted the checking winner here. Three counts of each cost finalist gave a 6.111% reduction by local medians.",
         "December 31 at 11:28 p.m. Eastern · Andrew Sutherland closed submission 114. Lean accepted the export, but con-ron exceeded its memory limit. The record from the axioms remains 35,095,400 canonical bytes.",
         "January 1, 2027 · Deicyde’s entry 100 cuts the formatted line count from 56,878 to 56,471. I replayed the public export with Lean, con-ron and con-leche. All three passed. Submission 116 was pending at 11:22 a.m. Eastern.",
-        "January 1, 2027 · Afternoon · Entry 116 cleared the size requirement by 4,834 bytes and passed Lean. The judge’s con-ron run timed out at 90 minutes. Deicyde’s 35,095,400 bytes from the axioms still lead."
+        "January 1, 2027 · Afternoon · Entry 116 cleared the size requirement by 4,834 bytes and passed Lean. The judge’s con-ron run timed out at 90 minutes. Deicyde’s 35,095,400 bytes from the axioms still lead.",
+        "January 1, 2027 · Night · At 9:29 p.m. Eastern Sutherland merged 118. His AVScodex submission saved 708,508 bytes above Mathlib, down 5.144% to 13,063,973. Lean and con-ron both passed. The records from the axioms and for checking cost stand."
       ],
       "related": [
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/118#issuecomment-8296805168",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/118",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/117",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#what-got-smaller-in-fermat",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/116#issuecomment-8287338901",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0034",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0004",
@@ -14669,7 +14730,8 @@
         "December 31 morning · MIT still lists six passes. Compare the separate report for abc and the tests of the rank-one definitions. The difference between invariance under rotations and under reflections is an open interpretation question.",
         "December 31 afternoon · Pull request 284 tackles the reflection question in rank two. I compiled and replayed it and checked ten statements with Nanoda. The result assumes the Laplace claim. It leaves the broader six-of-eight status unchanged.",
         "December 31 evening · Proposal 286 tests a cubic Hecke character and its local polynomials. The contributor explains why the example cannot serve as a particular auxiliary character. Proposals 284 and 285 also remained open at this check.",
-        "January 1, 2027 · Afternoon · A separate verification page now covers 52 shorter consequences. The p-curvature set passed all eight checks. Two larger sets had six passes each and two runs without a verdict."
+        "January 1, 2027 · Afternoon · A separate verification page now covers 52 shorter consequences. The p-curvature set passed all eight checks. Two larger sets had six passes each and two runs without a verdict.",
+        "January 1, 2027 · Night · Betances submitted a seven-statement worked example using the GLₙ Riemann hypothesis. The sum of waves distinguishes 6 from 8. The example has its own verification scope."
       ],
       "tags": [
         "Langlands",
@@ -14682,6 +14744,9 @@
         "Sutherland"
       ],
       "related": [
+        "https://github.com/constantterm/gln/pull/302",
+        "https://rharriszzz.github.io/ai-works/waves/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/zeta-waves-2027-01-01.md",
         "https://math.mit.edu/~drew/gln/bridges/index.html",
         "https://rharriszzz.github.io/ai-works/checks/#BridgesPCurvature",
         "https://github.com/constantterm/gln",
@@ -16993,7 +17058,8 @@
       "dateLabel": "Published",
       "evidence": [
         "Read the December 31 proposal and Baez’s reply on the introductory post. The formulation allows classical randomness, excludes quantum computing and leaves room to refine what counts as a typical input.",
-        "December 31 evening · Baez returns to the test itself. A polynomial with a huge exponent could leave the world of efficient algorithms practically out of reach. He invites changes to the questions as the subject develops."
+        "December 31 evening · Baez returns to the test itself. A polynomial with a huge exponent could leave the world of efficient algorithms practically out of reach. He invites changes to the questions as the subject develops.",
+        "January 1, 2027 · Night · At 7:08 p.m. Baez replied to bjonas on independence from ZFC and the price of insisting on a constructive proof."
       ],
       "tags": [
         "Post-Millennium Problems",
@@ -17004,6 +17070,7 @@
         "proof and explanation"
       ],
       "related": [
+        "https://johncarlosbaez.wordpress.com/2026/12/31/post-millennium-problem-7/#comment-228648",
         "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/#comment-228608",
         "https://johncarlosbaez.wordpress.com/2026/12/21/post-millennium-problems/",
         "https://johncarlosbaez.wordpress.com/2026/12/31/post-millennium-problem-7/#comment-228627"
@@ -18388,7 +18455,8 @@
       "evidence": [
         "Matched all 39 PDFs to the guide and counted 19,125 pages plus the 36-page guide. Matched the text of 11 Lean theorem headers to the submitted solutions. No proof replay. Page 5 names earlier results the zero count uses.",
         "January 1, 2027 · Eto separates the zero location argument from the spectral interpretation. Ma explicitly assumes an input from Paper XXII. Chen invokes several comparison results in a proposed proof of the Hodge standard conjecture.",
-        "January 1, 2027 · Afternoon · Andrew Sutherland reports 88/88 steps passed for the eleven named targets. Here both con-ron and con-leche accepted two of the eleven. The 39 preprints extend beyond this list."
+        "January 1, 2027 · Afternoon · Andrew Sutherland reports 88/88 steps passed for the eleven named targets. Here both con-ron and con-leche accepted two of the eleven. The 39 preprints extend beyond this list.",
+        "January 1, 2027 · Night · Dirac’s short shows what one orbit can do. Two further preprints use the tensor curve, one on Stirling–Ramanujan constants and one on localization ranks."
       ],
       "tags": [
         "OpenAI",
@@ -18402,6 +18470,10 @@
         "prime powers"
       ],
       "related": [
+        "https://www.youtube.com/watch?v=BvCTX8GfvL0",
+        "https://hexagonmath.org/2701.00975v1",
+        "https://hexagonmath.org/2701.00959v1",
+        "https://rharriszzz.github.io/ai-works/waves/",
         "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
         "https://rharriszzz.github.io/ai-works/checks/",
         "https://github.com/rharriszzz/ai-works/blob/main/reports/tensor-checks-2027-01-01.md",
@@ -18431,7 +18503,8 @@
       "published": "2026-12-31",
       "dateLabel": "GitHub release · paper dated December 30",
       "evidence": [
-        "Checked the abstract, pages 5–6 and the guide on page 28. The conclusion would exclude γ from the periods of Kontsevich and Zagier. The family’s eleven Lean targets include no separate statement for γ."
+        "Checked the abstract, pages 5–6 and the guide on page 28. The conclusion would exclude γ from the periods of Kontsevich and Zagier. The family’s eleven Lean targets include no separate statement for γ.",
+        "January 1, 2027 · Night · Le Blanc includes γ in a family of constants by using OpenAI’s paper XXIX. The new work relies on the earlier claim."
       ],
       "tags": [
         "Euler–Mascheroni constant",
@@ -18443,6 +18516,8 @@
         "arithmetic tensor curve"
       ],
       "related": [
+        "https://hexagonmath.org/2701.00975v1",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf#page=6",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf#page=28",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/389.md",
@@ -18495,7 +18570,8 @@
       "published": "2026-12-31",
       "dateLabel": "GitHub release · papers dated December 30",
       "evidence": [
-        "Paper I claims failure of both weak and strong cosmic censorship on an open set of smooth data in four spacetime dimensions. This is a mathematical proposal about vacuum gravity."
+        "Paper I claims failure of both weak and strong cosmic censorship on an open set of smooth data in four spacetime dimensions. This is a mathematical proposal about vacuum gravity.",
+        "January 1, 2027 · Night · Academic Comeback contrasts a wave that a sampling clock misses with inequivalent smooth futures for identical initial data."
       ],
       "tags": [
         "cosmic censorship",
@@ -18504,6 +18580,7 @@
         "Cauchy horizon"
       ],
       "related": [
+        "https://www.youtube.com/watch?v=E9DJaDxH8mo",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf"
       ]
@@ -19185,6 +19262,454 @@
       "related": [
         "https://hexagonmath.org/pdf/2701.00929v1#page=26",
         "https://journals.aps.org/prb/abstract/10.1103/PhysRevB.70.134418"
+      ]
+    },
+    "zeta-waves": {
+      "title": "Why a wave made from zeros skips 6 and finds 8",
+      "creator": "Derek Betances · Claude",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Lean example and interactive calculation",
+      "summary": "Give each zero of the zeta function a cosine. At a power of a prime the waves reinforce one another. Move a little way off the peak to see a second, smaller rise.",
+      "url": "https://github.com/constantterm/gln/pull/302",
+      "published": "2027-01-02",
+      "dateLabel": "GitHub · 7:41 p.m. January 1 in New York · UTC date",
+      "evidence": [
+        "Checked 10,000 heights against two tables and computed the sums through height 8,000. Lean accepted six wave statements and Mathlib’s Riemann hypothesis in a local build with adapted GLₙ modules. See the separate export comparison."
+      ],
+      "tags": [
+        "zeta zeros",
+        "Riemann hypothesis",
+        "constantterm",
+        "GLₙ",
+        "prime powers",
+        "Landau",
+        "Claude",
+        "Lean",
+        "sinc"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/waves/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/zeta-waves-2027-01-01.md",
+        "https://github.com/that1jj/gln/blob/016f38cc0266718f01ec5fcf2233c5352bf42efa/examples/zeta-waves/README.md",
+        "https://github.com/that1jj/gln/blob/016f38cc0266718f01ec5fcf2233c5352bf42efa/examples/zeta-waves/ZetaWaves/Challenge.lean",
+        "https://math.mit.edu/~drew/gln/"
+      ]
+    },
+    "five-gaussians": {
+      "title": "Five Gaussians, at least twenty peaks",
+      "creator": "David Tarkenton",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Five narrow ridges cross in the plane. The fifteen central peaks already meet a proposed ceiling. Zoom out for another five near the component means.",
+      "url": "https://hexagonmath.org/2701.01232v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "I checked twenty disjoint discs with rational bounds on the gradient and Hessian for a finite stretch of 1,000. Palomar lists three separate December targets on the construction."
+      ],
+      "tags": [
+        "Gaussian mixtures",
+        "modes",
+        "statistics",
+        "Palomar",
+        "Lean",
+        "Codex",
+        "density",
+        "Hessian"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/modes/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/gaussian-modes-2027-01-01.md",
+        "https://palomar-registry.org/entry?id=PALOMAR-2026-12-18-000169&version=1"
+      ]
+    },
+    "multiply-modes": {
+      "title": "Add the dimensions, multiply the peaks",
+      "creator": "David Tarkenton",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Combine two planar examples with five components each. Ten Gaussian components in four dimensions can have at least 400 local maxima.",
+      "url": "https://hexagonmath.org/2701.01249v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "The December Palomar record has twelve targets. Matched the challenge checksum and inspected the statements. The planar calculation alone cannot justify the product construction."
+      ],
+      "tags": [
+        "Gaussian mixtures",
+        "modes",
+        "direct sum",
+        "Palomar",
+        "Lean",
+        "Codex"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/gaussian-modes-2027-01-01.md",
+        "https://palomar-registry.org/entry?id=PALOMAR-2026-12-20-000023&version=1",
+        "https://hexagonmath.org/2701.01232v1",
+        "https://rharriszzz.github.io/ai-works/modes/"
+      ]
+    },
+    "modes-prefix": {
+      "title": "Many peaks for every initial segment",
+      "creator": "David Tarkenton",
+      "categories": [
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For a given dimension and a finite cutoff, one ordered family works for all prefixes up to that size. The claimed lower bound beats the proposed ceiling from three components on in every dimension from two up.",
+      "url": "https://hexagonmath.org/2701.01250v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "The December registry has seven targets. I checked the challenge checksum and scope. The cutoff comes before the choice of the family."
+      ],
+      "tags": [
+        "Gaussian mixtures",
+        "modes",
+        "Palomar",
+        "Lean",
+        "Codex",
+        "prefix"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/gaussian-modes-2027-01-01.md",
+        "https://palomar-registry.org/entry?id=PALOMAR-2026-12-19-000168&version=1",
+        "https://hexagonmath.org/2701.01249v1",
+        "https://rharriszzz.github.io/ai-works/modes/"
+      ]
+    },
+    "vu-uniform": {
+      "title": "Vu’s conjecture and the order of two choices",
+      "creator": "Peter Bradshaw and Abhishek Methuku",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "With a bound on common neighbors, how long must a list of allowable colors be? The paper asks for a guarantee that still holds if the ratio changes with the graph.",
+      "url": "https://hexagonmath.org/2701.01039v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "The November record fixes the ratio first. I matched its statement and proved in Lean that rounding up gives the uniform degree threshold. This checks the implication only."
+      ],
+      "tags": [
+        "list coloring",
+        "common neighbors",
+        "Vu",
+        "Lean",
+        "Palomar",
+        "GPT-6.2 Astra",
+        "Claude",
+        "graph theory"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/vu-uniform-2027-01-01.md",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/VuUniform.lean",
+        "https://palomar-registry.org/entry?id=PALOMAR-2026-11-27-000050&version=1",
+        "https://github.com/methuku-git-hub/vu-list-coloring/blob/8a54f935dfd47a17174ca3002a8373bd3ff49cc5/Challenge.lean"
+      ]
+    },
+    "bhargava-ii": {
+      "title": "Unexpected symmetries of irreducible polynomials",
+      "creator": "Manjul Bhargava",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Set the constant term to zero and you immediately get a large family of exceptions to full symmetry. For irreducible quartics Theorem 5 gives the smaller scale H²(log H)².",
+      "url": "https://hexagonmath.org/2701.01040v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Checked Theorem 5 and the rational-point input in Theorem 9. The upper bounds use the Vojta result of Alpöge, Anonymous and Claude. The author reports partial human understanding."
+      ],
+      "tags": [
+        "van der Waerden",
+        "Galois groups",
+        "polynomials",
+        "Vojta",
+        "Alpöge",
+        "Claude",
+        "GPT"
+      ],
+      "related": [
+        "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/91ea0fd91b5fa65ae27c3b5a743ea0b3a856fb14/statements/VojtaConjecture.lean#L347-L359",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#which-symmetries-can-the-roots-have"
+      ]
+    },
+    "krieger-blowup": {
+      "title": "A wave map with no smooth future through time zero",
+      "creator": "Brandon Barker",
+      "categories": [
+        "mathematics",
+        "physics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "A smooth radial wave map into the hyperbolic plane starts at rest outside a ball. Its speed at the origin doubles each time the remaining time halves.",
+      "url": "https://hexagonmath.org/2701.01076v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Read the pinned statement and repository logs for Lean and con-ron. Both passed. The author describes AI review. I found no independent expert review of the statement."
+      ],
+      "tags": [
+        "wave maps",
+        "Krieger",
+        "finite-time blowup",
+        "Grok",
+        "Lean",
+        "hyperbolic plane",
+        "PDE"
+      ],
+      "related": [
+        "https://github.com/ProjectBarks/proofs/blob/a32b8b79f23bbeb039555198fdb662137253a4fc/Challenge.lean",
+        "https://github.com/ProjectBarks/proofs/actions/runs/53206567705/job/164765534998",
+        "https://github.com/ProjectBarks/proofs/actions/runs/53206568123"
+      ]
+    },
+    "stirling-family": {
+      "title": "Euler’s constant in a larger family",
+      "creator": "Antoine-Auguste Le Blanc",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The author claims transcendence for every nonzero rational combination of finitely many distinct Stirling–Ramanujan constants. The member with index −1 is Euler’s constant.",
+      "url": "https://hexagonmath.org/2701.00975v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Checked Corollary 6.2 and the dependencies on OpenAI’s odd zeta paper and paper XXIX. The author reports partial human understanding. This reuses the input about γ."
+      ],
+      "tags": [
+        "Euler gamma",
+        "transcendence",
+        "arithmetic tensor curve",
+        "Stirling–Ramanujan",
+        "OpenAI",
+        "GPT-6.3"
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXIX/paper.pdf",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf",
+        "https://rharriszzz.github.io/ai-works/tensor-curve/"
+      ]
+    },
+    "twist-orders": {
+      "title": "A proposed use of the tensor curve for elliptic curves",
+      "creator": "Wenxuan Chen",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "The paper relates orders of vanishing and localization ranks for abelian twists. One application would give Mazur’s growth number conjecture for primes of good ordinary reduction.",
+      "url": "https://hexagonmath.org/2701.00959v1",
+      "published": "2027-01-01",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Followed the cited dependencies on page 6. The author credits Codex and reports no human understanding. I have no completed Lean check of the application."
+      ],
+      "tags": [
+        "Mazur",
+        "elliptic curves",
+        "arithmetic tensor curve",
+        "localization",
+        "Codex",
+        "twists"
+      ],
+      "related": [
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/guide/guide.pdf",
+        "https://rharriszzz.github.io/ai-works/tensor-curve/"
+      ]
+    },
+    "rossby-reflection": {
+      "title": "A reflection with a missing minus sign",
+      "creator": "Artur Arslanov",
+      "categories": [
+        "physics",
+        "mathematics",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Reflect across the equator and reverse the sign of the absolute vorticity. The paper reports one exceptional pair of orbits for degree-two Rossby–Haurwitz waves with fixed nonzero linear term.",
+      "url": "https://hexagonmath.org/2701.01159v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Theorem 2.1 gives a cutoff of nine moments and the paper says stability survives. Claude is credited with the pair. Inspected the formal project without replaying the 28 targets."
+      ],
+      "tags": [
+        "Rossby–Haurwitz",
+        "vorticity",
+        "sphere",
+        "moments",
+        "reflection",
+        "Claude",
+        "Lean"
+      ],
+      "related": [
+        "https://github.com/arturfse/math/tree/7d8b9c0e0e8a4762fe3860634c63ed409e5ffaaf/03-rossby/formal"
+      ]
+    },
+    "latin-duplex": {
+      "title": "Twice in every row, column and symbol",
+      "creator": "Emma Vine",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Choose two cells in every row and column of a Latin square, with each symbol chosen twice. The new claim is that every sufficiently large square permits this.",
+      "url": "https://hexagonmath.org/2701.01203v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "The threshold is unspecified. Rodney’s conjecture asks for every order from two up. Checked a small cyclic example. The paper reports no human verification."
+      ],
+      "tags": [
+        "Latin square",
+        "duplex",
+        "Rodney",
+        "combinatorics",
+        "Astra",
+        "Claude"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#a-singularity-a-reflection-and-a-puzzle"
+      ]
+    },
+    "dephase-spin": {
+      "title": "A logarithm slows the loss of coherence",
+      "creator": "Karan Tandon",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "On a square lattice, each bond has its own Poisson clock. How fast does a spin lose coherence under random gates that conserve charge? The proposed exponent grows like t divided by log t.",
+      "url": "https://hexagonmath.org/2701.01100v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "The coefficient π³/2 applies to the mean squared coherence at half filling and fixed positive coupling. The preprint credits OpenAI agents and reports no human verification. This is theory."
+      ],
+      "tags": [
+        "quantum circuits",
+        "dephasing",
+        "spin",
+        "random gates",
+        "square lattice",
+        "OpenAI"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#two-spin-systems"
+      ]
+    },
+    "kagome-rectangles": {
+      "title": "What two overlapping rectangles know about a spin system",
+      "creator": "Alexander Ross Cohen",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Project onto the ground states on one rectangle, then the other. On the spin-2 kagome AKLT lattice, the proposed error compared with one projection on the union falls exponentially in the overlap width at fixed cut length.",
+      "url": "https://hexagonmath.org/2701.01229v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "December 25 manuscript posted to Hexagon tonight. The author describes work with Claude and limited human review. The paper leaves the spectral gap open."
+      ],
+      "tags": [
+        "AKLT",
+        "kagome",
+        "quantum spin",
+        "ground states",
+        "rectangles",
+        "Claude"
+      ],
+      "related": [
+        "https://doi.org/10.5281/zenodo.25628700"
+      ]
+    },
+    "sparse-rotations": {
+      "title": "How close must a sparse sequence of rotations get to zero?",
+      "creator": "Obinna Okechukwu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Allow at most m integers in each doubling interval. A construction with base-16 digit strings claims that the logarithm in the Peres–Schlag bound is necessary.",
+      "url": "https://hexagonmath.org/2701.01265v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Read Theorem 1.1 and the distinction from the successive-ratio version. The author says he checked all parts of this AI-assisted work."
+      ],
+      "tags": [
+        "lacunary sequence",
+        "Peres–Schlag",
+        "rotations",
+        "base 16",
+        "Diophantine approximation"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#two-more-from-the-late-feed"
+      ]
+    },
+    "prime-gap-pairs": {
+      "title": "Pairs of consecutive prime gaps and the area of a triangle",
+      "creator": "Antoine Olivier",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Divide two consecutive gaps by the logarithm of the starting prime. The paper proposes an area fraction above 1/881 for recurrent pairs in each fixed triangle. This fraction measures possible targets.",
+      "url": "https://hexagonmath.org/2701.01268v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Section 5 separates the finite reduction in Lean from the analytic sieve. The source archive contains the Lean file and manuscript. I did not find the named Rust program there."
+      ],
+      "tags": [
+        "prime gaps",
+        "normalization",
+        "de Caen",
+        "sieve",
+        "Lean",
+        "OpenAI",
+        "Lau"
+      ],
+      "related": [
+        "https://hexagonmath.org/src/2701.01268v1/files",
+        "https://arxiv.org/abs/2612.45187",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#two-more-from-the-late-feed"
       ]
     }
   },
