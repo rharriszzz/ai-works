@@ -3616,7 +3616,11 @@
         "dephase-spin",
         "kagome-rectangles",
         "sparse-rotations",
-        "prime-gap-pairs"
+        "prime-gap-pairs",
+        "tables-781",
+        "israel-power-sums",
+        "njl-pure",
+        "stadium-overlap"
       ],
       "updates": [
         "flt-speedrun",
@@ -3631,7 +3635,7 @@
         "tensor-checks"
       ],
       "notes": {
-        "flt-speedrun": "Sutherland’s #118 saved 708,508 bytes above Mathlib, down 5.144% to 13,063,973. At 10:24 p.m. AVScodex proposed 33,333,751 bytes from the axioms in #119. That entry still awaits the judge.",
+        "flt-speedrun": "Entry 101 is official at 13,063,973 bytes above Mathlib. I reproduced the score and traced the difference between the two byte savings. I also get 33,333,751 bytes from the axioms for #119. Its kernel verdict is pending.",
         "gln-checks": "I built Betances’s wave example with adapted GLₙ imports and helpers. The original seven targets matched, including Mathlib’s Riemann hypothesis. All six checkers accepted the local export. The full GLₙ project has separate checks.",
         "arithmetic-tensor-curve": "Dirac’s short shows what one orbit can do. Two further preprints use the tensor curve, one on Stirling–Ramanujan constants and one on localization ranks.",
         "euler-gamma": "Dirac uses π to show why excluding γ from the periods goes beyond transcendence. Le Blanc relies on OpenAI’s paper XXIX for a family of constants including γ. No separate γ statement appears among the eleven Lean targets.",
@@ -8931,11 +8935,15 @@
         "December 31 at 11:28 p.m. Eastern · Andrew Sutherland closed submission 114. Lean accepted the export, but con-ron exceeded its memory limit. The record from the axioms remains 35,095,400 canonical bytes.",
         "January 1, 2027 · Deicyde’s entry 100 cuts the formatted line count from 56,878 to 56,471. I replayed the public export with Lean, con-ron and con-leche. All three passed. Submission 116 was pending at 11:22 a.m. Eastern.",
         "January 1, 2027 · Afternoon · Entry 116 cleared Sutherland’s 5% target by 4,834 bytes and passed Lean. The judge’s con-ron run timed out at 90 minutes. Deicyde’s 35,095,400 bytes from the axioms still lead.",
-        "January 1, 2027 · Night · Sutherland’s #118 saved 708,508 bytes above Mathlib, down 5.144% to 13,063,973. At 10:24 p.m. AVScodex proposed 33,333,751 bytes from the axioms in #119. That entry still awaits the judge."
+        "January 1, 2027 · Night · Entry 101 is official at 13,063,973 bytes above Mathlib. I reproduced the score and traced the difference between the two byte savings. I also get 33,333,751 bytes from the axioms for #119. Its kernel verdict is pending."
       ],
       "related": [
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/118#issuecomment-8296805168",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0038",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#where-did-50161-bytes-go",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/119",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/53242976325",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/fermat_shared.py",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/118#issuecomment-8296805168",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/blob/333b89e6c0503c0d084d0e0b09295d7d2e425558/RULES.md#L654-L671",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/118",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/117",
@@ -19724,6 +19732,143 @@
         "https://hexagonmath.org/src/2701.01268v1/files",
         "https://arxiv.org/abs/2612.45187",
         "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#two-more-from-the-late-feed"
+      ]
+    },
+    "tables-781": {
+      "title": "Table for 49 · Eight visits at tables of seven",
+      "creator": "Christopher Nelson · Multitude",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "In the 451-person design, guest 432 can meet everyone in ten visits. Replace nine large tables by small ones and the same guest now needs 73. Every pair still meets just once.",
+      "url": "https://hexagonmath.org/2701.01306v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Rebuilt all five designs for 445, 451 and 781 guests. Checked 910,920 pair meetings and matched all five exported lists. The eight rounds are local to one group of 49."
+      ],
+      "tags": [
+        "Nelson",
+        "seating",
+        "affine plane",
+        "design theory",
+        "pairwise balanced designs",
+        "GPT-6.3 Astra",
+        "Gemini",
+        "Claude"
+      ],
+      "related": [
+        "https://rharriszzz.github.io/ai-works/seven/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/late-checks-2027-01-01.md#table-for-49",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/tables_781.py",
+        "https://hexagonmath.org/src/2701.01306v1/files",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/evening-2026-12-31.md#dinner-for-337"
+      ]
+    },
+    "israel-power-sums": {
+      "title": "Two questions from the OEIS with opposite answers",
+      "creator": "Yufeng Liu · Claude and other AI models",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Every term after 1 for the sum of two powers is divisible by 3. For the seven powers, 12,317,783 escapes both 5 and 7. Its seven remainders sum to exactly four times that number.",
+      "url": "https://hexagonmath.org/2701.01290v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Compiled both original Lean files with the pinned Mathlib and checked five axiom lists. Independently repeated the two finite searches through 2.1 and 2.5 billion. The 2018 question beyond the second cutoff remains open."
+      ],
+      "tags": [
+        "OEIS",
+        "Robert Israel",
+        "A045590",
+        "A057490",
+        "A057283",
+        "Lean",
+        "power sums",
+        "divisibility",
+        "12317783"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/late-checks-2027-01-01.md#two-questions-with-opposite-answers",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/power_sums.cpp",
+        "https://github.com/wray-lee/oeis-conjectures-lean/blob/e85836eb8b89cf6a536e3f2cf414ad875875b074/Proofs/A045590.lean",
+        "https://github.com/wray-lee/oeis-conjectures-lean/blob/e85836eb8b89cf6a536e3f2cf414ad875875b074/Proofs/A057490.lean",
+        "https://oeis.org/A045590",
+        "https://oeis.org/A057490",
+        "https://oeis.org/A057283"
+      ]
+    },
+    "njl-pure": {
+      "title": "Two broken symmetries in one pure ground state",
+      "creator": "Peter Graham · OpenAI, Anthropic and Google models",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Both averages can be positive in a mixture even if neither component has both. A new result for the three-dimensional lattice Nambu–Jona-Lasinio model finds both orders in the same pure state at strong coupling.",
+      "url": "https://hexagonmath.org/2701.01284v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Built all 42 files and inspected eleven axiom lists. The two central Lean statements take Goto and Koma’s long-range order bound as an explicit input. The correspondence with the physical model still needs expert review."
+      ],
+      "tags": [
+        "mathematical physics",
+        "Goto",
+        "Koma",
+        "flavor symmetry",
+        "parity",
+        "fermions",
+        "pure states",
+        "Choquet",
+        "Lean"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/late-checks-2027-01-01.md#a-pure-state-hidden-in-a-mixture",
+        "https://github.com/6/clank-lab/blob/7e905ad62fb46f5c8b5584e354c5b83f77180a97/results/njl-pure-ground-state/lean/Paper.lean#L12-L76",
+        "https://github.com/6/clank-lab/blob/7e905ad62fb46f5c8b5584e354c5b83f77180a97/results/njl-pure-ground-state/lean/Challenge.lean",
+        "https://doi.org/10.5281/zenodo.25887735",
+        "https://arxiv.org/abs/2412.19244v3"
+      ]
+    },
+    "stadium-overlap": {
+      "title": "Can overlapping running tracks raise the perimeter per unit area?",
+      "creator": "August Norman · Claude",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Round a segment out into a rectangle with two semicircular ends. The note claims a single such stadium maximizes the ratio of perimeter to area over finite unions of congruent copies.",
+      "url": "https://hexagonmath.org/2701.01299v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Checked the original question and a crossing of two stadiums. Read the induction using the Cheeger property. The author describes AI review and reports no human mathematical review or formal proof."
+      ],
+      "tags": [
+        "stadium",
+        "perimeter",
+        "Cheeger set",
+        "Kiss",
+        "Vidnyánszky",
+        "geometry",
+        "MathOverflow"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/late-checks-2027-01-01.md#a-shape-that-does-as-well-as-a-disc",
+        "https://arxiv.org/pdf/1402.5452v2",
+        "https://mathoverflow.net/a/18045",
+        "https://doi.org/10.2140/pjm.2006.225.103"
       ]
     }
   },

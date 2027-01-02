@@ -1,0 +1,78 @@
+"""January 1 evening checks that use no network access."""
+from itertools import combinations
+import json
+from math import gcd, pi
+from pathlib import Path
+import unittest
+
+from tables_781 import audit, split, tables
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+class JanuaryLateChecks(unittest.TestCase):
+    def test_scores(self):
+        data = json.loads((ROOT / 'reports/fermat-sizes-2027-01-01.json').read_text())
+        old, new = (data['main-0037'], data['main-0038'])
+        self.assertEqual(old['table'], new['table'])
+        self.assertEqual(old['librarySha256'], new['librarySha256'])
+        self.assertEqual(old['library'], new['library'])
+        self.assertEqual(new['library']['closure'], 94593)
+        for case in (old, new):
+            for field in case['proof']:
+                self.assertEqual(case['total'][field] + case['shared'][field],
+                                 case['proof'][field] + case['library'][field])
+            for section in ('total', 'shared', 'library', 'proof'):
+                row = case[section]
+                self.assertEqual(row['score'], row['declBytes'] + row['exprBytes'] + row['levelBytes'])
+        self.assertEqual(old['shared']['exprBytes'] - new['shared']['exprBytes'], 50161)
+        self.assertEqual(old['shared']['expressions'] - new['shared']['expressions'], 5561)
+        self.assertEqual(new['proof']['score'], 13063973)
+        proposed = data['submission-119']
+        self.assertTrue(proposed['accepted'] and proposed['baseTable']['pinned'])
+        self.assertEqual(proposed['baseTable']['sha256'], new['table'])
+        self.assertEqual(proposed['total']['score'], 33333751)
+        self.assertEqual(proposed['total']['closure'], 9131)
+
+    def test_seating(self):
+        n = 0
+        for v, mask, profile in [(445, 0, {7: 4320, 13: 1, 37: 12}),
+                                 (451, 0, {7: 4320, 19: 1, 49: 9}),
+                                 (451, 511, {7: 4824, 19: 1}),
+                                 (781, 0, {7: 8784, 13: 1525, 49: 1}),
+                                 (781, 1, {7: 8840, 13: 1525})]:
+            groups = list(split(tables(v), mask))
+            self.assertEqual(audit(v, groups), profile)
+            n += sum(len(t)*(len(t)-1)//2 for t in groups)
+        self.assertEqual(n, 910920)
+
+    def test_partial_choices(self):
+        base = list(tables(451))
+        for k in range(10):
+            group = list(split(base, (1 << k)-1))
+            self.assertEqual(len(group), 4330+55*k)
+            self.assertEqual(sum(432 in t for t in group), 10+7*k)
+            self.assertEqual(audit(451, group).get(49, 0), 9-k)
+            if k:
+                matched, = (t for t in group if 0 in t and 432 in t)
+                self.assertEqual(matched, (0, 8, 16, 24, 32, 40, 432))
+        # All nine switches preserve exactly the pair set of that one table.
+        for table in (g for g in base if len(g) == 49):
+            pairs = [p for t in split([table], 1) for p in combinations(t, 2)]
+            self.assertEqual(sorted(pairs), list(combinations(table, 2)))
+        for bad in [base[:-1], base+[base[0]], [(0,)*7], [(0,1,2,3,4,5,451)]]:
+            with self.assertRaises(ValueError):
+                audit(451, bad)
+
+    def test_numbers(self):
+        for k in (12317783, 206384837):
+            self.assertEqual(gcd(k, 35), 1)
+            self.assertEqual(sum(pow(a, k, k) for a in range(2, 9)), 4*k)
+        self.assertEqual([pow(a, 12317783, 12317783) for a in range(2, 9)],
+                         [7885320, 416419, 12174765, 4021096, 8701421, 4145306, 11926805])
+        self.assertEqual(round((8+2*pi)/(8+pi), 3), 1.282)
+        self.assertEqual(round((8+4*pi)/(12+2*pi), 3), 1.125)
+
+
+if __name__ == '__main__':
+    unittest.main()

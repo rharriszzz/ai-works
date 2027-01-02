@@ -1,0 +1,189 @@
+{
+  "main-0037": {
+    "export": "d8bf8588de36737c7f3b101e811516e558a7c92182701cb6ee8e479c55a22653",
+    "table": "1f08b96ea43f7400704ae4d3198637baf39c11edb0f376cb7ca5c3cebb6fa7fd",
+    "librarySha256": "6fa9d762ef345be108f31120474b04ec280701b71323bb3fb3a0c4853b3224c9",
+    "proof": {
+      "closure": 3112,
+      "expressions": 1456962,
+      "levels": 26,
+      "declBytes": 44098,
+      "exprBytes": 13728217,
+      "levelBytes": 166,
+      "score": 13772481
+    },
+    "library": {
+      "closure": 94593,
+      "expressions": 13626353,
+      "levels": 2571,
+      "declBytes": 1303940,
+      "exprBytes": 124323661,
+      "levelBytes": 21539,
+      "score": 125649140
+    },
+    "shared": {
+      "closure": 0,
+      "expressions": 29557,
+      "levels": 25,
+      "declBytes": 0,
+      "exprBytes": 289651,
+      "levelBytes": 161,
+      "score": 289812
+    },
+    "total": {
+      "closure": 97705,
+      "expressions": 15053758,
+      "levels": 2572,
+      "declBytes": 1348038,
+      "exprBytes": 137762227,
+      "levelBytes": 21544,
+      "score": 139131809
+    }
+  },
+  "main-0038": {
+    "export": "1e95d23f455200057f0048bb378c5e5b9fe0301358c7b6501598e2c5d1c01b39",
+    "table": "1f08b96ea43f7400704ae4d3198637baf39c11edb0f376cb7ca5c3cebb6fa7fd",
+    "librarySha256": "6fa9d762ef345be108f31120474b04ec280701b71323bb3fb3a0c4853b3224c9",
+    "proof": {
+      "closure": 1778,
+      "expressions": 1376050,
+      "levels": 26,
+      "declBytes": 24266,
+      "exprBytes": 13039541,
+      "levelBytes": 166,
+      "score": 13063973
+    },
+    "library": {
+      "closure": 94593,
+      "expressions": 13626353,
+      "levels": 2571,
+      "declBytes": 1303940,
+      "exprBytes": 124323661,
+      "levelBytes": 21539,
+      "score": 125649140
+    },
+    "shared": {
+      "closure": 0,
+      "expressions": 23996,
+      "levels": 25,
+      "declBytes": 0,
+      "exprBytes": 239490,
+      "levelBytes": 161,
+      "score": 239651
+    },
+    "total": {
+      "closure": 96371,
+      "expressions": 14978407,
+      "levels": 2572,
+      "declBytes": 1328206,
+      "exprBytes": 137123712,
+      "levelBytes": 21544,
+      "score": 138473462
+    }
+  },
+  "submission-119": {
+    "tool": {
+      "name": "fltscore",
+      "version": "1.0",
+      "config_sha256": "131124e4aa95493ec6d487a97f54e3ff2445208c66310d2c5a16b14c29366c81"
+    },
+    "accepted": true,
+    "status": "accepted",
+    "problems": [],
+    "result": {
+      "closure": 8393,
+      "expressions": 3501866,
+      "levels": 18,
+      "declBytes": 116287,
+      "exprBytes": 33072540,
+      "levelBytes": 110,
+      "score": 33188937
+    },
+    "total": {
+      "closure": 9131,
+      "expressions": 3516523,
+      "levels": 27,
+      "declBytes": 127153,
+      "exprBytes": 33206427,
+      "levelBytes": 171,
+      "score": 33333751
+    },
+    "baseTable": {
+      "sha256": "1f08b96ea43f7400704ae4d3198637baf39c11edb0f376cb7ca5c3cebb6fa7fd",
+      "entries": 812876,
+      "pinned": true
+    },
+    "export": {
+      "sha256": "f73e08d1cfdf8befccb60bd9881175ada69d9d719721fca7f8648416071aafad",
+      "bytes": 207693694,
+      "lines": 3648910,
+      "names": 13210,
+      "levels": 43,
+      "expressions": 3628506,
+      "declarations": 10544,
+      "inductiveBlocks": 1631,
+      "meta": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "5045d0056413266e57c625dcd7c365b10e377c52",
+          "version": "4.34.1"
+        }
+      }
+    },
+    "root": {
+      "name": "fermatLastTheorem",
+      "declared": true,
+      "kind": "thm",
+      "universeParams": 0,
+      "typeIsStatement": true,
+      "statementIsBase": true,
+      "new": true
+    },
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "constants": {
+      "base": 836,
+      "new": 9708,
+      "newByKind": {
+        "ctor": 1663,
+        "def": 2559,
+        "ind": 1549,
+        "opaque": 45,
+        "rec": 1549,
+        "thm": 2343
+      },
+      "closureByKind": {
+        "ctor": 1663,
+        "def": 2559,
+        "ind": 1549,
+        "opaque": 45,
+        "rec": 234,
+        "thm": 2343
+      },
+      "totalClosureByKind": {
+        "ctor": 1759,
+        "def": 2907,
+        "ind": 1631,
+        "opaque": 45,
+        "rec": 254,
+        "thm": 2535
+      }
+    },
+    "cost": {
+      "tableSeconds": 0.7,
+      "parseSeconds": 5.6,
+      "scoreSeconds": 3.3,
+      "seconds": 9.6,
+      "peakRssMB": 806
+    }
+  }
+}

@@ -46,7 +46,7 @@ Then I supplied the GLₙ proof. I compared all 649 local import lists against t
 
 - I exposed 19 helpers in nine GLₙ files. I wrote the arguments from one section in `Pairs.lean` on its seven theorems to preserve their default tactics. I supplied the implicit sequence in one application in `Resolutions.lean`.
 - My first attempt used public imports for **both** projects, including an extra derivative import in `Landau.lean`. Lean accepted all seven target types. Its axiom reports contained only `propext`, `Classical.choice` and `Quot.sound`. The export comparator nevertheless stopped at `ZetaWaves.mult`, which specifies the multiplicity of a zero. Seeing the expected type inside one environment was insufficient. I discarded that export.
-- For the second attempt I kept the GLₙ adaptations and used **all nine wave files unchanged**. I built the original challenge separately using only Mathlib and the original `Defs.lean`. The solution used the very same compiled `Defs.lean`.
+- For the second attempt I kept the GLₙ adaptations and used **all nine wave files unchanged**. I built the original challenge separately using only Mathlib and the original `Defs.lean`. The solution used the very same compiled `Defs.lean`. I ran my generated `Check.lean` on this build too. All seven types matched and each axiom list contained only `propext`, `Classical.choice` and `Quot.sound`.
 
 ### Independent replay
 

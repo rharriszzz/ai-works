@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Table for 49 · Research calendar</title>
+<meta name="description" content="Pick any two guests. Find their unique meeting in eight rounds at tables of seven. Try one of Nelson’s new designs for 451 and 781 people.">
+<style>
+:root{font:17px/1.52 system-ui,sans-serif;color:#32251e;background:#faf5e9;--red:#9c3927;--green:#154f44;--line:#d4c9b6}
+*{box-sizing:border-box}body{margin:auto;width:min(1000px,92%)}
+main{padding:25px 0}nav,footer,.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;justify-content:space-between}
+nav,footer{padding:16px 0;border-bottom:1px solid var(--line);font-size:.9rem}footer{border-top:1px solid var(--line);border-bottom:0;margin-bottom:25px}
+a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+h1,h2,.callout{font-family:Georgia,serif;font-weight:normal;line-height:1.08;margin:7px 0 15px}
+h1{font-size:clamp(2.4rem,5.9vw,4rem);letter-spacing:-.037em}
+h2{font-size:clamp(1.76rem,4.2vw,2.7rem);letter-spacing:-.025em}p{margin:9px 0 15px;max-width:72ch}.lead{font-size:1.12rem;max-width:70ch}
+.kicker{font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;font-weight:bold;color:var(--red)}
+article{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,55px);align-items:center;border-block:1px solid var(--line);padding:24px 0;margin-top:25px}
+figure{margin:0}figcaption,.muted{font-size:.89rem;color:#604c3b;line-height:1.5;margin:10px 0 0}
+button,input,select{font:inherit;color:inherit}button,select{cursor:pointer;border:1px solid #ad9b84;border-radius:8px;background:#fffcf5;padding:8px 11px;font-size:.92rem;min-height:43px}
+input[type=range]{width:100%;accent-color:var(--green);height:37px;margin:0;cursor:pointer}
+label{font-weight:650;font-size:.95rem}
+#group{max-width:100%;width:100%;margin-bottom:12px}
+#grid{background:#e6ddcd;border-radius:16px;padding:clamp(8px,1.6vw,16px);display:grid;grid-template-columns:repeat(7,1fr);gap:clamp(3px,.5vw,7px);font-variant-numeric:tabular-nums}
+#grid button{padding:0;min-height:0;min-width:0;aspect-ratio:1;border:1px solid #c9bda9;background:#fffdf6;border-radius:50%;font-weight:600;font-size:clamp(.8rem,1.7vw,1.1rem)}
+#grid button.together{background:#a9dbc2;color:#133e36;border-color:var(--green)}
+#grid button[aria-pressed=true]{background:var(--green);color:white;border:3px double #fff}
+button:hover{box-shadow:0 0 0 2px #c07536}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #b93d15;outline-offset:2px}
+.row button{flex:1}
+#answer{border-left:4px solid var(--red);padding:2px 0 3px 16px;margin:18px 0}
+#table{color:var(--green);font-weight:700;font-size:1.12rem;display:block;font-variant-numeric:tabular-nums}
+#pair{font-size:clamp(1.6rem,3vw,2rem);margin:3px 0 7px}
+#message{margin:0 0 9px}
+#rounds{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin:10px 0 4px}
+#rounds button{padding:4px;min-width:0;font-weight:bold}
+#rounds [aria-pressed=true]{background:var(--green);border-color:var(--green);color:white}
+#rounds .meeting{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px}
+#explain{border-bottom:1px solid var(--line);padding:24px 0}
+section{margin:0 auto;max-width:78ch}
+#explain p{max-width:none}.counts{padding:15px 20px;background:var(--green);color:white;border-radius:14px;margin:8px 0 14px}
+.counts b{color:#ffe0a8}#total{font-size:1.09rem;line-height:1.6}
+#switches{padding-top:26px}
+@media(max-width:780px){article{grid-template-columns:1fr;gap:10px}.lead{font-size:1rem}article{padding:16px 0;margin-top:17px}figure{width:min(475px,100%);margin:auto}#grid button{font-size:clamp(.75rem,3.6vw,1rem)}#answer{margin:12px 0}main{padding-top:18px}#rounds button{padding:3px}button,select{font-size:.9rem}}
+@media(max-width:390px){:root{font-size:16px}#grid{gap:3px;padding:7px}.row{gap:6px}#rounds{gap:3px}button,select{padding:6px}}
+</style>
+</head>
+<body>
+<nav><a href="../index.html#entry=tables-781">← Research calendar</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/late-checks-2027-01-01.md#table-for-49">All five designs ↗</a></nav>
+<main>
+<div class="kicker">Combinatorics &nbsp; / &nbsp; January 1, 2027</div>
+<h1>Table for 49</h1>
+<p class="lead">Replace one big table with tables of seven. Everyone must still meet every other guest exactly once. Can you do it in eight rounds?</p>
+<noscript>The seven-by-seven construction is explained below. Enable JavaScript to explore it.</noscript>
+<article>
+<figure>
+<label for="group">Choose a table of 49</label>
+<select id="group"></select>
+<div id="grid" role="group" aria-label="Choose two guests. Dark seats mark your pair. Light green marks the rest of the first guest’s table."></div>
+<figcaption id="caption">Choose any two numbered seats. Dark green marks your pair. The lighter seats complete the first guest’s table.</figcaption>
+</figure>
+<div>
+<div class="kicker">Find their meeting</div>
+<div id="answer" aria-live="polite" aria-atomic="true">
+<h2 id="pair">Guests 0 and 432</h2>
+<p id="message"></p>
+<output id="table"></output>
+</div>
+<div class="row"><button id="another">Another pair</button><button id="find">Find their round</button></div>
+<div id="rounds" role="group" aria-label="Inspect each round"></div>
+<p class="muted">The underline marks the only round when your pair meets. Pick another round to see whom the first guest meets instead.</p>
+<p id="method"></p>
+</div>
+</article>
+<section id="explain">
+<h2>Why eight rounds?</h2>
+<p>You have 48 people to meet and six new neighbors each time. Eight rounds are just enough. Give each guest a fixed position in a square, with rows and columns numbered 0 to 6.</p>
+<p>In the first round, a row is a table. In the other seven rounds, start in the top row and go down one row at a time. Move right by 0, 1, 2, 3, 4, 5 or 6 columns each time, wrapping around. In each round use the same step for all seven starting seats.</p>
+<p>Two guests in the same row meet in round one. For two different rows the row difference is invertible modulo 7. Exactly one step therefore gives the needed column difference. This is the affine plane of order seven.</p>
+</section>
+<section id="switches">
+<div class="kicker">The whole design for 451</div>
+<h2>How busy is guest 432?</h2>
+<p>In <a href="https://hexagonmath.org/2701.01306v1">Christopher Nelson’s new design</a>, guest 432 belongs to all nine tables of 49, plus one table of 19. Split any selection of the large tables. The people within each group still meet in exactly the right pairs.</p>
+<div class="row"><label for="cut">Large tables to split</label><output for="cut" id="howmany"></output></div>
+<input id="cut" type="range" min="0" max="9" value="1">
+<div class="counts"><output id="total" for="cut"></output></div>
+<p>Each split replaces one visit by eight. Each choice of tables gives a different list with the guests numbered, so there are 2⁹ = 512 lists from just this operation. Different counts of large tables give at least ten distinct size profiles.</p>
+<p class="muted">Each eight-round plan applies to one group of 49. The full designs specify which people sit together. They supply no schedule of simultaneous rounds for all 451 or 781 guests.</p>
+</section>
+</main>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/tools/tables_781.py">Check all 910,920 pairs</a><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md">Night edition</a></footer>
+<script>
+'use strict';
+function groupLabels(n) {
+  const base=n===9?732:48*n;
+  return Array.from({length:49},(_,i)=>n<9 && i===48?432:base+i);
+}
+function seats(p,r) {
+  if(r===0) return Array.from({length:7},(_,i)=>p-p%7+i);
+  const m=r-1, offset=(p%7-m*Math.floor(p/7)+42)%7;
+  return Array.from({length:7},(_,i)=>7*i+(m*i+offset)%7);
+}
+function meeting(a,b) {
+  for(let i=0;i<8;i++) if(seats(a,i).includes(b)) return i;
+  throw Error('No matching table');
+}
+function counts(k) {
+  return {small:4320+56*k,large:9-k,tables:4330+55*k,visits:10+7*k};
+}
+// DOM
+const $=id=>document.getElementById(id);
+let a=0,b=48,r=meeting(a,b),first=true;
+const labels=()=>groupLabels(+$('group').value);
+const fmt=x=>x.toLocaleString('en-US');
+const buttons=[], rounds=[];
+for(let i=0;i<10;i++) {
+  const group=groupLabels(i);
+  $('group').add(new Option(i===9?'781 guests · 732–780':'451 guests · '+group[0]+'–'+group[47]+' and 432',i));
+}
+function show() {
+  const people=labels(), t=seats(a,r), found=meeting(a,b);
+  buttons.forEach((btn,i)=>{
+    btn.textContent=people[i];
+    btn.setAttribute('aria-pressed',i===a||i===b);
+    btn.classList.toggle('together',t.includes(i));
+    btn.setAttribute('aria-label','Guest '+people[i]+(i===a?', first choice':i===b?', second choice':t.includes(i)?', same table':''));
+  });
+  rounds.forEach((btn,i)=>{
+    btn.setAttribute('aria-pressed',i===r);
+    btn.classList.toggle('meeting',i===found);
+    btn.setAttribute('aria-label','Round '+(i+1)+(i===found?', they meet':''));
+  });
+  $('pair').textContent='Guests '+people[a]+' and '+people[b];
+  $('message').textContent='Round '+(r+1)+(r===found?' brings them together.':' separates them. Here is the table for '+people[a]+'.');
+  $('table').textContent=t.map(p=>people[p]).join(' · ');
+  $('method').textContent=r===0?'Everyone in one row shares a table.':r===1?'The step is zero. Go straight down a column.':'Go down one row and right '+(r-1)+(r===2?' column.':' columns.')+' Wrap to the left when you reach the edge.';
+  $('caption').textContent=(first?'Choose the first guest of a new pair.':'Now choose a different second guest.')+' Dark green marks the pair. Light green completes the first guest’s table.';
+}
+for(let i=0;i<49;i++) {
+  const seat=document.createElement('button');
+  seat.onclick=()=>{
+    if(first){
+      if(i===b) b=a;
+      a=i;
+      first=false;
+    } else {
+      if(i===a) return;
+      b=i;
+      first=true;
+    }
+    r=meeting(a,b);
+    show();
+  };
+  buttons.push(seat);$('grid').append(seat);
+}
+for(let i=0;i<8;i++) {
+  const btn=document.createElement('button');btn.textContent=i+1;
+  btn.onclick=()=>{r=i;show()};
+  rounds.push(btn);$('rounds').append(btn);
+}
+$('group').onchange=()=>{r=meeting(a,b);first=true;show()};
+$('another').onclick=()=>{
+  const oldA=a;
+  a=(b+11)%49;b=(oldA+17)%49;
+  if(a===b) b=(b+1)%49;
+  r=meeting(a,b);first=true;show();
+};
+$('find').onclick=()=>{r=meeting(a,b);show()};
+function summary() {
+  const k=+$('cut').value, v=counts(k);
+  $('howmany').textContent=k+' of 9';
+  $('total').innerHTML='Guest 432 makes <b>'+v.visits+' visits</b>. The plan now has <b>'+fmt(v.tables)+' tables</b>. '+fmt(v.small)+' seat seven, one seats 19 and '+v.large+(v.large===1?' seats 49.':' seat 49.');
+}
+$('cut').oninput=summary;
+show();summary();
+</script>
+</body>
+</html>
