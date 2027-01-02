@@ -34,6 +34,11 @@ def score(row):
             'tokens': lambda: row['source']['tokens']}[board]()
 
 
+def display_name(submitter):
+    """The ledger expands the organizer's two accounts, unlike the release files."""
+    return 'Andrew Sutherland' if submitter in ('AVSagents', 'AVScodex') else submitter
+
+
 def check_release(folder, tag, row):
     meta = json.loads((folder / (tag + '.json')).read_bytes())
 
@@ -46,9 +51,8 @@ def check_release(folder, tag, row):
     rec = asset('record.json')
     verdict = asset('verdict.json')
     require(meta['tag_name'] == tag and verdict['valid'] and verdict['verdict'] == 'record', tag)
-    # The public site expands the organizer's account to his name.
-    if rec['submitter'] == 'AVSagents':
-        rec['submitter'] = 'Andrew Sutherland'
+    rec['submitter'] = display_name(rec['submitter'])
+    row = dict(row, submitter=display_name(row['submitter']))
     require(all(row[k] == v for k, v in rec.items()), tag + ' metadata')
     require(verdict['score'] == score(row) and verdict['total'] == row['total']
             and verdict['main'] == dict(row['fields'], score=row['score'])
@@ -90,7 +94,7 @@ def snapshot(ledger, counts=None, releases=None, *, dec31=False):
                                                cost=row['kernel_instructions'], records=[]))
             require(proof['bytes'] == row['total']['score']
                     and proof['cost'] == row['kernel_instructions'], tag + ' inconsistent export')
-            proof['records'].append([tag, row['entry'], row['submitter']])
+            proof['records'].append([tag, row['entry'], display_name(row['submitter'])])
 
     for key, proof in groups.items():
         if key in official:
@@ -126,7 +130,7 @@ def audit(rows, *, dec31=False):
                     for q in (small, fast)) for p in rows if p not in (small, fast)),
             'Another export survives the strict test')
     if not dec31:
-        require(rows[20]['records'] == [['main-0038', 101, 'AVScodex']], 'Entry 101')
+        require(rows[20]['records'] == [['main-0038', 101, 'Andrew Sutherland']], 'Entry 101')
         require((rows[20]['bytes'], rows[20]['cost']) == (138473462, 4754631154107),
                 'Entry 101 measurements')
         audit(december(rows), dec31=True)

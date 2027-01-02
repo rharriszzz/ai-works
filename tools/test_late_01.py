@@ -16,6 +16,9 @@ ROOT = Path(__file__).resolve().parents[1]
 
 class JanuaryLateChecks(unittest.TestCase):
     def test_instruction_count(self):
+        for alias in ('AVSagents', 'AVScodex', 'Andrew Sutherland'):
+            self.assertEqual(speedrun.display_name(alias), 'Andrew Sutherland')
+        self.assertEqual(speedrun.display_name('Deicyde'), 'Deicyde')
         rows = speedrun.embedded(speedrun.PAGE.read_text(encoding='utf8'))
         dec = speedrun.december(rows)
         self.assertEqual((len(dec), len(rows)), (99, 100))
