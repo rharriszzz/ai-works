@@ -92,8 +92,11 @@ class CalendarTest(unittest.TestCase):
         html = fermat.PAGE.read_text(encoding='utf-8')
         rows = fermat.embedded(html)
         small, fast = fermat.audit(rows)
-        self.assertEqual(fast['bytes'] - small['bytes'], 1163933)
-        self.assertEqual(round(small['cost'] / fast['cost'], 1), 57.2)
+        self.assertEqual(fast['bytes'] - small['bytes'], 2925118)
+        self.assertEqual(round(small['cost'] / fast['cost'], 1), 47.3)
+        self.assertEqual(len(fermat.december(rows)), 99)
+        self.assertEqual(len(fermat.january1(rows)), 100)
+        self.assertEqual(len(rows), 101)
         for delta, winner in [(-1, small), (0, fast)]:
             eligible = [p for p in rows if p['bytes'] <= fast['bytes'] + delta]
             self.assertEqual(min(eligible, key=lambda p: p['cost']), winner)

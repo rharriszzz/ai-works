@@ -1,5 +1,7 @@
 # Richard’s research digest
 
+**[January 2 morning · Fermat passes with 464 extra bytes](reports/morning-2027-01-02.md)** · [Compare 101 proofs](https://rharriszzz.github.io/ai-works/fermat/) · [Play the two-height game](https://rharriszzz.github.io/ai-works/flatten/?two) · [Locate the leak](https://rharriszzz.github.io/ai-works/leak/) · [Rescue a digit](https://rharriszzz.github.io/ai-works/digit/) · [How We Baked a Film](https://www.youtube.com/watch?v=QDATETClUVg)
+
 **[January 1 night · A shorter Fermat proof, a wave that skips six and twenty peaks](reports/night-2027-01-01.md)** · [See what happens at 8](https://rharriszzz.github.io/ai-works/waves/) · [Find the five distant peaks](https://rharriszzz.github.io/ai-works/modes/) · [Plot the prime gaps](https://rharriszzz.github.io/ai-works/gaps/) · [Table for 49](https://rharriszzz.github.io/ai-works/seven/) · [The eighth sign](https://rharriszzz.github.io/ai-works/eight/) · [Grudge](https://www.youtube.com/watch?v=-XdAJqlO8vI)
 
 **[January 1 afternoon · Eleven statements, 88 checks and a game that can last forever](reports/afternoon-2027-01-01.md)** · [Inspect the proof logs](https://rharriszzz.github.io/ai-works/checks/) · [Block the fourth triangle](https://rharriszzz.github.io/ai-works/book/) · [Find a color for 14](https://rharriszzz.github.io/ai-works/schur/)

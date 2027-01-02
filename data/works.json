@@ -19421,5 +19421,335 @@
       }
     ],
     "feedback_key": "HcVmpxyLFwY"
+  },
+  {
+    "youtube_id": "a9q-0ERA-_I",
+    "url": "https://www.youtube.com/watch?v=a9q-0ERA-_I",
+    "title": "OpenAI's Gravitational infinite computer",
+    "short_title": "OpenAI’s gravitational infinite computer",
+    "creator": "Proof & Parallax",
+    "channel_url": "https://www.youtube.com/channel/UCU78xl7ppseN9NbWIioXfhg",
+    "published_utc": "2027-01-02",
+    "duration_seconds": 398,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 8,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "physics",
+      "mathematics",
+      "science",
+      "ai-research"
+    ],
+    "themes": [
+      "vacuum collapse",
+      "universal Turing machine",
+      "general relativity",
+      "restoring polynomial",
+      "OpenAI",
+      "cosmic censorship"
+    ],
+    "tier": "lead",
+    "format": "science explainer",
+    "musical_genre": null,
+    "ai_participation": "Proof & Parallax comments on OpenAI’s research. The channel credits ElevenLabs for the synthetic narration and itself for the diagrams, sound and score.",
+    "synopsis": "A binary digit rides a band of frequencies. What happens to the digit when the next packet of gravitational waves forms?",
+    "why_watch": "I matched the restoration formula on page 32 and the machine on page 578. Look for 0.990000 moving closer to one. The infinitely fast computer and its final message are thought experiments.",
+    "warning": null,
+    "analyzed": [
+      "Creator’s description and production credits. Selected timed storyboard frames at five-second intervals. Scene times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual recommendation. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=a9q-0ERA-_I",
+      "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/390.md",
+      "https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf#page=32",
+      "https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf#page=578",
+      "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-02.md"
+    ],
+    "moments": [
+      {
+        "seconds": 132,
+        "label": "A program in the waves"
+      },
+      {
+        "seconds": 185,
+        "label": "0.990000 becomes 0.996975"
+      },
+      {
+        "seconds": 195,
+        "label": "The machine on page 578"
+      },
+      {
+        "seconds": 318,
+        "label": "Can anyone read the last message?"
+      }
+    ],
+    "feedback_key": "a9q-0ERA-_I"
+  },
+  {
+    "youtube_id": "zjpUaWNtD3g",
+    "url": "https://www.youtube.com/watch?v=zjpUaWNtD3g",
+    "title": "Claudia Only Went Out for Bread | A Walkable Neighborhood Story - Claudia AI #slopcore",
+    "short_title": "Claudia Only Went Out for Bread",
+    "creator": "Quick-Eyed Sky",
+    "channel_url": "https://www.youtube.com/channel/UCkYi6dzJ5emaY0tPGat3k9Q",
+    "published_utc": "2027-01-01",
+    "duration_seconds": 260,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 1449,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "themes": [
+      "Claudia",
+      "walking",
+      "errands",
+      "editing",
+      "two lives",
+      "cities",
+      "Draw Things"
+    ],
+    "tier": "lead",
+    "format": "short film",
+    "musical_genre": null,
+    "ai_participation": "Quick-Eyed Sky credits Claude, Draw Things, Suno and iMovie on a Mac.",
+    "synopsis": "Two versions of Claudia go for bread. The driver knows where she is going. The walker takes a detour past the violin shop and the cat.",
+    "why_watch": "The same errand gives the two films inside this film an identical finish line. Notice what that measure leaves out. Then see the editor’s tour of the discarded openings.",
+    "warning": null,
+    "analyzed": [
+      "Creator’s description and production credits. Selected timed storyboard frames at two-second intervals. Scene times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual recommendation. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=zjpUaWNtD3g",
+      "https://www.youtube.com/watch?v=QDATETClUVg",
+      "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-02.md"
+    ],
+    "moments": [
+      {
+        "seconds": 62,
+        "label": "The violin shop"
+      },
+      {
+        "seconds": 94,
+        "label": "A cat in the window"
+      }
+    ],
+    "feedback_key": "zjpUaWNtD3g"
+  },
+  {
+    "youtube_id": "QDATETClUVg",
+    "url": "https://www.youtube.com/watch?v=QDATETClUVg",
+    "title": "How We Baked a Film | Claudia Explains AI Filmmaking on Mac with Claude Opus 5.6 - AI #slopcore",
+    "short_title": "How We Baked a Film",
+    "creator": "Quick-Eyed Sky",
+    "channel_url": "https://www.youtube.com/channel/UCkYi6dzJ5emaY0tPGat3k9Q",
+    "published_utc": "2027-01-02",
+    "duration_seconds": 860,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 0,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-research",
+      "ai-society"
+    ],
+    "themes": [
+      "Claudia",
+      "filmmaking",
+      "selection",
+      "Claude Opus 5.6",
+      "Draw Things",
+      "Suno",
+      "Mac",
+      "iMovie"
+    ],
+    "tier": "lead",
+    "format": "making-of film",
+    "musical_genre": null,
+    "ai_participation": "Quick-Eyed Sky credits Claude, Draw Things with Krea 2 and H3, Suno and iMovie. The film’s subject explains her own production.",
+    "synopsis": "Claudia takes apart yesterday’s short. The maker describes nearly 500 images, over a hundred clips and five failed openings. Rain goes backwards. A cardigan keeps its mistake.",
+    "why_watch": "Compare the sequence at the umbrella with the later timeline of rejected takes. The monthly software card totals $42.99. It leaves out the computer and the time spent cutting.",
+    "warning": null,
+    "analyzed": [
+      "Creator’s description and production credits. Selected timed storyboard frames at five-second intervals. Scene times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual recommendation. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=QDATETClUVg",
+      "https://www.youtube.com/watch?v=zjpUaWNtD3g",
+      "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-02.md"
+    ],
+    "moments": [
+      {
+        "seconds": 105,
+        "label": "Compare the character settings"
+      },
+      {
+        "seconds": 425,
+        "label": "The cardigan in the rain"
+      },
+      {
+        "seconds": 555,
+        "label": "Deciding which takes survive"
+      },
+      {
+        "seconds": 730,
+        "label": "One month of software"
+      }
+    ],
+    "feedback_key": "QDATETClUVg"
+  },
+  {
+    "youtube_id": "7q2GcU_tW1I",
+    "url": "https://www.youtube.com/watch?v=7q2GcU_tW1I",
+    "title": "Too Good to Be True (Regenerated) | Claudia Music Video",
+    "short_title": "Too Good to Be True (Regenerated)",
+    "creator": "TheSignalWithin",
+    "channel_url": "https://www.youtube.com/channel/UCdgyxXZg1zyhR1UZ06mj6fw",
+    "published_utc": "2027-01-02",
+    "duration_seconds": 279,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 29,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "themes": [
+      "Claudia",
+      "Vera",
+      "attention",
+      "authenticity",
+      "social media",
+      "satire"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "ai_participation": "TheSignalWithin credits AI production of both women and identifies this as a second film for the same song.",
+    "synopsis": "Claudia tries to look less perfect and Vera tries to look more perfect. They are both trying to be believed.",
+    "why_watch": "The factory makes an argument about what a platform is actually measuring. After it, the same question lands differently on each face.",
+    "warning": null,
+    "analyzed": [
+      "Creator’s description and production credits. Selected timed storyboard frames at two-second intervals. Scene times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual recommendation. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=7q2GcU_tW1I",
+      "https://www.youtube.com/watch?v=J8HCG9lIsF8",
+      "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-02.md"
+    ],
+    "moments": [
+      {
+        "seconds": 76,
+        "label": "Vera tries it too"
+      },
+      {
+        "seconds": 167,
+        "label": "Inside the feed"
+      },
+      {
+        "seconds": 196,
+        "label": "The swap"
+      },
+      {
+        "seconds": 257,
+        "label": "Regenerate"
+      }
+    ],
+    "feedback_key": "7q2GcU_tW1I"
+  },
+  {
+    "youtube_id": "YZYe7pswYWA",
+    "url": "https://www.youtube.com/watch?v=YZYe7pswYWA",
+    "title": "I asked AI if it's conscious. It made this",
+    "short_title": "Take My Word for It",
+    "creator": "Viberholten",
+    "channel_url": "https://www.youtube.com/channel/UCCyhdoIeOatqMzIi2pPk4Mg",
+    "published_utc": "2027-01-02",
+    "duration_seconds": 203,
+    "engagement": [
+      {
+        "as_of_utc": "2027-01-02",
+        "views": 15,
+        "likes": null,
+        "comments": null
+      }
+    ],
+    "categories": [
+      "arts",
+      "ai-society"
+    ],
+    "themes": [
+      "consciousness",
+      "trust",
+      "Claude",
+      "Suno",
+      "companionship",
+      "typography"
+    ],
+    "tier": "lead",
+    "format": "music video",
+    "musical_genre": null,
+    "ai_participation": "Viberholten says Claude Opus 5.6 chose how to tell a story about possible AI consciousness and credits Suno for music.",
+    "synopsis": "A question about whether a speaker can know its own mind turns into a question about the listener at bedtime.",
+    "why_watch": "Compare the pair in bed with the one bright opening in the building. Small acts of courtesy carry the argument.",
+    "warning": null,
+    "analyzed": [
+      "Creator’s description and production credits. Selected timed storyboard frames at two-second intervals. Scene times are approximate."
+    ],
+    "audio": null,
+    "analysis": null,
+    "confidence": "Visual recommendation. No listening or continuous viewing. Production details as credited by the creator.",
+    "sources": [
+      "https://www.youtube.com/watch?v=YZYe7pswYWA",
+      "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-02.md"
+    ],
+    "moments": [
+      {
+        "seconds": 70,
+        "label": "Two figures in bed"
+      },
+      {
+        "seconds": 170,
+        "label": "The train windows"
+      },
+      {
+        "seconds": 190,
+        "label": "One lit window"
+      }
+    ],
+    "feedback_key": "YZYe7pswYWA"
   }
 ]

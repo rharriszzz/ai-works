@@ -1,0 +1,133 @@
+{
+  "scorerCommit": "333b89e6c0503c0d084d0e0b09295d7d2e425558",
+  "instructionCommit": "7d6b6e3585562bd90652302c1af4fde530293c22",
+  "axioms-0035": {
+    "tool": {
+      "name": "fltscore",
+      "version": "1.0",
+      "config_sha256": "131124e4aa95493ec6d487a97f54e3ff2445208c66310d2c5a16b14c29366c81"
+    },
+    "accepted": true,
+    "status": "accepted",
+    "problems": [],
+    "result": {
+      "closure": 8702,
+      "expressions": 3501024,
+      "levels": 18,
+      "declBytes": 120304,
+      "exprBytes": 33068897,
+      "levelBytes": 110,
+      "score": 33189311
+    },
+    "total": {
+      "closure": 9440,
+      "expressions": 3515691,
+      "levels": 27,
+      "declBytes": 131170,
+      "exprBytes": 33202874,
+      "levelBytes": 171,
+      "score": 33334215
+    },
+    "baseTable": {
+      "sha256": "1f08b96ea43f7400704ae4d3198637baf39c11edb0f376cb7ca5c3cebb6fa7fd",
+      "entries": 812876,
+      "pinned": true
+    },
+    "export": {
+      "sha256": "8c58be326fcb55c21987d7bf97bae33397d4594dacda48c8be4a1bb0832a838b",
+      "bytes": 207835474,
+      "lines": 3648646,
+      "names": 13520,
+      "levels": 43,
+      "expressions": 3627623,
+      "declarations": 10853,
+      "inductiveBlocks": 1631,
+      "meta": {
+        "exporter": {
+          "name": "lean4export",
+          "version": "3.1.0"
+        },
+        "format": {
+          "version": "3.1.0"
+        },
+        "lean": {
+          "githash": "5045d0056413266e57c625dcd7c365b10e377c52",
+          "version": "4.34.1"
+        }
+      }
+    },
+    "root": {
+      "name": "fermatLastTheorem",
+      "declared": true,
+      "kind": "thm",
+      "universeParams": 0,
+      "typeIsStatement": true,
+      "statementIsBase": true,
+      "new": true
+    },
+    "axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ],
+    "constants": {
+      "base": 836,
+      "new": 10017,
+      "newByKind": {
+        "ctor": 1663,
+        "def": 2559,
+        "ind": 1549,
+        "opaque": 45,
+        "rec": 1549,
+        "thm": 2652
+      },
+      "closureByKind": {
+        "ctor": 1663,
+        "def": 2559,
+        "ind": 1549,
+        "opaque": 45,
+        "rec": 234,
+        "thm": 2652
+      },
+      "totalClosureByKind": {
+        "ctor": 1759,
+        "def": 2907,
+        "ind": 1631,
+        "opaque": 45,
+        "rec": 254,
+        "thm": 2844
+      }
+    },
+    "cost": {
+      "tableSeconds": 1.7,
+      "parseSeconds": 5.7,
+      "scoreSeconds": 3.4,
+      "seconds": 10.7,
+      "peakRssMB": 811
+    }
+  },
+  "localKernelChecks": {
+    "lines-0005": {
+      "entry": 102,
+      "export": "afb5f874b526e4a21f04d3929c4d38b139566d6587dd9c912788574a84cf4a70",
+      "lean": "4.38.0-rc2",
+      "acceptances": [
+        "leanchecker",
+        "con-ron --verified",
+        "con-leche --verified"
+      ],
+      "declarations": 114036
+    },
+    "lines-0006": {
+      "entry": 104,
+      "export": "f7de85dbf15768110610eb5fb6ea8f5b99a4006513abf6bfd213a7885789ddf1",
+      "lean": "4.38.0-rc2",
+      "acceptances": [
+        "leanchecker",
+        "con-ron --verified",
+        "con-leche --verified"
+      ],
+      "declarations": 118990
+    }
+  }
+}

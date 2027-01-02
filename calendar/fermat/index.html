@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Explore 100 Lean proofs of Fermat’s Last Theorem. Set a size limit and find the proof that takes the fewest instructions to check.">
+<meta name="description" content="Explore 101 Lean proofs of Fermat’s Last Theorem. Set a size limit and find the proof that takes the fewest instructions to check.">
 <title>The Fermat speedrun · Richard’s research digest</title>
 <style>
 :root{--ink:#172e3c;--muted:#4d6270;--rust:#ab421a;--teal:#006e62;--rule:#cfd6d4;--paper:#f9f8f3;--white:#fffefa;--mono:ui-monospace,Consolas,monospace}
@@ -15,6 +15,7 @@ a:hover{text-decoration-thickness:2px}
 header,footer,.split{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 header,footer{font-size:.88rem;flex-wrap:wrap;padding:17px 0;border-bottom:1px solid var(--rule)}
 header a{color:var(--ink);text-decoration:none;font-weight:650}
+header a[aria-current]{color:var(--teal);text-decoration:underline;text-underline-offset:4px}
 header a:hover{text-decoration:underline}
 header time,.kicker{font-size:.74rem;font-weight:700;letter-spacing:.115em;text-transform:uppercase;color:var(--muted)}
 h1,h2,p,figure{margin:0}
@@ -113,12 +114,15 @@ footer{border-top:1px solid var(--rule);border-bottom:0;margin:25px 0;justify-co
 </head>
 <body>
 <main>
-<header><a href="../index.html#entry=flt-speedrun">← Research calendar</a><a href="?dec31" id="archive">See December 31</a><time id="asof" datetime="2027-01-01">1 January 2027</time></header>
+<header><a href="../index.html#entry=flt-speedrun">← Research calendar</a><nav aria-label="Score date"><a href="?dec31">Dec 31</a> · <a href="?jan1">Jan 1</a> · <a href="./">Jan 2</a></nav><time id="asof" datetime="2027-01-02">2 January 2027</time></header>
 <div class="intro">
 <div class="kicker">Mathematics &nbsp; / &nbsp; Fermat’s Last Theorem</div>
 <h1>The Fermat speedrun</h1>
-<p class="deck">The smallest complete proof takes <strong class="rust">57.2 times</strong> as many instructions to check as a proof just <strong class="teal">3.32% larger</strong>. What does that extra room buy?</p>
-<div id="update">
+<p class="deck">The smallest complete proof takes <strong class="rust">47.3 times</strong> as many instructions to check as a proof just <strong class="teal">8.78% larger</strong>. What does that extra room buy?</p>
+<div id="today">
+<p class="news"><strong>January 2</strong> · The first attempt timed out overnight. Andrew Sutherland split up a large subproof. <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/pull/119">The revision</a> added 464 bytes and passed. Against the previous record it saves <strong>5.018% in size</strong> and <strong>17.38% in checking instructions</strong>. <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/fermat-2027-01-02.md">How 464 bytes made a difference</a></p>
+</div>
+<div id="update" hidden>
 <p class="news"><strong>January 1, 11:20 p.m. Eastern</strong> · The new record above Mathlib is <strong>5.144% smaller</strong> than its predecessor. The <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/commit/b9ae805e6b74720da0eda36b00d315ad90037c44">official instruction count</a> rose <strong>22.23%</strong>. Compare the three points below. Entry 101 even takes 4.94% more instructions to check than OpenAI’s original.</p>
 <details><summary>Entry 101, the line record and the pending attempt from the axioms</summary>
 <p class="news"><strong>January 1, 10:49 p.m. Eastern</strong> · <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/pull/118#issuecomment-8296805168">Andrew Sutherland’s AVScodex submission</a> cut the record above Mathlib to <strong>13,063,973 bytes</strong>, saving 708,508 bytes (5.144%). <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0038">Entry 101</a> passed both kernels. I replayed it in Lean and measured how the proof shares expressions with the library. <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#what-got-smaller-in-fermat">Where did the savings come from?</a> At 10:24 p.m. <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/pull/119">submission 119</a> proposed <strong>33,333,751 bytes from the axioms</strong>. I reproduced the score. The <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/53242976325">kernel verdict</a> is pending.</p>
@@ -128,13 +132,20 @@ footer{border-top:1px solid var(--rule);border-bottom:0;margin:25px 0;justify-co
 </div>
 <div class="lab">
 <figure>
-<h2 id="count">100 proofs of one theorem</h2>
+<h2 id="count">101 proofs of one theorem</h2>
 <p class="key">Checking instructions, in billions · logarithmic scale</p>
 <svg id="graph" role="img" aria-label="Scatter plot of total proof size and checking instructions. The smallest proof and the cheapest to check sit at the upper and lower left. Use the list below to read each point."></svg>
 <figcaption>Whole proof in millions of canonical bytes</figcaption>
 <div class="inspect">
 <div id="comparisons">
-<p>Compare the original with two records above Mathlib</p>
+<div id="pair">
+<p>From the axioms</p>
+<div class="presets">
+<button data-compare="axioms-0034">#76 · Previous</button>
+<button data-compare="axioms-0035">#103 · Smallest</button>
+<button data-compare="cost-0021">#99 · Least work</button>
+</div></div>
+<p>Above Mathlib</p>
 <div class="presets">
 <button data-compare="main-0000">OpenAI original</button>
 <button data-compare="main-0037">#76 · Previous</button>
@@ -149,7 +160,7 @@ footer{border-top:1px solid var(--rule);border-bottom:0;margin:25px 0;justify-co
 <p>Which proof can Lean check in the fewest instructions? Try moving the limit by a single byte.</p>
 <div class="control">
 <div class="split"><label for="budget">Maximum bytes</label><output id="cap" for="budget"></output></div>
-<input type="range" id="budget" min="35095400" max="37680064" value="36259333" step="1">
+<input type="range" id="budget" min="33334215" max="37680064" value="36259333" step="1">
 <div class="presets">
 <button id="min">Smallest</button><button id="short">1 byte short</button><button id="admit">Admit #99</button>
 </div>
@@ -160,34 +171,34 @@ footer{border-top:1px solid var(--rule);border-bottom:0;margin:25px 0;justify-co
 </div>
 </section>
 </div>
-<noscript><p>The plot and size limit need JavaScript. Entry 76 uses 35,095,400 bytes and 13,620,830,013,636 instructions. Entry 99 uses 36,259,333 bytes and 238,144,660,761 instructions.</p></noscript>
+<noscript><p>The plot and size limit need JavaScript. Entry 103 uses 33,334,215 bytes and 11,253,713,137,253 instructions. Entry 99 uses 36,259,333 bytes and 238,144,660,761 instructions.</p></noscript>
 <section class="read">
-<h2 id="five">Five ways to win · January 1</h2>
+<h2 id="five">Five ways to win · January 2</h2>
 <p>Every entry proves the same statement in Lean. For positive integers <i>x</i>, <i>y</i> and <i>z</i> and an integer <i>n</i> greater than two, <i>x</i><sup>n</sup> + <i>y</i><sup>n</sup> ≠ <i>z</i><sup>n</sup>. The five leaderboards reward different choices about how to write the proof.</p>
 <table aria-label="Records with links to the official releases">
 <thead><tr><th scope="col">Measure</th><th scope="col">Record</th><th scope="col">Author</th><th scope="col">What counts</th></tr></thead>
 <tbody>
 <tr id="mainScore"><th scope="row"><a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0038">Above Mathlib</a></th><td>13,063,973</td><td>Andrew Sutherland · #101</td><td>Bytes added to the fixed library</td></tr>
-<tr><th scope="row"><a class="rust" href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0034">From the axioms</a></th><td>35,095,400</td><td>Deicyde · #76</td><td>Bytes including all dependencies used</td></tr>
+<tr id="fromScore"><th scope="row"><a class="rust" href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0035">From the axioms</a></th><td>33,334,215</td><td>Andrew Sutherland · #103</td><td>Bytes including all dependencies used</td></tr>
 <tr><th scope="row"><a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/tokens-0047">Source tokens</a></th><td>537,605</td><td>Deicyde · #98</td><td>Each name costs one token, comments are free</td></tr>
-<tr id="lineScore"><th scope="row"><a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0004">Lines of code</a></th><td>56,471</td><td>Deicyde · #100</td><td>Lines after the judge reformats the source</td></tr>
+<tr id="lineScore"><th scope="row"><a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0006">Lines of code</a></th><td>55,321</td><td>Pankaj Kharkwal · #104</td><td>Lines after the judge reformats the source</td></tr>
 <tr><th scope="row"><a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/cost-0021">Checking cost</a></th><td>238,144,660,761</td><td>imyesung · #99</td><td>Instructions to read and check the export</td></tr>
 </tbody>
 </table>
-<p class="note">Entry 76 contains two different proofs. The <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0037">December 31 leader above Mathlib</a> needs 139,131,809 bytes when you include the library it uses. The other version wins on total size. A canonical byte measures the contest’s standard encoding of the proof, so the file you download will have a different size.</p>
+<p class="note">Entry 76 contains two different proofs. The <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0037">December 31 leader above Mathlib</a> needs 139,131,809 bytes when you include the library it uses. The other version won on total size on December 31. A canonical byte measures the contest’s standard encoding of the proof, so the file you download will have a different size.</p>
 </section>
 <section class="read explain">
 <div><h2>Make Lean do the arithmetic</h2>
 <p>Suppose you know <i>a</i> = <i>b</i>. Then <i>f</i>(<i>a</i>) = <i>f</i>(<i>b</i>). A long chain of replacements like this can take a lot of space. <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/pull/72">Andrew Sutherland</a> packed groups of steps into numbers and gave Lean a procedure, itself proved correct, to check them.</p>
-<p>That revision cut total size by 7.09%. Checking took 2.54 times as many instructions. Lean had to unpack the numbers and do the work. The smallest proof still includes <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/blob/ce35d2b353cb487022d93f0b03735f120d07cae7/proof-axioms/OAI/Congruence.lean#L3-L11">the procedure</a>.</p></div>
+<p>That revision cut total size by 7.09%. Checking took 2.54 times as many instructions. Lean had to unpack the numbers and do the work. Entry 76 on the axioms board includes <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/blob/ce35d2b353cb487022d93f0b03735f120d07cae7/proof-axioms/OAI/Congruence.lean#L3-L11">the procedure</a>.</p></div>
 <div><h2>Give Lean less to read</h2>
 <p>In the previous checking record, one helper took three arguments, <code>P</code>, <code>d</code> and <code>h</code>. It immediately handed <code>P</code> and <code>h</code> to another function. Why pass <code>d</code> at all? <a href="https://github.com/AndrewVSutherland2/FLTspeedrun/pull/113">imyesung</a> dropped it from all four calls.</p>
 <p>That was one of many edits. I counted 104,286 fewer function applications across the new export. Lean took 36.07 seconds on the official run. The score excludes the build and the second checker. Entry 99 uses 94.74% fewer checking instructions than the original proof.</p></div>
 </section>
 <section class="read">
 <h2>How the comparison works</h2>
-<p>Move down and left on the plot to spend less work and less space. Only two proofs lack a rival that beats them on both measures. Entry 99 is fourth smallest overall. Entry 76 beats both intervening proofs on size and checking cost.</p>
-<p class="note">The plot covers <span id="records">144</span> historical records on four boards. I counted identical exports once using their SHA-256 hashes. Some points overlap. The lines board uses a different Lean version and has no comparable instruction counts. The comparison uses the post-merge exports. The archive link above switches between December 31 and January 1. The contest is ongoing.</p>
+<p>Move down and left on the plot to spend less work and less space. Only two proofs lack a rival that beats them on both measures. <span id="rank">Entry 99 is fifth smallest overall. Entry 103 beats all three intervening proofs on size and checking cost.</span></p>
+<p class="note">The plot covers <span id="records">145</span> historical records on four boards. I counted identical exports once using their SHA-256 hashes. Some points overlap. The lines board uses a different Lean version and has no comparable instruction counts. The comparison uses the post-merge exports. Use the dates above to compare all three snapshots. The contest is ongoing.</p>
 </section>
 <footer>
 <a href="https://andrewvsutherland2.github.io/FLTspeedrun/">Live leaderboards ↗</a>
@@ -199,6 +210,7 @@ footer{border-top:1px solid var(--rule);border-bottom:0;margin:25px 0;justify-co
 </main>
 <script type="application/json" id="proofs">
 [
+{"bytes":33334215,"cost":11253713137253,"records":[["axioms-0035",103,"Andrew Sutherland"]],"sha256":"8c58be326fcb55c21987d7bf97bae33397d4594dacda48c8be4a1bb0832a838b"},
 {"bytes":35095400,"cost":13620830013636,"records":[["axioms-0034",76,"Deicyde"]],"sha256":"544416c93e11e2819a9aaf31fc4b224deb4b933f6d99a1a8c87c22f0503b116c"},
 {"bytes":35106892,"cost":13729907650873,"records":[["axioms-0033",70,"Deicyde"]],"sha256":"a8eebdc8ce83967c25fbc4cb23322f62fb17d33df8530dedaf5a26cd63940842"},
 {"bytes":35111861,"cost":13734635174339,"records":[["axioms-0032",66,"Andrew Sutherland"]],"sha256":"8d3371aca6be48efee0aaf1681cc2cdc88a6a69c5e1b216ceca433a5aa757885"},
@@ -305,35 +317,45 @@ footer{border-top:1px solid var(--rule);border-bottom:0;margin:25px 0;justify-co
 'use strict';
 const $ = id => document.getElementById(id);
 const number = n => n.toLocaleString('en-US');
-const december = new URLSearchParams(location.search).has('dec31');
-const proofs = JSON.parse($('proofs').textContent).filter(
-  p => !december || p.records.every(([tag])=>tag!=='main-0038'));
-if(december){
-  $('update').hidden=$('comparisons').hidden=true;
-  $('archive').href='?jan1';
-  $('archive').textContent='See January 1';
-  $('asof').dateTime='2026-12-31';
-  $('asof').textContent='31 December 2026';
-  $('count').textContent='99 proofs of one theorem';
-  $('records').textContent='143';
-  $('five').textContent='Five ways to win · December 31';
-  for(const [id,tag,score,author] of [
-    ['mainScore','main-0037','13,772,481','Deicyde · #76'],
-    ['lineScore','lines-0003','56,878','Andrew Sutherland · #97']
-  ]){
-    const row=$(id);
-    row.querySelector('a').href='https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/'+tag;
-    row.cells[1].textContent=score;
-    row.cells[2].textContent=author;
-  }
+const args = new URLSearchParams(location.search);
+const december = args.has('dec31'), january1 = !december && args.has('jan1');
+const archived = december || january1;
+const proofs = JSON.parse($('proofs').textContent).filter(p =>
+  p.records.every(([tag]) => !(archived && tag==='axioms-0035') && !(december && tag==='main-0038')));
+document.querySelectorAll('header nav a')[december?0:january1?1:2].setAttribute('aria-current','date');
+$('count').textContent=proofs.length+' proofs of one theorem';
+$('records').textContent=proofs.reduce((n,p)=>n+p.records.length,0);
+$('update').hidden=!january1;
+$('today').hidden=$('pair').hidden=archived;
+$('comparisons').hidden=december;
+function record(id,tag,score,author){
+  const row=$(id);
+  row.querySelector('a').href='https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/'+tag;
+  row.cells[1].textContent=score;
+  row.cells[2].textContent=author;
+}
+if(archived){
+  $('asof').dateTime=december?'2026-12-31':'2027-01-01';
+  $('asof').textContent=december?'31 December 2026':'1 January 2027';
+  $('five').textContent='Five ways to win · '+(december?'December 31':'January 1');
+  $('rank').textContent='Entry 99 is fourth smallest overall. Entry 76 beats both intervening proofs on size and checking cost.';
+  record('fromScore','axioms-0034','35,095,400','Deicyde · #76');
+  if(december){
+    record('mainScore','main-0037','13,772,481','Deicyde · #76');
+    record('lineScore','lines-0003','56,878','Andrew Sutherland · #97');
+  }else record('lineScore','lines-0004','56,471','Deicyde · #100');
 }
 const byTag = tag => proofs.find(p => p.records.some(r => r[0] === tag));
-const small = byTag('axioms-0034'), fast = byTag('cost-0021'), original = byTag('cost-0000');
+const prior = byTag('axioms-0034');
+const small = archived ? prior : byTag('axioms-0035'), fast = byTag('cost-0021'), original = byTag('cost-0000');
 const labels = {main:'above Mathlib',axioms:'from axioms',tokens:'tokens',cost:'cost'};
 const label = tag => labels[tag.split('-')[0]];
 const entries = p => [...new Set(p.records.map(r=>'#'+r[1]))].join(' / ');
 const authors = p => [...new Set(p.records.map(r=>r[2]))].join(' & ');
 const slider = $('budget'), picker = $('point'), graph = $('graph');
+slider.min=small.bytes;
+document.querySelector('.deck .rust').textContent=(small.cost/fast.cost).toFixed(1)+' times';
+document.querySelector('.deck .teal').textContent=((fast.bytes/small.bytes-1)*100).toFixed(2)+'% larger';
 const presets = {min:small.bytes,short:fast.bytes-1,admit:fast.bytes};
 const colors = {rust:'#ab421a',teal:'#006e62',ink:'#214253'};
 const color = p => p===small ? colors.rust : p===fast ? colors.teal : colors.ink;
@@ -392,7 +414,7 @@ function plot(){
       tag.style.cursor='pointer';
     }
   }
-  for(const [p,name,dx,dy] of [[small,'#76 · Smallest',16,5],[fast,'#99 · Least work',16,3],
+  for(const [p,name,dx,dy] of [[small,entries(small)+' · Smallest',16,5],[fast,'#99 · Least work',16,3],
                                  [original,'OpenAI original',-10,width<420?-29:-10]]){
     const [cx,cy] = coords[proofs.indexOf(p)];
     if(p!==selected)point(p,false);
@@ -410,6 +432,9 @@ function inspect(p){
   $('advantage').textContent=december?'':p===newMain?
     'Compared with #76 above Mathlib, 658,347 fewer bytes overall and 864,844,243,187 more instructions.':
     p===lastMain?'The previous record above Mathlib. Entry 76 has a separate, smaller proof from the axioms.':
+    !archived && p===small?'1,761,185 fewer bytes and 2,367,116,876,383 fewer instructions than the previous size record.':
+    !archived && p===prior?'This was the smallest complete proof on January 1. Compare #103, below it and to the left.':
+    !archived && p===fast?'Fifth smallest, first for checking cost. Allow 2,925,118 more bytes than the smallest proof.':
     p===original?'Entry 101 uses 32.34% fewer total bytes and 4.94% more instructions than this proof.':'';
   picker.value=String(proofs.indexOf(p));
   $('value').textContent=number(p.bytes)+' bytes · '+number(p.cost)+' instructions';
@@ -438,8 +463,8 @@ function setLimit(limit){
   const n=fits.length===1?'One proof fits. ':fits.length+' proofs fit. ';
   $('explain').textContent=n+(gap===1?
     'One more byte admits #99. Try it and watch the instruction count fall.':
-    gap>0?'Allow '+number(gap)+' more bytes to include #99. Until then, #76 wins on both measures.':
-    '#99 needs just 1.75% of the instructions it takes to check #76. No larger proof beats that.');
+    gap>0?'Allow '+number(gap)+' more bytes to include #99. Until then, '+entries(small)+' wins on both measures.':
+    '#99 needs just '+(100*fast.cost/small.cost).toFixed(2)+'% of the instructions it takes to check '+entries(small)+'. No larger proof beats that.');
   inspect(best);
 }
 
@@ -452,7 +477,7 @@ slider.addEventListener('input',()=>setLimit(Number(slider.value)));
 for(const [id,v] of Object.entries(presets))$(id).addEventListener('click',()=>setLimit(v));
 for(const b of compare)b.addEventListener('click',()=>inspect(byTag(b.dataset.compare)));
 setLimit(Number(slider.value));
-if(!december)inspect(newMain);
+if(!december)inspect(january1 ? newMain : small);
 new ResizeObserver(plot).observe(graph);
 </script>
 </body>

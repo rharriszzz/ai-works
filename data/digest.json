@@ -3645,6 +3645,65 @@
         "twelve": "Bhargava uses the rational-point case of Vojta’s inequality in the upper bounds for the new van der Waerden paper.",
         "tensor-checks": "Dirac discusses the eleven targets. The new GLₙ example has its own seven statements."
       }
+    },
+    {
+      "title": "Fermat passes with 464 extra bytes",
+      "date": "2027-01-02",
+      "path": "reports/morning-2027-01-02.md",
+      "recommendations": [
+        "a9q-0ERA-_I",
+        "zjpUaWNtD3g",
+        "QDATETClUVg",
+        "7q2GcU_tW1I",
+        "YZYe7pswYWA"
+      ],
+      "route": [
+        "a9q-0ERA-_I",
+        "zjpUaWNtD3g",
+        "QDATETClUVg",
+        "7q2GcU_tW1I",
+        "YZYe7pswYWA"
+      ],
+      "readings": [
+        "flatten-two",
+        "paw-four",
+        "leak-two",
+        "kiss-841",
+        "simplex-nine",
+        "cap-simplex",
+        "ramanujan-gln",
+        "induction-gln",
+        "mawia-gln",
+        "liu-yau",
+        "liu-students",
+        "liu-groups",
+        "kagome-spin",
+        "cactus-spin",
+        "sodium-chains",
+        "acoustic-drop",
+        "rack-optics",
+        "another-spin"
+      ],
+      "updates": [
+        "flt-speedrun",
+        "flatten",
+        "gln-checks",
+        "arithmetic-tensor-curve",
+        "vacuum-collapse",
+        "kagome-rectangles"
+      ],
+      "references": [
+        "tensor-checks",
+        "gln-bridges"
+      ],
+      "notes": {
+        "flt-speedrun": "Entry 103 wins from the axioms at 33,334,215 bytes after a timeout and 464 extra bytes. Entries 102 and 104 cut the line record to 55,321. I reproduced the size and ran all six local checks on the line exports.",
+        "flatten": "The two-height variant changes just 66 outcomes through 100 tiles. The first two switch at 40 tiles.",
+        "gln-checks": "Baiying Liu reconstructs the tensor product and Ramanujan arguments. Ramdin Mawia’s guide follows the imports at revision 9924a35. The original suite still lists six passes and two runs without verdicts.",
+        "arithmetic-tensor-curve": "The independent suite still records 88 passes on eleven targets. I found no later release in OpenAI’s mathematics history.",
+        "vacuum-collapse": "The machine on page 578 prepares future wave packets. Try the restoring polynomial from page 32 on 0.961 and 0.962.",
+        "kagome-rectangles": "Cohen’s separate spin decomposition covers 266 finite blocks. Keep the assertions about the full spectrum distinct from those checks."
+      }
     }
   ],
   "items": {
@@ -8936,13 +8995,19 @@
         "December 31 at 11:28 p.m. Eastern · Andrew Sutherland closed submission 114. Lean accepted the export, but con-ron exceeded its memory limit. The record from the axioms remains 35,095,400 canonical bytes.",
         "January 1, 2027 · Deicyde’s entry 100 cuts the formatted line count from 56,878 to 56,471. I replayed the public export with Lean, con-ron and con-leche. All three passed. Submission 116 was pending at 11:22 a.m. Eastern.",
         "January 1, 2027 · Afternoon · Entry 116 cleared Sutherland’s 5% target by 4,834 bytes and passed Lean. The judge’s con-ron run timed out at 90 minutes. Deicyde’s 35,095,400 bytes from the axioms still lead.",
-        "January 1, 2027 · Night · Entry 101 saves 5.144% above Mathlib at 13,063,973 bytes. Its official checking cost rose 22.23% to 4,754,631,154,107 instructions. I reproduced the size of submission 119 from the axioms at 33,333,751 bytes. Its kernel verdict is pending."
+        "January 1, 2027 · Night · Entry 101 saves 5.144% above Mathlib at 13,063,973 bytes. Its official checking cost rose 22.23% to 4,754,631,154,107 instructions. I reproduced the size of submission 119 from the axioms at 33,333,751 bytes. Its kernel verdict is pending.",
+        "January 2, 2027 · Morning · Entry 103 wins from the axioms at 33,334,215 bytes after a timeout and 464 extra bytes. Entries 102 and 104 cut the line record to 55,321. I reproduced the size and ran all six local checks on the line exports."
       ],
       "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/fermat-2027-01-02.md",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/axioms-0035",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0006",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/lines-0005",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/120",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/119",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0038",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/commit/b9ae805e6b74720da0eda36b00d315ad90037c44",
         "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#where-did-50161-bytes-go",
-        "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/119",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/53242976325",
         "https://github.com/rharriszzz/ai-works/blob/main/tools/fermat_shared.py",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/118#issuecomment-8296805168",
@@ -14745,7 +14810,8 @@
         "December 31 afternoon · Pull request 284 tackles the reflection question in rank two. I compiled and replayed it and checked ten statements with Nanoda. The result assumes the Laplace claim. It leaves the broader six-of-eight status unchanged.",
         "December 31 evening · Proposal 286 tests a cubic Hecke character and its local polynomials. The contributor explains why the example cannot serve as a particular auxiliary character. Proposals 284 and 285 also remained open at this check.",
         "January 1, 2027 · Afternoon · A separate verification page now covers 52 shorter consequences. The p-curvature set passed all eight checks. Two larger sets had six passes each and two runs without a verdict.",
-        "January 1, 2027 · Night · I built Betances’s wave example with adapted GLₙ imports and helpers. The original seven targets matched, including Mathlib’s Riemann hypothesis. All six checkers accepted the local export. The full GLₙ project has separate checks."
+        "January 1, 2027 · Night · I built Betances’s wave example with adapted GLₙ imports and helpers. The original seven targets matched, including Mathlib’s Riemann hypothesis. All six checkers accepted the local export. The full GLₙ project has separate checks.",
+        "January 2, 2027 · Morning · Baiying Liu reconstructs the tensor product and Ramanujan arguments. Ramdin Mawia’s guide follows the imports at revision 9924a35. The original suite still lists six passes and two runs without verdicts."
       ],
       "tags": [
         "Langlands",
@@ -14758,6 +14824,9 @@
         "Sutherland"
       ],
       "related": [
+        "https://hexagonmath.org/2701.01734v1",
+        "https://hexagonmath.org/2701.01693v1",
+        "https://hexagonmath.org/2701.01154v1",
         "https://github.com/constantterm/gln/pull/302",
         "https://rharriszzz.github.io/ai-works/waves/",
         "https://github.com/rharriszzz/ai-works/blob/main/reports/g2-transfer-2027-01-01.md",
@@ -17909,7 +17978,8 @@
       "published": "2026-12-31",
       "dateLabel": "Version date (UTC)",
       "evidence": [
-        "I replayed the Lean proof of the counts and limits, derived an integer shortcut and proved it in Lean. Play from the rules agreed on 66,272 positions through 34 tiles. At 100 tiles only 237 of 190,569,292 layouts lose."
+        "I replayed the Lean proof of the counts and limits, derived an integer shortcut and proved it in Lean. Play from the rules agreed on 66,272 positions through 34 tiles. At 100 tiles only 237 of 190,569,292 layouts lose.",
+        "January 2, 2027 · Morning · The two-height variant changes just 66 outcomes through 100 tiles. The first two switch at 40 tiles."
       ],
       "tags": [
         "Flatten",
@@ -17923,6 +17993,8 @@
         "play"
       ],
       "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/forty-2027-01-02.md",
+        "https://hexagonmath.org/2701.01673v1",
         "https://hexagonmath.org/pdf/2612.13554v1",
         "https://rharriszzz.github.io/ai-works/flatten/",
         "https://zenodo.org/api/records/24474225/files/aag6.pdf/content",
@@ -18471,7 +18543,8 @@
         "Matched all 39 PDFs to the guide and counted 19,125 pages plus the 36-page guide. Matched the text of 11 Lean theorem headers to the submitted solutions. No proof replay. Page 5 names earlier results the zero count uses.",
         "January 1, 2027 · Eto separates the zero location argument from the spectral interpretation. Ma explicitly assumes an input from Paper XXII. Chen invokes several comparison results in a proposed proof of the Hodge standard conjecture.",
         "January 1, 2027 · Afternoon · Andrew Sutherland reports 88/88 steps passed for the eleven named targets. Here both con-ron and con-leche accepted two of the eleven. The 39 preprints extend beyond this list.",
-        "January 1, 2027 · Night · Dirac’s short shows what one orbit can do. Two further preprints use the tensor curve, one on Stirling–Ramanujan constants and one on localization ranks."
+        "January 1, 2027 · Night · Dirac’s short shows what one orbit can do. Two further preprints use the tensor curve, one on Stirling–Ramanujan constants and one on localization ranks.",
+        "January 2, 2027 · Morning · The independent suite still records 88 passes on eleven targets. I found no later release in OpenAI’s mathematics history."
       ],
       "tags": [
         "OpenAI",
@@ -18485,13 +18558,14 @@
         "prime powers"
       ],
       "related": [
+        "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
+        "https://github.com/openai/math/blob/main/history.md",
         "https://www.youtube.com/watch?v=BvCTX8GfvL0",
         "https://www.youtube.com/watch?v=HcVmpxyLFwY",
         "https://github.com/rharriszzz/ai-works/blob/main/reports/g2-transfer-2027-01-01.md",
         "https://hexagonmath.org/2701.00975v1",
         "https://hexagonmath.org/2701.00959v1",
         "https://rharriszzz.github.io/ai-works/waves/",
-        "https://math.mit.edu/~drew/arithmetic-tensor-curve/",
         "https://rharriszzz.github.io/ai-works/checks/",
         "https://github.com/rharriszzz/ai-works/blob/main/reports/tensor-checks-2027-01-01.md",
         "https://rharriszzz.github.io/ai-works/tensor-curve/#january",
@@ -18589,7 +18663,8 @@
       "dateLabel": "GitHub release · papers dated December 30",
       "evidence": [
         "Paper I claims failure of both weak and strong cosmic censorship on an open set of smooth data in four spacetime dimensions. This is a mathematical proposal about vacuum gravity.",
-        "January 1, 2027 · Night · Academic Comeback contrasts a wave that a sampling clock misses with inequivalent smooth futures for identical initial data."
+        "January 1, 2027 · Night · Academic Comeback contrasts a wave that a sampling clock misses with inequivalent smooth futures for identical initial data.",
+        "January 2, 2027 · Morning · The machine on page 578 prepares future wave packets. Try the restoring polynomial from page 32 on 0.961 and 0.962."
       ],
       "tags": [
         "cosmic censorship",
@@ -18598,6 +18673,8 @@
         "Cauchy horizon"
       ],
       "related": [
+        "https://www.youtube.com/watch?v=a9q-0ERA-_I",
+        "https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf#page=578",
         "https://www.youtube.com/watch?v=E9DJaDxH8mo",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf",
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-VI-Black-hole-formation-and-the-concealment-of-vacuum-singularities-December-30-2026/paper.pdf"
@@ -19660,7 +19737,8 @@
       "published": "2027-01-02",
       "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
       "evidence": [
-        "December 25 manuscript posted to Hexagon tonight. The author describes work with Claude and limited human review. The paper leaves the spectral gap open."
+        "December 25 manuscript posted to Hexagon tonight. The author describes work with Claude and limited human review. The paper leaves the spectral gap open.",
+        "January 2, 2027 · Morning · Cohen’s separate spin decomposition covers 266 finite blocks. Keep the assertions about the full spectrum distinct from those checks."
       ],
       "tags": [
         "AKLT",
@@ -19671,6 +19749,8 @@
         "Claude"
       ],
       "related": [
+        "https://hexagonmath.org/2701.00796v1",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/checks-2027-01-02.md",
         "https://doi.org/10.5281/zenodo.25628700"
       ]
     },
@@ -19916,6 +19996,532 @@
         "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.pdf",
         "https://doi.org/10.5281/zenodo.25888092",
         "https://github.com/rharriszzz/ai-works/blob/main/tools/g2_orbits.py"
+      ]
+    },
+    "flatten-two": {
+      "title": "The first two-height surprise in Flatten comes at 40 tiles",
+      "creator": "Daniel Cahill",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and playable test",
+      "summary": "Try 13, 13, 7, 7 beside 11, 11, 11, 7. In one game both win. With only two heights the second loses. Cahill’s test uses remainders in a rectangle.",
+      "url": "https://hexagonmath.org/2701.01673v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I rebuilt the twelve Lean files and solved all 41,700 eligible positions through 100 tiles by the literal move rules. The first split and the count of 66 switches are my calculations."
+      ],
+      "tags": [
+        "Flatten",
+        "game",
+        "Hida",
+        "partitions",
+        "Lean",
+        "remainder",
+        "two heights"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/forty-2027-01-02.md",
+        "https://hexagonmath.org/src/2701.01673v1/files",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_flatten_two.js"
+      ]
+    },
+    "paw-four": {
+      "title": "A triangle with a tail beats a square",
+      "creator": "Daniel Cahill",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and Lean proof",
+      "summary": "One extra edge on a triangle gives degrees 3, 2, 2 and 1. That spread of two contradicts Gao’s conjecture. The graph maximizes the sum of the Randić index and its reciprocal version.",
+      "url": "https://hexagonmath.org/2701.01674v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I built all six Lean files and checked all 20,475 four-edge graphs on eight labelled vertices. The 840 maxima differ only by labels, with unused vertices permitted."
+      ],
+      "tags": [
+        "graph theory",
+        "Gao",
+        "Randić",
+        "paw",
+        "Lean",
+        "counterexample"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/forty-2027-01-02.md#another-four-part-surprise",
+        "https://hexagonmath.org/src/2701.01674v1/files",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/paw.py"
+      ]
+    },
+    "leak-two": {
+      "title": "When do two pressure readings locate a leak?",
+      "creator": "Bernabé Hinojosa",
+      "categories": [
+        "science",
+        "mathematics",
+        "physics",
+        "ai-research"
+      ],
+      "format": "Preprint and experiment",
+      "summary": "A loop of uniform pipes becomes a map of two readings. Add one dangling pipe and the new branch collapses to a point on the map.",
+      "url": "https://hexagonmath.org/2701.01749v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The theorem assumes a fixed source, a single leak of known rate and exact readings. The supplied verifier passed 32,331 small linear cases. The extension to nonlinear laws rests on the proof."
+      ],
+      "tags": [
+        "pipe network",
+        "pressure sensors",
+        "Tutte",
+        "planar graphs",
+        "inverse problem"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/checks-2027-01-02.md#what-two-pressure-sensors-see",
+        "https://hexagonmath.org/src/2701.01749v1/files",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/test_morning_02.js"
+      ]
+    },
+    "kiss-841": {
+      "title": "The 841 balls that almost touch each other",
+      "creator": "Alexander Ross Cohen",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and certificates",
+      "summary": "Each outer ball touches the center. In the published twelve-dimensional arrangement the closest two outer balls make an angle of 60.000004118°. The 17-dimensional proof uses seven representatives.",
+      "url": "https://hexagonmath.org/2701.01671v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon listing · manuscript dated December 1",
+      "evidence": [
+        "I tested all 16,995,576 pairs in dimensions 9, 11, 12 and 17 using exact arithmetic, independently of Lean. These are certificates for known constructions. The December 1 preprint reached Hexagon January 2."
+      ],
+      "tags": [
+        "geometry",
+        "kissing numbers",
+        "Lean",
+        "sphere packing",
+        "Cohn",
+        "Li",
+        "exact arithmetic"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/checks-2027-01-02.md",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/kissing_checks.py",
+        "https://hdl.handle.net/1721.1/153312",
+        "https://doi.org/10.5281/zenodo.24724778"
+      ]
+    },
+    "simplex-nine": {
+      "title": "Can a nine-dimensional simplex rest on only one face?",
+      "creator": "Varun Ramanathan Alagappan",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and certificates",
+      "summary": "The proposed obstruction to a uniformly dense simplex with only one stable face needs a weighted inequality for each rooted tree on ten vertices.",
+      "url": "https://hexagonmath.org/2701.01736v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I replayed all 719 dimension-nine certificates and 485 smaller ones. The geometric reduction needs separate review. A tree without a certificate in dimension ten is not an example of the solid."
+      ],
+      "tags": [
+        "geometry",
+        "equilibrium",
+        "simplex",
+        "Conway",
+        "Guy",
+        "rooted trees",
+        "monostatic"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/checks-2027-01-02.md#a-solid-that-always-settles-the-same-way",
+        "https://hexagonmath.org/src/2701.01736v1/files"
+      ]
+    },
+    "cap-simplex": {
+      "title": "How many identical caps cover a sphere?",
+      "creator": "Daniel Berlin",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Berlin claims Fejes Tóth’s simplex bound for all dimensions and radii in the problem. The paper studies when the cap centers must form a regular simplex or a cross-polytope.",
+      "url": "https://hexagonmath.org/2701.01753v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "Section 5 reports Lean coverage of every radius in the stated range for ambient dimension at least 400, with partial coverage below that. Other parts use interval arithmetic. I did not replay those computations."
+      ],
+      "tags": [
+        "covering",
+        "spherical caps",
+        "Fejes Tóth",
+        "Lean",
+        "interval arithmetic"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.01753v1#page=62",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/checks-2027-01-02.md"
+      ]
+    },
+    "ramanujan-gln": {
+      "title": "A reading path through the Ramanujan claim",
+      "creator": "Baiying Liu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Reconstruction",
+      "summary": "At unramified places the normalized parameters should all have absolute value one. Liu’s reconstruction claims temperedness at every place for unitary cusp forms over number fields.",
+      "url": "https://hexagonmath.org/2701.01734v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I traced Theorem A to the weak tensor product in Theorem 195.1 of the companion. The argument at infinity cites additional work. These are reconstructions from constantterm/gln, with Codex and Claude assistance."
+      ],
+      "tags": [
+        "Ramanujan",
+        "constantterm",
+        "temperedness",
+        "Langlands",
+        "GLn",
+        "GLₙ",
+        "Lean"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.01734v1#page=20",
+        "https://hexagonmath.org/pdf/2701.01734v1#page=29",
+        "https://hexagonmath.org/pdf/2701.01693v1#page=1262",
+        "https://github.com/constantterm/gln"
+      ]
+    },
+    "induction-gln": {
+      "title": "What a weak tensor product promises",
+      "creator": "Baiying Liu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Reconstruction",
+      "summary": "At almost every finite place, take all pairwise products of two lists of local parameters. Theorem 195.1 gives this match while explicitly leaving unitarity for a further step.",
+      "url": "https://hexagonmath.org/2701.01693v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "I compared the induction hypotheses on page 1,221, Theorem 194.1 and Theorem 195.1 with the citations in the Ramanujan paper. Full mathematical review is open."
+      ],
+      "tags": [
+        "base change",
+        "automorphic induction",
+        "descent",
+        "Artin",
+        "Langlands",
+        "constantterm",
+        "GLₙ"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.01693v1#page=1221",
+        "https://hexagonmath.org/pdf/2701.01693v1#page=1258",
+        "https://hexagonmath.org/pdf/2701.01693v1#page=1262",
+        "https://hexagonmath.org/2701.01734v1"
+      ]
+    },
+    "mawia-gln": {
+      "title": "A 444-page guide following the Lean imports",
+      "creator": "Ramdin Mawia",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Book manuscript",
+      "summary": "An automated reading of the dependencies in constantterm/gln supplied a plan for explaining reciprocity and functoriality over number fields.",
+      "url": "https://hexagonmath.org/2701.01154v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · version 1",
+      "evidence": [
+        "The preface pins the source at 9924a35 and disclaims independent verification. The author credits Claude Opus 5.5 and GPT-6.3 Astra."
+      ],
+      "tags": [
+        "constantterm",
+        "Lean",
+        "Langlands",
+        "GLₙ",
+        "Ramanujan",
+        "exposition"
+      ],
+      "related": [
+        "https://hexagonmath.org/pdf/2701.01154v1#page=3",
+        "https://github.com/constantterm/gln/tree/9924a353b78b2920c20fdf585ae0e302d6206451"
+      ]
+    },
+    "liu-yau": {
+      "title": "A 7,223-page claim about smooth strict Calabi–Yau threefolds",
+      "creator": "Jihao Liu, Kai Xu and Haoran Zhu",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Author-indexed manuscript",
+      "summary": "Can a finite collection of algebraic families capture all these threefolds? The authors claim a positive result on boundedness, answering a question of Yau.",
+      "url": "https://jihaoliu.org/abs/2701.0001/",
+      "published": "2027-01-01",
+      "dateLabel": "First posted on liuxiv",
+      "evidence": [
+        "The listing reports internal AI review. It marks human verification and Lean formalization incomplete. I checked the index only, once at 10:50 a.m. Eastern on January 2."
+      ],
+      "tags": [
+        "Yau",
+        "Calabi–Yau",
+        "boundedness",
+        "liuxiv",
+        "2701.0001",
+        "algebraic geometry"
+      ],
+      "related": [
+        "https://jihaoliu.org/liuxiv.html?show=all",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-02.md"
+      ]
+    },
+    "liu-students": {
+      "title": "What if an AI preprint gets there before your thesis?",
+      "creator": "Jihao Liu",
+      "categories": [
+        "ai-society",
+        "mathematics"
+      ],
+      "format": "Author’s policy",
+      "summary": "Liu invites students independently working without AI to contact him about overlaps with provisional AI papers. Options include joint or separate publication, or withdrawal in favor of the student.",
+      "url": "https://jihaoliu.org/liuxiv.html?show=all",
+      "published": "2027-01-02",
+      "dateLabel": "First seen in the daily index comparison",
+      "evidence": [
+        "New since yesterday’s index check. Liu offers to explain the chronology to thesis committees. The proposal covers his own project."
+      ],
+      "tags": [
+        "graduate students",
+        "liuxiv",
+        "education",
+        "priority",
+        "authorship",
+        "research practice"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-02.md",
+        "https://jihaoliu.org/abs/2701.0001/"
+      ]
+    },
+    "liu-groups": {
+      "title": "A partial Lean credit on the non-hyperlinear group result",
+      "creator": "Vadim Alekseev, Jihao Liu and Andreas Thom",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Joint paper and verification update",
+      "summary": "The new Lean field on Liu’s index points to Theorems A and B and the existence conclusion of the joint paper. It credits Gao, Yu and Zhi.",
+      "url": "https://arxiv.org/abs/2609.37761v3",
+      "published": "2026-12-21",
+      "dateLabel": "arXiv version 3 · index update seen January 2",
+      "evidence": [
+        "The old solo upload was superseded. This formalization status comes from the index. I did not independently check the proof files."
+      ],
+      "tags": [
+        "non-hyperlinear groups",
+        "spectral gap",
+        "liuxiv",
+        "2609.0001",
+        "Lean"
+      ],
+      "related": [
+        "https://jihaoliu.org/liuxiv.html?show=all",
+        "https://jihaoliu.org/abs/2609.0001/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-02.md"
+      ]
+    },
+    "kagome-spin": {
+      "title": "How 22 hard tests became 266 smaller ones",
+      "creator": "Alexander Ross Cohen",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint and build records",
+      "summary": "Total spin splits the remaining large finite matrix tests in a gap argument for the spin-2 kagome AKLT model. The largest block has dimension 1,925.",
+      "url": "https://hexagonmath.org/2701.00796v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon listing · manuscript dated December 27",
+      "evidence": [
+        "I matched the rows in two published tables and checked every sector total. The recorded 39,910 Lean modules cover finite checks. Identifying the actual matrices and deriving the spectral claim still require mathematical arguments."
+      ],
+      "tags": [
+        "AKLT",
+        "kagome",
+        "magnetism",
+        "spin",
+        "energy gap",
+        "Lean",
+        "SU(2)"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/checks-2027-01-02.md#two-magnets-and-two-different-claims",
+        "https://github.com/OtherMindset/aklt-sector-certificates/blob/741ca22c6bd9f9ca4f340f617ac2b673602434a2/su2-split/lean-blocks/VERIFY.json",
+        "https://github.com/OtherMindset/aklt-sector-certificates/blob/741ca22c6bd9f9ca4f340f617ac2b673602434a2/su2-split/lean-blocks/CONSTANTS.json",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/spin_blocks.py"
+      ]
+    },
+    "cactus-spin": {
+      "title": "A tree of triangles with a single pure ground state",
+      "creator": "Alexander Ross Cohen",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science",
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "For the spin-2 AKLT model on the Husimi cactus, Cohen claims a unique frustration-free state. Its correlations between distinct sites alternate in sign and shrink by a factor of four per step.",
+      "url": "https://hexagonmath.org/2701.01302v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon listing · manuscript corrected December 26",
+      "evidence": [
+        "At distances one, two and three the formula gives −2.25, 0.5625 and −0.140625. The article treats a different geometry from the kagome lattice. The argument is a mathematical preprint."
+      ],
+      "tags": [
+        "AKLT",
+        "Husimi cactus",
+        "spin correlations",
+        "frustration-free",
+        "magnetism"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/checks-2027-01-02.md#two-magnets-and-two-different-claims",
+        "https://hexagonmath.org/2701.00796v1"
+      ]
+    },
+    "sodium-chains": {
+      "title": "A three-dimensional crystal with nearly one-dimensional magnetism",
+      "creator": "Takayuki Goto, Mizuki Miyajima and Takashi Kambe",
+      "categories": [
+        "physics",
+        "condensed-matter",
+        "science"
+      ],
+      "format": "Physical Review B experiment",
+      "summary": "Sodium nuclei provide a local view of oxygen spins in NaO₂. Below 34 K the group reports a spin gap of about 46 K at 3.55 T and 38 K at 10.1 T.",
+      "url": "https://doi.org/10.1103/8bvh-ld52",
+      "published": "2026-11-02",
+      "dateLabel": "Journal publication · covered January 2",
+      "evidence": [
+        "The group measured sodium-23 NMR down to 0.3 K in fields up to 16 T. I checked the fitted energy scales against the original paper after the January 2 coverage."
+      ],
+      "tags": [
+        "sodium superoxide",
+        "NaO2",
+        "spin chains",
+        "NMR",
+        "magnetism",
+        "spin gap"
+      ],
+      "related": [
+        "https://www.sophia.ac.jp/eng/article/news/release/261204_tg/",
+        "https://scitechdaily.com/a-simple-compound-reveals-a-hidden-one-dimensional-quantum-world/"
+      ]
+    },
+    "acoustic-drop": {
+      "title": "Holding a droplet in the air with ultrasound",
+      "creator": "Sharon Ann Holgate and Sriram Subramanian",
+      "categories": [
+        "physics",
+        "electronics",
+        "science"
+      ],
+      "format": "Interview and instrument",
+      "summary": "AcoustoFab controls the timing of many ultrasound emitters to move a small trap through the air. A 40 kHz cycle lasts 25 microseconds.",
+      "url": "https://physicsworld.com/a/the-sound-of-success-the-story-behind-award-winning-acoustics-start-up-acoustofab/",
+      "published": "2027-01-02",
+      "dateLabel": "Physics World interview",
+      "evidence": [
+        "The Alchema Research listing specifies 256 transducers, 24 V, USB-C and about 200 nL to 6 µL depending on the droplet. Demonstrations and quotes are available. These are vendor specifications."
+      ],
+      "tags": [
+        "acoustics",
+        "instrumentation",
+        "Alchema Research",
+        "ultrasound",
+        "transducers",
+        "levitation"
+      ],
+      "related": [
+        "https://www.acoustofab.co.uk/alchema-research",
+        "https://www.acoustofab.co.uk/technology"
+      ],
+      "stage": "product"
+    },
+    "rack-optics": {
+      "title": "How much room do optical connections need in a rack?",
+      "creator": "3M",
+      "categories": [
+        "electronics"
+      ],
+      "format": "CES preview",
+      "summary": "3M plans to compare expanded-beam optical connectors with conventional connections in a high-density equipment rack.",
+      "url": "https://news.3m.com/2026-12-29-3M-to-showcase-the-materials-science-driving-advances-in-AI-infrastructure%2C-vehicles%2C-devices-and-space-technology-at-CES-2027",
+      "published": "2026-12-29",
+      "dateLabel": "Announcement · preview January 2",
+      "evidence": [
+        "I checked the December 29 announcement behind the January 2 preview. The installation-time forecast is 3M’s. A test would compare density and loss after repeated handling."
+      ],
+      "tags": [
+        "fiber optics",
+        "optical connectors",
+        "EBO",
+        "CES 2027",
+        "data centers"
+      ],
+      "related": [
+        "https://hwbusters.com/news/3m-materials-ai-infrastructure-ces-2027/"
+      ],
+      "stage": "prototype"
+    },
+    "another-spin": {
+      "title": "What can a composer check without hearing the result?",
+      "creator": "jeilers · Another Spin",
+      "categories": [
+        "ai-music",
+        "ai-research"
+      ],
+      "format": "Developer demonstration",
+      "summary": "Models got the same brief, a synthesizer controlled through text and three passes. The developer left the annotation tool for human feedback out of the trial.",
+      "url": "https://news.ycombinator.com/item?id=50970451",
+      "published": "2026-12-19",
+      "dateLabel": "Developer post · January 1 coverage",
+      "evidence": [
+        "January 1 reporting distinguishes nine original records from eight models, with two effort settings for GPT-6.3 Astra. I checked the written workflow. No audio comparison."
+      ],
+      "tags": [
+        "synthesis",
+        "music production",
+        "AI composition",
+        "Astra",
+        "arranging",
+        "feedback"
+      ],
+      "related": [
+        "https://wearethemusicmakers.co/news/2027/01/nine-ai-models-compose-synth-engine-another-spin"
       ]
     }
   },

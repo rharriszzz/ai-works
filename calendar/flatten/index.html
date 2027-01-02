@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Play four positions in Takanori Hida’s game of Flatten, then count the traps with Daniel Cahill’s formula and a backward shortcut.">
+<meta name="description" content="Play both versions of Takanori Hida’s game of Flatten, then count the traps with Daniel Cahill’s formula and a backward shortcut.">
 <title>Flatten · The last move wins</title>
 <style>
 *{box-sizing:border-box}
@@ -75,13 +75,33 @@ footer{border:0;border-top:1px solid var(--edge);margin-top:28px;padding-top:16p
  .lower{gap:18px}nav{font-size:13px}
 }
 @media(max-width:450px){header .flex{gap:6px}.pillbox button{padding:5px 11px;min-width:37px;min-height:39px}nav small{font-size:10px}.buttons button{padding:4px 11px}.info{padding:12px}.field{padding:10px 12px}}
+[hidden]{display:none!important}
+.modes{display:flex;flex-wrap:wrap;gap:6px 15px;margin-top:10px;font-size:14px;font-weight:650}
+.modes a[aria-current]{color:inherit;text-decoration:none;border-bottom:3px solid var(--coral)}
+#twins{margin:20px 0 25px;border-top:1px solid var(--edge);padding-top:18px}
+#twins>p,#filter p{max-width:78ch;margin:7px 0 12px}
+.twins{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.twins button{border-radius:14px;padding:15px 8px;font-size:clamp(14px,2vw,18px)}
+.twins b,.twins small{display:block}.twins small{letter-spacing:.045em;margin-top:5px}
+.twins svg{width:100%;max-width:225px;display:block;margin:7px auto}
+#trace{padding:12px 17px;background:var(--light);border-radius:12px}
+#trace ol{padding-left:23px;margin-bottom:5px}
+#trace li{margin-bottom:8px;font-variant-numeric:tabular-nums}
+#filter{margin:10px 0;font-size:14px}
+#filter summary,#trace summary{margin:0}
+.grid{display:grid;gap:4px;margin:12px 0;max-width:400px}
+.grid span{background:#fffef9;border:1px solid #b6c7b8;border-radius:5px;text-align:center;padding:5px 0}
+.grid span.hit{background:var(--accent);color:white;font-weight:700}
+.grid span.corner{background:#ffcf92;color:var(--ink);font-weight:700;border-color:#bd7d51}
+@media(max-width:510px){.twins{gap:6px}.twins small{font-size:10px}.grid{gap:2px}}
 </style>
 </head>
 <body><main>
-<nav><a href="../index.html#entry=flatten">← Research calendar</a><small>31 December 2026</small></nav>
+<nav><a href="../index.html#entry=flatten">← Research calendar</a><small>Updated 2 January 2027</small></nav>
 <header>
 <div class="flex"><h1>Flatten</h1><div class="pillbox" id="puzzles" role="group" aria-label="Starting position"><small>Deal</small></div></div>
-<p>Make more stacks. Keep every tile. Whoever leaves all stacks level wins.</p>
+<div class="modes"><a href="./" id="classic">Original</a><a href="?two" id="two">New · Two heights</a></div>
+<p id="intro">Make more stacks. Keep every tile. Whoever leaves all stacks level wins.</p>
 </header>
 <div class="game">
 <div>
@@ -99,12 +119,24 @@ footer{border:0;border-top:1px solid var(--edge);margin-top:28px;padding-top:16p
 <div class="buttons"><button id="hint">Hint</button><button id="undo">Undo</button><button id="reset">Restart</button></div>
 </section>
 </div>
+<details id="filter" hidden><summary id="excluded"></summary><p id="removed"></p></details>
 <section class="rules" aria-label="How to play">
 <p><strong>1 · Skim the tops.</strong>Take gold tiles off one or more stacks. Leave every stack at least as tall as the shortest one was.</p>
 <p><strong>2 · Build new stacks.</strong>Make at least one. Each new stack must match the old shortest stack in height.</p>
-<p><strong>3 · One exception.</strong>If you move <em>all</em> the gold tiles, the last new stack can hold just the remainder. Stack order never matters.</p>
+<p><strong>3 · One exception.</strong>If you move <em>all</em> the gold tiles, the last new stack can hold just the remainder. Stack order never matters.<span id="extra" hidden> Finish each turn with at most two heights.</span></p>
 </section>
-<div class="lower">
+<section id="twins" hidden>
+<h2>What changes at 40 tiles?</h2>
+<p>Both deals have four stacks. Both start with seven tiles in the shortest stack. In the original game you can win from either. Switch between them and look for the move that builds one new stack of seven.</p>
+<div class="twins" id="paired"></div>
+<details id="trace">
+<summary>Predict the winner from the heights</summary>
+<p id="read"></p><div id="matrix"></div><ol id="steps" start="0"></ol>
+<p id="parity"></p>
+<p><a href="https://hexagonmath.org/2701.01673v1">Cahill’s proof</a> · <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/forty-2027-01-02.md">Why 40 is the first split</a></p>
+</details>
+</section>
+<div class="lower" id="standard">
 <section><h2>What makes a trap?</h2>
 <p>With 17 tiles in five stacks, <b>5, 3, 3, 3, 3</b> and <b>4, 4, 3, 3, 3</b> both lose for the player about to move. Every other five-stack position wins. Try deal 2 and see which trap you can reach.</p>
 <p>Takanori Hida showed that for a fixed total and number of stacks, only the shortest stack matters. At or above a certain height you lose against perfect play. Below it you can force a win.</p>
@@ -123,7 +155,7 @@ footer{border:0;border-top:1px solid var(--edge);margin-top:28px;padding-top:16p
 </main>
 <script>
 'use strict';
-const deals=[[7,5,3],[11,3,3],[7,6,4,3],[8,3,2]];
+const classicDeals=[[7,5,3],[11,3,3],[7,6,4,3],[8,3,2]];
 const sum=xs=>xs.reduce((a,b)=>a+b,0);
 function limits(n){
   const a=Array(n+1).fill(1);
@@ -131,6 +163,23 @@ function limits(n){
   return a;
 }
 function trap(stacks){return stacks.at(-1)>=limits(sum(stacks))[stacks.length]}
+const restrictedDeals=[[13,13,7,7],[11,11,11,7],[18,11,11],[30,17]];
+function twoTrace(stacks){
+  const n=sum(stacks), steps=[];
+  let b=stacks.at(-1), u=stacks.filter(x=>x>b).length, d=stacks[0]-b;
+  while(d){
+    const r=n%b;
+    let hit=null;
+    for(let i=1;i<=u && !hit;i++)for(let j=1;j<=d;j++){
+      if((i!==u || j!==d) && i*j%b===r){hit=[i,j];break}
+    }
+    steps.push({b,u,d,r,hit});
+    if(!r || hit)break;
+    u=Math.floor(n/b); d=b-r; b=r;
+  }
+  return steps;
+}
+function twoTrap(stacks){return twoTrace(stacks).length%2===0}
 function legalMoves(stacks){
   const s=stacks.at(-1),n=sum(stacks),k=stacks.length,answers=[];
   function keep(prefix,remaining){
@@ -164,7 +213,52 @@ function describe(stacks){
   return groups.map(([h,count])=>count>4?count+' × '+h:Array(count).fill(h).join(', ')).join(', ');
 }
 const $=id=>document.getElementById(id);
-let deal=1,historyRows=[],choices=[];
+const two=new URLSearchParams(location.search).has('two');
+const deals=two?restrictedDeals:classicDeals, loses=two?twoTrap:trap;
+let deal=two?0:1,historyRows=[],choices=[];
+$(two?'two':'classic').setAttribute('aria-current','page');
+if(two){
+  document.title='Flatten · The first split at 40 tiles';
+  $('intro').textContent='Keep every tile. Make more stacks. Use at most two different heights after each move. The last move wins.';
+  $('standard').hidden=true;
+  $('extra').hidden=$('twins').hidden=false;
+  restrictedDeals.slice(0,2).forEach((stacks,i)=>{
+    const card=document.createElement('button');
+    card.innerHTML='<b>'+stacks.join(' · ')+'</b><svg viewBox="0 0 164 124" aria-hidden="true">'+
+      stacks.map((h,c)=>Array.from({length:h},(_,j)=>'<rect x="'+(3+41*c)+'" y="'+(113-9*j)+'" width="35" height="7" rx="2" fill="'+(j<7?'#267067':'#cd712e')+'"/>').join('')).join('')+
+      '</svg><small>Play deal '+(i+1)+' ↑</small>';
+    card.onclick=()=>{restart(i);$('title').focus({preventScroll:true});$('puzzles').scrollIntoView({block:'start'})};
+    $('paired').append(card);
+  });
+}
+function explainTwo(stacks,removed){
+  $('filter').hidden=!removed.length;
+  $('excluded').textContent='Original moves ruled out here ('+removed.length+')';
+  $('removed').textContent=removed.map(describe).join('   /   ')+'. Each leaves at least three heights.';
+  const steps=twoTrace(stacks),n=sum(stacks),first=steps[0];
+  $('steps').replaceChildren();$('matrix').replaceChildren();
+  $('read').textContent=first?'Count the taller stacks and their extra tiles per stack. Make a rectangle with that many rows and columns. Multiply row by column, starting at 1, and take the remainder after dividing by the shortest height.':'All stacks are level, so there is no move.';
+  if(first){
+    const {b,u,d,r}=first, grid=document.createElement('div');
+    grid.className='grid';grid.style.gridTemplateColumns='repeat('+d+',minmax(0,1fr))';
+    for(let i=1;i<=u;i++)for(let j=1;j<=d;j++){
+      const m=i*j%b, cell=document.createElement('span');
+      cell.className=i===u&&j===d?'corner':m===r?'hit':'';
+      cell.textContent=m;cell.title=i+' × '+j+' leaves '+m+' after division by '+b;
+      grid.append(cell);
+    }
+    const p=document.createElement('p');
+    p.textContent='Gold marks the current position. Look for another '+r+' in the grid. Stop if you find one or if the gold number is zero. Otherwise move all the gold tiles and repeat.';
+    $('matrix').append(grid,p);
+  }
+  for(const {b,u,d,r,hit} of steps){
+    const li=document.createElement('li');
+    li.textContent='Shortest '+b+' · '+u+' × '+d+' grid · '+n+' divided by '+b+' leaves '+r+'. '+
+      (!r?'Stop. The stacks can be levelled.':hit?'Stop. Row '+hit[0]+', column '+hit[1]+' also gives '+r+'.':'Only the corner matches. Continue with height '+r+'.');
+    $('steps').append(li);
+  }
+  $('parity').textContent=steps.length?'The first stop is at step '+(steps.length-1)+'. Start at zero. An odd step means a loss for the next player, an even step a win. '+(twoTrap(stacks)?'This is a trap.':'The next player can win.'):'';
+}
 function draw(stacks){
   const k=stacks.length,n=sum(stacks),s=stacks.at(-1);
   const gap=Math.min(14,84/k),w=Math.min(100,(512-(k-1)*gap)/k),h=Math.min(43,242/stacks[0]);
@@ -190,7 +284,9 @@ function draw(stacks){
 function render(focus=false){
   const stacks=historyRows.at(-1),othersTurn=historyRows.length%2===0;
   draw(stacks);
-  choices=legalMoves(stacks);
+  const all=legalMoves(stacks);
+  choices=two?all.filter(x=>new Set(x).size<=2):all;
+  if(two)explainTwo(stacks,all.filter(x=>!choices.includes(x)));
   const end=choices.length===0;
   $('turn').textContent=end?'Level':othersTurn?'After your move':'Your turn';
   $('hint').disabled=end||othersTurn;
@@ -205,8 +301,8 @@ function render(focus=false){
     story='Every stack now has '+s+(s===1?' tile':' tiles')+'. No gold tiles remain.';
     buttons='<button class="solid" data-next>Try deal '+((deal+1)%deals.length+1)+' →</button>';
   }else if(othersTurn){
-    title=trap(stacks)?'A trap for the computer':'The computer has a way out';
-    story=trap(stacks)?'You left a losing position. Whatever the reply, you can still force a win.':'There is a reply that leaves you a losing position. Undo to try a different move.';
+    title=loses(stacks)?'A trap for the computer':'The computer has a way out';
+    story=loses(stacks)?'You left a losing position. Whatever the reply, you can still force a win.':'There is a reply that leaves you a losing position. Undo to try a different move.';
     buttons='<button class="solid" data-reply>Play the computer’s move →</button>';
   }else{
     title=choices.length===1?'One legal move':'Choose the next heights';
@@ -224,14 +320,18 @@ deals.forEach((_,i)=>{
 $('choices').onclick=e=>{
   const b=e.target.closest('button');if(!b)return;
   if(b.hasAttribute('data-next')){restart((deal+1)%deals.length);$('title').focus({preventScroll:true});return}
-  historyRows.push(b.hasAttribute('data-reply')?(choices.find(trap)||choices[0]):choices[Number(b.dataset.move)]);
+  historyRows.push(b.hasAttribute('data-reply')?(choices.find(loses)||choices[0]):choices[Number(b.dataset.move)]);
   render(true);
 };
 $('hint').onclick=()=>{
-  const i=choices.findIndex(trap);
-  if(i<0){$('clue').textContent='This is a losing position. Undo your last choice and try again.';return}
+  const i=choices.findIndex(loses);
+  if(i<0){$('clue').textContent=historyRows.length>1?'This position loses. Undo your last choice to try again.':'This deal loses against perfect play. Try the available moves to see why.';return}
   const m=choices[i],min=limits(sum(m))[m.length];
   $('choices').children[i].classList.add('hinted');
+  if(two){
+    $('clue').textContent='Try '+describe(m)+'. '+(m[0]===m.at(-1)?'That levels every stack.':'The other player loses here against perfect play.');
+    return;
+  }
   $('clue').textContent='Try '+describe(m)+'. With '+m.length+' stacks, leave the other player a shortest stack of at least '+min+'.';
 };
 $('undo').onclick=()=>{

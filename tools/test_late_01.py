@@ -19,10 +19,13 @@ class JanuaryLateChecks(unittest.TestCase):
         for alias in ('AVSagents', 'AVScodex', 'Andrew Sutherland'):
             self.assertEqual(speedrun.display_name(alias), 'Andrew Sutherland')
         self.assertEqual(speedrun.display_name('Deicyde'), 'Deicyde')
-        rows = speedrun.embedded(speedrun.PAGE.read_text(encoding='utf8'))
+        rows = speedrun.january1(speedrun.embedded(speedrun.PAGE.read_text(encoding='utf8')))
         dec = speedrun.december(rows)
         self.assertEqual((len(dec), len(rows)), (99, 100))
-        self.assertEqual(speedrun.audit(rows), speedrun.audit(dec, dec31=True))
+        self.assertEqual(speedrun.audit(rows, jan1=True), speedrun.audit(dec, dec31=True))
+        small, fast = speedrun.audit(rows, jan1=True)
+        self.assertEqual(fast['bytes'] - small['bytes'], 1163933)
+        self.assertEqual(round(small['cost'] / fast['cost'], 1), 57.2)
         data = json.loads((ROOT / 'reports/fermat-sizes-2027-01-01.json').read_text())
         hashes = {p['sha256']: p for p in rows}
         previous, current = (hashes[data[tag]['export']] for tag in ('main-0037', 'main-0038'))

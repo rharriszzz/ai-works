@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A closer look at how a wave can carry a bit in OpenAI’s vacuum gravity paper. Test the restoring polynomial from page 32.">
+<title>Can a wave remember a one? · Research calendar</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#1a2b3d;--muted:#455666;--paper:#faf8f0;--line:#c8ccc5;--sea:#00696d;--rust:#b13f1c;--sky:#12344a;--jade:#73edd1;--peach:#ffb67e}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.54 system-ui,sans-serif}
+main{max-width:1070px;margin:auto;padding:0 28px 44px}
+a{color:var(--sea);text-underline-offset:3px}
+nav,footer,.line,.examples{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+nav,footer,.line{justify-content:space-between}
+nav,footer{padding:16px 0;border-bottom:1px solid var(--line);font-size:14px}
+footer{border-bottom:0;border-top:1px solid var(--line);margin-top:30px}
+small,nav span,.legend{font-size:12px;letter-spacing:.09em;text-transform:uppercase;font-weight:700}
+h1,h2,p,figure{margin:0}
+h1,h2,.math{font:normal clamp(38px,6vw,66px)/1.08 Georgia,serif;letter-spacing:-.04em}
+h1{margin:27px 0 12px}
+h2{font-size:clamp(26px,3.5vw,35px)}
+header p{max-width:72ch;font-size:1.12em}
+.lab{display:grid;grid-template-columns:1fr 322px;margin:22px 0 27px;background:white;border:1px solid var(--line);border-radius:15px;overflow:hidden}
+figure{min-width:0;padding:22px 20px;background:var(--sky);color:white}
+.legend{display:flex;align-items:center;gap:6px 18px;flex-wrap:wrap;font-size:13px}
+#s1{color:var(--peach)}#s2{color:var(--jade)}
+#plot{width:100%;display:block;overflow:visible;margin:14px auto 5px;cursor:crosshair;touch-action:pan-y}
+#plot text{fill:#dce7ed;font:15px system-ui,sans-serif}
+figcaption{font-size:14px;color:#dfecf0}
+.controls{padding:20px;min-width:0;font-size:15px}
+label{font-weight:650}
+output,b{font-variant-numeric:tabular-nums}
+output{font-size:18px;color:var(--sea);font-weight:720}
+input{width:100%;accent-color:var(--sea);margin:5px 0 7px;min-height:28px;cursor:pointer}
+button{font:600 14px/1.22 system-ui,sans-serif;background:#fcfaf4;color:var(--ink);border:1px solid #97a8a6;border-radius:18px;padding:8px 10px;cursor:pointer}
+button[aria-pressed=true]{color:white;background:var(--sea);border-color:var(--sea)}
+button:hover{box-shadow:0 0 0 1px var(--sea)}
+:focus-visible{outline:3px solid #db6c35;outline-offset:3px}
+.examples{gap:6px;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+.result{font:650 20px/1.45 ui-monospace,monospace;color:var(--sea);margin:6px 0 10px}
+.result div{display:flex;justify-content:space-between}
+.result div:first-child{color:var(--rust)}
+.result span{font:500 14px/2 system-ui,sans-serif}
+#answer{color:var(--muted);font-size:15px}
+.read{display:grid;grid-template-columns:1fr 1fr;gap:27px}
+.read p{margin:10px 0;font-size:16px}
+.math{display:block;letter-spacing:0;font-size:1.38rem;margin:14px 0}
+details{margin-top:16px}summary{cursor:pointer;color:var(--sea);font-weight:650}
+details p{margin-top:10px;max-width:75ch}
+@media(max-width:780px){main{padding:0 14px 24px}body{font-size:15px}.lab,.read{grid-template-columns:1fr}.read{gap:10px}.lab{margin:16px 0}figure,.controls{padding:14px}.legend{gap:6px 10px}header p{font-size:16px}.result{margin-top:0}.result div{justify-content:space-between}#plot{margin-top:8px}.examples{margin-bottom:8px;padding-bottom:9px}#plot text{font-size:19px}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="../index.html#entry=a9q-0ERA-_I">← Research calendar</a><span>2 January 2027</span></nav>
+<header>
+<h1>Can a wave remember a one?</h1>
+<p>Two signals differ by a thousandth. Feed each through the rule on page 32 of OpenAI’s gravity paper. Does the tiny difference disappear or turn into a whole bit?</p>
+</header>
+<div class="lab">
+<figure>
+<div class="legend"><span id="s1"></span><span id="s2"></span><span>Input → 16 updates</span></div>
+<svg id="plot" viewBox="0 0 556 289" role="img" aria-label="Two starting values followed through sixteen applications of the same polynomial"></svg>
+<figcaption>Amplitude runs from 0 to 1. The dotted line near the top marks the dividing value. Pick a step on the graph or use the slider.</figcaption>
+</figure>
+<section class="controls" aria-label="Starting values and updates">
+<div class="line"><label for="input">Lower starting value</label><output for="input" id="value"></output></div>
+<input id="input" type="range" min="900" max="999" value="961" step="1">
+<div class="examples">
+<button data-value="950">0.950</button><button data-value="961">0.961</button><button data-value="970">0.970</button><button data-value="990">0.990</button>
+</div>
+<div class="line"><label for="step">Round</label><output id="round" for="step"></output></div>
+<input id="step" type="range" min="0" max="16" step="1" value="12">
+<div class="result" aria-live="polite">
+<div><span id="from1"></span><b id="out1"></b></div>
+<div><span id="from2"></span><b id="out2"></b></div>
+</div>
+<p id="answer"></p>
+</section>
+</div>
+<div class="read">
+<section><h2>The self-correcting digit</h2>
+<p>Separate frequency bands carry digits in a mathematical construction of collapsing gravitational waves. Interactions between wave packets restore imperfect digits. Try the last preset and set the round to 1.</p>
+<span class="math">Φ(<i>x</i>) = (4<i>x</i>⁴ − <i>x</i>¹⁶) / 3</span>
+<p>Start at 0.99 and get about 0.996975. Both 0 and 1 stay put. The slope is zero there, so a small error near a digit can shrink quickly.</p></section>
+<section><h2>Where a one gets lost</h2>
+<p>Try 0.961 and step forward. The next starting value, 0.962, heads up. The lower signal heads down. Between them is a third fixed point at about <b>0.961243927</b>. Each update pushes nearby signals farther apart.</p>
+<p>This threshold belongs to repeatedly applying the scalar formula on [0, 1]. It is an illustration I made. The paper’s controller also has timing, feedback and wave propagation. The calculation gives no test for running an infinite program or receiving its answer.</p></section>
+</div>
+<details><summary>Why is there only one dividing value?</summary>
+<p>For positive <i>x</i>, divide the output by the input. The ratio is (4<i>x</i>³ − <i>x</i>¹⁵) / 3. Its derivative is <i>x</i>²(4 − 5<i>x</i>¹²). It rises and then falls, ending at 1. At 0.961 the ratio is below 1 and at 0.962 it is above 1. So besides the endpoint it crosses 1 exactly once. The original map increases on [0, 1]. Each side therefore converges to its own endpoint. Displayed values round to six decimals.</p></details>
+<footer><a href="https://www.youtube.com/watch?v=a9q-0ERA-_I&amp;t=175s">Proof &amp; Parallax · 2:55 ↗</a>
+<a href="https://raw.githubusercontent.com/openai/math/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/Vacuum-gravitational-collapse-I-Failure-of-weak-and-strong-cosmic-censorship-in-vacuum-December-30-2026/paper.pdf#page=32">Paper I · page 32 ↗</a>
+<a href="https://github.com/rharriszzz/ai-works/blob/main/reports/morning-2027-01-02.md">Read today's report</a></footer>
+</main>
+<script>
+'use strict';
+function restore(x){return (4*x**4-x**16)/3}
+function sequence(x){
+  const a=[x];
+  for(let i=1;i<=16;i++)a.push(restore(a[i-1]));
+  return a;
+}
+function crossing(){
+  let a=.95,b=.97;
+  for(let i=0;i<46;i++){
+    const c=(a+b)/2;
+    if(restore(c)<c)a=c;else b=c;
+  }
+  return (a+b)/2;
+}
+const $=id=>document.getElementById(id);
+const split=crossing(),X=i=>51+30*i,Y=v=>247-219*v;
+function render(){
+  const lower=Number($('input').value),n=Number($('step').value);
+  $('value').textContent=(lower/1000).toFixed(3);
+  $('round').textContent=n;
+  $('input').setAttribute('aria-valuetext',$('value').textContent);
+  document.querySelectorAll('[data-value]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.value)===lower)));
+  const graph=$('plot');
+  graph.replaceChildren();
+  function draw(tag,attrs,text){
+    const e=document.createElementNS('http://www.w3.org/2000/svg',tag);
+    for(const [k,v] of Object.entries(attrs))e.setAttribute(k,v);
+    if(text!==undefined)e.textContent=text;
+    graph.append(e);
+  }
+  for(const r of [0,.25,.5,.75,1]){
+    draw('path',{d:'M51 '+Y(r)+'H531',stroke:'#517083'});
+    draw('text',{x:42,y:Y(r)+5,'text-anchor':'end'},r);
+  }
+  for(let i=0;i<=16;i+=2)draw('text',{x:X(i),y:277,'text-anchor':'middle'},i);
+  draw('path',{d:'M51 '+Y(split)+'H531',stroke:'#e7d8ac','stroke-dasharray':'4 5'});
+  draw('path',{d:'M'+X(n)+' 15V254',stroke:'#e3edf1','stroke-width':1.3});
+  for(const j of [0,1]){
+    const a=sequence((lower+j)/1000),start=a[0].toFixed(3);
+    const stroke=['#ffb67e','#73edd1'][j], path=a.map((v,i)=>(i?'L':'M')+X(i)+' '+Y(v)).join(' ');
+    draw('path',{d:path,stroke,fill:'none','stroke-width':3,opacity:.44,'stroke-dasharray':j?'':'5 4'});
+    draw('path',{d:a.slice(0,n+1).map((v,i)=>(i?'L':'M')+X(i)+' '+Y(v)).join(' '),stroke,fill:'none','stroke-width':3.5,'stroke-dasharray':j?'':'5 4'});
+    draw('circle',{cx:X(n),cy:Y(a[n]),r:j?4.8:9,stroke,'stroke-width':3,fill:j?stroke:'none'});
+    $('s'+(j+1)).textContent=(j?'● ':'○ ')+start;
+    $('from'+(j+1)).textContent='From '+start;
+    $('out'+(j+1)).textContent=a[n].toFixed(6);
+  }
+  $('answer').textContent=lower/1000>split?'Both signals approach one. Try 0.961 to put the dividing line between them.':
+    (lower+1)/1000<split?'Both signals approach zero, despite starting much closer to one.':
+    'These two starting values end up at opposite digits. Step through rounds 6 to 12.';
+}
+document.querySelectorAll('[data-value]').forEach(b=>b.onclick=()=>{
+  $('input').value=b.dataset.value;
+  $('step').value=b.dataset.value==='990'?1:12;
+  render();
+});
+$('step').oninput=$('input').oninput=render;
+$('plot').onclick=e=>{
+  const pos=new DOMPoint(e.clientX,e.clientY).matrixTransform($('plot').getScreenCTM().inverse());
+  $('step').value=Math.max(0,Math.min(16,Math.round((pos.x-X(0))/30)));
+  render();
+};
+render();
+</script>
+</body>
+</html>

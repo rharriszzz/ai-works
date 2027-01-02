@@ -1,4 +1,4 @@
-"""Rebuild the January 1 FLT comparison, or verify its December 31 subset."""
+"""Rebuild the January 2 FLT comparison and verify the two archived views."""
 
 import argparse
 from hashlib import sha256
@@ -8,12 +8,22 @@ import re
 
 PAGE = Path(__file__).resolve().parents[1] / 'calendar/fermat/index.html'
 DATA = '<script type="application/json" id="proofs">\n'
-LAST = {'main': 38, 'axioms': 34, 'tokens': 47, 'lines': 4, 'cost': 21}
+LAST = {'main': 38, 'axioms': 35, 'tokens': 47, 'lines': 6, 'cost': 21}
 COUNTER = {'lean': '4.36.0', 'counter': 'DynamoRIO 11.3.0'}
-SCORES = {'main': 13063973, 'axioms': 35095400, 'tokens': 537605,
-          'lines': 56471, 'cost': 238144660761}
-DEC_LAST = dict(LAST, main=37, lines=3)
-DEC_SCORES = dict(SCORES, main=13772481, lines=56878)
+SCORES = {'main': 13063973, 'axioms': 33334215, 'tokens': 537605,
+          'lines': 55321, 'cost': 238144660761}
+JAN1_LAST = dict(LAST, axioms=34, lines=4)
+JAN1_SCORES = dict(SCORES, axioms=35095400, lines=56471)
+DEC_LAST = dict(JAN1_LAST, main=37, lines=3)
+DEC_SCORES = dict(JAN1_SCORES, main=13772481, lines=56878)
+
+
+def edition(dec31, jan1):
+    if dec31:
+        return DEC_LAST, DEC_SCORES, 99
+    if jan1:
+        return JAN1_LAST, JAN1_SCORES, 100
+    return LAST, SCORES, 101
 
 
 def require(ok, why):
@@ -53,6 +63,12 @@ def check_release(folder, tag, row):
     require(meta['tag_name'] == tag and verdict['valid'] and verdict['verdict'] == 'record', tag)
     rec['submitter'] = display_name(rec['submitter'])
     row = dict(row, submitter=display_name(row['submitter']))
+    if tag == 'axioms-0035':
+        rec['summary'] = rec['summary'].replace('AVSagents in PR #114', 'Andrew Sutherland in PR #114')
+    # The immutable metadata predates the model correction in pull request 120.
+    if tag == 'main-0038' and row['models'] == ['GPT-6.3 Astra (Codex)']:
+        require(rec['models'] == ['GPT-6 (Codex)'], tag + ' original model')
+        rec['models'] = row['models']
     require(all(row[k] == v for k, v in rec.items()), tag + ' metadata')
     require(verdict['score'] == score(row) and verdict['total'] == row['total']
             and verdict['main'] == dict(row['fields'], score=row['score'])
@@ -62,14 +78,14 @@ def check_release(folder, tag, row):
             tag + ' kernels')
 
 
-def snapshot(ledger, counts=None, releases=None, *, dec31=False):
+def snapshot(ledger, counts=None, releases=None, *, dec31=False, jan1=False):
     """Use the contest's own cost record when available, then its auxiliary counts."""
     require(ledger['schema'] == 2, 'Unexpected schema')
     if counts is not None:
         require(all(counts[k] == v for k, v in COUNTER.items()), 'Auxiliary counter')
     groups = {}
     official = {}
-    limits, scores = (DEC_LAST, DEC_SCORES) if dec31 else (LAST, SCORES)
+    limits, scores, _ = edition(dec31, jan1)
     for board, last in limits.items():
         records = ledger['boards'][board][:last + 1]
         require(len(records) == last + 1, board)
@@ -112,9 +128,8 @@ def frontier(rows):
         (q['bytes'] < p['bytes'] or q['cost'] < p['cost']) for q in rows)]
 
 
-def audit(rows, *, dec31=False):
-    limits = DEC_LAST if dec31 else LAST
-    n = 99 if dec31 else 100
+def audit(rows, *, dec31=False, jan1=False):
+    limits, scores, n = edition(dec31, jan1)
     require(len(rows) == len({p['sha256'] for p in rows}) == n, f'Expected {n} exports')
     tags = [tag for p in rows for tag, _, _ in p['records']]
     require(sorted(tags) == sorted(f'{b}-{i:04}' for b, n in limits.items() if b != 'lines'
@@ -123,13 +138,18 @@ def audit(rows, *, dec31=False):
     ordered = sorted(rows, key=lambda p: (p['bytes'], p['cost']))
     require(ordered == rows, 'Rows out of order')
     small, fast = frontier(rows)
-    require(small == rows[0] and fast == rows[3], 'Unexpected frontier')
-    require((small['bytes'], small['cost']) == (35095400, 13620830013636)
+    archived = jan1 or dec31
+    require(small == rows[0] and fast == rows[3 if archived else 4], 'Unexpected frontier')
+    small_cost = 13620830013636 if archived else 11253713137253
+    require((small['bytes'], small['cost']) == (scores['axioms'], small_cost)
             and (fast['bytes'], fast['cost']) == (36259333, 238144660761), 'Unexpected scores')
     require(all(any(q['bytes'] < p['bytes'] and q['cost'] < p['cost']
                     for q in (small, fast)) for p in rows if p not in (small, fast)),
             'Another export survives the strict test')
-    if not dec31:
+    if not archived:
+        require(small['records'] == [['axioms-0035', 103, 'Andrew Sutherland']], 'Entry 103')
+        audit(january1(rows), jan1=True)
+    elif jan1:
         require(rows[20]['records'] == [['main-0038', 101, 'Andrew Sutherland']], 'Entry 101')
         require((rows[20]['bytes'], rows[20]['cost']) == (138473462, 4754631154107),
                 'Entry 101 measurements')
@@ -137,9 +157,12 @@ def audit(rows, *, dec31=False):
     return small, fast
 
 
+def january1(rows):
+    return [p for p in rows if not any(t == 'axioms-0035' for t, _, _ in p['records'])]
+
+
 def december(rows):
-    """The only extra comparable export on January 1 is the new main record."""
-    return [p for p in rows if not any(t == 'main-0038' for t, _, _ in p['records'])]
+    return [p for p in january1(rows) if not any(t == 'main-0038' for t, _, _ in p['records'])]
 
 
 def embedded(html):
@@ -152,24 +175,26 @@ def main():
     parser.add_argument('--instructions', type=Path, help='Official auxiliary instructions.json')
     parser.add_argument('--releases', type=Path, help='Directory with release metadata and verdicts')
     parser.add_argument('--write', action='store_true', help='Replace only the embedded observations')
-    parser.add_argument('--dec31', action='store_true', help='Verify the December 31 chart only')
+    archive = parser.add_mutually_exclusive_group()
+    archive.add_argument('--dec31', action='store_true', help='Verify the December 31 chart only')
+    archive.add_argument('--jan1', action='store_true', help='Verify the January 1 chart only')
     args = parser.parse_args()
-    if args.write and args.dec31:
-        parser.error('The December 31 subset shares the January chart data. Verify it without --write.')
+    if args.write and (args.dec31 or args.jan1):
+        parser.error('Archived views share the January 2 data. Verify them without --write.')
     html = PAGE.read_text(encoding='utf8')
     def displayed():
         data = embedded(html)
-        return december(data) if args.dec31 else data
+        return december(data) if args.dec31 else january1(data) if args.jan1 else data
 
     if args.ledger:
         counts = json.loads(args.instructions.read_bytes()) if args.instructions else None
         rows = snapshot(json.loads(args.ledger.read_bytes()), counts, args.releases,
-                        dec31=args.dec31)
+                        dec31=args.dec31, jan1=args.jan1)
     elif args.write or args.instructions or args.releases:
         parser.error('Provide the official ledger for this option')
     else:
         rows = displayed()
-    small, fast = audit(rows, dec31=args.dec31)
+    small, fast = audit(rows, dec31=args.dec31, jan1=args.jan1)
     if args.write:
         before, tail = html.split(DATA, 1)
         data = ',\n'.join(json.dumps(r, ensure_ascii=False, separators=(',', ':')) for r in rows)
