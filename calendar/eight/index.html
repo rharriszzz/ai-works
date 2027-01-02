@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The eighth sign · Research calendar</title>
+<meta name="description" content="Try the two exceptional classes in an E₈ calculation behind a new G₂ transfer paper. Explore 54 cases and find the sign that separates two of them.">
+<style>
+:root{font:17px/1.5 system-ui,sans-serif;color:#192e3e;--ink:#192e3e;--green:#006456;--rust:#9f3d19;--fine:#c6d4d1;background:#f7f8f2}
+*{box-sizing:border-box}body{margin:auto;width:min(1070px,92%)}nav,footer,.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 15px}nav,footer{font-size:.91rem;padding:17px 0;border-bottom:1px solid var(--fine)}footer{border-top:1px solid var(--fine);border-bottom:none;margin:19px 0}
+a{color:var(--green);text-underline-offset:4px}a:hover{text-decoration-thickness:2px}
+header{padding:25px 0 4px}h1,h2{font:normal 2rem/1.09 Georgia,serif;letter-spacing:-.03em;margin:5px 0 16px}h1{font-size:clamp(2.65rem,6vw,4.9rem);margin:4px 0 9px}h2{font-size:clamp(1.65rem,3vw,2.15rem)}p{margin:4px 0 14px;max-width:74ch}.lead{font-size:1.12rem;max-width:68ch}.cap{text-transform:uppercase;letter-spacing:.11em;color:var(--rust);font-weight:730;font-size:.77rem}
+.plate{margin:9px 0 23px;display:grid;grid-template-columns:minmax(0,1.85fr) minmax(0,1fr);gap:clamp(18px,3.5vw,40px);align-items:center;padding:clamp(17px,2vw,29px) 0;border-block:1px solid var(--fine)}
+.screen{background:#132e40;padding:clamp(7px,1.7vw,23px);border-radius:18px;color:#fff;box-shadow:0 5px 0 #132e4010}
+svg{width:100%;display:block;height:auto;font-family:system-ui,sans-serif}
+.reading{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;font-size:.91rem;gap:4px;border-top:1px solid #64828c;padding-top:11px;margin:2px 4px 8px}
+.reading strong{display:block;font:normal 2rem/1.15 Georgia,serif;color:#a1ebd3}.reading div:nth-child(2) strong{color:#ffc49b}.reading div:last-child strong{color:#fff}
+#feedback{min-height:4.65em}#head{color:var(--ink);margin:5px 0 11px}aside{min-width:0}
+button,select{font:inherit;font-size:.94rem;font-weight:600;min-height:43px;border-radius:8px;border:1px solid #82968c;background:white;color:var(--ink);padding:8px 13px;cursor:pointer}
+button:hover,select:hover{background:#e4efea;border-color:var(--green)}
+:focus-visible{outline:3px solid #c25a22;outline-offset:3px}button.primary{background:var(--green);color:white;border-color:var(--green)}button.primary:hover{background:#104e44}
+.flips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:8px 0 11px}
+.flips button{padding:6px 0;font-size:1rem;font-variant-numeric:tabular-nums}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.sub,figcaption{color:#48606d;font-size:.9rem;line-height:1.48}.sub{margin:10px 0 0}
+#details{margin:11px 0 0;font-size:.88rem;line-height:1.55;overflow-wrap:anywhere}
+#details span{display:block}#details b{color:var(--green)}#details span+span b{color:var(--rust)}
+.overview{display:grid;grid-template-columns:1fr 1fr;gap:24px 6%;margin-top:5px;align-items:start}
+#bars{display:grid;gap:4px}#bars button{display:grid;grid-template-columns:2.4ch 1fr 3ch;align-items:center;gap:10px;border:1px solid transparent;min-height:33px;width:100%;padding:3px 7px;font-variant-numeric:tabular-nums;background:transparent;color:var(--ink)}
+#bars button:hover,#bars button[aria-pressed=true]{background:#e2f0e9;border-color:var(--green)}
+#bars .bar{display:flex;gap:3px}#bars i{height:15px;flex:1;background:#719990;border-radius:2px}
+#bars i.active{background:var(--rust);outline:1px solid var(--rust);outline-offset:1px}
+#choose{margin:5px 0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px}#choose button{font-size:1.12rem}
+select{min-width:0;width:100%;padding:6px 3px;font-weight:500}label{font-weight:650}
+details{margin:20px 0 28px;border-top:1px solid var(--fine);padding:15px 0 0}
+summary{color:var(--green);font-weight:670;cursor:pointer;padding:6px 0}
+details p{margin-top:11px}
+@media(max-width:830px){.plate{grid-template-columns:minmax(0,1fr);gap:18px}.overview{grid-template-columns:minmax(0,1fr);gap:15px}body{max-width:660px}.flips{max-width:372px}#feedback{min-height:0}.reading{font-size:.83rem}.reading strong{font-size:1.7rem}header{padding-top:17px}.lead{font-size:1rem}.reading{padding-top:7px}.actions button{font-size:.91rem}}
+</style>
+</head>
+<body>
+<nav><a href="../index.html#entry=g2-transfer">← Research calendar</a><a href="../tensor-curve/index.html">The arithmetic tensor curve →</a></nav>
+<main>
+<header>
+<div class="cap">G₂ transfer &nbsp; / &nbsp; an E₈ calculation</div>
+<h1>The eighth sign</h1>
+<p class="lead">Make <strong>three matches on the left</strong> and <strong>none in the middle</strong>. The last column never scores. Can it still change the answer?</p>
+</header>
+<section class="plate" aria-label="Match columns">
+<div>
+<div class="screen">
+<svg id="plot" viewBox="0 0 620 295" role="img" aria-label="Two rows in three blocks"></svg>
+<div class="reading"><div><strong id="left"></strong>Left · D₄</div><div><strong id="middle"></strong>Middle · A₂</div><div><strong id="total"></strong>Total</div></div>
+</div>
+<div id="details"></div>
+</div>
+<aside>
+<div class="cap" id="where"></div>
+<div role="status" aria-live="polite"><h2 id="head"></h2><p id="feedback"></p></div>
+<strong>Flip a column together with 4</strong>
+<div class="flips" id="flips"></div>
+<div class="actions"><button class="primary" id="other">Show a solution</button><button id="reset">Start over</button></div>
+<p class="sub">Each flip reverses both numbers in two columns. Flipping in pairs keeps the signs valid for E₈. On the left, count equal and opposite pairs separately. In the middle, count equal pairs only.</p>
+</aside>
+</section>
+<section class="overview">
+<div>
+<h2>From 604,800 to 54</h2>
+<p>The paper groups 604,800 pairs of weights by symmetry. Each tile represents one class. The row gives the total matches. Select a row to visit its first case.</p>
+<label for="case">Explore the 54 classes</label>
+<div id="choose"><button id="prev" aria-label="Previous class">←</button><select id="case"></select><button id="next" aria-label="Next class">→</button></div>
+<p class="sub" id="family"></p>
+</div>
+<div><div class="row sub"><span>Matches</span><span>Classes</span></div><div id="bars"></div>
+<p class="sub">Nine classes share the minimum of three. Only two put all three matches on the left. The orange tile marks the current class.</p></div>
+</section>
+<details>
+<summary>What do these numbers represent?</summary>
+<p>Each row is a root of E₈ with every entry doubled so that all the numbers are integers. The rows have squared length 8 and dot product −4. Start with the two weights fixed. The displayed rows tell us where a pair of roots can go instead.</p>
+<p>To test whether the difference of two coordinate directions is perpendicular to both rows, compare their columns. Equal columns pass. The sum of two coordinate directions passes when the columns are opposite. On the left we need both tests. Two zero columns pass twice. In the middle we use just the difference test.</p>
+<p>The two solutions each have a single nonzero top number on the left and another in the middle. The bottom numbers in the other two middle positions must be opposite. After we account for the allowed symmetries, the sign at position eight is the only remaining choice. Flipping 8 and 4 switches between the two classes.</p>
+<p>These 54 cases check one step of <a href="https://hexagonmath.org/pdf/2701.01318v1#page=30">Lemma 5.5</a> in Manvir Jaswal’s paper on lifting from GL₃. The <a href="https://github.com/rharriszzz/ai-works/blob/main/reports/e8-signs-2027-01-01.md">count by hand</a> explains the symmetries. The <a href="https://github.com/rharriszzz/ai-works/blob/main/tools/g2_orbits.py">independent check</a> groups all 13,440 ordered root pairs.</p>
+</details>
+</main>
+<footer><a href="https://github.com/rharriszzz/ai-works/blob/main/reports/g2-transfer-2027-01-01.md">Why crossing off a 1 can fail</a><a href="https://hexagonmath.org/pdf/2701.01318v1#page=45">See the two cases on page 45</a></footer>
+<script>
+'use strict';
+const range = n => Array.from({length:n},(_,i)=>i);
+const times = (c,k) => c.map(x=>x*k || 0);
+const I = [0,1,2,3], J = [4,5,6];
+function integral(i,j,v,w){
+  const basis=[[2,0],[-2,2],[0,-2]];
+  let k=0;
+  return range(8).map(x=>{
+    if(x<i)return basis[k++];
+    if(x>=4 && x<4+j)return times(basis[k++],x-4<v ? 1:-1);
+    if(x===7 && i+j===2)return times(basis[k++],w);
+    return [0,0];
+  });
+}
+function mixed(i,j,u,v,w){
+  const marked=x=>x<i || (x>=4 && x<4+j) || (x===7 && i+j===1);
+  const signs=[1,1,1,1,...range(3).map(x=>(x<j ? x<v : x-j<u)?1:-1),w];
+  for(let x=0;x<i;x++)signs[x]=-1;
+  signs[3]=signs.reduce((a,b)=>a*b,1);
+  return signs.map((b,x)=>[marked(x)?-2*b:0,b]);
+}
+function label(c){
+  const half=Math.abs(c[0][1])===1;
+  const occupied=x=>half ? c[x][0]!==0 : c[x].some(Boolean);
+  const i=I.filter(occupied).length,j=J.filter(occupied).length;
+  if(!half){
+    // The positive representatives (2,0), (-2,2), (0,-2) sum to zero.
+    const positive=([a,b])=>a===0 ? b<0 : b===0 ? a>0 : b>0;
+    return ['I',i,j,J.filter(x=>positive(c[x])).length,occupied(7)?Number(positive(c[7])):0].join('.');
+  }
+  const pos=x=>c[x][1]===1;
+  const u=J.filter(x=>!occupied(x)&&pos(x)).length;
+  const v=J.filter(x=>occupied(x)&&pos(x)).length;
+  return occupied(7) ? ['M',i,j,u,pos(7)?v:j-v,0].join('.') :
+    ['M',i,j,u,Math.min(v,j-v),c[7][1]].join('.');
+}
+function matches(c){
+  const pairs=[];
+  for(const block of [I,J])for(const x of block)for(const y of block)if(x<y){
+    for(const sign of (block===I ? [1,-1] : [1])){
+      if(c[x].every((v,k)=>v===sign*c[y][k]))pairs.push({x,y,sign});
+    }
+  }
+  const d=pairs.filter(p=>p.x<4).length;
+  return {pairs,d,a:pairs.length-d,n:pairs.length};
+}
+function flip(c,x){
+  return c.map((col,i)=>(i===3 || i===x) ? times(col,-1) : col);
+}
+function cases(){
+  const list=[];
+  for(const m of [0,1]){
+    for(let j=0;j<=3-m;j++)for(let v=0;v<=j;v++)
+      for(const w of (m?[-1,1]:[1]))list.push(integral(3-j-m,j,v,w));
+    for(let j=0;j<=2-m;j++)for(let u=0;u<=3-j;u++)
+      for(let v=0;v<=(m?j:Math.floor(j/2));v++)for(const w of (m?[1]:[1,-1]))
+        list.push(mixed(2-j-m,j,u,v,w));
+  }
+  return list.sort((a,b)=>{
+    const x=matches(a),y=matches(b);
+    return x.n-y.n || x.d-y.d;
+  });
+}
+function puzzle(){return mixed(1,1,2,0,1)}
+function solution(sign){return mixed(1,1,1,0,sign)}
+
+// DOM
+const get=id=>document.getElementById(id);
+const all=cases(), indices=new Map(all.map((c,i)=>[label(c),i]));
+const groups=[3,4,5,6,7,12];
+let current=puzzle();
+const ink='#132e40',mint='#a1ebd3',peach='#ffc49b',cream='#f6f3de';
+function draw(c,pairs){
+  const x=[40,113,186,259,348,421,494,582];
+  let out='';
+  function text(x,y,s,color,size=24){
+    out+='<text x="'+x+'" y="'+y+'" fill="'+color+'" font-weight="650" font-size="'+size+'" text-anchor="middle">'+s+'</text>';
+  }
+  for(const {x:i,y:j,sign} of pairs){
+    const near=sign===1, color=i<4?mint:peach;
+    const y=near?96:226, h=near?-(24+19*(j-i)):(22+16*(j-i));
+    out+='<path d="M'+x[i]+' '+y+'c 0 '+h+' '+(x[j]-x[i])+' '+h+' '+(x[j]-x[i])+' 0" fill="none" stroke="'+color+'" stroke-width="3" '+(near?'':'stroke-dasharray="6 4"')+'/>';
+  }
+  text(150,24,'LEFT',mint,19);text(421,24,'MIDDLE',peach,19);text(582,24,'LAST',cream,19);
+  for(const mid of [304,538])out+='<path d="M'+mid+' 8V284" stroke="#61808c" stroke-width="1.5"/>';
+  c.forEach((col,i)=>{
+    const color=i<4?mint:i<7?peach:cream;
+    out+='<rect x="'+(x[i]-31)+'" y="96" rx="12" width="62" height="130" fill="'+color+'"/>';
+    text(x[i],121,i+1,ink,19);
+    for(const j of [0,1])text(x[i],165+42*j,col[j]<0?'−'+(-col[j]):col[j],ink,34);
+  });
+  get('plot').innerHTML=out;
+  get('plot').setAttribute('aria-label','Doubled coordinates. '+c.map((v,i)=>'Column '+(i+1)+' has '+v.join(' and ')).join('. '));
+  const links=sign=>pairs.filter(p=>p.sign===sign).map(p=>(p.x+1)+'–'+(p.y+1)).join(', ')||'none';
+  get('details').innerHTML='<span><b>Solid · equal</b> &nbsp;'+links(1)+'</span><span><b>Dashed · opposite</b> &nbsp;'+links(-1)+'</span>';
+}
+function show(c){
+  const index=indices.get(label(c));
+  if(index==null)throw new Error('Unknown class');
+  current=c;
+  const {pairs,d,a,n}=matches(c),win=d===3&&a===0;
+  const out=(id,t)=>{get(id).textContent=t};
+  out('left',d);out('middle',a);out('total',n);
+  out('where','Class '+(index+1)+' of 54');
+  out('head',win?'Solved · '+(c[7][1]>0?'positive':'negative')+' eighth sign':d===3?'One block to go':n===3?'Right total, wrong block':'Try for three');
+  out('feedback',win?'The last sign distinguishes the two solutions. Flip 8 with 4. Watch the class change while the score stays put.':
+    d!==3?'Flipping signs cannot change the left count. Try another class below or start over to get three on the left.':
+    c[7][0]?'All three middle columns start with zero, so two must agree. Try another class or start over.':
+    'The left block is right. Two columns match in the middle. Change the sign of just one of those two.');
+  out('other',win?'Show the other solution':'Show a solution');
+  out('family',label(c)[0]==='M'?'Mixed case. The top row marks two positions. The bottom row has an even number of minus signs.':'Integral case. Three columns carry the nonzero entries. Opposite and equal zero columns both score on the left.');
+  get('case').value=index;
+  document.querySelectorAll('#bars button').forEach((b,k)=>b.setAttribute('aria-pressed',String(groups[k]===n)));
+  document.querySelectorAll('#bars i').forEach((b,k)=>b.classList.toggle('active',index===k));
+  draw(c,pairs);
+}
+const step=move=>show(all[(Number(get('case').value)+move+54)%54]);
+for(const x of [4,5,6,7]){
+  const b=document.createElement('button');
+  b.textContent=(x+1)+' + 4';
+  b.setAttribute('aria-label','Flip columns '+(x+1)+' and 4');
+  b.onclick=()=>show(flip(current,x));
+  get('flips').append(b);
+}
+all.forEach((c,i)=>{
+  const option=document.createElement('option');
+  option.value=i;option.textContent=(i+1)+' · '+matches(c).n+' matches · '+(label(c)[0]==='M'?'Mixed':'Integral');
+  get('case').append(option);
+});
+for(const n of groups){
+  const row=all.filter(c=>matches(c).n===n),b=document.createElement('button');
+  b.innerHTML='<span>'+n+'</span><span class="bar" style="width:'+(100*row.length/12)+'%">'+'<i></i>'.repeat(row.length)+'</span><span>'+row.length+'</span>';
+  b.setAttribute('aria-label',n+' matches, '+row.length+' classes. Select first class.');
+  b.onclick=()=>show(row[0]);
+  get('bars').append(b);
+}
+get('case').onchange=e=>show(all[Number(e.target.value)]);
+get('prev').onclick=()=>step(-1);
+get('next').onclick=()=>step(1);
+get('reset').onclick=()=>show(puzzle());
+get('other').onclick=()=>show(solution(matches(current).d===3 && matches(current).a===0 ? -current[7][1] : 1));
+show(current);
+</script>
+</body>
+</html>

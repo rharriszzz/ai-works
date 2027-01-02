@@ -3620,7 +3620,8 @@
         "tables-781",
         "israel-power-sums",
         "njl-pure",
-        "stadium-overlap"
+        "stadium-overlap",
+        "g2-transfer"
       ],
       "updates": [
         "flt-speedrun",
@@ -3637,7 +3638,7 @@
       "notes": {
         "flt-speedrun": "Entry 101 is official at 13,063,973 bytes above Mathlib. I reproduced the score and traced the difference between the two byte savings. I also get 33,333,751 bytes from the axioms for #119. Its kernel verdict is pending.",
         "gln-checks": "I built Betances’s wave example with adapted GLₙ imports and helpers. The original seven targets matched, including Mathlib’s Riemann hypothesis. All six checkers accepted the local export. The full GLₙ project has separate checks.",
-        "arithmetic-tensor-curve": "Dirac’s short shows what one orbit can do. Two further preprints use the tensor curve, one on Stirling–Ramanujan constants and one on localization ranks.",
+        "arithmetic-tensor-curve": "Dirac’s short shows what one orbit can do. Two further preprints use the tensor curve, one on Stirling–Ramanujan constants and one on localization ranks. Jaswal also points to Paper XXII for a G₂ transfer claim.",
         "euler-gamma": "Dirac uses π to show why excluding γ from the periods goes beyond transcendence. Le Blanc relies on OpenAI’s paper XXIX for a family of constants including γ. No separate γ statement appears among the eleven Lean targets.",
         "vacuum-collapse": "Academic Comeback contrasts a wave that a sampling clock misses with inequivalent smooth futures for identical initial data.",
         "baez-p7": "At 7:08 p.m. Baez replied to bjonas on independence from ZFC and the price of insisting on a constructive proof.",
@@ -14758,6 +14759,7 @@
       "related": [
         "https://github.com/constantterm/gln/pull/302",
         "https://rharriszzz.github.io/ai-works/waves/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/g2-transfer-2027-01-01.md",
         "https://github.com/rharriszzz/ai-works/blob/main/reports/zeta-waves-2027-01-01.md",
         "https://math.mit.edu/~drew/gln/bridges/index.html",
         "https://rharriszzz.github.io/ai-works/checks/#BridgesPCurvature",
@@ -18484,6 +18486,7 @@
       "related": [
         "https://www.youtube.com/watch?v=BvCTX8GfvL0",
         "https://www.youtube.com/watch?v=HcVmpxyLFwY",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/g2-transfer-2027-01-01.md",
         "https://hexagonmath.org/2701.00975v1",
         "https://hexagonmath.org/2701.00959v1",
         "https://rharriszzz.github.io/ai-works/waves/",
@@ -19869,6 +19872,49 @@
         "https://arxiv.org/pdf/1402.5452v2",
         "https://mathoverflow.net/a/18045",
         "https://doi.org/10.2140/pjm.2006.225.103"
+      ]
+    },
+    "g2-transfer": {
+      "title": "Eight eigenvalues and a missing line · G₂ to GL₇",
+      "creator": "Manvir Jaswal",
+      "categories": [
+        "mathematics",
+        "ai-research"
+      ],
+      "format": "Preprint",
+      "summary": "Three papers revisit the transfer from G₂ to GL₇. Every local list can contain a 1 without there being a single fixed line. Jaswal credits OpenAI’s Paper XXII with independent overlap and uses the separate GLₙ project for a global parameter.",
+      "url": "https://hexagonmath.org/2701.01320v1",
+      "published": "2027-01-02",
+      "dateLabel": "Hexagon · January 1 in New York · date shown in UTC",
+      "evidence": [
+        "Compared Theorems 1.5–1.7 with the opening theorem of Paper XXII and the cited Lean source. The two transfer claims and the parameter claim use different inputs.",
+        "Reran the three programs for E₈. My count by hand and a separate enumeration of 13,440 ordered root pairs give the same 54 classes. The two exceptions in Lemma 5.5(b) differ by one sign.",
+        "The author credits Claude Fable 5.2 and GPT-6.3 Astra. The records report no human understanding. These finite checks leave the main arguments unverified."
+      ],
+      "tags": [
+        "G₂",
+        "G2",
+        "E8",
+        "Langlands",
+        "OpenAI",
+        "arithmetic tensor curve",
+        "Paper XXII",
+        "GL7",
+        "GLₙ",
+        "constantterm",
+        "Takanashi",
+        "Claude Fable 5.2",
+        "GPT-6.3 Astra"
+      ],
+      "related": [
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/g2-transfer-2027-01-01.md",
+        "https://rharriszzz.github.io/ai-works/eight/",
+        "https://github.com/rharriszzz/ai-works/blob/main/reports/e8-signs-2027-01-01.md",
+        "https://hexagonmath.org/2701.01318v1",
+        "https://hexagonmath.org/2701.01329v1",
+        "https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints/The-arithmetic-tensor-curve-December-30-2026/XXII/paper.pdf",
+        "https://doi.org/10.5281/zenodo.25888092",
+        "https://github.com/rharriszzz/ai-works/blob/main/tools/g2_orbits.py"
       ]
     }
   },

@@ -24,14 +24,14 @@ class JanuaryNight(unittest.TestCase):
         events = {k: e for k, i in items.items() for e in i['events'] if e['report'] == number}
         self.assertEqual({e['calendarDate'] for e in events.values()}, {'2027-01-01'})
         self.assertEqual(Counter(e['role'] for e in events.values()),
-                         dict(recommendations=5, readings=19, updates=6, references=2))
+                         dict(recommendations=5, readings=20, updates=6, references=2))
         self.assertIn('13,063,973', events['flt-speedrun']['note'])
         self.assertEqual(items['zeta-waves']['published'], '2027-01-02')
         self.assertEqual(items['BvCTX8GfvL0']['creator'], 'Dirac')
         route = archive['reports'][number]['route']
         self.assertEqual([items[k]['duration'] for k in route], [170, 166, 1022, 60, 464])
         self.assertTrue(all(events[k]['role'] == 'recommendations' for k in route))
-        for folder in ['waves', 'modes', 'gaps', 'seven']:
+        for folder in ['waves', 'modes', 'gaps', 'seven', 'eight']:
             self.assertIn(folder + '/index.html', (ROOT / 'calendar/app.js').read_text())
             self.assertTrue((ROOT / 'calendar' / folder / 'index.html').is_file())
 

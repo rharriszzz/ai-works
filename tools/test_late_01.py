@@ -3,14 +3,46 @@ from itertools import combinations
 import json
 from math import gcd, pi
 from pathlib import Path
+import shutil
+import subprocess
 import unittest
 
+import g2_orbits
 from tables_781 import audit, split, tables
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 class JanuaryLateChecks(unittest.TestCase):
+    def test_two_classes(self):
+        counts, signs = g2_orbits.verify()
+        self.assertEqual(sum(counts.values()), 54)
+        self.assertEqual(signs, [1, -1])
+        self.assertEqual(sum(v for (n, _), v in counts.items() if n == 3), 9)
+        self.assertEqual(counts[3, 3], 2)
+
+    @unittest.skipUnless(shutil.which('node'), 'Requires Node for the browser calculation')
+    def test_displayed_classes(self):
+        data = json.loads(subprocess.check_output(
+            ['node', str(ROOT / 'tools/test_eight.js'), '--json']))
+        self.assertEqual(len(data), 54 * 16)
+        lookup = {}
+        labels = set()
+        roots = set(g2_orbits.roots())
+        for cols, label in data:
+            pair = tuple(zip(*cols))
+            if label not in labels:
+                labels.add(label)
+                group = g2_orbits.class_of(pair)
+                for a, b in group:
+                    self.assertIn(a, roots)
+                    self.assertIn(b, roots)
+                    self.assertEqual(g2_orbits.dot(a, b), -4)
+                self.assertTrue(group.isdisjoint(lookup))
+                lookup.update(dict.fromkeys(group, label))
+            self.assertEqual(lookup[pair], label)
+        self.assertEqual((len(labels), len(lookup)), (54, 13440))
+
     def test_scores(self):
         data = json.loads((ROOT / 'reports/fermat-sizes-2027-01-01.json').read_text())
         old, new = (data['main-0037'], data['main-0038'])
