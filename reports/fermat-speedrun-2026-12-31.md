@@ -1,6 +1,6 @@
 # The Fermat speedrun · What 3.32% more space buys
 
-December 31, 2026 · New York · [Compare 99 proof exports](https://rharriszzz.github.io/ai-works/fermat/) · [Live standings](https://andrewvsutherland2.github.io/FLTspeedrun/) · [Calendar history](https://rharriszzz.github.io/ai-works/#entry=flt-speedrun)
+December 31, 2026 · New York · [Compare 99 proof exports](https://rharriszzz.github.io/ai-works/fermat/?dec31) · [Live standings](https://andrewvsutherland2.github.io/FLTspeedrun/) · [Calendar history](https://rharriszzz.github.io/ai-works/#entry=flt-speedrun)
 
 Give Lean room for another **1,163,933 canonical bytes** and the checking work falls from 13.62 trillion instructions to 238.14 billion. These are two ways of proving exactly the same [statement of Fermat’s Last Theorem](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/c0d2e4310a02bda3679151cd2d4bb82e8a139456/README.md#the-challenge). Try the **1 byte short** button on the plot, then admit entry 99.
 
@@ -80,9 +80,9 @@ At 9:56 p.m. Eastern, [submission 114](https://github.com/AndrewVSutherland2/FLT
 The [comparison script](../tools/fermat_speedrun.py) checks the embedded observations offline. With the published ledger and [auxiliary counts](https://github.com/AndrewVSutherland2/FLTspeedrun/blob/checking-cost/instructions.json) it reconstructs them through the five release numbers above. A cost-board record takes precedence over any earlier auxiliary measurement of that export. The [helper inspection](../tools/fermat_helper.py) reads the uncompressed `export.ndjson` assets from cost-0020 and cost-0021, renamed as below, and checks their hashes first.
 
 ```sh
-python3 tools/fermat_speedrun.py
-python3 tools/fermat_speedrun.py records.json --instructions instructions.json
+python3 tools/fermat_speedrun.py --dec31
+python3 tools/fermat_speedrun.py records.json --instructions instructions.json --dec31
 python3 tools/fermat_helper.py cost-0020.ndjson cost-0021.ndjson
 ```
 
-The December 31 ledger used here has SHA-256 `00ed58048f95e9cff3f12746c180585f66ca813c11dc338c35d008e39797d77b`. The [interactive page](../calendar/fermat/index.html) preserves the 99 hash identifiers, measurements, authors and record tags even as the live boards change.
+The December 31 ledger used here has SHA-256 `00ed58048f95e9cff3f12746c180585f66ca813c11dc338c35d008e39797d77b`. The [interactive page](../calendar/fermat/index.html) preserves the 99 hash identifiers, measurements, authors and record tags in the December 31 view. [January 1](night-2027-01-01.md#checking-the-new-size-record) adds one comparable export.

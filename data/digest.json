@@ -3636,7 +3636,7 @@
         "tensor-checks"
       ],
       "notes": {
-        "flt-speedrun": "Entry 101 is official at 13,063,973 bytes above Mathlib. I reproduced the score and traced the difference between the two byte savings. I also get 33,333,751 bytes from the axioms for #119. Its kernel verdict is pending.",
+        "flt-speedrun": "Entry 101 saves 5.144% above Mathlib at 13,063,973 bytes. Its official checking cost rose 22.23% to 4,754,631,154,107 instructions. I reproduced the size of submission 119 from the axioms at 33,333,751 bytes. Its kernel verdict is pending.",
         "gln-checks": "I built Betances’s wave example with adapted GLₙ imports and helpers. The original seven targets matched, including Mathlib’s Riemann hypothesis. All six checkers accepted the local export. The full GLₙ project has separate checks.",
         "arithmetic-tensor-curve": "Dirac’s short shows what one orbit can do. Two further preprints use the tensor curve, one on Stirling–Ramanujan constants and one on localization ranks. Jaswal also points to Paper XXII for a G₂ transfer claim.",
         "euler-gamma": "Dirac uses π to show why excluding γ from the periods goes beyond transcendence. Le Blanc relies on OpenAI’s paper XXIX for a family of constants including γ. No separate γ statement appears among the eleven Lean targets.",
@@ -8936,10 +8936,11 @@
         "December 31 at 11:28 p.m. Eastern · Andrew Sutherland closed submission 114. Lean accepted the export, but con-ron exceeded its memory limit. The record from the axioms remains 35,095,400 canonical bytes.",
         "January 1, 2027 · Deicyde’s entry 100 cuts the formatted line count from 56,878 to 56,471. I replayed the public export with Lean, con-ron and con-leche. All three passed. Submission 116 was pending at 11:22 a.m. Eastern.",
         "January 1, 2027 · Afternoon · Entry 116 cleared Sutherland’s 5% target by 4,834 bytes and passed Lean. The judge’s con-ron run timed out at 90 minutes. Deicyde’s 35,095,400 bytes from the axioms still lead.",
-        "January 1, 2027 · Night · Entry 101 is official at 13,063,973 bytes above Mathlib. I reproduced the score and traced the difference between the two byte savings. I also get 33,333,751 bytes from the axioms for #119. Its kernel verdict is pending."
+        "January 1, 2027 · Night · Entry 101 saves 5.144% above Mathlib at 13,063,973 bytes. Its official checking cost rose 22.23% to 4,754,631,154,107 instructions. I reproduced the size of submission 119 from the axioms at 33,333,751 bytes. Its kernel verdict is pending."
       ],
       "related": [
         "https://github.com/AndrewVSutherland2/FLTspeedrun/releases/tag/main-0038",
+        "https://github.com/AndrewVSutherland2/FLTspeedrun/commit/b9ae805e6b74720da0eda36b00d315ad90037c44",
         "https://github.com/rharriszzz/ai-works/blob/main/reports/night-2027-01-01.md#where-did-50161-bytes-go",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/pull/119",
         "https://github.com/AndrewVSutherland2/FLTspeedrun/actions/runs/53242976325",

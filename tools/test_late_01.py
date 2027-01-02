@@ -7,6 +7,7 @@ import shutil
 import subprocess
 import unittest
 
+import fermat_speedrun as speedrun
 import g2_orbits
 from tables_781 import audit, split, tables
 
@@ -14,6 +15,23 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 class JanuaryLateChecks(unittest.TestCase):
+    def test_instruction_count(self):
+        rows = speedrun.embedded(speedrun.PAGE.read_text(encoding='utf8'))
+        dec = speedrun.december(rows)
+        self.assertEqual((len(dec), len(rows)), (99, 100))
+        self.assertEqual(speedrun.audit(rows), speedrun.audit(dec, dec31=True))
+        data = json.loads((ROOT / 'reports/fermat-sizes-2027-01-01.json').read_text())
+        hashes = {p['sha256']: p for p in rows}
+        previous, current = (hashes[data[tag]['export']] for tag in ('main-0037', 'main-0038'))
+        original, = [p for p in rows if any(t == 'main-0000' for t, _, _ in p['records'])]
+        self.assertEqual(current['cost'] - previous['cost'], 864844243187)
+        self.assertEqual(current['bytes'], data['main-0038']['total']['score'])
+        self.assertEqual(round(100 * (current['cost'] / previous['cost'] - 1), 2), 22.23)
+        self.assertEqual(round(100 * (current['cost'] / original['cost'] - 1), 2), 4.94)
+        self.assertEqual(round(100 * (1 - current['bytes'] / original['bytes']), 2), 32.34)
+        for field, rank in [('bytes', 21), ('cost', 90)]:
+            self.assertEqual(1 + sum(p[field] < current[field] for p in rows), rank)
+
     def test_two_classes(self):
         counts, signs = g2_orbits.verify()
         self.assertEqual(sum(counts.values()), 54)

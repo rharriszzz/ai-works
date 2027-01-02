@@ -8,7 +8,7 @@
 
 **[December 31 year-end · The arithmetic tensor curve](reports/year-end-2026-12-31.md)** · [Explore the prime orbits and 39 papers](https://rharriszzz.github.io/ai-works/tensor-curve/) · [Euler’s constant at 8:29](https://www.youtube.com/watch?v=WnDyNPVCa5Y&t=509s) · [Check the index](tools/tensor_curve.py)
 
-**[December 31 night · The Fermat speedrun · What 3.32% more space buys](reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/) · [Check the scores](tools/fermat_speedrun.py)
+**[December 31 night · The Fermat speedrun · What 3.32% more space buys](reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/?dec31) · [Check the scores](tools/fermat_speedrun.py)
 
 **[December 31 evening · A clock in a closed universe and a trap in seventeen tiles](reports/evening-2026-12-31.md)** · [Play Flatten](https://rharriszzz.github.io/ai-works/flatten/) · [Turn thirteen atoms](https://rharriszzz.github.io/ai-works/cluster/) · [Choose a magnet](https://rharriszzz.github.io/ai-works/magnets/)
 

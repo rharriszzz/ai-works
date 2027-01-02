@@ -16,7 +16,7 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 **[January 1 night · A shorter Fermat proof, a wave that skips six and twenty peaks](../reports/night-2027-01-01.md)** · [See what happens at 8](https://rharriszzz.github.io/ai-works/waves/) · [Find the five distant peaks](https://rharriszzz.github.io/ai-works/modes/) · [Plot the prime gaps](https://rharriszzz.github.io/ai-works/gaps/) · [Table for 49](https://rharriszzz.github.io/ai-works/seven/) · [The eighth sign](https://rharriszzz.github.io/ai-works/eight/) · [Grudge](https://www.youtube.com/watch?v=-XdAJqlO8vI)
 
-[Compute the waves](../tools/zeta_waves.py) · [Check twenty peaks](../tools/gaussian_modes.py) · [Read the uniformity proof](../tools/VuUniform.lean) · [Why 880 works](../reports/prime-gap-pairs-2027-01-01.md) · [Four late papers](../reports/late-checks-2027-01-01.md) · [OpenAI and G₂](../reports/g2-transfer-2027-01-01.md) · [A count by hand](../reports/e8-signs-2027-01-01.md)
+[Compute the waves](../tools/zeta_waves.py) · [Check twenty peaks](../tools/gaussian_modes.py) · [Read the uniformity proof](../tools/VuUniform.lean) · [Why 880 works](../reports/prime-gap-pairs-2027-01-01.md) · [Four late papers](../reports/late-checks-2027-01-01.md) · [OpenAI and G₂](../reports/g2-transfer-2027-01-01.md) · [A count by hand](../reports/e8-signs-2027-01-01.md) · [Compare 100 Fermat proofs](https://rharriszzz.github.io/ai-works/fermat/)
 
 **[January 1 afternoon · Eleven statements, 88 checks and a game that can last forever](../reports/afternoon-2027-01-01.md)** · [Inspect the proof logs](https://rharriszzz.github.io/ai-works/checks/) · [Block the fourth triangle](https://rharriszzz.github.io/ai-works/book/) · [Find a color for 14](https://rharriszzz.github.io/ai-works/schur/)
 
@@ -26,7 +26,7 @@ Use category IDs `physics`, `condensed-matter`, `electronics` and `semiconductor
 
 **[December 31 year-end · The arithmetic tensor curve](../reports/year-end-2026-12-31.md)** · [Explore the prime orbits and 39 papers](https://rharriszzz.github.io/ai-works/tensor-curve/) · [Euler’s constant at 8:29](https://www.youtube.com/watch?v=WnDyNPVCa5Y&t=509s) · [Check the index](../tools/tensor_curve.py)
 
-**[December 31 night · The Fermat speedrun · What 3.32% more space buys](../reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/) · [Check the scores](../tools/fermat_speedrun.py)
+**[December 31 night · The Fermat speedrun · What 3.32% more space buys](../reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/?dec31) · [Check the scores](../tools/fermat_speedrun.py)
 
 **[December 31 evening · A clock in a closed universe and a trap in seventeen tiles](../reports/evening-2026-12-31.md)** · [Play Flatten](https://rharriszzz.github.io/ai-works/flatten/) · [Turn thirteen atoms](https://rharriszzz.github.io/ai-works/cluster/) · [Choose a magnet](https://rharriszzz.github.io/ai-works/magnets/)
 

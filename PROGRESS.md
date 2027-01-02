@@ -4,7 +4,7 @@
 
 Compared [Fermat proofs 85 and 118](reports/night-2027-01-01.md#what-got-smaller-in-fermat), [checked 10,000 zeta zeros against two tables](reports/zeta-waves-2027-01-01.md), [bounded derivatives on twenty disjoint discs](reports/gaussian-modes-2027-01-01.md) and [proved a uniform version of the Vu statement given its fixed-ratio version](reports/vu-uniform-2027-01-01.md). All six checkers accepted the adapted GLₙ wave export. I [ran Olivier’s Lean and Rust files and checked the stronger conditional bounds](reports/prime-gap-pairs-2027-01-01.md). [Reproduced both Fermat scores](reports/night-2027-01-01.md#where-did-50161-bytes-go) with the same set of library dependencies and ran Lean on entry 101. Five visual leads and nineteen new readings.
 
-[Compared a new G₂ transfer argument with OpenAI’s Paper XXII](reports/g2-transfer-2027-01-01.md). [Counted the 54 classes by hand](reports/e8-signs-2027-01-01.md) and checked all 13,440 ordered root pairs. [Four late arrivals](reports/late-checks-2027-01-01.md) include 910,920 seating pair checks, two independent power sum searches and a build of all 42 files for the result on pure ground states.
+[Added the hundredth comparable Fermat export](https://rharriszzz.github.io/ai-works/fermat/) and checked the two snapshots against the release verdicts. The new size record costs 22.23% more instructions. [Compared a new G₂ transfer argument with OpenAI’s Paper XXII](reports/g2-transfer-2027-01-01.md). [Counted the 54 classes by hand](reports/e8-signs-2027-01-01.md) and checked all 13,440 ordered root pairs. [Four late arrivals](reports/late-checks-2027-01-01.md) include 910,920 seating pair checks, two independent power sum searches and a build of all 42 files for the result on pure ground states.
 
 **[January 1 afternoon · Eleven statements, 88 checks and a game that can last forever](reports/afternoon-2027-01-01.md)** · [Inspect the proof logs](https://rharriszzz.github.io/ai-works/checks/) · [Block the fourth triangle](https://rharriszzz.github.io/ai-works/book/) · [Find a color for 14](https://rharriszzz.github.io/ai-works/schur/)
 
@@ -18,7 +18,7 @@ Compared [Fermat proofs 85 and 118](reports/night-2027-01-01.md#what-got-smaller
 
 The year-end report connects four passages of Samuel Allen Alexander’s video to OpenAI’s papers. The 55 new results occupy 25,241 pages. I compared the 11 theorem headers linked for the curve with the solutions without replaying them. Two additional papers on coloring the plane appear under family 158.
 
-**[December 31 night · The Fermat speedrun · What 3.32% more space buys](reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/) · [Check the scores](tools/fermat_speedrun.py)
+**[December 31 night · The Fermat speedrun · What 3.32% more space buys](reports/fermat-speedrun-2026-12-31.md)** · [Compare 99 proofs](https://rharriszzz.github.io/ai-works/fermat/?dec31) · [Check the scores](tools/fermat_speedrun.py)
 
 The post-merge record for Fermat’s Last Theorem is 238,144,660,761 checking instructions. Lean and con-ron accepted the published export locally. The [old and new calls](tools/fermat_helper.py) confirm that a proof helper lost its unused argument in all four places. The correction uses the existing calendar entry and keeps the evening viewing route.
 
